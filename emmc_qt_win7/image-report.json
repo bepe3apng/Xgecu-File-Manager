@@ -1,0 +1,287 @@
+{
+  "path": "F:\\XGecu_prog\\emmc_continue\\dist\\HAIER 32SMART TV MX(CV6683H-C42)\\Полный бэкап\\USER_0x0000000000_0x01D2000000_backup.bin",
+  "size": 7818182656,
+  "sha256": "4e96b24c0dd23638a88fef7c29b19c55524f50eb432335d74c5d3153e682477f",
+  "signatures": [
+    "Android boot",
+    "MStar",
+    "U-Boot"
+  ],
+  "properties": {
+    "ro.build.id": "PTO3.220123.001",
+    "ro.build.display.id": "PTO3.220123.001",
+    "ro.build.version.incremental": "8109118",
+    "ro.build.version.sdk": "28",
+    "ro.build.version.preview_sdk": "0",
+    "ro.build.version.codename": "REL",
+    "ro.build.version.all_codenames": "REL",
+    "ro.build.version.release": "9",
+    "ro.build.version.security_patch": "2021-12-01",
+    "ro.build.version.min_supported_target_sdk": "17",
+    "ro.build.date": "Mon Jan 24 05:02:35 UTC 2022",
+    "ro.build.date.utc": "1643000555",
+    "ro.build.type": "user",
+    "ro.build.user": "android-build",
+    "ro.build.host": "abfarm-01589",
+    "ro.build.tags": "release-keys",
+    "ro.build.flavor": "nippori-user",
+    "ro.build.system_root_image": "true",
+    "ro.product.model": "haierATVnippori",
+    "ro.product.brand": "Haier",
+    "ro.product.name": "nippori",
+    "ro.product.device": "nippori",
+    "ro.product.cpu.abi": "armeabi-v7a",
+    "ro.product.cpu.abi2": "armeabi",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.product.cpu.abilist32": "armeabi-v7a,armeabi",
+    "ro.product.manufacturer": "Haier",
+    "ro.product.locale": "en-US",
+    "ro.build.product": "nippori",
+    "ro.build.description": "nippori-user 9 PTO3.220123.001 8109118 release-keys",
+    "ro.build.fingerprint": "Haier/nippori/nippori:9/PTO3.220123.001/8109118:user/release-keys",
+    "ro.build.characteristics": "tv",
+    "ro.hardware": "m5621",
+    "ro.board.platform": "m5621",
+    "ro.vendor.build.date": "Mon Jan 24 05:02:35 UTC 2022",
+    "ro.vendor.build.date.utc": "1643000555",
+    "ro.vendor.build.fingerprint": "Haier/nippori/nippori:9/PTO3.220123.001/8109118:user/release-keys",
+    "ro.product.board": "nippori",
+    "ro.product.vendor.name": "nippori",
+    "ro.product.vendor.brand": "Haier",
+    "ro.product.vendor.model": "haierATVnippori",
+    "ro.product.vendor.device": "nippori",
+    "ro.product.vendor.manufacturer": "Haier",
+    "ro.product.first_api_level": "28",
+    "ro.vendor.mstar.str.enable": "user_mode",
+    "ro.vendor.mstar.lmkd.adj": "0,1,2,3,9,15",
+    "ro.vendor.mstar.lmkd.minfree": "15600,18000,24000,28000,40000,60000",
+    "ro.vendor.vndk.version": "28.1.0",
+    "ro.vendor.build.id": "PTO3.220123.001",
+    "ro.vendor.build.tags": "test-keys",
+    "ro.vendor.build.type": "user",
+    "ro.vendor.build.version.sdk": "28",
+    "ro.vendor.build.version.release": "9",
+    "ro.vendor.build.version.incremental": "8109118",
+    "ro.vendor.config.ts.date.time": "false",
+    "ro.vendor.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.vendor.product.cpu.abilist32": "armeabi-v7a,armeabi",
+    "ro.vendor.disable_mem_report": "1",
+    "ro.vendor.mtk.oem.lock": "1",
+    "ro.vendor.mtk.system.marketregion": "eu",
+    "ro.vendor.mtk.system.ttx.existed": "1",
+    "ro.vendor.mtk.system.subtitle.existed": "1",
+    "ro.vendor.mtk.system.ci.existed": "1",
+    "ro.vendor.mtk.system.mheg5.existed": "1",
+    "ro.vendor.mtk.system.audiosync": "1",
+    "ro.vendor.mtk.system.oad.existed": "1",
+    "ro.vendor.mtk.system.av_record_lib": "1",
+    "ro.vendor.mtk.system.cec.hal": "1",
+    "ro.vendor.mtk.system.dvbs.existed": "1",
+    "ro.vendor.mtk.system.hbbtv.existed": "1",
+    "ro.vendor.mtk.twoworlds": "1",
+    "ro.vendor.mtk.sys_driver_only": "0",
+    "ro.vendor.mtk.epg.existed": "1",
+    "ro.vendor.mtk.system.timesync.existed": "0",
+    "ro.vendor.mtk.system.divx.existed": "0",
+    "ro.vendor.mtk.system.interaction.existed": "1",
+    "ro.vendor.mtk.poweron.unmute": "1",
+    "ro.vendor.mtk.auto.enter.livetv": "0",
+    "ro.vendor.mtk.system.pa.dvbs": "1",
+    "ro.vendor.mtk.funcs.key.existed": "1",
+    "ro.vendor.mtk.system.record.setting.existed": "1",
+    "ro.vendor.mtk.system.ews.support": "1",
+    "ro.vendor.nrdp.modelgroup": "2019ATV6683",
+    "ro.vendor.mtk.system.eu.diseqc": "1",
+    "ro.vendor.mtk.system.eu.oceania": "0",
+    "ro.vendor.mtk.system.eu.pa": "0",
+    "ro.vendor.camera.support": "1",
+    "ro.vendor.nrdp.validation": "ninja_6",
+    "ro.vendor.mtk.source.item.supported": "1"
+  },
+  "partitions": [
+    {
+      "name": "MBOOT",
+      "offset": 2097152,
+      "size": 5242880
+    },
+    {
+      "name": "MPOOL",
+      "offset": 7340032,
+      "size": 3145728
+    },
+    {
+      "name": "MBOOTB",
+      "offset": 10485760,
+      "size": 5242880
+    },
+    {
+      "name": "MPOOLB",
+      "offset": 15728640,
+      "size": 3145728
+    },
+    {
+      "name": "vbmeta_a",
+      "offset": 18874368,
+      "size": 65536
+    },
+    {
+      "name": "tvcertificate",
+      "offset": 18939904,
+      "size": 8388608
+    },
+    {
+      "name": "eeprom_a",
+      "offset": 27328512,
+      "size": 1048576
+    },
+    {
+      "name": "tvconfig",
+      "offset": 28377088,
+      "size": 33554432
+    },
+    {
+      "name": "misc",
+      "offset": 61931520,
+      "size": 524288
+    },
+    {
+      "name": "recovery",
+      "offset": 62455808,
+      "size": 33554432
+    },
+    {
+      "name": "boot",
+      "offset": 96010240,
+      "size": 33554432
+    },
+    {
+      "name": "optee",
+      "offset": 129564672,
+      "size": 6291456
+    },
+    {
+      "name": "armfw",
+      "offset": 135856128,
+      "size": 131072
+    },
+    {
+      "name": "RTPM",
+      "offset": 135987200,
+      "size": 262144
+    },
+    {
+      "name": "dtb",
+      "offset": 136249344,
+      "size": 1048576
+    },
+    {
+      "name": "dtbo",
+      "offset": 137297920,
+      "size": 8388608
+    },
+    {
+      "name": "frc",
+      "offset": 145686528,
+      "size": 1048576
+    },
+    {
+      "name": "linux_rootfs_a",
+      "offset": 146735104,
+      "size": 89128960
+    },
+    {
+      "name": "basic_a",
+      "offset": 235864064,
+      "size": 1048576
+    },
+    {
+      "name": "3rd_a",
+      "offset": 236912640,
+      "size": 125829120
+    },
+    {
+      "name": "3rd_rw",
+      "offset": 362741760,
+      "size": 157286400
+    },
+    {
+      "name": "vbmeta",
+      "offset": 520028160,
+      "size": 131072
+    },
+    {
+      "name": "ciplus",
+      "offset": 520159232,
+      "size": 1048576
+    },
+    {
+      "name": "dvbsdb_a",
+      "offset": 521207808,
+      "size": 1048576
+    },
+    {
+      "name": "cha",
+      "offset": 522256384,
+      "size": 1048576
+    },
+    {
+      "name": "chb",
+      "offset": 523304960,
+      "size": 1048576
+    },
+    {
+      "name": "upgrade",
+      "offset": 524353536,
+      "size": 117440512
+    },
+    {
+      "name": "schedpvr",
+      "offset": 641794048,
+      "size": 1048576
+    },
+    {
+      "name": "odm_a",
+      "offset": 642842624,
+      "size": 1048576
+    },
+    {
+      "name": "system",
+      "offset": 643891200,
+      "size": 1572864000
+    },
+    {
+      "name": "userdata",
+      "offset": 2216755200,
+      "size": 4750049280
+    },
+    {
+      "name": "cache",
+      "offset": 6966804480,
+      "size": 104857600
+    },
+    {
+      "name": "vendor",
+      "offset": 7071662080,
+      "size": 262144000
+    },
+    {
+      "name": "tvservice",
+      "offset": 7333806080,
+      "size": 136314880
+    },
+    {
+      "name": "factory_a",
+      "offset": 7470120960,
+      "size": 5242880
+    },
+    {
+      "name": "product",
+      "offset": 7475363840,
+      "size": 314572800
+    }
+  ],
+  "warnings": [
+    "MStar: CV6683H-C42 table variant; metadata checksums and other variants are not verified",
+    "Сигнатуры не подтверждают целостность или работоспособность прошивки"
+  ]
+}

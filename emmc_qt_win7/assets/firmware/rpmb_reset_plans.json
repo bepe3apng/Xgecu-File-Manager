@@ -1,0 +1,3522 @@
+{
+  "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9": {
+    "label": "KLM4G1FETE-B041.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x33938",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x33938 d2b9 cbnz r2, #0x33970"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x33650",
+        "old": "9b4e",
+        "new": "0026",
+        "before": [
+          "0x33650 9b4e ldr r6, [pc, #0x26c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x33652",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x33652 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x33662",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x33662 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x3396c",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x33666",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLM4G1FETE-B041.bin",
+      "dispatch": "0x37f74",
+      "state": "0x327e6",
+      "calls": [
+        "0x327e6",
+        "0x32818"
+      ],
+      "wrapper_file": "0xb026",
+      "wrapper_runtime": "0x512a",
+      "context_pointer": "0x20006f58",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xef90",
+      "wrapper_bytes": "134800210068416203f0afbf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9": {
+    "label": "KLM8G1GETF-B041_DAC6ECAC.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x3382c",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x3382c d2b9 cbnz r2, #0x33864"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x33544",
+        "old": "9c4e",
+        "new": "0026",
+        "before": [
+          "0x33544 9c4e ldr r6, [pc, #0x270]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x33546",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x33546 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x33556",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x33556 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x33860",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x3355a",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLM8G1GETF-B041_DAC6ECAC.bin",
+      "dispatch": "0x37120",
+      "state": "0x3270c",
+      "calls": [
+        "0x3270c",
+        "0x3272a"
+      ],
+      "wrapper_file": "0xaf8a",
+      "wrapper_runtime": "0x5622",
+      "context_pointer": "0x20006e60",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xef50",
+      "wrapper_bytes": "134800210068416203f0ddbf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2": {
+    "label": "KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2da30",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x2da30 d2b9 cbnz r2, #0x2da68"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2d92e",
+        "old": "c64f",
+        "new": "0027",
+        "before": [
+          "0x2d92e c64f ldr r7, [pc, #0x318]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2d932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2d942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2d942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2da64",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2d946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.bin",
+      "dispatch": "0x34222",
+      "state": "0x335d0",
+      "calls": [
+        "0x335d0",
+        "0x335f8"
+      ],
+      "wrapper_file": "0x9ac6",
+      "wrapper_runtime": "0x43046",
+      "context_pointer": "0x64fb4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd644",
+      "wrapper_bytes": "034800210068416203f0b9bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73": {
+    "label": "KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2c636",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2c636 d1b9 cbnz r1, #0x2c66e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c52e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c52e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c532",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c532 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c542",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c542 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2c66a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c546",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.bin",
+      "dispatch": "0x32cc8",
+      "state": "0x321d0",
+      "calls": [
+        "0x321d0",
+        "0x32202"
+      ],
+      "wrapper_file": "0x9c74",
+      "wrapper_runtime": "0x4312c",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd982",
+      "wrapper_bytes": "024800210068416203f081be",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193": {
+    "label": "KLMBG2JENB-B041_1508485F.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2c636",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2c636 d1b9 cbnz r1, #0x2c66e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c52e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c52e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c532",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c532 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c542",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c542 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2c66a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c546",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMBG2JENB-B041_1508485F.bin",
+      "dispatch": "0x32cc0",
+      "state": "0x321d0",
+      "calls": [
+        "0x321d0",
+        "0x32202"
+      ],
+      "wrapper_file": "0x982c",
+      "wrapper_runtime": "0x430e4",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd53e",
+      "wrapper_bytes": "024800210068416203f083be",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0": {
+    "label": "KLMBG2JETD-B041_BJTD4R_Rev9.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x33978",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x33978 d2b9 cbnz r2, #0x339b0"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x33690",
+        "old": "9c4e",
+        "new": "0026",
+        "before": [
+          "0x33690 9c4e ldr r6, [pc, #0x270]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x33692",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x33692 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x336a2",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x336a2 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x339ac",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x336a6",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMBG2JETD-B041_BJTD4R_Rev9.bin",
+      "dispatch": "0x37918",
+      "state": "0x3278e",
+      "calls": [
+        "0x3278e",
+        "0x327ac"
+      ],
+      "wrapper_file": "0xaf8a",
+      "wrapper_runtime": "0x5612",
+      "context_pointer": "0x20006e60",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xf118",
+      "wrapper_bytes": "134800210068416204f0c1b8",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943": {
+    "label": "KLMCG2KCTA-B041_V2.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e22",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a96",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG2KCTA-B041_V2.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a04"
+      ],
+      "wrapper_file": "0x56a04",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20012af4",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50234",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f9f70abc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095": {
+    "label": "KLMCG2KETM-B041_CKTM4R.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG2KETM-B041_CKTM4R.bin",
+      "dispatch": "0x341c6",
+      "state": "0x2fc2e",
+      "calls": [
+        "0x2fc2e",
+        "0x30598"
+      ],
+      "wrapper_file": "0x89e6",
+      "wrapper_runtime": "0x454e",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b0f6",
+      "wrapper_bytes": "084800210068416212f082bb",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d": {
+    "label": "KLMCG2KETM-B041_CKTM4R_V3.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG2KETM-B041_CKTM4R_V3.bin",
+      "dispatch": "0x334ea",
+      "state": "0x2fc38",
+      "calls": [
+        "0x2fc38",
+        "0x3041c"
+      ],
+      "wrapper_file": "0x8a9a",
+      "wrapper_runtime": "0x457e",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b5a6",
+      "wrapper_bytes": "084800210068416212f080bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3": {
+    "label": "KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.bin",
+      "dispatch": "0x341c6",
+      "state": "0x2fc2e",
+      "calls": [
+        "0x2fc2e",
+        "0x30598"
+      ],
+      "wrapper_file": "0x89e6",
+      "wrapper_runtime": "0x454e",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b11e",
+      "wrapper_bytes": "084800210068416212f096bb",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18": {
+    "label": "KLMCG2UCTA-B04164GB_V2.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35e00",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35e00 eab9 cbnz r2, #0x35e3e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a98",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a98 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a9a",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a9a 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35aaa",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35aaa 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e3a",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35aae",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG2UCTA-B04164GB_V2.bin",
+      "dispatch": "0x56224",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a10"
+      ],
+      "wrapper_file": "0x56a10",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20011cdc",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x4cdac",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f6f7c0b9",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f": {
+    "label": "KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35da6",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35da6 eab9 cbnz r2, #0x35de4"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a3a",
+        "old": "894e",
+        "new": "0026",
+        "before": [
+          "0x35a3a 894e ldr r6, [pc, #0x224]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a3c",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a3c 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a4c",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a4c 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35de0",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a50",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.bin",
+      "dispatch": "0x53234",
+      "state": "0x53054",
+      "calls": [
+        "0x53054",
+        "0x53072"
+      ],
+      "wrapper_file": "0x1645e",
+      "wrapper_runtime": "0x1156a",
+      "context_pointer": "0x20017d70",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x1ab48",
+      "wrapper_bytes": "3049002002460b6800eb4001401c03eb011104284a62f7d304f067bb",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396": {
+    "label": "KLMCG4JETD-B041_D7353DCE.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x3382c",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x3382c d2b9 cbnz r2, #0x33864"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x33544",
+        "old": "9c4e",
+        "new": "0026",
+        "before": [
+          "0x33544 9c4e ldr r6, [pc, #0x270]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x33546",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x33546 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x33556",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x33556 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x33860",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x3355a",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMCG4JETD-B041_D7353DCE.bin",
+      "dispatch": "0x37120",
+      "state": "0x3270c",
+      "calls": [
+        "0x3270c",
+        "0x3272a"
+      ],
+      "wrapper_file": "0xaf8a",
+      "wrapper_runtime": "0x5622",
+      "context_pointer": "0x20006e60",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xef48",
+      "wrapper_bytes": "134800210068416203f0d9bf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": true,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e": {
+    "label": "KLMDG4UCTA-B041_128G_REV0.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35e00",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35e00 eab9 cbnz r2, #0x35e3e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a98",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a98 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a9a",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a9a 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35aaa",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35aaa 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e3a",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35aae",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KLMDG4UCTA-B041_128G_REV0.bin",
+      "dispatch": "0x56224",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a10"
+      ],
+      "wrapper_file": "0x56a10",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20011d08",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x4cdb0",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f6f7c2b9",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21": {
+    "label": "KM3H6001CA-B515_8DD5A951.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e22",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a96",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KM3H6001CA-B515_8DD5A951.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a04"
+      ],
+      "wrapper_file": "0x56a04",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20012af4",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50230",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f9f708bc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48": {
+    "label": "KM4X60002M-B321.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x33a44",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x33a44 d2b9 cbnz r2, #0x33a7c"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x3375c",
+        "old": "9b4e",
+        "new": "0026",
+        "before": [
+          "0x3375c 9b4e ldr r6, [pc, #0x26c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x3375e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x3375e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x3376e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x3376e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x33a78",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x33772",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KM4X60002M-B321.bin",
+      "dispatch": "0x38878",
+      "state": "0x32810",
+      "calls": [
+        "0x32810",
+        "0x32842"
+      ],
+      "wrapper_file": "0xafa2",
+      "wrapper_runtime": "0x4f86",
+      "context_pointer": "0x20006ef0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xf248",
+      "wrapper_bytes": "134800210068416204f04db9",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743": {
+    "label": "KMDD60018M-B320_REV2.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDD60018M-B320_REV2.bin",
+      "dispatch": "0x33f6a",
+      "state": "0x2fc48",
+      "calls": [
+        "0x2fc48",
+        "0x3056c"
+      ],
+      "wrapper_file": "0x8a1e",
+      "wrapper_runtime": "0x4556",
+      "context_pointer": "0x20007998",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b412",
+      "wrapper_bytes": "084800210068416212f0f4bc",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb": {
+    "label": "KMDD60018M_B320_DD68MB_VCT0_8_0.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDD60018M_B320_DD68MB_VCT0_8_0.bin",
+      "dispatch": "0x333da",
+      "state": "0x2fc38",
+      "calls": [
+        "0x2fc38",
+        "0x30408"
+      ],
+      "wrapper_file": "0x8a1e",
+      "wrapper_runtime": "0x4556",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b32a",
+      "wrapper_bytes": "084800210068416212f080bc",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134": {
+    "label": "KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e22",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a96",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a18"
+      ],
+      "wrapper_file": "0x56a18",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20013bc0",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50248",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f9f70abc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7": {
+    "label": "KMDH6001DM-B422_64212EB8.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDH6001DM-B422_64212EB8.bin",
+      "dispatch": "0x333ea",
+      "state": "0x2fc38",
+      "calls": [
+        "0x2fc38",
+        "0x303fe"
+      ],
+      "wrapper_file": "0x8a9a",
+      "wrapper_runtime": "0x457e",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b60a",
+      "wrapper_bytes": "084800210068416212f0b2bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8": {
+    "label": "KMDP60018M_B425_DP68MB_VCT0__8_0.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35df4",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35df4 eab9 cbnz r2, #0x35e32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a8c",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a8e",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a9e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a9e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35aa2",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDP60018M_B425_DP68MB_VCT0__8_0.bin",
+      "dispatch": "0x59364",
+      "state": "0x59072",
+      "calls": [
+        "0x59072",
+        "0x59b70"
+      ],
+      "wrapper_file": "0x59b70",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20011960",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x503c4",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f6f71cbc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf": {
+    "label": "KMDP6001DA-B425_DP6DAB_Rev1.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35df4",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35df4 eab9 cbnz r2, #0x35e32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a8c",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a8e",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a9e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a9e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35aa2",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDP6001DA-B425_DP6DAB_Rev1.bin",
+      "dispatch": "0x59370",
+      "state": "0x59072",
+      "calls": [
+        "0x59072",
+        "0x59b94"
+      ],
+      "wrapper_file": "0x59b94",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20011d64",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x503ac",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f6f7febb",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae": {
+    "label": "KMDP6001DA-B425_DP6DAB_Rev3.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35df4",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35df4 eab9 cbnz r2, #0x35e32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a8c",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a8e",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a9e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a9e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35aa2",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMDP6001DA-B425_DP6DAB_Rev3.bin",
+      "dispatch": "0x59370",
+      "state": "0x59072",
+      "calls": [
+        "0x59072",
+        "0x59b7c"
+      ],
+      "wrapper_file": "0x59b7c",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20011d74",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50410",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f6f73cbc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781": {
+    "label": "KMFE60012M-B214_16GB@BGA221.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x3382c",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x3382c d2b9 cbnz r2, #0x33864"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x33544",
+        "old": "9c4e",
+        "new": "0026",
+        "before": [
+          "0x33544 9c4e ldr r6, [pc, #0x270]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x33546",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x33546 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x33556",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x33556 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x33860",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x3355a",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMFE60012M-B214_16GB@BGA221.bin",
+      "dispatch": "0x37120",
+      "state": "0x3270c",
+      "calls": [
+        "0x3270c",
+        "0x3272a"
+      ],
+      "wrapper_file": "0xaf8a",
+      "wrapper_runtime": "0x5622",
+      "context_pointer": "0x20006e60",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xef48",
+      "wrapper_bytes": "134800210068416203f0d9bf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2": {
+    "label": "KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2da30",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x2da30 d2b9 cbnz r2, #0x2da68"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2d92e",
+        "old": "c64f",
+        "new": "0027",
+        "before": [
+          "0x2d92e c64f ldr r7, [pc, #0x318]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2d932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2d942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2d942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2da64",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2d946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.bin",
+      "dispatch": "0x34236",
+      "state": "0x335d0",
+      "calls": [
+        "0x335d0",
+        "0x335f8"
+      ],
+      "wrapper_file": "0x9ade",
+      "wrapper_runtime": "0x4305e",
+      "context_pointer": "0x64fb4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd5f2",
+      "wrapper_bytes": "034800210068416203f084bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2": {
+    "label": "KMFN60012M_FN62MB_2017_Rev_0x0.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x338bc",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x338bc d2b9 cbnz r2, #0x338f4"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x335d4",
+        "old": "9b4e",
+        "new": "0026",
+        "before": [
+          "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x335d6",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x335e6",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x335e6 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x338f0",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x335ea",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMFN60012M_FN62MB_2017_Rev_0x0.bin",
+      "dispatch": "0x37e2c",
+      "state": "0x32766",
+      "calls": [
+        "0x32766",
+        "0x32798"
+      ],
+      "wrapper_file": "0xaf8a",
+      "wrapper_runtime": "0x4f6e",
+      "context_pointer": "0x20006ef0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xee44",
+      "wrapper_bytes": "134800210068416203f057bf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5": {
+    "label": "KMFN60012M_FN62MB_2019_Rev_0x0.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x338bc",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x338bc d2b9 cbnz r2, #0x338f4"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x335d4",
+        "old": "9b4e",
+        "new": "0026",
+        "before": [
+          "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x335d6",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x335e6",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x335e6 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x338f0",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x335ea",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMFN60012M_FN62MB_2019_Rev_0x0.bin",
+      "dispatch": "0x37e2c",
+      "state": "0x32766",
+      "calls": [
+        "0x32766",
+        "0x32798"
+      ],
+      "wrapper_file": "0xafa2",
+      "wrapper_runtime": "0x4f86",
+      "context_pointer": "0x20006ef0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xee5c",
+      "wrapper_bytes": "134800210068416203f057bf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5": {
+    "label": "KMGD6001BM-B421.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMGD6001BM-B421.bin",
+      "dispatch": "0x33512",
+      "state": "0x2fc38",
+      "calls": [
+        "0x2fc38",
+        "0x30444"
+      ],
+      "wrapper_file": "0x8a1e",
+      "wrapper_runtime": "0x4556",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b56a",
+      "wrapper_bytes": "084800210068416212f0a0bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433": {
+    "label": "KMGD6001BM-B421_32G.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMGD6001BM-B421_32G.bin",
+      "dispatch": "0x333ce",
+      "state": "0x2fc38",
+      "calls": [
+        "0x2fc38",
+        "0x303fe"
+      ],
+      "wrapper_file": "0x8a1e",
+      "wrapper_runtime": "0x4556",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b3da",
+      "wrapper_bytes": "084800210068416212f0d8bc",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435": {
+    "label": "KMGD6001BM-B421_Rev5.bin",
+    "family": "B",
+    "patches": [
+      {
+        "offset": "0x479fa",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x479fa d2b9 cbnz r2, #0x47a32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x4770c",
+        "old": "8f4e",
+        "new": "0026",
+        "before": [
+          "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x4770e",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x4771e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x4771e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x47a2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x47722",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMGD6001BM-B421_Rev5.bin",
+      "dispatch": "0x333ce",
+      "state": "0x2fc38",
+      "calls": [
+        "0x2fc38",
+        "0x303fe"
+      ],
+      "wrapper_file": "0x8a1e",
+      "wrapper_runtime": "0x4556",
+      "context_pointer": "0x200078e4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0x1b4aa",
+      "wrapper_bytes": "084800210068416212f040bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431": {
+    "label": "KMGP6001BM-B514_GP6BMB.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35df4",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35df4 eab9 cbnz r2, #0x35e32"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a8c",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a8e",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a9e",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a9e 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e2e",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35aa2",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMGP6001BM-B514_GP6BMB.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a38"
+      ],
+      "wrapper_file": "0x56a38",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20011244",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x4ce06",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f6f7d9b9",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2": {
+    "label": "KMQ310013B-B419_Q313BB.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2da30",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x2da30 d2b9 cbnz r2, #0x2da68"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2d92e",
+        "old": "c64f",
+        "new": "0027",
+        "before": [
+          "0x2d92e c64f ldr r7, [pc, #0x318]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2d932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2d942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2d942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2da64",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2d946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQ310013B-B419_Q313BB.bin",
+      "dispatch": "0x34236",
+      "state": "0x335d0",
+      "calls": [
+        "0x335d0",
+        "0x335f8"
+      ],
+      "wrapper_file": "0x9ade",
+      "wrapper_runtime": "0x4305e",
+      "context_pointer": "0x64fb4",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd672",
+      "wrapper_bytes": "034800210068416203f0c4bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7": {
+    "label": "KMQD60013M-B318-Rev1.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e22",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a96",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQD60013M-B318-Rev1.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a04"
+      ],
+      "wrapper_file": "0x56a04",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20012af0",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50230",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f9f708bc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690": {
+    "label": "KMQD60013M-B318_QD63MB.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e22",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a96",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQD60013M-B318_QD63MB.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a04"
+      ],
+      "wrapper_file": "0x56a04",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20012af0",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50234",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f9f70abc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323": {
+    "label": "KMQD60013M-Rev3.bin",
+    "family": "C",
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x35e22",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x35a96",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQD60013M-Rev3.bin",
+      "dispatch": "0x5622c",
+      "state": "0x5605e",
+      "calls": [
+        "0x5605e",
+        "0x56a04"
+      ],
+      "wrapper_file": "0x56a04",
+      "wrapper_runtime": null,
+      "context_pointer": "0x20012af0",
+      "counter_banks": 4,
+      "storage_entry_numeric": "0x50234",
+      "wrapper_bytes": "0649002002460b6800eb4001401c03eb011104284a62f7d3f9f70abc",
+      "mapping": "direct file target",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b": {
+    "label": "KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2ca36",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c92e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c92e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2ca6a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.bin",
+      "dispatch": "0x32e08",
+      "state": "0x321d0",
+      "calls": [
+        "0x321d0",
+        "0x32202"
+      ],
+      "wrapper_file": "0x9b3a",
+      "wrapper_runtime": "0x4305e",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd59a",
+      "wrapper_bytes": "034800210068416203f02abd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822": {
+    "label": "KMQE60013M-B318_4FEE09E4.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x338bc",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x338bc d2b9 cbnz r2, #0x338f4"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x335d4",
+        "old": "9b4e",
+        "new": "0026",
+        "before": [
+          "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x335d6",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x335e6",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x335e6 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x338f0",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x335ea",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQE60013M-B318_4FEE09E4.bin",
+      "dispatch": "0x37e38",
+      "state": "0x32766",
+      "calls": [
+        "0x32766",
+        "0x32798"
+      ],
+      "wrapper_file": "0xaf8a",
+      "wrapper_runtime": "0x4f6e",
+      "context_pointer": "0x20006ef0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xee3c",
+      "wrapper_bytes": "134800210068416203f053bf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2": {
+    "label": "KMQX10013M-B419_32GB.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2ca36",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c92e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c92e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2ca6a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQX10013M-B419_32GB.bin",
+      "dispatch": "0x330c0",
+      "state": "0x325d0",
+      "calls": [
+        "0x325d0",
+        "0x32602"
+      ],
+      "wrapper_file": "0x9c2c",
+      "wrapper_runtime": "0x430e4",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd93a",
+      "wrapper_bytes": "024800210068416203f081be",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8": {
+    "label": "KMQX10013M-B419_Rev07.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2ca36",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c92e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c92e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2ca6a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMQX10013M-B419_Rev07.bin",
+      "dispatch": "0x330c8",
+      "state": "0x325d0",
+      "calls": [
+        "0x325d0",
+        "0x32602"
+      ],
+      "wrapper_file": "0x9c74",
+      "wrapper_runtime": "0x4312c",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd9fe",
+      "wrapper_bytes": "024800210068416203f0bfbe",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c": {
+    "label": "KMRE1000BM-B512_16GB@BGA221.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2ca36",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c92e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c92e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2ca6a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMRE1000BM-B512_16GB@BGA221.bin",
+      "dispatch": "0x32e08",
+      "state": "0x321d0",
+      "calls": [
+        "0x321d0",
+        "0x32202"
+      ],
+      "wrapper_file": "0x9b3a",
+      "wrapper_runtime": "0x4305e",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd59a",
+      "wrapper_bytes": "034800210068416203f02abd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e": {
+    "label": "KMRX10014M-B614_Rev01.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2c636",
+        "old": "d1b9",
+        "new": "00bf",
+        "before": [
+          "0x2c636 d1b9 cbnz r1, #0x2c66e"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c52e",
+        "old": "c84f",
+        "new": "0027",
+        "before": [
+          "0x2c52e c84f ldr r7, [pc, #0x320]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c532",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c532 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c542",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c542 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2c66a",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c546",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMRX10014M-B614_Rev01.bin",
+      "dispatch": "0x32d5c",
+      "state": "0x32202",
+      "calls": [
+        "0x32202",
+        "0x32234"
+      ],
+      "wrapper_file": "0x97b4",
+      "wrapper_runtime": "0x4306c",
+      "context_pointer": "0x67fb8",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd4ce",
+      "wrapper_bytes": "024800210068416203f087be",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854": {
+    "label": "KMRX10014M-B614_Rev0F.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2ca34",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x2ca34 d2b9 cbnz r2, #0x2ca6c"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2c932",
+        "old": "c64f",
+        "new": "0027",
+        "before": [
+          "0x2c932 c64f ldr r7, [pc, #0x318]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2c936",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2c936 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2c946",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2c946 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2ca68",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2c94a",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMRX10014M-B614_Rev0F.bin",
+      "dispatch": "0x32e0a",
+      "state": "0x321d0",
+      "calls": [
+        "0x321d0",
+        "0x321f8"
+      ],
+      "wrapper_file": "0x9a0a",
+      "wrapper_runtime": "0x42f8a",
+      "context_pointer": "0x64fb0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd4f8",
+      "wrapper_bytes": "034800210068416203f071bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8": {
+    "label": "KMRX10014M-B614_RX14MB_Rev0.bin",
+    "family": "D",
+    "patches": [
+      {
+        "offset": "0x2da30",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x2da30 d2b9 cbnz r2, #0x2da68"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x2d92e",
+        "old": "c64f",
+        "new": "0027",
+        "before": [
+          "0x2d92e c64f ldr r7, [pc, #0x318]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x2d932",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x2d942",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x2d942 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x2da64",
+        "old": "786a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x2d946",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMRX10014M-B614_RX14MB_Rev0.bin",
+      "dispatch": "0x33e36",
+      "state": "0x331d0",
+      "calls": [
+        "0x331d0",
+        "0x331f8"
+      ],
+      "wrapper_file": "0x9a86",
+      "wrapper_runtime": "0x43006",
+      "context_pointer": "0x64fb0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xd65c",
+      "wrapper_bytes": "034800210068416203f0e5bd",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  },
+  "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98": {
+    "label": "KMRX60014M-B614_RX64MB.bin",
+    "family": "A",
+    "patches": [
+      {
+        "offset": "0x338bc",
+        "old": "d2b9",
+        "new": "00bf",
+        "before": [
+          "0x338bc d2b9 cbnz r2, #0x338f4"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x335d4",
+        "old": "9b4e",
+        "new": "0026",
+        "before": [
+          "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x335d6",
+        "old": "53f82010",
+        "new": "00215162",
+        "before": [
+          "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0021 movs r1, #0",
+          "0x2 5162 str r1, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x335e6",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x335e6 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      },
+      {
+        "offset": "0x338f0",
+        "old": "686a",
+        "new": "0020",
+        "purpose": "Ignore stored counter only in reset validation; reset loop clears RAM counter"
+      }
+    ],
+    "save_call": "0x335ea",
+    "verification": "emulated_RAM_before_save",
+    "persistence_verified": false,
+    "native_counter_reset": {
+      "label": "KMRX60014M-B614_RX64MB.bin",
+      "dispatch": "0x37e38",
+      "state": "0x32766",
+      "calls": [
+        "0x32766",
+        "0x32798"
+      ],
+      "wrapper_file": "0xafa2",
+      "wrapper_runtime": "0x4f86",
+      "context_pointer": "0x20006ef0",
+      "counter_banks": 1,
+      "storage_entry_numeric": "0xee54",
+      "wrapper_bytes": "134800210068416203f053bf",
+      "mapping": "veneer runtime target; unique matching context wrapper; file/runtime delta inferred",
+      "storage_backend_executed": false,
+      "hardware_verified": false,
+      "command": "0x0fac0051",
+      "validation": "offline_dispatch_and_context_wrapper_before_storage"
+    }
+  }
+}
