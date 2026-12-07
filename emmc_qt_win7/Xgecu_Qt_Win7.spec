@@ -1,5 +1,6 @@
 # -*- mode: python ; coding: utf-8 -*-
-a = Analysis(['gui_qt.py'], pathex=[], binaries=[], datas=[('assets', 'assets')],
+a = Analysis(['gui_qt.py'], pathex=[], binaries=[],
+             datas=[('assets', 'assets'), ('129391588.mp3', '.')],
              hiddenimports=['modes.emmc.autoconfig'], hookspath=[], runtime_hooks=[],
              excludes=['kivy', 'kivy_deps', 'tkinter', 'PyQt5.QtQuick', 'PyQt5.QtQml'], noarchive=False)
 pyz = PYZ(a.pure, a.zipped_data)
@@ -9,7 +10,7 @@ from PyInstaller.utils.win32.versioninfo import (
     VarFileInfo, VarStruct, VSVersionInfo,
 )
 
-release = '2.1.51'
+release = '2.1.53'
 release_tuple = (*map(int, release.split('.')), 0)
 version_info = VSVersionInfo(
     ffi=FixedFileInfo(filevers=release_tuple, prodvers=release_tuple, fileType=1),
