@@ -121,13 +121,17 @@ class XGecuT48:
             for endpoint in (0x01, 0x02, 0x81, 0x82):
                 winusb.WinUsb_AbortPipe(self.winusb_handle, endpoint)
 
-    def open(self):
+    def open(self, *, exclusive=False):
         self._check_cancelled()
         paths = find_all_xgecu_paths()
         if not paths:
             return False
+        share_mode = 0 if exclusive else FILE_SHARE_READ | FILE_SHARE_WRITE
         for path in paths:
-            h_file = kernel32.CreateFileW(path, GENERIC_READ | GENERIC_WRITE, FILE_SHARE_READ | FILE_SHARE_WRITE, None, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL | FILE_FLAG_OVERLAPPED, None)
+            h_file = kernel32.CreateFileW(
+                path, GENERIC_READ | GENERIC_WRITE, share_mode, None,
+                OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL | FILE_FLAG_OVERLAPPED, None,
+            )
             if h_file != INVALID_HANDLE_VALUE:
                 h_winusb = wintypes.HANDLE()
                 if winusb.WinUsb_Initialize(h_file, ctypes.byref(h_winusb)):

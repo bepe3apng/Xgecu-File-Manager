@@ -149,25 +149,36 @@ class MainWindow(W.QMainWindow):
         central = W.QWidget()
         self.setCentralWidget(central)
         layout = W.QVBoxLayout(central)
-        top = W.QHBoxLayout()
+        top = W.QGridLayout()
+        top.setHorizontalSpacing(12)
+        top.setVerticalSpacing(4)
         layout.addLayout(top)
         self.voltage = W.QComboBox(); self.voltage.addItems(["1.8 V", "3.3 V"])
         self.bus = W.QComboBox(); self.bus.addItems(["4-bit", "1-bit"])
         self.preset = W.QComboBox(); self.preset.addItems(["Авто"]+list(P.PRESET_SETUP))
         self.clock = W.QComboBox()
-        for label, widget in (("VCCQ",self.voltage),("Шина",self.bus),
-                              ("Пресет",self.preset),("Частота",self.clock)):
-            pair=W.QHBoxLayout(); pair.setSpacing(6)
-            pair.addWidget(W.QLabel(label),0,C.Qt.AlignRight | C.Qt.AlignVCenter)
-            pair.addWidget(widget)
-            top.addLayout(pair)
+        selectors = (("VCCQ", self.voltage), ("Шина", self.bus),
+                     ("Пресет", self.preset), ("Частота", self.clock))
+        for column, (label, widget) in enumerate(selectors):
+            caption = W.QLabel(label)
+            caption.setBuddy(widget)
+            top.addWidget(caption, 0, column)
+            top.addWidget(widget, 1, column)
+            top.setColumnStretch(column, 1)
             self.controls.append(widget)
         self.preset.currentTextChanged.connect(self.change_preset)
         self.clock.currentTextChanged.connect(self.change_clock)
-        top.addWidget(self.button("Инит eMMC", self.analyze))
+        self.uart_terminal = None
+        actions = (("Инит eMMC", self.analyze), ("UART", self.open_uart_terminal))
+        for column, (label, action) in enumerate(actions, start=len(selectors)):
+            button = self.button(label, action)
+            button.setSizePolicy(W.QSizePolicy.Expanding, W.QSizePolicy.Fixed)
+            top.addWidget(button, 1, column)
+            top.setColumnStretch(column, 1)
+        self.notify_on_completion = W.QCheckBox("Звук по завершении")
+        self.notify_on_completion.setToolTip("Воспроизвести звук после завершения фоновой операции")
         self.dark = W.QCheckBox("Тёмная тема")
-        self.dark.toggled.connect(self.theme)
-        top.addWidget(self.dark)
+        self.completion_player = None
         self.tabs = W.QTabWidget(); layout.addWidget(self.tabs, 3)
         read = self.page("Чтение")
         row = W.QHBoxLayout(); read.addLayout(row)
@@ -265,8 +276,6 @@ class MainWindow(W.QMainWindow):
         self.test_summary = W.QLabel()
         tests.addWidget(self.test_summary)
         self.build_service()
-        for name in ("NAND","SPI"):
-            self.page(name).addWidget(W.QLabel("Режим находится в разработке."))
         footer=W.QHBoxLayout(); layout.addLayout(footer)
         self.status=W.QLabel("Готово"); footer.addWidget(self.status)
         self.progress=W.QProgressBar(); self.progress.setRange(0,1000); footer.addWidget(self.progress,1)
@@ -278,8 +287,26 @@ class MainWindow(W.QMainWindow):
         self.log_view=W.QPlainTextEdit(); self.log_view.setReadOnly(True); layout.addWidget(self.log_view,2)
         from qt_design import apply
         apply(self)
+        self.preferences = C.QSettings("Xgecu Prog", "Xgecu Prog Qt")
+        self.dark.setChecked(self.preferences.value("appearance/dark", True, type=bool))
+        self.theme(self.dark.isChecked())
+        self.dark.toggled.connect(self.theme)
+        self.notify_on_completion.setChecked(
+            self.preferences.value("notifications/completionSound", False, type=bool)
+        )
+        self.notify_on_completion.toggled.connect(
+            lambda enabled: self.preferences.setValue("notifications/completionSound", enabled)
+        )
         self.change_preset("Авто")
         self.refresh_files()
+
+    def open_uart_terminal(self, _=False):
+        if self.uart_terminal is None:
+            from ui_uart_terminal import UartTerminalDialog
+            self.uart_terminal = UartTerminalDialog(self)
+        self.uart_terminal.show()
+        self.uart_terminal.raise_()
+        self.uart_terminal.activateWindow()
 
     def open_dump_tools(self, _=False):
         if self.running:
@@ -315,6 +342,7 @@ class MainWindow(W.QMainWindow):
     def theme(self,dark):
         from qt_design import theme
         theme(self, dark)
+        self.preferences.setValue("appearance/dark", dark)
 
     def change_preset(self,label):
         P.DEFAULT_PRESET=label
@@ -330,6 +358,7 @@ class MainWindow(W.QMainWindow):
             P.DEFAULT_CLOCK_MHZ=int(label.split()[0]); P.DEFAULT_LEGACY_30="эксп." in label
 
     def set_busy(self,busy):
+        was_busy = self.running
         self.running=busy
         for w in self.controls: w.setEnabled(not busy)
         self.clock.setEnabled(not busy and self.preset.currentText()!="Авто")
@@ -338,6 +367,28 @@ class MainWindow(W.QMainWindow):
             self.status.setText("Выполняется"); self.progress.setValue(0)
         else:
             self.status.setText("Операция закончена — см. журнал")
+            uart_active = self.uart_terminal is not None and self.uart_terminal.outbound is not None
+            if (was_busy and self.notify_on_completion.isChecked()
+                    and not self.engine.stop_event.is_set() and not uart_active):
+                self.play_completion_sound()
+
+    def play_completion_sound(self):
+        from PyQt5.QtMultimedia import QMediaContent, QMediaPlayer
+
+        if self.completion_player is None:
+            self.completion_player = QMediaPlayer(self)
+            self.completion_player.error.connect(self.log_completion_sound_error)
+        player = self.completion_player
+        if not player.isAvailable():
+            self.append_log("[!] Звук завершения недоступен: Qt не нашёл службу воспроизведения.")
+            return
+        player.stop()
+        player.setMedia(QMediaContent(C.QUrl.fromLocalFile(str(ROOT / "129391588.mp3"))))
+        player.play()
+
+    def log_completion_sound_error(self, error):
+        if error:
+            self.append_log(f"[!] Звук завершения: {self.completion_player.errorString()}")
 
     def set_phase(self,phase):
         self.status.setText("Выполняется: "+phase); self.progress.setValue(0)
@@ -670,7 +721,7 @@ class MainWindow(W.QMainWindow):
             if value not in (1,2):raise ValueError("Значение RST_N_FUNCTION уже равно 0 или неизвестно")
             prompt+="\nRST_N_FUNCTION %d → 0. Патч → запись → возврат firmware. Сброс 2→0 не проверен."%value
         else:
-            prompt+="\nСброс счётчика и состояния ключа RPMB. Нужен T48 SCV3+RPM4. Затирание байтов ключа и физическое снятие питания не подтверждены."
+            prompt+="\nСброс счётчика и состояния ключа RPMB. Нужна прошивка T48 RPM4 или Uart5. Затирание байтов ключа и физическое снятие питания не подтверждены."
         prompt+="\nБудет изменена прошивка eMMC. Текущая прошивка не считывается. Нужна резервная копия.\nСовместимость BIN с чипом проверяется отдельно. После нажатия СТОП операция будет остановлена по завершении текущей последовательности действий. Продолжить?"
         if not self.confirm(prompt):return
         self.invalidate()

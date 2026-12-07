@@ -83,11 +83,12 @@ def apply(window):
     title = W.QLabel("Xgecu Prog")
     title.setObjectName("brand")
     header.addWidget(title)
-    W.QApplication.instance().setApplicationVersion("2.1.51")
+    W.QApplication.instance().setApplicationVersion("2.1.53")
     subtitle = W.QLabel("eMMC • T48 • v" + W.QApplication.applicationVersion())
     subtitle.setObjectName("muted")
     header.addWidget(subtitle)
     header.addStretch()
+    header.addWidget(window.notify_on_completion)
     header.addWidget(window.dark)
     layout.addLayout(header)
     connection = W.QFrame()
@@ -164,7 +165,6 @@ def apply(window):
             button.setObjectName("initialize")
     window.setMinimumSize(1000, 700)
     window.resize(1240, 860)
-    window.dark.setChecked(True)
 
 
 SUPPORT_URL = "https://tips.tips/000491446"
@@ -257,6 +257,10 @@ def theme(window, dark):
         QComboBox, QLineEdit {{
             background: {field}; border: 1px solid {border}; border-radius: 4px;
             padding: 6px; min-height: 18px;
+        }}
+        QDialog#uartTerminal QComboBox[uartToolbarControl="true"] {{
+            padding-top: 7px;
+            padding-bottom: 7px;
         }}
         QLineEdit#imagePath {{
             background: {field if dark else "#FFFFFF"};
