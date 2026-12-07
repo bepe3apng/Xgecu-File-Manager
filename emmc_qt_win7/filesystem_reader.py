@@ -1,0 +1,105 @@
+"""Read-only filesystem adapter. 7-Zip is required for FAT/NTFS/SquashFS."""
+import os
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+import dump_tools as d
+import ext4_reader
+from modes.emmc.partitions import fs_magic
+
+def run(args, cancel):
+    with tempfile.TemporaryFile() as output, tempfile.TemporaryFile() as errors:
+        process = subprocess.Popen(args, stdout=output, stderr=errors,
+                                   creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        try:
+            while True:
+                d.checkpoint(cancel)
+                try:
+                    code = process.wait(timeout=.1)
+                    break
+                except subprocess.TimeoutExpired:
+                    pass
+            if code:
+                errors.seek(0)
+                raise ValueError(errors.read(8192).decode("utf8", "replace"))
+            output.seek(0)
+            return output.read()
+        finally:
+            if process.poll() is None:
+                process.kill()
+                process.wait()
+
+def inspect(image, offset, size, internal="/", destination=None, cancel=None, progress=None):
+    with open(image, "rb") as stream:
+        stream.seek(offset)
+        signature = fs_magic(stream.read(min(size, 2048)))
+    if signature == "EXT4":
+        return ext4_reader.inspect(image, offset, size, internal, destination, cancel, progress)
+    if signature not in ("FAT32", "NTFS", "SquashFS"):
+        raise ValueError("Просмотр не поддерживается: " + signature)
+    executable = shutil.which("7z") or shutil.which("7zz")
+    if not executable:
+        candidate = Path(os.environ.get("ProgramFiles", "")) / "7-Zip" / "7z.exe"
+        if candidate.is_file():
+            executable = str(candidate)
+    if not executable:
+        raise ValueError("Для FAT32, NTFS и SquashFS установите 7-Zip")
+    parts = internal.replace("\\", "/").split("/")
+    if any(p == ".." for p in parts):
+        raise ValueError("Путь не должен содержать ..")
+    wanted = "/".join(p for p in parts if p and p != ".")
+    with tempfile.TemporaryDirectory(prefix="xgecu-fs-") as temp:
+        source = str(image)
+        if offset or size != Path(image).stat().st_size:
+            source = str(Path(temp) / "partition.img")
+            from image_workbench import _copy
+            with open(image, "rb") as stream, open(source, "xb") as output:
+                stream.seek(offset)
+                _copy(stream, output, size, cancel, progress)
+        listing = run([executable, "l", "-slt", "-sccUTF-8", source], cancel).decode("utf8", "replace")
+        body = listing.split("----------", 1)
+        if len(body) != 2:
+            raise ValueError("7-Zip не вернул список файлов")
+        records = {}
+        for block in body[1].strip().split("\n\n"):
+            row = dict(line.split(" = ", 1) for line in block.splitlines() if " = " in line)
+            name = row.get("Path", "").replace("\\", "/").strip("/")
+            if name:
+                records[name] = row
+        selected = records.get(wanted)
+        directory = not wanted or (selected and (selected.get("Folder") == "+" or "D" in selected.get("Attributes", "")))
+        report = dict(path=str(image), internal=internal, warnings=["Чтение через 7-Zip; целостность ФС не проверена"])
+        if directory:
+            entries = {}
+            prefix = wanted + "/" if wanted else ""
+            for name, row in records.items():
+                d.checkpoint(cancel)
+                if not name.startswith(prefix):
+                    continue
+                relative = name[len(prefix):]
+                if not relative:
+                    continue
+                first = relative.split("/")[0]
+                folder = "/" in relative or row.get("Folder") == "+" or "D" in row.get("Attributes", "")
+                entries[first] = dict(name=first, kind="directory" if folder else "file",
+                                      size=0 if folder else int(row.get("Size", 0)))
+            report["entries"] = list(entries.values())
+        else:
+            if selected is None:
+                raise ValueError("Файл не найден")
+            length = int(selected.get("Size", 0))
+            if length > 32*1024*1024:
+                raise ValueError("Файл превышает предел 32 МиБ")
+            data = run([executable, "x", "-so", "-spd", "-sccUTF-8", source, wanted], cancel)
+            if len(data) != length:
+                raise ValueError("Размер извлечённого файла не совпадает")
+            if destination:
+                with open(destination, "xb") as output:
+                    output.write(data)
+                report["output"] = str(destination)
+            else:
+                report.update(preview=data[:65536].decode("utf8", "replace"), preview_truncated=len(data)>65536)
+        if progress:
+            progress(100, 0)
+        return report
