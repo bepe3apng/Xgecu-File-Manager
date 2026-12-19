@@ -1,0 +1,980 @@
+{
+  "images": [
+    {
+      "file": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.rpmb.experimental.native.bin",
+      "sha256": "7927ed0c8d490bea606d1b12ead58c3ade426df2f8446ebe6f45775fbfc4ff4f",
+      "bytes": 258048,
+      "native_source_sha256": "d07fad9607e8592153fe14695074b85893ad46e0ce4ee30b9905304af59ac0a3",
+      "aliases": [
+        {
+          "name": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQN1000SM-B316_F4B17E9F.bin",
+          "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b"
+        },
+        {
+          "name": "KMQN1000SM-B316_F4B17E9F.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQN1000SM-B316_F4B17E9F.bin",
+          "source_sha256": "6bafc30590b87d36894ca5684b785b05126faccd41fc60e874cb435327c463ad"
+        },
+        {
+          "name": "KLM8G1GEND-B031.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMQN1000SM-B316_F4B17E9F.bin",
+          "source_sha256": "73e9ed07ad18317c6c9e80f7e1553e971ce2411795de213ddf4e2cee417b9844"
+        },
+        {
+          "name": "KMQN1000SM-B316.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMQN1000SM-B316_F4B17E9F.bin",
+          "source_sha256": "7db585f33106d2af87627d90581834790c940459e9dda63e13c98cb63c9febbf"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc6a2",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc6a2 1ad0 beq #0xc6da"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc62c",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc62c df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc630",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc630 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc640",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc640 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc618",
+          "stopped_before_save": "0xc644",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.rpmb.experimental.native.bin",
+      "sha256": "702ba0050180aa003680e2d6b3409b7d9bd225c4b6696a3137e9310fd7c91875",
+      "bytes": 258048,
+      "native_source_sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7",
+      "aliases": [
+        {
+          "name": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+          "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7"
+        },
+        {
+          "name": "KLMBG4GEND-B031_BGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+          "source_sha256": "8dfd13ca7d61b4d02c069ccc67489c3fdf0cb5decfaf964582bd3beb91cbdc34"
+        },
+        {
+          "name": "KLMAG2GEND-B031.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+          "source_sha256": "82055d8f533c174cc8d549f6b21ec116b3738fe793bc2b94425dbce400905b3b"
+        },
+        {
+          "name": "KLMBG4GEND-B031.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+          "source_sha256": "01bcb63bdf0253907f331b31b75d31f5486a1946112a38f8ab23097dc63ec3bb"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc6a2",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc6a2 1ad0 beq #0xc6da"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc62c",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc62c df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc630",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc630 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc640",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc640 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc618",
+          "stopped_before_save": "0xc644",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KLMCG8GEND-B031_7697F6B1.rpmb.experimental.native.bin",
+      "sha256": "fbaaa9cee8516e7707993f59cf37d9bf96cb4b5c559d0cab12c095abc19ea3f9",
+      "bytes": 258048,
+      "native_source_sha256": "9003da78cedb5eb708703ddbd07403f1b7d5b9dade8d2006eb2f48a43b963b7e",
+      "aliases": [
+        {
+          "name": "KLMCG8GEND-B031_7697F6B1.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KLMCG8GEND-B031_7697F6B1.bin",
+          "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb"
+        },
+        {
+          "name": "KMR310001M-B611_R311MB_VNC0_BABAK_NURI_7697F6B1.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KLMCG8GEND-B031_7697F6B1.bin",
+          "source_sha256": "52941081a1401419083a10fdebc689ae8cecc3ad92483fe7d7238989b2a1fc33"
+        },
+        {
+          "name": "KLMCG8GEND-B031.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KLMCG8GEND-B031_7697F6B1.bin",
+          "source_sha256": "4bb28397aeb3e9d2a644056fa1da785dc11a180aad025d529659716a9e4ed235"
+        },
+        {
+          "name": "KMR310001M-B611.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KLMCG8GEND-B031_7697F6B1.bin",
+          "source_sha256": "d7767f31ce62423ac228b470d38de1005711f5cc98595831717b45029f74734d"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc6ae",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc6ae 1ad0 beq #0xc6e6"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc638",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc638 df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc63c",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc63c 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc64c",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc64c 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc624",
+          "stopped_before_save": "0xc650",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.rpmb.experimental.native.bin",
+      "sha256": "20f6508a83f2e611904cf67a6fd81a63b0ca041641c241d384ff8c087359fee0",
+      "bytes": 258048,
+      "native_source_sha256": "5a707728fa201703c217010fa9d71e2a79a148685b5809ed5a50118a090690c9",
+      "aliases": [
+        {
+          "name": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf"
+        },
+        {
+          "name": "KMQ31000SM-B417_Q31SMB_BABAK_NURI_53B9B37C.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "e8b082004eaa11de264b72b7dc6ddb7f140f428e45d33c98962a3d6cd73b9538"
+        },
+        {
+          "name": "KMQ310013M-B419_Q313MB_53B9B37C.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "623f8fb4bd255dc6d72a56c77ad1aec1760ebb83b1948679f9b780077275bdb9"
+        },
+        {
+          "name": "KMR31000BA-B61416GB@BGA221.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "cff9c36c08c1d9d194cdbc3279ad55725cda55d360f57bfeeab025ce729a2cf1"
+        },
+        {
+          "name": "KMR31000BA-B614_R31BAB_VNC0_BABAK_NURI_53B9B37C.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "49909d0fbf7f9430e6c5d8efe8ba93b3a0ec3b489c2194ba00059382f005e71c"
+        },
+        {
+          "name": "KMFN10012M-B214.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "abacb00dfb4de9af493bea1a5d35f0a22af9d6e6f1713f661adbc2bb9b1c66d2"
+        },
+        {
+          "name": "KMQ31000SM-B417.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "608f7d49a571b34b54461a76e80a37c89708077502c4db259499106ed1da8ed4"
+        },
+        {
+          "name": "KMQ310013M-B419.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "4c0daadcc7fe1a654c39c69afe8c3225018275a0acdd7bb4d06f7e1f420ed21c"
+        },
+        {
+          "name": "KMR31000BA-B614.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMR31000BA-B61416GB@BGA221.bin",
+          "source_sha256": "ce9fefdf52e563d4f7b2029122eaf6711d19e923b6b5ec111665aef0ff2524dd"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc6b2",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc6b2 1ad0 beq #0xc6ea"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc63c",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc63c df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc640",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc640 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc650",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc650 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc628",
+          "stopped_before_save": "0xc654",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.rpmb.experimental.native.bin",
+      "sha256": "54e4650c2931ca534e94ad034b8315667ca65a50725734fb7fb3feb0845a295d",
+      "bytes": 258048,
+      "native_source_sha256": "eb01aeb88b9c9524a99072c4dbc17921c0e824c6ce64b908d8cfb7e2ba0bb0ad",
+      "aliases": [
+        {
+          "name": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+          "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33"
+        },
+        {
+          "name": "KMQ310013M-B419_Q313MB_VNC0_R1_06_BABAK_NURI_F2E15A33.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+          "source_sha256": "a201773153c37562908a7eecbfe8c2b7a546be5375aeb8ef5c571a869b881736"
+        },
+        {
+          "name": "KMQ310006A-B419.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+          "source_sha256": "a28412d2f6c220e8e4f21394712ade9d4eec9d5ae1135ff6d76624ac77ec8ccb"
+        },
+        {
+          "name": "KMQ310013M-B419_F2E15A33.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+          "source_sha256": "3da742baf4e0aeb1c2af6c47f3a6d8c29417e112dea0c0f53a7d98fa9c609490"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc72a",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc72a 1ad0 beq #0xc762"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc6b4",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc6b4 df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc6b8",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc6b8 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc6c8",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc6c8 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc6a0",
+          "stopped_before_save": "0xc6cc",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.rpmb.experimental.native.bin",
+      "sha256": "52109726879fbce31c99bb8473adc0d4e06f09a0a956764ae6359a1143a571bd",
+      "bytes": 258048,
+      "native_source_sha256": "0d19d9308afe5e74ca1030744c515c74865fa914407c6e82486f7df6e01db42d",
+      "aliases": [
+        {
+          "name": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+          "source_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d"
+        },
+        {
+          "name": "KMQ310013M-B419_CF3534BD.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+          "source_sha256": "593eb92c5b024ed4053df7f94df4725055cf41dea17821a6906123606f1ce808"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc75a",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc75a 1ad0 beq #0xc792"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc6e4",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc6e4 df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc6e8",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc6e8 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc6f8",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc6f8 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc6d0",
+          "stopped_before_save": "0xc6fc",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.rpmb.experimental.native.bin",
+      "sha256": "b327429f322f394e6fdc40abb50ddf2657bb734ba8cf9e69db3c6c685429d59e",
+      "bytes": 258048,
+      "native_source_sha256": "8812a1c6b2964cb83fabf0b0e0f854b4d0168228716b7b30f39dda49018b5e0f",
+      "aliases": [
+        {
+          "name": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+          "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086"
+        },
+        {
+          "name": "KMQN10006M-B318.bin",
+          "source_set": "emmc_fw",
+          "original_path": "original/KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+          "source_sha256": "60fca7a2c2911738d623912b66c82194a5fe78686545d306acc75a2dd518afd1"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc72e",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc72e 1ad0 beq #0xc766"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc6b8",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc6b8 df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc6bc",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc6bc 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc6cc",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc6cc 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc6a4",
+          "stopped_before_save": "0xc6d0",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    },
+    {
+      "file": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.rpmb.experimental.native.bin",
+      "sha256": "58e42c5e66d0c8ea88a0adb13ae93f5444af18b7810d292dc3b08b7715241f96",
+      "bytes": 258048,
+      "native_source_sha256": "f5e731e1d1d49d681675f9959de5205b04dcedf0eb401126d2bd152f44089da9",
+      "aliases": [
+        {
+          "name": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+          "source_set": "easyjtag",
+          "original_path": "original/KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+          "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb"
+        }
+      ],
+      "patches": [
+        {
+          "offset": "0xc6ae",
+          "old": "1ad0",
+          "new": "00bf",
+          "before": [
+            "0xc6ae 1ad0 beq #0xc6e6"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0xc638",
+          "old": "df4f",
+          "new": "0027",
+          "before": [
+            "0xc638 df4f ldr r7, [pc, #0x37c]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0xc63c",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0xc63c 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0xc64c",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0xc64c 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0xc624",
+          "stopped_before_save": "0xc650",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "checksum_key_offset": 16,
+      "hardware_verified": false,
+      "persistence_verified": false,
+      "load_protocol_verified": false,
+      "cid_route_verified": false
+    }
+  ],
+  "total": 8,
+  "hardware_operations": false,
+  "validation_cases": 56,
+  "handler_cases": 8
+}

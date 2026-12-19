@@ -1,0 +1,4332 @@
+{
+  "targets": [
+    {
+      "id": "046",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "normalized_sha256": "3524608b8430e4cfa52ff8a15b5af88ff137e4350ab7c4cc3738cfd7f887406f",
+      "embedded_header_offset": "0x273b0",
+      "header_equal_prefix_bytes": 233,
+      "header512_differences": [
+        {
+          "offset": "0xe9",
+          "native050": 0,
+          "dump": 116
+        },
+        {
+          "offset": "0xea",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0xed",
+          "native050": 0,
+          "dump": 2
+        },
+        {
+          "offset": "0xf8",
+          "native050": 0,
+          "dump": 8
+        },
+        {
+          "offset": "0x100",
+          "native050": 0,
+          "dump": 132
+        },
+        {
+          "offset": "0x102",
+          "native050": 0,
+          "dump": 4
+        },
+        {
+          "offset": "0x104",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x10a",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x10b",
+          "native050": 0,
+          "dump": 32
+        },
+        {
+          "offset": "0x114",
+          "native050": 0,
+          "dump": 18
+        },
+        {
+          "offset": "0x11c",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x124",
+          "native050": 0,
+          "dump": 244
+        },
+        {
+          "offset": "0x125",
+          "native050": 0,
+          "dump": 217
+        },
+        {
+          "offset": "0x184",
+          "native050": 0,
+          "dump": 5
+        },
+        {
+          "offset": "0x185",
+          "native050": 0,
+          "dump": 18
+        },
+        {
+          "offset": "0x186",
+          "native050": 0,
+          "dump": 9
+        },
+        {
+          "offset": "0x187",
+          "native050": 0,
+          "dump": 32
+        },
+        {
+          "offset": "0x188",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x18a",
+          "native050": 0,
+          "dump": 2
+        },
+        {
+          "offset": "0x18c",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x1b4",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x1be",
+          "native050": 0,
+          "dump": 9
+        },
+        {
+          "offset": "0x1bf",
+          "native050": 0,
+          "dump": 63
+        },
+        {
+          "offset": "0x1c0",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x1c6",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0x1c9",
+          "native050": 0,
+          "dump": 36
+        },
+        {
+          "offset": "0x1ca",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0x1cd",
+          "native050": 0,
+          "dump": 56
+        },
+        {
+          "offset": "0x1ce",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0x1d4",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x1d8",
+          "native050": 0,
+          "dump": 30
+        },
+        {
+          "offset": "0x1d9",
+          "native050": 0,
+          "dump": 8
+        },
+        {
+          "offset": "0x1db",
+          "native050": 0,
+          "dump": 16
+        },
+        {
+          "offset": "0x1dc",
+          "native050": 0,
+          "dump": 8
+        },
+        {
+          "offset": "0x1dd",
+          "native050": 0,
+          "dump": 16
+        },
+        {
+          "offset": "0x1f4",
+          "native050": 0,
+          "dump": 30
+        },
+        {
+          "offset": "0x1f5",
+          "native050": 0,
+          "dump": 8
+        }
+      ],
+      "parts": [
+        {
+          "part": 0,
+          "bytes": 16732,
+          "sha256": "fc0ec129c60e90a79012c977d486fb528e18485a7deb3932f0c79d2c1fa52f2f",
+          "exact_offset": null
+        },
+        {
+          "part": 1,
+          "bytes": 101436,
+          "sha256": "8f559f65593de8fe983c9b4ccd4ecb4124eba605629dd9487f59effee0f80463",
+          "exact_offset": "0x14c8"
+        },
+        {
+          "part": 2,
+          "bytes": 15232,
+          "sha256": "5488a0d96bc69d4c87313ba377e2d966e31134c8394dad84f16a73ad6c0674dc",
+          "exact_offset": null
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44",
+          "exact_offset": null
+        },
+        {
+          "part": 4,
+          "bytes": 15044,
+          "sha256": "15dc6fc9a225e9909d32257a3524276630cf2d3bf6926f002b21d0df293cc0db",
+          "exact_offset": "0x1a480"
+        },
+        {
+          "part": 5,
+          "bytes": 11732,
+          "sha256": "5b7eafb9689b046d078cd8ebbee2f52799d40c4f413d39430224812ff99f2abd",
+          "exact_offset": "0x304c0"
+        }
+      ],
+      "boot_prefix_equal_bytes": 5320,
+      "boot_prefix_equal": true,
+      "status": "blocked_missing_original_container_components",
+      "ffu_ready": false
+    },
+    {
+      "id": "049",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "normalized_sha256": "814e26937c37dd4b42794de5d6975683b2cace85f283484050c3f365d74611ba",
+      "embedded_header_offset": "0x273b0",
+      "header_equal_prefix_bytes": 233,
+      "header512_differences": [
+        {
+          "offset": "0xe9",
+          "native050": 0,
+          "dump": 116
+        },
+        {
+          "offset": "0xea",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0xed",
+          "native050": 0,
+          "dump": 2
+        },
+        {
+          "offset": "0xf8",
+          "native050": 0,
+          "dump": 8
+        },
+        {
+          "offset": "0x100",
+          "native050": 0,
+          "dump": 132
+        },
+        {
+          "offset": "0x102",
+          "native050": 0,
+          "dump": 4
+        },
+        {
+          "offset": "0x104",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x10a",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x10b",
+          "native050": 0,
+          "dump": 32
+        },
+        {
+          "offset": "0x114",
+          "native050": 0,
+          "dump": 18
+        },
+        {
+          "offset": "0x11c",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x124",
+          "native050": 0,
+          "dump": 244
+        },
+        {
+          "offset": "0x125",
+          "native050": 0,
+          "dump": 217
+        },
+        {
+          "offset": "0x184",
+          "native050": 0,
+          "dump": 5
+        },
+        {
+          "offset": "0x185",
+          "native050": 0,
+          "dump": 18
+        },
+        {
+          "offset": "0x186",
+          "native050": 0,
+          "dump": 9
+        },
+        {
+          "offset": "0x187",
+          "native050": 0,
+          "dump": 32
+        },
+        {
+          "offset": "0x188",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x18a",
+          "native050": 0,
+          "dump": 2
+        },
+        {
+          "offset": "0x18c",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x1b4",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x1be",
+          "native050": 0,
+          "dump": 17
+        },
+        {
+          "offset": "0x1bf",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x1c0",
+          "native050": 0,
+          "dump": 1
+        },
+        {
+          "offset": "0x1c6",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0x1c9",
+          "native050": 0,
+          "dump": 36
+        },
+        {
+          "offset": "0x1ca",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0x1cd",
+          "native050": 0,
+          "dump": 56
+        },
+        {
+          "offset": "0x1ce",
+          "native050": 0,
+          "dump": 6
+        },
+        {
+          "offset": "0x1d4",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x1d8",
+          "native050": 0,
+          "dump": 30
+        },
+        {
+          "offset": "0x1d9",
+          "native050": 0,
+          "dump": 8
+        },
+        {
+          "offset": "0x1da",
+          "native050": 0,
+          "dump": 96
+        },
+        {
+          "offset": "0x1db",
+          "native050": 0,
+          "dump": 3
+        },
+        {
+          "offset": "0x1f4",
+          "native050": 0,
+          "dump": 30
+        },
+        {
+          "offset": "0x1f5",
+          "native050": 0,
+          "dump": 8
+        }
+      ],
+      "parts": [
+        {
+          "part": 0,
+          "bytes": 16732,
+          "sha256": "fc0ec129c60e90a79012c977d486fb528e18485a7deb3932f0c79d2c1fa52f2f",
+          "exact_offset": null
+        },
+        {
+          "part": 1,
+          "bytes": 101436,
+          "sha256": "8f559f65593de8fe983c9b4ccd4ecb4124eba605629dd9487f59effee0f80463",
+          "exact_offset": "0x14c8"
+        },
+        {
+          "part": 2,
+          "bytes": 15232,
+          "sha256": "5488a0d96bc69d4c87313ba377e2d966e31134c8394dad84f16a73ad6c0674dc",
+          "exact_offset": null
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44",
+          "exact_offset": null
+        },
+        {
+          "part": 4,
+          "bytes": 15044,
+          "sha256": "15dc6fc9a225e9909d32257a3524276630cf2d3bf6926f002b21d0df293cc0db",
+          "exact_offset": "0x1a480"
+        },
+        {
+          "part": 5,
+          "bytes": 11732,
+          "sha256": "5b7eafb9689b046d078cd8ebbee2f52799d40c4f413d39430224812ff99f2abd",
+          "exact_offset": "0x304c0"
+        }
+      ],
+      "boot_prefix_equal_bytes": 5320,
+      "boot_prefix_equal": true,
+      "status": "blocked_missing_original_container_components",
+      "ffu_ready": false
+    }
+  ],
+  "external_native": {
+    "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFN10012M-B214.bin",
+    "sha256": "abacb00dfb4de9af493bea1a5d35f0a22af9d6e6f1713f661adbc2bb9b1c66d2",
+    "bytes": 258096,
+    "payload_bytes": 258048,
+    "payload_sha256": "5a707728fa201703c217010fa9d71e2a79a148685b5809ed5a50118a090690c9",
+    "payload_identical_to_050": true,
+    "checksum_key_offset": 16,
+    "checksum_valid": true,
+    "trailer_hex": "150100464e31324d4206e285d83553c3d02701320f5903fff6dbffef8e40400d4b4d464e31303031324d2d4232313400",
+    "trailer_ascii": "...FN12MB....5S..'.2.Y.......@@.KMFN10012M-B214.",
+    "compatibility_with_049_proven": false
+  },
+  "source_scan": {
+    "roots": [
+      "F:\\XGecu_prog\\Samsung_94_Integration\\originals",
+      "F:\\XGecu_prog\\firmware_database"
+    ],
+    "scanned_files": 510,
+    "scanned": [
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1FE3B-B001_rev03.bin",
+        "bytes": 131120,
+        "sha256": "83135afa307284a9500b9f25c821ddf28dee3c99a2b4906d3c11888f87fdac43"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1FE3B-B001_rev10.bin",
+        "bytes": 131120,
+        "sha256": "53690c8ef85e372c74b492eac70ced96d3756350b392f0556b465e248b07379c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1FEAC-B031.bin",
+        "bytes": 143408,
+        "sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1FEPD-B031.bin",
+        "bytes": 258096,
+        "sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1FETE-B041.bin",
+        "bytes": 307248,
+        "sha256": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1YE4C-B002.bin",
+        "bytes": 131120,
+        "sha256": "3e3200abf6c944b42dae335e78b6c4d9f1dcc8e197c33218f362c3ec38e74521"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM4G1YEMD-B031.bin",
+        "bytes": 157744,
+        "sha256": "20904678d45c6650c7f899d0ad584c3dc0bd707e961d1bcd1961236125ff0821"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1GEAC-B031.bin",
+        "bytes": 143408,
+        "sha256": "c5ee98de5ae6486c7a402bee63dad8d8340eb3c8031252fb5687884ec66aed3f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1GEME-B041.bin",
+        "bytes": 258096,
+        "sha256": "f2f7691aedcb1e0fe619e89f811ab6f1061dc7b6ea0a71acfd78b2a215a46b5d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1GEND-B031.bin",
+        "bytes": 258096,
+        "sha256": "73e9ed07ad18317c6c9e80f7e1553e971ce2411795de213ddf4e2cee417b9844"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1GETF-B041.bin",
+        "bytes": 307248,
+        "sha256": "f82484f4bdbefb44023795000c1e9e582618d56ace92b17b75433d627463b137"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1WE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "4635eea3d0ce9a37df9157ff975dfd3c2d64d6ecbd11f4958a3685dd3b840bfb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1WE4A-A001_rev00.bin",
+        "bytes": 131120,
+        "sha256": "5d14415c98ac54597b84f578473d53aab7784ed74d271cbf442d6eb2bf77ed2c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1WE4A-A001_rev0A.bin",
+        "bytes": 131120,
+        "sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1WEMB-B011.bin",
+        "bytes": 157744,
+        "sha256": "891f8586099d3ad6ad1a473bda90f7f2866df1cd5c4c8257541decda307e09dc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1WEMB-B031.bin",
+        "bytes": 157744,
+        "sha256": "475d67e11b68bf42dc75031e18b136133aea1cbda9d71d28b604aa395e1c2e91"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1WEPD-B031.bin",
+        "bytes": 258096,
+        "sha256": "0999af3ef33c56c7bff2ceefe5cf84730849cdfdd4287ed2577401846e77cd13"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G2FB3B-D001.bin",
+        "bytes": 131120,
+        "sha256": "4ce0ba9bd8d4c01e5fac02dc7a05cfb558573ec3cec8754bbefe218c29cd7c6e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G2FE3B-B001.bin",
+        "bytes": 131120,
+        "sha256": "2cf377758ef762c48f006281ded020fa7004406157f2ba86da9ec98e5bd690ab"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G2YE4C-C001.bin",
+        "bytes": 131120,
+        "sha256": "088db76a8ec599c6cb3766e7042fd66433d1e2eb579654c4886f293b1af43b56"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG1JENB-B031.bin",
+        "bytes": 258096,
+        "sha256": "696c196ddd97a0ccbed43b5c2e7d0be30741a9817feb5debd34a9c5343adddb0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG1JENB-B041.bin",
+        "bytes": 258096,
+        "sha256": "66cd1a13e8867fe5c4fd1075d86495dbdb7fc9488fd2d638b83b3c5a5f54420e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG1JETD-B041_068A8039.bin",
+        "bytes": 307248,
+        "sha256": "1f0906e706693f119f956763cd9b1db07c510ae439649e5e304fcccf9e3c2bb0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG1JETD-B041_69349BEB.bin",
+        "bytes": 307248,
+        "sha256": "cca5755f02736a11a5cb48b12a14973c1d846688bf457642c209e4616c26b52f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GE2A-A001.bin",
+        "bytes": 131120,
+        "sha256": "0df4ffe0e210d5818ca2e01eff78a028bfe46264471c2e9d6c1e59be1ee8b038"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GE2A-A002.bin",
+        "bytes": 131120,
+        "sha256": "2cd6b7013b8e204fd93d14ecd8878130eff15b5305579b4b00596f16a18b9bdc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "7d9526d64c17e1dc836cb2026805adb9d234d35a99a3e0b49a62264168d41e69"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GE4A-A002.bin",
+        "bytes": 131120,
+        "sha256": "5d480b501a0e1473d7c15e8f9dc57ac1bda81112da5deba234d7ec58eb450e89"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GEAC-B001_3102A8B2.bin",
+        "bytes": 143408,
+        "sha256": "3be337f6d01da820bd51d74c58c34000fede5877fc19a1caa7a150b19f423131"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GEAC-B001_4D4DD300.bin",
+        "bytes": 143408,
+        "sha256": "3dd42bb2b4fbda4aca087042aa63436253e1120349cf0e2ff27694d58fa1b5c2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GEAC-B002.bin",
+        "bytes": 143408,
+        "sha256": "dcbba4b9002f03cbb31c3c598e275530b07e581ddb35223149ddd15bee1750c6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GEAC-B031.bin",
+        "bytes": 143408,
+        "sha256": "002ec24bbd9d0dcafeb72be76e2325962cdf0e94f984d2eb85e5c660eb89a677"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GEND-B031.bin",
+        "bytes": 258096,
+        "sha256": "82055d8f533c174cc8d549f6b21ec116b3738fe793bc2b94425dbce400905b3b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2JENB-B041.bin",
+        "bytes": 258096,
+        "sha256": "4838d418b9f6f760f1748645a4448ed59657f2e044db0b2e7a95499e937c0b79"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2WE4A-A002.bin",
+        "bytes": 131120,
+        "sha256": "989accf724a188878dd56a366f2e043733eeaa4bec77d223e154bab4adf4cba8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2WEMB-B031.bin",
+        "bytes": 157744,
+        "sha256": "6d06df38795774e11777641b48d759a7b07ec187f752a0d5bdb26076a321ee79"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2WEPD-B031.bin",
+        "bytes": 258096,
+        "sha256": "395356fb01497ed8f6f723b20bfbc761fb13c38b08cf9f77d9f98f68f4e97ad0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG4FE4B-B002.bin",
+        "bytes": 131120,
+        "sha256": "15a580be2b2847ede2bf5c60d07e1382690f51922eaacee5fa92d6a492b6c67a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG4FEAB-B002.bin",
+        "bytes": 143408,
+        "sha256": "6d18554c3c2e527cc1d6ecbc04e0970a4e904de8851a28696e50f8bc18a36462"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG4FEJA-A001_rev09.bin",
+        "bytes": 131120,
+        "sha256": "d1e0e6821089c5f34f6f34ed9c7c232d783e4ef1629f918c1c2d7a27b371ba61"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG4FEJA-A001_rev0E.bin",
+        "bytes": 131120,
+        "sha256": "6a4a4daf8cadb74e6280f7f2e94532c106b5a563ef4d63f77a8564e16988af8d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG4FEJA-A002.bin",
+        "bytes": 131120,
+        "sha256": "a35e4288c8cf9ec3e41128680543dd05c823ddab177852c7be1764076353f175"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG2JENB-B041.bin",
+        "bytes": 258096,
+        "sha256": "5ee68d2a32806de344549908b6dfb122c3d591eaa78c1760f08ffbfa16b3ca94"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG2JETD-B041_4FEE09E4.bin",
+        "bytes": 307248,
+        "sha256": "e930c0538b8d41f58ce282a9628bd68578419ee9314ea19b558863d63e7cf2d7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG2JETD-B041_69349BEB.bin",
+        "bytes": 307248,
+        "sha256": "987392fc2bbbff79eb0303c9a922333975fd5033fdc5ac1601808954e3637c3b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG2JETD-B041_A0AB2A94.bin",
+        "bytes": 307248,
+        "sha256": "fc895de49b1e3b2585d0f265796cf81bfe376ac2274486a171197a39873d5bdc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4GE2A-A001.bin",
+        "bytes": 131120,
+        "sha256": "6cde0da846b7ec662c6448af4cf2cc1756e33a5c0e18f309bfda2ae56b55e6b8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4GE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "891bfa7188db42593dab9279f5626a792e603ecaaf830a24b05267fa11d450ae"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4GEAC-B001.bin",
+        "bytes": 143408,
+        "sha256": "6d419dc46a0bc24893d9c60a19b6030be6a71e3aacca4182a3ac5ac3ca875006"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4GEAC-B031.bin",
+        "bytes": 143408,
+        "sha256": "eddaf3065db19ecb2245b1cd01849228bdf3967dd26d04347fe32aa87b462ba1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4GEND-B031.bin",
+        "bytes": 258096,
+        "sha256": "01bcb63bdf0253907f331b31b75d31f5486a1946112a38f8ab23097dc63ec3bb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4WE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "c99346954dbb808e7fd27103dae407110d7ba7ba6cd57734ddf6074ef6492369"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4WEBC-B031.bin",
+        "bytes": 202800,
+        "sha256": "ef31e75ee608a24bd95c89c1d3e330b7070a48f207e5be17369d227a45e54836"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4WEBD-B031.bin",
+        "bytes": 202800,
+        "sha256": "e51a1eeee073bdd7b421c201251eba2413c83036106051ecaeea1266ece944db"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG8FE4B-B001_53122126.bin",
+        "bytes": 131120,
+        "sha256": "4b24bb81155c140d1ae13905a7213f41682c5c87e1dc8a12894ad911168512f9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG8FE4B-B001_847F2A25.bin",
+        "bytes": 131120,
+        "sha256": "e2cb20b4c2ab61992949cdca02d586018187925b4d612a112f8917d0bf47e2a9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG2KETM-B041_128AECF4.bin",
+        "bytes": 307248,
+        "sha256": "438fb1da82889ed43b696967a1e006bd7b5f1913580c4e6aa69f03a52b888a36"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG2KETM-B041_3AB27275.bin",
+        "bytes": 307248,
+        "sha256": "3b910a4b2211012fcacfddc1b74d630a231289280ff997b84276a90eee081df5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG2KETM-B041_6228F8CE.bin",
+        "bytes": 307248,
+        "sha256": "e618c75002261d3a03c8cb3974ed56b69eca89317e469e96a068a9cc861b1e83"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG2UCTA-B041_34AD89D5.bin",
+        "bytes": 520240,
+        "sha256": "05e4a68577791820fb973e62e6bf8c407e0272351a1148536bc3ce8d0122c9c5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG2UCTA-B041_BCEADA99.bin",
+        "bytes": 524336,
+        "sha256": "5fa88326639d4a37670dc3e42e00b225ca601d29bd8538f0448505ab9db5257e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG4JENB-B041.bin",
+        "bytes": 258096,
+        "sha256": "3cd0b63006cf161556efcdf20d7d4f6fdd52fb7c1ae7a46fd1d9a7aee7fcc8b2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG4JETD-B041.bin",
+        "bytes": 307248,
+        "sha256": "b44a3a1bc33487962e60f2e54ace737df402f178a4bec04730bbe0114d830e67"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG8GE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "fc055fe117b3c4af6e992e179a8393d9b23e604cbac2d543c0f465902e3791a4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG8GE4A-A001_v2.bin",
+        "bytes": 131120,
+        "sha256": "50ffd5445879dd3caa31bae75bbf9a615e593b37142a19b847477545aa708eb2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG8GEAC-B001.bin",
+        "bytes": 143408,
+        "sha256": "9ccea0aafd12aecb60e3428db2fc801d5d2241e61d0900ce5fe6c3634cfaa73b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG8GEND-B031.bin",
+        "bytes": 258096,
+        "sha256": "4bb28397aeb3e9d2a644056fa1da785dc11a180aad025d529659716a9e4ed235"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG8WEBD-B031.bin",
+        "bytes": 202800,
+        "sha256": "0fdcfccfb2c16e42e4c3771df9cbfd19ad4e5fefa4adc2c699c55b1f1f5802ea"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMDD60018M-B320.bin",
+        "bytes": 307248,
+        "sha256": "e684528ac4aa2283e4cc4b88abc915f6442334d4c4125881b72c8f7d131eaa7a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMDD60018M_B320.bin",
+        "bytes": 307248,
+        "sha256": "c0cccc4365c36838e5bf8af65f9316df72701b38f469a91e10182bf1da73bd66"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMDH6001DM-B422.bin",
+        "bytes": 307248,
+        "sha256": "8ee9457541b2704f115b0d90da16bfeb3059bf4368282baa8dd1430d970c1f86"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMF5X0005A-A210.bin",
+        "bytes": 157744,
+        "sha256": "51a3dc38436673c8450d14ad7d247e74d5228a5ec583c860d123880626007739"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMF720012M-B214.bin",
+        "bytes": 258096,
+        "sha256": "3aa996dbd68ad2ca47c12cbdb1447b70ffc07bc4fee5397f93e286b3c6fea728"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMF720012M-F722.bin",
+        "bytes": 258096,
+        "sha256": "7d0cbc2082f0205b8ccf72aab310e9739dc7adfedbf0d143aa01e22e658a5a44"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMF820012M-B305.bin",
+        "bytes": 258096,
+        "sha256": "5273a60cf3eecaf4583a0d0c7690e14269a9d1ffee6b092deb4966843818a527"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFE10012M-B214.bin",
+        "bytes": 258096,
+        "sha256": "8d43e0be7d61b272065bfcac731632ccf5aa209f06e332a1e9736b1c8bb79a13"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFE60012M-B214.bin",
+        "bytes": 307248,
+        "sha256": "70d39cdf6640698ac47efdb8476732a264aef497beb4b4f0b46726e1164deb2b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFJ20005A-B213.bin",
+        "bytes": 258096,
+        "sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFN10012A-B214.bin",
+        "bytes": 258096,
+        "sha256": "48828768cf31549f9518c6cfec40aa9d675e6ffa7bbdaa8e7ce19b079ab62141"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFN10012M-B214.bin",
+        "bytes": 258096,
+        "sha256": "abacb00dfb4de9af493bea1a5d35f0a22af9d6e6f1713f661adbc2bb9b1c66d2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFN60012M-B214_682D40BF.bin",
+        "bytes": 307248,
+        "sha256": "deed00fb2fc1003b2bed5cd85cc8d1ae4fa038552d4628bdfa9e320fa873a115"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFN60012M-B214_EDA3DCBE.bin",
+        "bytes": 307248,
+        "sha256": "f1ed636a1a12acb5432365f6beb7422b94ce80e5f1f9cbe193ecc4be148eb0f0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFNX0012M-B214_9DD0A2C0.bin",
+        "bytes": 258096,
+        "sha256": "b0a7fd02cb6c805a339718242e612e3178da25c252eb99fa7c1662a74426bce3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFNX0012M-B214_F271C03A.bin",
+        "bytes": 258096,
+        "sha256": "c47b56947533828327e1052e928c85ad47ee0d3e2120cb055a9f4e54b3b9a3b7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMGD6001BM-B421_70DDB634.bin",
+        "bytes": 307248,
+        "sha256": "9853744076ab0bd34ba8c93a39501fe057ff05759163ae0a4761091042867e12"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMGD6001BM-B421_D7353DCE.bin",
+        "bytes": 307248,
+        "sha256": "849902ea066b399835e1714e3e7a9999b45ca307be848a9b50a56f9026ef92ae"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMI2U000MA-B800.bin",
+        "bytes": 131120,
+        "sha256": "717fdd52ee2e0355f266193400758622a6ad8be3541601f2d8782b10ecb9ae14"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMI8U000MA-B605.bin",
+        "bytes": 131120,
+        "sha256": "01d5dc5aa52b75120f475ee6db91ae6561a66e007c2316b7f229ffbcaf95d06e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMJ5U000WA-B409_rev08.bin",
+        "bytes": 131120,
+        "sha256": "91941e94bab9df8a8b8f0c837dee11ffde24ec3da52a91e9678eb2b5ac2f4024"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMJ5U000WM-B409_rev0A.bin",
+        "bytes": 131120,
+        "sha256": "fb5e6d70fb2eb898fedc2d56e09f6e52c1815daf29ac4ee90b69e4b0dd426171"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMJ5X000WM-B413.bin",
+        "bytes": 157744,
+        "sha256": "419b37880fe0f01d34da259e27afde041031563b5a1df9323d5ef2712a90917f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMJJS000WA-B409.bin",
+        "bytes": 131120,
+        "sha256": "dad09c65800518c35b35e92f4f99e0613f1df4e76ae75adbc6fa0e4c83a8d1e4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMJJS000WM-B409.bin",
+        "bytes": 131120,
+        "sha256": "a9914cf0acc82c50ca01bc9e0662ad6e3e42287c1be0eb8c1cadfe7868c10b17"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK2U000VM-B604.bin",
+        "bytes": 131120,
+        "sha256": "a58e4c932a239757d475267eba22eacd772e1ab90a5cf9b3dae5ad8b8e755d8f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK3U000VM-B410.bin",
+        "bytes": 131120,
+        "sha256": "50f9a3b46f5dc7f401029c12c32f60035295d1630525b867e4b3919e8e45a72a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK5U000VM-B309.bin",
+        "bytes": 131120,
+        "sha256": "8039440a1553802041944824fe718732e40115bb4100e139fa5a49209d81b3e4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK5X000VM-B314.bin",
+        "bytes": 157744,
+        "sha256": "92b2a48a51197a3fef3fc610a243146bc5496ee09d4b694a10f1f5b0e8c98991"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK5X000YM-B314.bin",
+        "bytes": 157744,
+        "sha256": "0607c28cf48b669a480882a6e49b99c04812f9cdc437a0f81cd5ea95a81bcff7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK7U000VM-B309.bin",
+        "bytes": 131120,
+        "sha256": "0ab93b8b673c8bae7aacbbba59f4c6c9355fb20cf1e2cd1fa00596dae0188e1f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK7X000VM-B314.bin",
+        "bytes": 157744,
+        "sha256": "7f78e9a3b1493dca8b488c903e2d107414eb8939a1dd512b6b2f19be9884d734"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK8U000VM-B410.bin",
+        "bytes": 131120,
+        "sha256": "1dd9d99118a3f1480be8f4d084ea86caced0cbfdf3b21313c10bcca362d6c474"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK8X000VM-B412_282EC1A6.bin",
+        "bytes": 157744,
+        "sha256": "c73f3a0899d62a6622ef7e0570bc3a308287c1f061101589aab2020d21b842c2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMK8X000VM-B412_7FABE277.bin",
+        "bytes": 157744,
+        "sha256": "967f363fe3352bd8970f6031e21ebc0a8f0ebd828aadf4c4355d560aded24cfc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMKJS000VM-B309.bin",
+        "bytes": 131120,
+        "sha256": "6d5219fe10ec03d6cbfaf3e3ccd54cba845838bcc1b6f426c824d679559ef728"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMKTS000VM-B604.bin",
+        "bytes": 131120,
+        "sha256": "4485bcb3813acf40600ed73566a7fdb6f7fe0b4a45c13439d12595c3ff59012f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMKUS000VM-B410.bin",
+        "bytes": 131120,
+        "sha256": "d650dd450292e53c81df3556ca156adc13b8c382eb1bed3464dd04d1005c0ddc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMKYL000VM-B603.bin",
+        "bytes": 131120,
+        "sha256": "301168c751e2cb906487213d5d21f49c2e529a7e144f8b15b213692a708b5055"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KML5U000HM-B505.bin",
+        "bytes": 131120,
+        "sha256": "1d875ad18eca86e864927021000c4dc50e1db3216d64ae0fc3499c62c0886c24"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KML7U000HM-B505.bin",
+        "bytes": 131120,
+        "sha256": "f0426534a0ce85e04f401fab8a5c161f0f381fab095959bf25669e9d1554d732"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KML7X000HM-B505.bin",
+        "bytes": 157744,
+        "sha256": "4908ab42ddef5154133a1027f16a68b745b7b8c787c5ffb14974a8c9d7a0c5c3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMN5U000ZM-B203.bin",
+        "bytes": 131120,
+        "sha256": "209859f4898c2124585274f93984af5d2ab26c8cfb6af01e5734e1a8dd521f6e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMN5X000ZM-B209.bin",
+        "bytes": 157744,
+        "sha256": "2d6b10d7fda7c7f2e72885e3aeb3a39c6f41d496cb09017ac9fbf7da4a14cd6d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMN9W000RM-B203.bin",
+        "bytes": 143408,
+        "sha256": "8aa089dfb4d2468133a5431a53a60226d00e84b229104228451cbb89f0e0ab11"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMN9W000RM-B205.bin",
+        "bytes": 143408,
+        "sha256": "5747cd503c8325db7ec6687c245303ada50800ee9f463f64c48371bae70de5a7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMNJS000ZM-B205.bin",
+        "bytes": 131120,
+        "sha256": "c47a4ee51cdc854ebb7f3d76eab4031c2f6cf23cd5ff8759747193667ebea911"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310006A-B419.bin",
+        "bytes": 258096,
+        "sha256": "a28412d2f6c220e8e4f21394712ade9d4eec9d5ae1135ff6d76624ac77ec8ccb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ31000SM-B417.bin",
+        "bytes": 258096,
+        "sha256": "608f7d49a571b34b54461a76e80a37c89708077502c4db259499106ed1da8ed4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013B-B419.bin",
+        "bytes": 258096,
+        "sha256": "14a3d314140a0b4af5729eb3b8cd5b29390ae4e4ba62e1d6244f57bf86445b7f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013M-B419.bin",
+        "bytes": 258096,
+        "sha256": "4c0daadcc7fe1a654c39c69afe8c3225018275a0acdd7bb4d06f7e1f420ed21c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013M-B419_CF3534BD.bin",
+        "bytes": 258096,
+        "sha256": "593eb92c5b024ed4053df7f94df4725055cf41dea17821a6906123606f1ce808"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013M-B419_F2E15A33.bin",
+        "bytes": 258096,
+        "sha256": "3da742baf4e0aeb1c2af6c47f3a6d8c29417e112dea0c0f53a7d98fa9c609490"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ72000SM-B316.bin",
+        "bytes": 258096,
+        "sha256": "103d0998b2ec92cfa1abfedf4d27fbdecb537bb0b757be6f3b98d5be0ac44dd1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ7X000SA-B315.bin",
+        "bytes": 157744,
+        "sha256": "9240c7fab6c934dbebac1f8c413743f7a4a035596e39358c603786d9fa7a45cf"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ820013M-B419_2DA08070.bin",
+        "bytes": 258096,
+        "sha256": "6401b6ac91eac65d77cacd362c90b566a1726040078c172820211c7cb79a29f8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ820013M-B419_B1009DAE.bin",
+        "bytes": 258096,
+        "sha256": "adc973155f8afbd8f70882dd3738854057501974b62d787e2b8d807be13616cc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ8X000SA-B414.bin",
+        "bytes": 157744,
+        "sha256": "d4b9b29f546a4586ffd3915e6795f3fd42d4cadc0a422cfc19acbe75b2862d53"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQE10013M-B318.bin",
+        "bytes": 258096,
+        "sha256": "57104fcb4bfdf38b109a11e43893df34d5300cee1d555127eee2535c9322fa1a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQE60006M-B318.bin",
+        "bytes": 258096,
+        "sha256": "fc055f671e4e2ad0840b989e69afb07b4bd697707ddc95dbcf36f8860ee711db"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQE60013M-B318.bin",
+        "bytes": 307248,
+        "sha256": "da989c8b5e3f96f34108b5178fa5736a1011cce3fafce4a11d0553ddce1ff0f9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQN10006B-B318.bin",
+        "bytes": 258096,
+        "sha256": "bf44070b7ff6f21d2ff44e0c7123188a47ee5ede751ea6bed45ba65959ab7002"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQN10006M-B318.bin",
+        "bytes": 258096,
+        "sha256": "60fca7a2c2911738d623912b66c82194a5fe78686545d306acc75a2dd518afd1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQN1000SM-B316.bin",
+        "bytes": 258096,
+        "sha256": "7db585f33106d2af87627d90581834790c940459e9dda63e13c98cb63c9febbf"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQNW000SM-B316.bin",
+        "bytes": 143408,
+        "sha256": "6dd9356848223bb5e037c7de6e4dbe723e85380223fabd3fb5a77620d2626281"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQX10013M-B419.bin",
+        "bytes": 258096,
+        "sha256": "794800133f15f32d62b7c7b2824f203ec49bcdad103bb60590c76aead2e5c9de"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQX60013M-B419.bin",
+        "bytes": 307248,
+        "sha256": "50a20ffea3867e8b450f64ed2e947cf59c2f72db2726803b03b3c88cc479bdc6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR310001M-B611.bin",
+        "bytes": 258096,
+        "sha256": "d7767f31ce62423ac228b470d38de1005711f5cc98595831717b45029f74734d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR310001M-B611_1EAAD24F.bin",
+        "bytes": 258096,
+        "sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR31000BA-B614.bin",
+        "bytes": 258096,
+        "sha256": "ce9fefdf52e563d4f7b2029122eaf6711d19e923b6b5ec111665aef0ff2524dd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR820001M-B609_9750711F.bin",
+        "bytes": 258096,
+        "sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR820001M-B609_B1009DAE.bin",
+        "bytes": 258096,
+        "sha256": "1a357c5d46f12917a2790448a2e8a2f43564693b0365c7bc881b7e8833b15863"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR8X0001M-B608.bin",
+        "bytes": 157744,
+        "sha256": "37ea6761094e89933928d6f1eb3926be3c748263783aaed30bb6ee7ca092f8eb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRC10014M-B809.bin",
+        "bytes": 258096,
+        "sha256": "33a810085bced0d5a805c4ef01a2082837c9984aa9adc01286de18e06f86febc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRE1000BM-B512.bin",
+        "bytes": 258096,
+        "sha256": "b8ba078ab8ec4867ff66101631b7023c2efaa2de60f7024b147d9a22bee09cce"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRH60014A-B614.bin",
+        "bytes": 307248,
+        "sha256": "7a25ca9d56c0cbbb54884904e7e39566ce36754d37c208f2f69672f978ff11c2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRH60014M-B614.bin",
+        "bytes": 307248,
+        "sha256": "4479b85e77b1c1361c6e99db72789a3e8949172166f32a52ba0e9a1cb07dbcb7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRNW0001M-B503.bin",
+        "bytes": 143408,
+        "sha256": "6185dcf3b7d43bddaccb3a05fa5b389cc37157011c3fb347aff5e87c72b402d8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRNW0001M-B509.bin",
+        "bytes": 143408,
+        "sha256": "921ccbb228d259f5ec17865522fb27f7e17cee66692c54290bb5df2195aeb30f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRX1000BM-B614.bin",
+        "bytes": 258096,
+        "sha256": "07fa2dbd559c9488c1af685986eee4438d72b95999a1fc35e2e3c9abb7733b17"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMRX60014M-B614.bin",
+        "bytes": 307248,
+        "sha256": "21c615e2aa4b4b987f4c8b6302b7fd18a0bca5ca3ac9119e09405bccafc2537a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMS5U000KM-B308.bin",
+        "bytes": 131120,
+        "sha256": "c153144d16d37951333313c0836601004698b3aeef3f2f0a840b96392aad9731"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMS5X000KM-B313.bin",
+        "bytes": 157744,
+        "sha256": "f9ff4b9b79a3ac35e7f18c0ceab10a01e3d0106e05f709152970aa8cae07289f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMSJS000KA-B308.bin",
+        "bytes": 131120,
+        "sha256": "e898067d7756444a17c0ac6ec6ba03347a35f1c9d75571a77dd18e4c88c752cd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMSJS000KM-B308.bin",
+        "bytes": 131120,
+        "sha256": "eb78490b23710cb68567a23bba6a0bd69338074ace4e9e3a8e71f72b3d97500c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMV2W000LM-B506_3EB7E906.bin",
+        "bytes": 143408,
+        "sha256": "a3252559fd0c49742381e01aafd1d76475cf6f256472a8ce53c36034c9c20775"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMV2W000LM-B506_4D4DD300.bin",
+        "bytes": 143408,
+        "sha256": "0fcca6805e4ab0f25a87271aa44bf2b66a58e92f3ad065732c4d99b4f9770d55"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMV3U000LM-B304.bin",
+        "bytes": 131120,
+        "sha256": "cecff5901521533c90d67deafe49abbcfba9db359395325d28a5d70883c00c92"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMV3W000LM-B310.bin",
+        "bytes": 143408,
+        "sha256": "7d7ebf6874d02dad205da6d406f9fe97bba44ea721319aa8d730cc34569c0f6d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMVIS000LM-B503.bin",
+        "bytes": 131120,
+        "sha256": "fb3a5af860aabd01c83684b6632217d01e1aecf146551b12909222e7cb9222aa"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMVTU000LM-B503.bin",
+        "bytes": 131120,
+        "sha256": "c0847cc71e19fdb3c0503e70b4a6b44fc0d6eadbb06638b263e427d2aa7c4e0a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMVUS000LA-B304.bin",
+        "bytes": 131120,
+        "sha256": "d7b2e8bc4b2ff3da774fffae467679aa5082b8175ceff5b828722595fcb673e1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMVUS000LM-B304.bin",
+        "bytes": 131120,
+        "sha256": "5b50d4482c6d7da4cc4550adf88cee54249a1667ff0cdc8b257b4e0f556f1984"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMVWU000LM-B900.bin",
+        "bytes": 131120,
+        "sha256": "07b645baf814380f6694b0776c53a188f14173cd3c1e391bcd26a6efffddad85"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMVYL000LM-B503.bin",
+        "bytes": 131120,
+        "sha256": "bac51428aa33af9de1d00f39a157e8d8c33b05ddc4274ce1d9c7af41f32b2b89"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM4G1FEAC-B031.bin",
+        "bytes": 143408,
+        "sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM4G1FEPD-B031.bin",
+        "bytes": 258096,
+        "sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM4G1FETE-B041.bin",
+        "bytes": 307248,
+        "sha256": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM4G1YEMD-B031.bin",
+        "bytes": 157744,
+        "sha256": "20904678d45c6650c7f899d0ad584c3dc0bd707e961d1bcd1961236125ff0821"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM8G1WE4A-A001_rev0A.bin",
+        "bytes": 131120,
+        "sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM8G1WEMB-B011.bin",
+        "bytes": 157744,
+        "sha256": "891f8586099d3ad6ad1a473bda90f7f2866df1cd5c4c8257541decda307e09dc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM8G2FB3B-D001.bin",
+        "bytes": 131120,
+        "sha256": "4ce0ba9bd8d4c01e5fac02dc7a05cfb558573ec3cec8754bbefe218c29cd7c6e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLM8G2FE3B-B001.bin",
+        "bytes": 131120,
+        "sha256": "2cf377758ef762c48f006281ded020fa7004406157f2ba86da9ec98e5bd690ab"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMAG2GE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "7d9526d64c17e1dc836cb2026805adb9d234d35a99a3e0b49a62264168d41e69"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMAG2GE4A-A002.bin",
+        "bytes": 131120,
+        "sha256": "5d480b501a0e1473d7c15e8f9dc57ac1bda81112da5deba234d7ec58eb450e89"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMAG2WE4A-A002.bin",
+        "bytes": 131120,
+        "sha256": "989accf724a188878dd56a366f2e043733eeaa4bec77d223e154bab4adf4cba8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMAG2WEMB-B031.bin",
+        "bytes": 157744,
+        "sha256": "6d06df38795774e11777641b48d759a7b07ec187f752a0d5bdb26076a321ee79"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMAG4FEAB-B002.bin",
+        "bytes": 143408,
+        "sha256": "6d18554c3c2e527cc1d6ecbc04e0970a4e904de8851a28696e50f8bc18a36462"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMAG4FEJA-A001_rev09.bin",
+        "bytes": 131120,
+        "sha256": "d1e0e6821089c5f34f6f34ed9c7c232d783e4ef1629f918c1c2d7a27b371ba61"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMBG4GE2A-A001.bin",
+        "bytes": 131120,
+        "sha256": "6cde0da846b7ec662c6448af4cf2cc1756e33a5c0e18f309bfda2ae56b55e6b8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMBG4WE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "c99346954dbb808e7fd27103dae407110d7ba7ba6cd57734ddf6074ef6492369"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KLMCG8GE4A-A001.bin",
+        "bytes": 131120,
+        "sha256": "fc055fe117b3c4af6e992e179a8393d9b23e604cbac2d543c0f465902e3791a4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMFJ20005A-B213.bin",
+        "bytes": 258096,
+        "sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMI2U000MA-B800.bin",
+        "bytes": 131120,
+        "sha256": "717fdd52ee2e0355f266193400758622a6ad8be3541601f2d8782b10ecb9ae14"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMI8U000MA-B605.bin",
+        "bytes": 131120,
+        "sha256": "01d5dc5aa52b75120f475ee6db91ae6561a66e007c2316b7f229ffbcaf95d06e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMK2U000VM-B604.bin",
+        "bytes": 131120,
+        "sha256": "a58e4c932a239757d475267eba22eacd772e1ab90a5cf9b3dae5ad8b8e755d8f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMK5X000YM-B314.bin",
+        "bytes": 157744,
+        "sha256": "0607c28cf48b669a480882a6e49b99c04812f9cdc437a0f81cd5ea95a81bcff7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMK8U000VM-B410.bin",
+        "bytes": 131120,
+        "sha256": "1dd9d99118a3f1480be8f4d084ea86caced0cbfdf3b21313c10bcca362d6c474"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMKTS000VM-B604.bin",
+        "bytes": 131120,
+        "sha256": "4485bcb3813acf40600ed73566a7fdb6f7fe0b4a45c13439d12595c3ff59012f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMKUS000VM-B410.bin",
+        "bytes": 131120,
+        "sha256": "d650dd450292e53c81df3556ca156adc13b8c382eb1bed3464dd04d1005c0ddc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMR310001M-B611_1EAAD24F.bin",
+        "bytes": 258096,
+        "sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMR820001M-B609_9750711F.bin",
+        "bytes": 258096,
+        "sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMV3U000LM-B304.bin",
+        "bytes": 131120,
+        "sha256": "cecff5901521533c90d67deafe49abbcfba9db359395325d28a5d70883c00c92"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMVTU000LM-B503.bin",
+        "bytes": 131120,
+        "sha256": "c0847cc71e19fdb3c0503e70b4a6b44fc0d6eadbb06638b263e427d2aa7c4e0a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMVWU000LM-B900.bin",
+        "bytes": 131120,
+        "sha256": "07b645baf814380f6694b0776c53a188f14173cd3c1e391bcd26a6efffddad85"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\emmc_fw\\KMVYL000LM-B503.bin",
+        "bytes": 131120,
+        "sha256": "bac51428aa33af9de1d00f39a157e8d8c33b05ddc4274ce1d9c7af41f32b2b89"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\FW_CFG.bin",
+        "bytes": 1008,
+        "sha256": "9c6373294f38efc202acded17fd498f337ab69078cd0f6356a764a3584eedb15"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM4G1FE3B-B001.bin",
+        "bytes": 131104,
+        "sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM4G1FE3B-B001_FFFFFFFF.bin",
+        "bytes": 131088,
+        "sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+        "bytes": 270336,
+        "sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+        "bytes": 143376,
+        "sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G1GETF-B041_DAC6ECAC.bin",
+        "bytes": 307216,
+        "sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G1WE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G1WE4A-A001_00000000.bin",
+        "bytes": 131088,
+        "sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G1WEMB-B011.bin",
+        "bytes": 157728,
+        "sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G1WEMB-B031.bin",
+        "bytes": 157728,
+        "sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G2FB3B-D001.bin",
+        "bytes": 131104,
+        "sha256": "d9e73ea916dc76d7fadb1781783e4df1e7ceaf59d74968ba56c8d4b40c8b0a5a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G2FE3B-B001.bin",
+        "bytes": 131104,
+        "sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G2YE4C-C001.bin",
+        "bytes": 131104,
+        "sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLM8G2YE4C-C001_M8G2YC_VHX0_08041A38.bin",
+        "bytes": 131088,
+        "sha256": "7e8bc74008eaf57aaef78e276c248d52a40d02e7a351bbb4b2543b1ac9d6c3f7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.bin",
+        "bytes": 258064,
+        "sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GE2A-A001.bin",
+        "bytes": 131104,
+        "sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GE2A-A001_90010000.bin",
+        "bytes": 131088,
+        "sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+        "bytes": 131088,
+        "sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GE4A-A002.bin",
+        "bytes": 131104,
+        "sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GEAC-B001.bin",
+        "bytes": 143392,
+        "sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GEAC-B001_3102A8B2.bin",
+        "bytes": 143376,
+        "sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GEAC-B002.bin",
+        "bytes": 143392,
+        "sha256": "c4179d03b024ea911290faad931796f48d1c48481b7fed7976000875e0acd34e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+        "bytes": 143376,
+        "sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+        "bytes": 258064,
+        "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.bin",
+        "bytes": 258064,
+        "sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2WE4A-A002.bin",
+        "bytes": 131104,
+        "sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2WEMB-B031.bin",
+        "bytes": 157728,
+        "sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2WEPD_Rev00.bin",
+        "bytes": 258064,
+        "sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FE4B-B002.bin",
+        "bytes": 131104,
+        "sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FE4B-B002_B12F2825.bin",
+        "bytes": 131088,
+        "sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEAB-B002.bin",
+        "bytes": 143392,
+        "sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEJA-A001.bin",
+        "bytes": 131104,
+        "sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEJA-A001_4968834C.bin",
+        "bytes": 131088,
+        "sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEJA-A001_V2.bin",
+        "bytes": 131584,
+        "sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEJA-A002.bin",
+        "bytes": 131104,
+        "sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEJA-A002_C824CE1F.bin",
+        "bytes": 131088,
+        "sha256": "487b31418232e644cba1b2f5a8191e0292d4f2a4e111819656f4a19dd6bc9f20"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG4FEJA-A003.bin",
+        "bytes": 131584,
+        "sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG2JENB-B041_1508485F.bin",
+        "bytes": 258064,
+        "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG2JETD-B041_BJTD4R_Rev9.bin",
+        "bytes": 307216,
+        "sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4GE2A-A001.bin",
+        "bytes": 131104,
+        "sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4GE2A-A001_90010000.bin",
+        "bytes": 130064,
+        "sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4GEAC-B001.bin",
+        "bytes": 143392,
+        "sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+        "bytes": 143376,
+        "sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4WE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+        "bytes": 202768,
+        "sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG4WEBD_BWBD3R_VNX1.bin",
+        "bytes": 202768,
+        "sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG8FE4B-B001.bin",
+        "bytes": 131104,
+        "sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMBG8FE4B-B001_847F2A25.bin",
+        "bytes": 131088,
+        "sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG2KCTA-B041_V2.bin",
+        "bytes": 524304,
+        "sha256": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG2KETM-B041_CKTM4R.bin",
+        "bytes": 307216,
+        "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG2KETM-B041_CKTM4R_V3.bin",
+        "bytes": 307216,
+        "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.bin",
+        "bytes": 307216,
+        "sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG2UCTA-B04164GB_V2.bin",
+        "bytes": 520208,
+        "sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.bin",
+        "bytes": 524304,
+        "sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG4JETD-B041_D7353DCE.bin",
+        "bytes": 307216,
+        "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG8GE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG8GE4A-A001_00000000.bin",
+        "bytes": 131088,
+        "sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG8GEAC-B001_3EB7E906.bin",
+        "bytes": 143376,
+        "sha256": "d99a8be6cc2f41f17ca9ac3a19409bc9b130619409c247c8f677985602fb0e27"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG8GEND-B031_7697F6B1.bin",
+        "bytes": 258064,
+        "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMDG4UCTA-B041_128G_REV0.bin",
+        "bytes": 520208,
+        "sha256": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KM3H6001CA-B515_8DD5A951.bin",
+        "bytes": 524304,
+        "sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KM4X60002M-B321.bin",
+        "bytes": 307216,
+        "sha256": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDD60018M-B320_REV0.bin",
+        "bytes": 260112,
+        "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDD60018M-B320_REV2.bin",
+        "bytes": 307216,
+        "sha256": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDD60018M_B320_DD68MB_VCT0_8_0.bin",
+        "bytes": 307216,
+        "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+        "bytes": 520208,
+        "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDH6001DM-B422_64212EB8.bin",
+        "bytes": 307216,
+        "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDP60018M_B425_DP68MB_VCT0__8_0.bin",
+        "bytes": 524304,
+        "sha256": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDP6001DA-B425_DP6DAB_Rev1.bin",
+        "bytes": 520208,
+        "sha256": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMDP6001DA-B425_DP6DAB_Rev3.bin",
+        "bytes": 524304,
+        "sha256": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMF310012M-B305_F312MB_Rev06.bin",
+        "bytes": 262160,
+        "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMF5X0005A-A210_038C1651.bin",
+        "bytes": 157712,
+        "sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMF720012M-F722MB_B214_VPX0.bin",
+        "bytes": 258064,
+        "sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFE60012M-B214_16GB@BGA221.bin",
+        "bytes": 307216,
+        "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.bin",
+        "bytes": 258064,
+        "sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFN10012M-B2148GB@BGA221_0x6.bin",
+        "bytes": 270336,
+        "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFN60012M_FN62MB_2017_Rev_0x0.bin",
+        "bytes": 307216,
+        "sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFN60012M_FN62MB_2019_Rev_0x0.bin",
+        "bytes": 307216,
+        "sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFNX0012M-B214_FNX2MB_Rev1.bin",
+        "bytes": 258064,
+        "sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFNX0012M-B214_FNX2MB_Rev6.bin",
+        "bytes": 258064,
+        "sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMGD6001BM-B421.bin",
+        "bytes": 307216,
+        "sha256": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMGD6001BM-B421_32G.bin",
+        "bytes": 307216,
+        "sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMGD6001BM-B421_Rev5.bin",
+        "bytes": 307216,
+        "sha256": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMGP6001BM-B514_GP6BMB.bin",
+        "bytes": 524304,
+        "sha256": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMI2U000MA-B800.bin",
+        "bytes": 131104,
+        "sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMI8U000MA-B605.bin",
+        "bytes": 131104,
+        "sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMJ5U000WA-B409.bin",
+        "bytes": 131104,
+        "sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMJ5U000WM-B409.bin",
+        "bytes": 131104,
+        "sha256": "74804f4d86ffc70716175cedf7bad9647dd28702e79965353123fc49b00d6ba9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+        "bytes": 157712,
+        "sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMJJS000WA-B409.bin",
+        "bytes": 131104,
+        "sha256": "cd6298a386b7dab6b2e15b2a9260fab83d4a7645cd03c6818edde78b80a471da"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMJJS000WM-B409.bin",
+        "bytes": 131104,
+        "sha256": "accc05a96f2960a9de5ba51a29ac98ab9079480e2e5f721c80d964acc710e76e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK2U000VM-B604.bin",
+        "bytes": 131104,
+        "sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK3U000VM-B410.bin",
+        "bytes": 131104,
+        "sha256": "955ea98d129ebbf08e45f2749cf49640493ba377b45e1918347f81eccb86372d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK5U000VM-B309.bin",
+        "bytes": 131104,
+        "sha256": "30779ebd8a599b7095e496485079b6730aa12b65174191158539c2bba95fbf0d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK5U000VM-B309_K5U00M_VHX1_1A74041A.bin",
+        "bytes": 131088,
+        "sha256": "a8671a465519e937318155ccb59f3da65b5ba754908e3554f28a2c1b79b8f02d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK5W000VM-B312.bin",
+        "bytes": 143392,
+        "sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK5X000VM-B314.bin",
+        "bytes": 157728,
+        "sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK5X000YM-B314.bin",
+        "bytes": 157728,
+        "sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK7U000VM-B309.bin",
+        "bytes": 131104,
+        "sha256": "2e736a5f7dcb91a5847341ca9389a57f12c6ab6c55c9f6d54563eff9c14b2cc1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK7X000VM-B314.bin",
+        "bytes": 157728,
+        "sha256": "4cdaa2988ac377e48ec933a3f1d7aa9c126139520c947fee3d9eda27968bca10"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK8U000VM-B410.bin",
+        "bytes": 131104,
+        "sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+        "bytes": 157712,
+        "sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+        "bytes": 157712,
+        "sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMKJS000VM-B309.bin",
+        "bytes": 131104,
+        "sha256": "00159833649ada206c74993b8adc4a169decc078010559952d4698aa9d2954f3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMKTS000VM-B604.bin",
+        "bytes": 131104,
+        "sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMKUS000VM-B410.bin",
+        "bytes": 131104,
+        "sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMKZS000VM-BA04.bin",
+        "bytes": 131104,
+        "sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KML5U000HM-B505.bin",
+        "bytes": 131104,
+        "sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KML5U000HM-B505_00000000.bin",
+        "bytes": 131088,
+        "sha256": "4fdde97de56942a90866299401b6038f7c95c355e338321be4d44d9a7c222574"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KML7U000HM-B505.bin",
+        "bytes": 131104,
+        "sha256": "b2161b3f33aeb04e8b43c1f79b1175e264d9477fcd5b2d6ff1bf381db8318bc4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KML7U000HM-B505_44041A54.bin",
+        "bytes": 131088,
+        "sha256": "80f8e7fb8804ba274abe9e039ad2337986b58b07dc73b00990f68125b3fd84f9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+        "bytes": 157712,
+        "sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMN5U000ZM-B203.bin",
+        "bytes": 131104,
+        "sha256": "eca0073c26312e209e6f44839dbb208468bdb352f822a2b0e47aa8cc5534f672"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMN5W000ZM-B207.bin",
+        "bytes": 143392,
+        "sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMN5X000ZM-B209.bin",
+        "bytes": 157728,
+        "sha256": "f3cc4d5762e75de72ac6dd7695b11ee8222535d47d9778f194a6d957b2a3657f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMN9W000RM-B203.bin",
+        "bytes": 143392,
+        "sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMN9W000RM-B205_3373132F.bin",
+        "bytes": 143376,
+        "sha256": "aa5769be866c12ad31dd42f8297931a4961a9a2305d0c655afd89f7786893974"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMNJS000ZM-B205.bin",
+        "bytes": 131104,
+        "sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMNJS000ZM-B205_NJS00M_FFFFFFFF.bin",
+        "bytes": 131088,
+        "sha256": "9a98dbf8a3f6184d773296ab34d10c7d0d376b5bd3accb8ff7751e8d3c9783cb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+        "bytes": 258064,
+        "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ310013B-B419_Q313BB.bin",
+        "bytes": 258064,
+        "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+        "bytes": 258064,
+        "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+        "bytes": 258064,
+        "sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ7X000SA-B315_Q7XSAB_VPX0_BABAK_NURI_00C15DB1.bin",
+        "bytes": 157712,
+        "sha256": "5a9331a3694caf71b0305a96314b575651afe27da84dec39c206ea037306b9b2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ820013M-B419_16GB@BGA221.bin",
+        "bytes": 258064,
+        "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+        "bytes": 157712,
+        "sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQD60013M-B318-Rev1.bin",
+        "bytes": 524304,
+        "sha256": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQD60013M-B318_QD63MB.bin",
+        "bytes": 524304,
+        "sha256": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQD60013M-Rev3.bin",
+        "bytes": 524304,
+        "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.bin",
+        "bytes": 258064,
+        "sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQE60013M-B318_4FEE09E4.bin",
+        "bytes": 307216,
+        "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+        "bytes": 258064,
+        "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQN1000SM-B316_F4B17E9F.bin",
+        "bytes": 258064,
+        "sha256": "6bafc30590b87d36894ca5684b785b05126faccd41fc60e874cb435327c463ad"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+        "bytes": 258064,
+        "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+        "bytes": 143376,
+        "sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQX10013M-B419_32GB.bin",
+        "bytes": 258064,
+        "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQX10013M-B419_Rev07.bin",
+        "bytes": 258064,
+        "sha256": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMR31000BA-B61416GB@BGA221.bin",
+        "bytes": 258064,
+        "sha256": "cff9c36c08c1d9d194cdbc3279ad55725cda55d360f57bfeeab025ce729a2cf1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMR4Z0001A-B803_32GB@BGA221.bin",
+        "bytes": 270336,
+        "sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMR4Z0001A-B803_D6B2CCCE.bin",
+        "bytes": 202768,
+        "sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+        "bytes": 262160,
+        "sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+        "bytes": 157712,
+        "sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMRE1000BM-B512_16GB@BGA221.bin",
+        "bytes": 258064,
+        "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMRNW0001M-B509_8GB@BGA221.bin",
+        "bytes": 143376,
+        "sha256": "6fa199d2e1bc22efc073f9017b34106acd67e0b140ae6868a4052d1778c955d2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMRX10014M-B614_Rev01.bin",
+        "bytes": 258064,
+        "sha256": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMRX10014M-B614_Rev0F.bin",
+        "bytes": 258064,
+        "sha256": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMRX10014M-B614_RX14MB_Rev0.bin",
+        "bytes": 258064,
+        "sha256": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMRX60014M-B614_RX64MB.bin",
+        "bytes": 307216,
+        "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMS5U000KM-B308.bin",
+        "bytes": 131104,
+        "sha256": "bbedb114b191d44a2b43b11de17d071a1c1d9dc54d71fcac4ef2162978a8a783"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMS5X000KM-B313.bin",
+        "bytes": 157728,
+        "sha256": "d1ce5fd5a7b265f203cb94516243305e140cb7dd9d1b012945f98e8efbfeb550"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMSJS000KA-B308.bin",
+        "bytes": 131104,
+        "sha256": "3ddd1f5bfc411c6a480268e02b7c8e3fe97ab26afdc7458a6abda681d4e2c522"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMSJS000KM-B308.bin",
+        "bytes": 131104,
+        "sha256": "ce16531d991a00feb6743d51030a37dfb693345e04ca49505bc894a3631c77df"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMV2W000LM-B506.bin",
+        "bytes": 143392,
+        "sha256": "2b2afb99fbb866e359ffb4d28f86b50e7d5bbac9fc95afa95b395fa364319db3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMV3U000LM-B304.bin",
+        "bytes": 131104,
+        "sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMV3W000LM-B310.bin",
+        "bytes": 143392,
+        "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMV3W000LM-B310_4D4DD300.bin",
+        "bytes": 143376,
+        "sha256": "7423287ac57ef1c5f1204684ece647a19037849c5ef75b9859643ebf8eafe8a9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMVIS000LM-B503.bin",
+        "bytes": 131104,
+        "sha256": "3f7ae2d5795d43b3111a5fa758efae4a8adccd261bfd606bcc0a1f7787842cac"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMVTU000LM-B503.bin",
+        "bytes": 131104,
+        "sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMVUS000LA-B304.bin",
+        "bytes": 131104,
+        "sha256": "24afc4ce7dc5567d233d5649de11350994d555414db8e082b377c3dfba29d8e5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMVUS000LM-B304.bin",
+        "bytes": 131104,
+        "sha256": "ca7d9ed1208999a8a6b86f67d2cbd5b20905e78cbfa4f3bfd4924bd63bd19f67"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMVWU000LM-B900.bin",
+        "bytes": 131104,
+        "sha256": "0d6246680633807252f0f3679d8b3f65ed38955e96c7754953b5a611168251fb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMVYL000LM-B503.bin",
+        "bytes": 131104,
+        "sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLM4G1FETE-B041_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "17c65a078c253ed4e179a2b6dac3651787817cca3b20eae9acd1ae91562979ce"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLM8G1GETF-B041_DAC6ECAC_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "3f3dbf6b963c51a6e57797b53e00945712eae8b221bf6f6a7519b11fe055f6b0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "2bc1892b92ed3c1a13077bec808593c1a33a99cafdcc07595a6a78152728abf4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMAG1JENB-B041_AJNB4R_VNC0_BABAK_NURI_0CBF71D8_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "92ff80ae16a10556e7cccb24e557e3b208d23a89a1962200c9a4c46fe1662284"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "2032818a69212af8f5a2051436063c7b72216fe7664892998fa43f1ca0a3684a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMBG2JENB-B041_1508485F_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "aa5a473208d9cdacb46b831628e411998175be4b843d4a4859e55716fac42ecd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMBG2JETD-B041_BJTD4R_Rev9_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "7741bae494edf01fe9c208d38776cc7347e154323b53e30510db9da74463a984"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMBG2JETD-B041_BJTD4R_VCT0_FARSHAD_RAS_4FEE09E4_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "5efadc1de231dab4f0db856f2322a80536a6ffc1b6879d1cda1001d947c68803"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KCTA-B041_V2_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "efbcaa11050c0ebc971259bcc8690da3bbe43dbf9e34760153db9db81d495599"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KETM-B041_CKTM4R_V1_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "f5e599124c06a4a57e56c0d8c9b3eb5612e3ae4f62658f1ae1338df4a184c58e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KETM-B041_CKTM4R_V2_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "f5e599124c06a4a57e56c0d8c9b3eb5612e3ae4f62658f1ae1338df4a184c58e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KETM-B041_CKTM4R_V3_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "881fb03cda7168c92770a603df467ee20c18b7e2c0bcfac8228ce920feb09e94"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KETM-B041_CKTM4R_V7_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "881fb03cda7168c92770a603df467ee20c18b7e2c0bcfac8228ce920feb09e94"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "e4840ea472bbf2ea776da2199ccc99656597379ee13c4a9ed275f27aa14364e5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2KETM-B041_CKTM4R_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "f5e599124c06a4a57e56c0d8c9b3eb5612e3ae4f62658f1ae1338df4a184c58e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2UCTA-B04164GB_V2_vendor_gate_native.bin",
+        "bytes": 520192,
+        "sha256": "0dba6a86968248caa677aa5c3a9bb7ad40bb3ea3532d86c82e8a6b9ea4eda381"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "cf5fb0db0bc70c9ce320799a53b258abaedeb7ed02ca9c3e751c487454815562"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMCG4JETD-B041_D7353DCE_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "47eae2162b7169c39e9100a5ef3197a848c10608861db090e2bbde95f5c10e05"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KLMDG4UCTA-B041_128G_REV0_vendor_gate_native.bin",
+        "bytes": 520192,
+        "sha256": "e7a6ea4fa6be5ffc04ab7834c4e66c14c8a5c0c82aab796aa634c06b00c24268"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KM3H6001CA-B515_8DD5A951_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "445847a1c41c5d994ca7385dbfd52b729482ec92306a4e7287c036e8618dbceb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KM4X60002M-B321_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "b936a4264ed63e5614e8bd3ebae70e89c898aa2c00d93adb3769145a1d76190b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDD60018M-B320_32GB+LPDDR424Gb@FBGA254_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "aa8344df01adac4d5e8238599d7ede9ca6e7f0d170e09230fdf777593b357940"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDD60018M-B320_REV2_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "f88596990bde76f13ae11297b89cbf9acd8168f86d9c9621341784ea795ea64e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDD60018M_B320_DD68MB_VCT0_8_0_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "aa8344df01adac4d5e8238599d7ede9ca6e7f0d170e09230fdf777593b357940"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDH6001DA-B42264+32LPDDR4@FBGA254_vendor_gate_native.bin",
+        "bytes": 520192,
+        "sha256": "3a052e9d4436b29cddeb44ea38845a993ddfc5ede46e2324ca4f3d74913dbb63"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDH6001DA-B422_DH6DAB _VCT0_SURIYAS1_8DD5A951_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "445847a1c41c5d994ca7385dbfd52b729482ec92306a4e7287c036e8618dbceb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDH6001DM-B422_64212EB8_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "6ce9409d7fb5f0331b18b2a544f7497d9bc645fabbf9128416654d137df0186c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDP60018M_B425_DP68MB_VCT0__8_0_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "2f9761be2268b7aaa6b26ddb066a5f9c75a19c25d77b83f23f8721ddbcbbf17b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDP6001DA-B425_DP6DAB_Rev1_vendor_gate_native.bin",
+        "bytes": 520192,
+        "sha256": "4a40429b9e52803f9c4c479db4bffe912c15dea90a5dec3faa8cb70795d55d01"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMDP6001DA-B425_DP6DAB_Rev3_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "d545ac6677be24bfd5095b3983729f6d6e6a715958dd25a052db20b1a45064e5"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMFE10012M-B214_FE12MB_VNC0_BABAK_NURI_0CBF71D8_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "92ff80ae16a10556e7cccb24e557e3b208d23a89a1962200c9a4c46fe1662284"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMFE60012M-B214_16GB@BGA221_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "1d4fb6312394f932cd53874dc81f877e4af6e16b00d779b4b1e9dcbd49dc06ab"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMFE60012M-B214_FE62MB_VCT0_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "1d4fb6312394f932cd53874dc81f877e4af6e16b00d779b4b1e9dcbd49dc06ab"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "78ca910a7831900fe16b586894a295b06b509870211d38a8ddc23174f363b423"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMFN60012M_FN62MB_2017_Rev_0x0_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "bcc3c1929f9ebb22bc052ec9451a7174cc0ad7775c8b746372e4a7aa037622dd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMFN60012M_FN62MB_2019_Rev_0x0_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "ee73c23a8e9491073083effba4a53bf0eddb166626a3f9c02f20a2a4bbc4476c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMGD6001BM-B421_32G_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "886c32399fa0694d418b8ea26d53b472f44729da793a94854fca0e04623ee0a3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMGD6001BM-B421_QE63MB_VCT0_SURIYAS1_D7353DCE_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "a2475ee1afafd5818169a34c677039f635841a7c2eafa880f00b032167f6c3a6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMGD6001BM-B421_Rev5_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "0a36086f5f537ad7de9459f39f008d69f0a8b1dd4fd67029c7bb51aa45611caa"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMGD6001BM-B421_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "3b6ef77b7b344cb4edc40e563b508e814d3c03a7f22bb284d3292dcd41dcfc1d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMGP6001BM-B514_GP6BMB_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "a24e439013f1e21a645804865e902e7e87f6a61765e8615a0fdfd36cc7bd0960"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQ310013B-B419_Q313BB_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "5d831580100d33d5b5b98167ef80c9a08f429dcc9db6f6b0103922d1c887e15e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQD60013M-B318-Rev1_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "ba707f9dc1551efef2813acfa64c5e27e84317ff310106ef62581147c668684b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQD60013M-B318-Rev3_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "cc98ea101b752986cf48cd5c285e2836247766a5f249800a5e4b96df795ac46e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQD60013M-B318_QD63MB_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "4c92631709421a8b3458acf0c177414d2f2c9160d2997706d8ac15882eca559b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQD60013M-Rev3_vendor_gate_native.bin",
+        "bytes": 524288,
+        "sha256": "cc98ea101b752986cf48cd5c285e2836247766a5f249800a5e4b96df795ac46e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "fb10e9afdb643a1b20d3a94db0f3a4fbb102859cc86169f608b52dd242e3f9ef"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQE60006M-B318_QE66MB_VNC0_BABAK_NURI_C0B41D21_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "5d831580100d33d5b5b98167ef80c9a08f429dcc9db6f6b0103922d1c887e15e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQE60013M-B318_4FEE09E4_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "5efadc1de231dab4f0db856f2322a80536a6ffc1b6879d1cda1001d947c68803"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQN10006B-B318_QN16BB_VNC0_BABAK_NURI_C0B41D21_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "5d831580100d33d5b5b98167ef80c9a08f429dcc9db6f6b0103922d1c887e15e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQX10013M-B419_32GB_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "be07b601ea518cffa8f386eacd5cd01a7893fb90112d56dc5f0f2fc2fc3f0306"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMQX10013M-B419_Rev07_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "d490f9a7964caddc350cfe3598401751978bbb696f228ea0b8b36507243572a9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRC10014M-B809_64GB@BGA221_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "be07b601ea518cffa8f386eacd5cd01a7893fb90112d56dc5f0f2fc2fc3f0306"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRE1000BM-B512_16GB@BGA221_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "92ff80ae16a10556e7cccb24e557e3b208d23a89a1962200c9a4c46fe1662284"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRH60014M-B614_RH64MB_VCT0_64212EB8_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "6ce9409d7fb5f0331b18b2a544f7497d9bc645fabbf9128416654d137df0186c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRX1000BM-B614_RX1BMB_VNC0_BABAK_NURI_1508485F_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "aa5a473208d9cdacb46b831628e411998175be4b843d4a4859e55716fac42ecd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRX10014M-B614_Rev01_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "bfef0dc92177b07821818d15d57f0e8471aa1e7b75d8cf62054a23dbb7581f94"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRX10014M-B614_Rev0F_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "6773922759a33daa4253e6fd2837c2c1999043eadce32d9ed3481019cf9f542a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRX10014M-B614_RX14MB_Rev0_vendor_gate_native.bin",
+        "bytes": 258048,
+        "sha256": "7dca21ea7a1f50eaab33a6a62cc04074ec9763d76afb0fe136c27c1a1cb18976"
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\patched\\KMRX60014M-B614_RX64MB_vendor_gate_native.bin",
+        "bytes": 307200,
+        "sha256": "c6dbead753ce21ac189a4a0b4e5c867a74c382f5735fba1ff81d0fbae9263b1d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\001_KLM4G1FE3B-B001.bin",
+        "bytes": 131104,
+        "sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\002_KLM4G1FE3B-B001_FFFFFFFF.bin",
+        "bytes": 131088,
+        "sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\003_KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+        "bytes": 270336,
+        "sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\004_KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+        "bytes": 143376,
+        "sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\005_KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+        "bytes": 258064,
+        "sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\006_KLM8G1WE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\007_KLM8G1WE4A-A001_00000000.bin",
+        "bytes": 131088,
+        "sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\008_KLM8G1WEMB-B011.bin",
+        "bytes": 157728,
+        "sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\009_KLM8G1WEMB-B031.bin",
+        "bytes": 157728,
+        "sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\010_KLM8G2FE3B-B001.bin",
+        "bytes": 131104,
+        "sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\011_KLM8G2YE4C-C001.bin",
+        "bytes": 131104,
+        "sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\012_KLMAG2GE2A-A001.bin",
+        "bytes": 131104,
+        "sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\013_KLMAG2GE2A-A001_90010000.bin",
+        "bytes": 131088,
+        "sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\014_KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+        "bytes": 131088,
+        "sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\015_KLMAG2GE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\016_KLMAG2GE4A-A002.bin",
+        "bytes": 131104,
+        "sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\017_KLMAG2GEAC-B001.bin",
+        "bytes": 143392,
+        "sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\018_KLMAG2GEAC-B001_3102A8B2.bin",
+        "bytes": 143376,
+        "sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\019_KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+        "bytes": 143376,
+        "sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+        "bytes": 258064,
+        "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\021_KLMAG2WE4A-A002.bin",
+        "bytes": 131104,
+        "sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\022_KLMAG2WEMB-B031.bin",
+        "bytes": 157728,
+        "sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\023_KLMAG2WEPD_Rev00.bin",
+        "bytes": 258064,
+        "sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\024_KLMAG4FE4B-B002.bin",
+        "bytes": 131104,
+        "sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\025_KLMAG4FE4B-B002_B12F2825.bin",
+        "bytes": 131088,
+        "sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\026_KLMAG4FEAB-B002.bin",
+        "bytes": 143392,
+        "sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\027_KLMAG4FEJA-A001.bin",
+        "bytes": 131104,
+        "sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\028_KLMAG4FEJA-A001_4968834C.bin",
+        "bytes": 131088,
+        "sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\029_KLMAG4FEJA-A001_V2.bin",
+        "bytes": 131584,
+        "sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\030_KLMAG4FEJA-A002.bin",
+        "bytes": 131104,
+        "sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\031_KLMAG4FEJA-A003.bin",
+        "bytes": 131584,
+        "sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\032_KLMBG4GE2A-A001.bin",
+        "bytes": 131104,
+        "sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\033_KLMBG4GE2A-A001_90010000.bin",
+        "bytes": 130064,
+        "sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\034_KLMBG4GEAC-B001.bin",
+        "bytes": 143392,
+        "sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\035_KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+        "bytes": 143376,
+        "sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\036_KLMBG4WE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\037_KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+        "bytes": 202768,
+        "sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\038_KLMBG4WEBD_BWBD3R_VNX1.bin",
+        "bytes": 202768,
+        "sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\039_KLMBG8FE4B-B001.bin",
+        "bytes": 131104,
+        "sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\040_KLMBG8FE4B-B001_847F2A25.bin",
+        "bytes": 131088,
+        "sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\041_KLMCG8GE4A-A001.bin",
+        "bytes": 131104,
+        "sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\042_KLMCG8GE4A-A001_00000000.bin",
+        "bytes": 131088,
+        "sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\043_KLMCG8GEND-B031_7697F6B1.bin",
+        "bytes": 258064,
+        "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\044_KMDD60018M-B320_REV0.bin",
+        "bytes": 260112,
+        "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\046_KMF310012M-B305_F312MB_Rev06.bin",
+        "bytes": 262160,
+        "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\047_KMF5X0005A-A210_038C1651.bin",
+        "bytes": 157712,
+        "sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\048_KMF720012M-F722MB_B214_VPX0.bin",
+        "bytes": 258064,
+        "sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\049_KMFN10012M-B2148GB@BGA221_0x6.bin",
+        "bytes": 270336,
+        "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\050_KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+        "bytes": 258064,
+        "sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\051_KMFNX0012M-B214_FNX2MB_Rev1.bin",
+        "bytes": 258064,
+        "sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\052_KMFNX0012M-B214_FNX2MB_Rev6.bin",
+        "bytes": 258064,
+        "sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\053_KMI2U000MA-B800.bin",
+        "bytes": 131104,
+        "sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\054_KMI8U000MA-B605.bin",
+        "bytes": 131104,
+        "sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\055_KMJ5U000WA-B409.bin",
+        "bytes": 131104,
+        "sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\056_KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+        "bytes": 157712,
+        "sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\057_KMK2U000VM-B604.bin",
+        "bytes": 131104,
+        "sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\058_KMK5W000VM-B312.bin",
+        "bytes": 143392,
+        "sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\059_KMK5X000VM-B314.bin",
+        "bytes": 157728,
+        "sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\060_KMK5X000YM-B314.bin",
+        "bytes": 157728,
+        "sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\061_KMK8U000VM-B410.bin",
+        "bytes": 131104,
+        "sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\062_KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+        "bytes": 157712,
+        "sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\063_KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+        "bytes": 157712,
+        "sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\064_KMKTS000VM-B604.bin",
+        "bytes": 131104,
+        "sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\065_KMKUS000VM-B410.bin",
+        "bytes": 131104,
+        "sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\066_KMKZS000VM-BA04.bin",
+        "bytes": 131104,
+        "sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\067_KML5U000HM-B505.bin",
+        "bytes": 131104,
+        "sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\068_KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+        "bytes": 157712,
+        "sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\069_KMN5W000ZM-B207.bin",
+        "bytes": 143392,
+        "sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\070_KMN9W000RM-B203.bin",
+        "bytes": 143392,
+        "sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\071_KMNJS000ZM-B205.bin",
+        "bytes": 131104,
+        "sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\072_KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+        "bytes": 258064,
+        "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\073_KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+        "bytes": 258064,
+        "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\074_KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+        "bytes": 258064,
+        "sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\075_KMQ820013M-B419_16GB@BGA221.bin",
+        "bytes": 258064,
+        "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\076_KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+        "bytes": 157712,
+        "sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\077_KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+        "bytes": 258064,
+        "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\078_KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+        "bytes": 258064,
+        "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\079_KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+        "bytes": 143376,
+        "sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\080_KMR4Z0001A-B803_32GB@BGA221.bin",
+        "bytes": 270336,
+        "sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\081_KMR4Z0001A-B803_D6B2CCCE.bin",
+        "bytes": 202768,
+        "sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\082_KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+        "bytes": 262160,
+        "sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\083_KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+        "bytes": 157712,
+        "sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\084_KMRNW0001M-B503_RNW00M_VMX0.bin",
+        "bytes": 143376,
+        "sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\085_KMV3U000LM-B304.bin",
+        "bytes": 131104,
+        "sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\086_KMV3W000LM-B310.bin",
+        "bytes": 143392,
+        "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\087_KMVTU000LM-B503.bin",
+        "bytes": 131104,
+        "sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\088_KMVYL000LM-B503.bin",
+        "bytes": 131104,
+        "sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\089_KLM4G1FEAC-B031.bin",
+        "bytes": 143408,
+        "sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\090_KLM4G1FEPD-B031.bin",
+        "bytes": 258096,
+        "sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\091_KLM8G1WE4A-A001_rev0A.bin",
+        "bytes": 131120,
+        "sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\092_KMFJ20005A-B213.bin",
+        "bytes": 258096,
+        "sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\093_KMR310001M-B611_1EAAD24F.bin",
+        "bytes": 258096,
+        "sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b"
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\094_KMR820001M-B609_9750711F.bin",
+        "bytes": 258096,
+        "sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b"
+      }
+    ],
+    "skipped": [],
+    "matches": [
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLM8G1GEND-B031.bin",
+        "sha256": "73e9ed07ad18317c6c9e80f7e1553e971ce2411795de213ddf4e2cee417b9844",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMAG2GEND-B031.bin",
+        "sha256": "82055d8f533c174cc8d549f6b21ec116b3738fe793bc2b94425dbce400905b3b",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMBG4GEND-B031.bin",
+        "sha256": "01bcb63bdf0253907f331b31b75d31f5486a1946112a38f8ab23097dc63ec3bb",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KLMCG8GEND-B031.bin",
+        "sha256": "4bb28397aeb3e9d2a644056fa1da785dc11a180aad025d529659716a9e4ed235",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMFN10012M-B214.bin",
+        "sha256": "abacb00dfb4de9af493bea1a5d35f0a22af9d6e6f1713f661adbc2bb9b1c66d2",
+        "full_matches": [
+          {
+            "part": 0,
+            "offset": "0x3800",
+            "match": "full_part"
+          },
+          {
+            "part": 2,
+            "offset": "0x26800",
+            "match": "full_part"
+          },
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x3800",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x411c",
+            "source_offset": "0x791c",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x0",
+            "source_offset": "0x26800",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x1dc0",
+            "source_offset": "0x285c0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x2a340",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310006A-B419.bin",
+        "sha256": "a28412d2f6c220e8e4f21394712ade9d4eec9d5ae1135ff6d76624ac77ec8ccb",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5724",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ31000SM-B417.bin",
+        "sha256": "608f7d49a571b34b54461a76e80a37c89708077502c4db259499106ed1da8ed4",
+        "full_matches": [
+          {
+            "part": 0,
+            "offset": "0x3800",
+            "match": "full_part"
+          },
+          {
+            "part": 2,
+            "offset": "0x26800",
+            "match": "full_part"
+          },
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x3800",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x411c",
+            "source_offset": "0x791c",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x0",
+            "source_offset": "0x26800",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x1dc0",
+            "source_offset": "0x285c0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x2a340",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013M-B419.bin",
+        "sha256": "4c0daadcc7fe1a654c39c69afe8c3225018275a0acdd7bb4d06f7e1f420ed21c",
+        "full_matches": [
+          {
+            "part": 0,
+            "offset": "0x3800",
+            "match": "full_part"
+          },
+          {
+            "part": 2,
+            "offset": "0x26800",
+            "match": "full_part"
+          },
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x3800",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x411c",
+            "source_offset": "0x791c",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x0",
+            "source_offset": "0x26800",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x1dc0",
+            "source_offset": "0x285c0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x2a340",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013M-B419_CF3534BD.bin",
+        "sha256": "593eb92c5b024ed4053df7f94df4725055cf41dea17821a6906123606f1ce808",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQ310013M-B419_F2E15A33.bin",
+        "sha256": "3da742baf4e0aeb1c2af6c47f3a6d8c29417e112dea0c0f53a7d98fa9c609490",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5724",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQN10006M-B318.bin",
+        "sha256": "60fca7a2c2911738d623912b66c82194a5fe78686545d306acc75a2dd518afd1",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5734",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMQN1000SM-B316.bin",
+        "sha256": "7db585f33106d2af87627d90581834790c940459e9dda63e13c98cb63c9febbf",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR310001M-B611.bin",
+        "sha256": "d7767f31ce62423ac228b470d38de1005711f5cc98595831717b45029f74734d",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\emmc_fw\\KMR31000BA-B614.bin",
+        "sha256": "ce9fefdf52e563d4f7b2029122eaf6711d19e923b6b5ec111665aef0ff2524dd",
+        "full_matches": [
+          {
+            "part": 0,
+            "offset": "0x3800",
+            "match": "full_part"
+          },
+          {
+            "part": 2,
+            "offset": "0x26800",
+            "match": "full_part"
+          },
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x3800",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x411c",
+            "source_offset": "0x791c",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x0",
+            "source_offset": "0x26800",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x1dc0",
+            "source_offset": "0x285c0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x2a340",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+        "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KLMCG8GEND-B031_7697F6B1.bin",
+        "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMF310012M-B305_F312MB_Rev06.bin",
+        "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x1dfc0",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMFN10012M-B2148GB@BGA221_0x6.bin",
+        "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x1eeb0",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+        "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5724",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+        "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+        "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5734",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQN1000SM-B316_F4B17E9F.bin",
+        "sha256": "6bafc30590b87d36894ca5684b785b05126faccd41fc60e874cb435327c463ad",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+        "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\firmware_database\\original\\KMR31000BA-B61416GB@BGA221.bin",
+        "sha256": "cff9c36c08c1d9d194cdbc3279ad55725cda55d360f57bfeeab025ce729a2cf1",
+        "full_matches": [
+          {
+            "part": 0,
+            "offset": "0x3800",
+            "match": "full_part"
+          },
+          {
+            "part": 2,
+            "offset": "0x26800",
+            "match": "full_part"
+          },
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x3800",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x411c",
+            "source_offset": "0x791c",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x0",
+            "source_offset": "0x26800",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x1dc0",
+            "source_offset": "0x285c0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x2a340",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\005_KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+        "sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+        "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5704",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\043_KLMCG8GEND-B031_7697F6B1.bin",
+        "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\046_KMF310012M-B305_F312MB_Rev06.bin",
+        "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x1dfc0",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\049_KMFN10012M-B2148GB@BGA221_0x6.bin",
+        "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x1eeb0",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\050_KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+        "sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+        "full_matches": [
+          {
+            "part": 0,
+            "offset": "0x3800",
+            "match": "full_part"
+          },
+          {
+            "part": 2,
+            "offset": "0x26800",
+            "match": "full_part"
+          },
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x0",
+            "source_offset": "0x3800",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 0,
+            "part_offset": "0x411c",
+            "source_offset": "0x791c",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x0",
+            "source_offset": "0x26800",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x1dc0",
+            "source_offset": "0x285c0",
+            "bytes": 64
+          },
+          {
+            "part": 2,
+            "part_offset": "0x3b40",
+            "source_offset": "0x2a340",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\072_KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+        "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5724",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\073_KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+        "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+        "full_matches": [],
+        "anchor_matches": [
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\077_KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+        "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x5734",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      },
+      {
+        "path": "F:\\XGecu_prog\\Samsung_94_Integration\\originals\\078_KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+        "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+        "full_matches": [
+          {
+            "part": 3,
+            "offset": "0x2d800",
+            "match": "full_part"
+          }
+        ],
+        "anchor_matches": [
+          {
+            "part": 0,
+            "part_offset": "0x20ac",
+            "source_offset": "0x58ac",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x0",
+            "source_offset": "0x2d800",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x304c",
+            "source_offset": "0x3084c",
+            "bytes": 64
+          },
+          {
+            "part": 3,
+            "part_offset": "0x605c",
+            "source_offset": "0x3385c",
+            "bytes": 64
+          }
+        ]
+      }
+    ]
+  },
+  "hardware_operations": false,
+  "hardware_enabled": false,
+  "persistence_verified": false,
+  "ffu_ready": false
+}

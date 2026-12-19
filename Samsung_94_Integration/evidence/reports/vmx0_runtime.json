@@ -1,0 +1,198 @@
+{
+  "source": "Samsung_Remaining_94_Originals\\086_KMV3W000LM-B310.bin",
+  "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "scatter_calls": [
+    {
+      "target": "0x401bc",
+      "args": [
+        "0x5ddfc",
+        "0x6a800",
+        "0x33c"
+      ]
+    },
+    {
+      "target": "0x40218",
+      "args": [
+        "0x5ded8",
+        "0x40004000",
+        "0x8"
+      ]
+    },
+    {
+      "target": "0x40234",
+      "args": [
+        "0x5ddfc",
+        "0x60000",
+        "0x9800"
+      ]
+    },
+    {
+      "target": "0x40234",
+      "args": [
+        "0x5ddfc",
+        "0x69800",
+        "0x1000"
+      ]
+    },
+    {
+      "target": "0x40234",
+      "args": [
+        "0x5ded8",
+        "0x6ab3c",
+        "0x76fc"
+      ]
+    }
+  ],
+  "gate_cases": [
+    {
+      "patched": false,
+      "state": "0x0",
+      "next_block": "0x5c4f4"
+    },
+    {
+      "patched": false,
+      "state": "0x1",
+      "next_block": "0x5c4f4"
+    },
+    {
+      "patched": false,
+      "state": "0x80",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": false,
+      "state": "0x100",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": false,
+      "state": "0x180",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": false,
+      "state": "0x200",
+      "next_block": "0x5c4f4"
+    },
+    {
+      "patched": true,
+      "state": "0x0",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": true,
+      "state": "0x1",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": true,
+      "state": "0x80",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": true,
+      "state": "0x100",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": true,
+      "state": "0x180",
+      "next_block": "0x5c4de"
+    },
+    {
+      "patched": true,
+      "state": "0x200",
+      "next_block": "0x5c4de"
+    }
+  ],
+  "patch_plan": "reverse\\samsung_fw_research\\remaining_rpmb_cid\\vmx0_patch_plan.json",
+  "initialized_ram_sha256": "72bc11a9eadca6321420fbeae40b75d2c89c126e3f56567a3f80c748b4f7e85d",
+  "rpmb_context_after_scatter": "0x0",
+  "overlay": {
+    "file_start": "0x20200",
+    "runtime_start": "0x5b900",
+    "size": "0x2700",
+    "delta": "0x3b700",
+    "loader_copy_verified": true,
+    "staging_buffer_synthetic": true,
+    "dispatcher": "0x5c190",
+    "unlock_block": "0x5c3dc",
+    "getter": "0x4afe8",
+    "setter": "0x4aff0",
+    "flags_address": "0x60068"
+  },
+  "unlock_cases": [
+    {
+      "before": "0x0",
+      "after": "0x1",
+      "blocked_by_bit3": false
+    },
+    {
+      "before": "0x2",
+      "after": "0x3",
+      "blocked_by_bit3": false
+    },
+    {
+      "before": "0x80000000",
+      "after": "0x80000001",
+      "blocked_by_bit3": false
+    },
+    {
+      "before": "0xfffffffe",
+      "after": "0xfffffffe",
+      "blocked_by_bit3": true
+    }
+  ],
+  "reset_cases": [
+    {
+      "command": "0xfac0051",
+      "before": 1,
+      "after": 0,
+      "backend": "0x454d8",
+      "selector": 2
+    },
+    {
+      "command": "0xfac0051",
+      "before": 37,
+      "after": 0,
+      "backend": "0x454d8",
+      "selector": 2
+    },
+    {
+      "command": "0xfac0051",
+      "before": 4294967295,
+      "after": 0,
+      "backend": "0x454d8",
+      "selector": 2
+    },
+    {
+      "command": "0xfac0050",
+      "before": 1,
+      "after": 1,
+      "backend": "0x454d8",
+      "selector": 2
+    },
+    {
+      "command": "0xfac0050",
+      "before": 37,
+      "after": 37,
+      "backend": "0x454d8",
+      "selector": 2
+    },
+    {
+      "command": "0xfac0050",
+      "before": 4294967295,
+      "after": 4294967295,
+      "backend": "0x454d8",
+      "selector": 2
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Original overlay loader and copy helper execute with an explicitly provided synthetic staging buffer; acquisition and default source calculation remain unverified.",
+    "Full vendor dispatcher executes CID unlock; vendor entry, CMD26, CID persistence and hardware transport remain unverified.",
+    "Reset uses a synthetic context pointer; execution stops before backend selector 2.",
+    "No firmware BIN is patched or installed; checksum validator and download protocol remain unverified."
+  ]
+}

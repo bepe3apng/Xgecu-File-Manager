@@ -1,0 +1,208 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "nvic_model": {
+    "initial_enabled": "all zero; diagnostic assumption",
+    "semantics": "ISER sets bits; ICER clears bits; both read enable state; no IRQ delivery",
+    "events": [
+      {
+        "pc": "0x1432",
+        "instruction": "ldr.w",
+        "address": "0xe000e184",
+        "value": "0x0"
+      },
+      {
+        "pc": "0x1446",
+        "instruction": "str.w",
+        "address": "0xe000e184",
+        "value": "0x0"
+      }
+    ]
+  },
+  "queue_initializer": {
+    "entry": "0x5d80",
+    "returned": true,
+    "slot_words": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "geometry_input": "zero-filled RAM at 0x20007f40; not real geometry"
+  },
+  "reference": {
+    "path": "C:\\Program Files\\Z3X\\EASYJTAG\\eMMC Firmware\\KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+    "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+    "length": 520208,
+    "matching_prefix_length": 260096,
+    "original_length": 260112,
+    "original_final_16_bytes": "150100444836444142001956dc1aa7a7",
+    "reference_same_position_16_bytes": "0a4482f8490091f85d00401cc0b281f8"
+  },
+  "original_loader_prefix": [
+    {
+      "index": 0,
+      "destination": 0,
+      "source_block": 9,
+      "last_block_bytes": 9588,
+      "pages_per_block": 3
+    },
+    {
+      "index": 1,
+      "destination": 12680,
+      "source_block": 12,
+      "last_block_bytes": 5684,
+      "pages_per_block": 3
+    },
+    {
+      "index": 2,
+      "destination": 1091567616,
+      "source_block": 19,
+      "last_block_bytes": 2248,
+      "pages_per_block": 3
+    },
+    {
+      "index": 3,
+      "destination": 102376,
+      "source_block": 22,
+      "last_block_bytes": 11236,
+      "pages_per_block": 3
+    },
+    {
+      "index": 4,
+      "destination": 102376,
+      "source_block": 24,
+      "last_block_bytes": 11124,
+      "pages_per_block": 3
+    },
+    {
+      "index": 5,
+      "destination": 126024,
+      "source_block": 26,
+      "last_block_bytes": 5044,
+      "pages_per_block": 3
+    },
+    {
+      "index": 6,
+      "destination": 126024,
+      "source_block": 27,
+      "last_block_bytes": 4972,
+      "pages_per_block": 3
+    },
+    {
+      "index": 7,
+      "destination": 1092096000,
+      "source_block": 28,
+      "last_block_bytes": 9352,
+      "pages_per_block": 3
+    },
+    {
+      "index": 8,
+      "destination": 92136,
+      "source_block": 29,
+      "last_block_bytes": 10140,
+      "pages_per_block": 3
+    },
+    {
+      "index": 9,
+      "destination": 536980404,
+      "source_block": 30,
+      "last_block_bytes": 7116,
+      "pages_per_block": 3
+    }
+  ],
+  "backend_body": {
+    "runtime": "0x2001cecc",
+    "reference_file": "0x40318",
+    "first_32_bytes": "2de9f14f8cb0ff490020fd4d8146059005f12c040690079008904868a860fa48",
+    "beyond_original_payload": true
+  },
+  "staged_save_trace": {
+    "executed_instructions": 635,
+    "pc": "0x2a40",
+    "backend_entry_executed": true,
+    "tail": [
+      "0x6a68",
+      "0x6a6a",
+      "0x6a6e",
+      "0x6a70",
+      "0x6a72",
+      "0x15e2c",
+      "0x15e2e",
+      "0x15e32",
+      "0x15e34",
+      "0x6a76",
+      "0x6a78",
+      "0x6a7a",
+      "0x261c",
+      "0x261e",
+      "0x2620",
+      "0x2622",
+      "0x2624",
+      "0x2626",
+      "0x26d0",
+      "0x26d2",
+      "0x26d4",
+      "0x2a3c",
+      "0x2a3e",
+      "0x2a40"
+    ],
+    "boundaries": [
+      {
+        "kind": "unmapped_access",
+        "access": 20,
+        "address": "0x40000024",
+        "size": 4,
+        "pc": "0x2a40"
+      }
+    ],
+    "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+    "most_frequent": [
+      [
+        "0x1f6ca",
+        8
+      ],
+      [
+        "0x1f6ce",
+        8
+      ],
+      [
+        "0x1f6d0",
+        8
+      ],
+      [
+        "0x1f6d4",
+        8
+      ],
+      [
+        "0x1f6d6",
+        8
+      ],
+      [
+        "0x1f6d8",
+        8
+      ],
+      [
+        "0x628c",
+        8
+      ],
+      [
+        "0x6290",
+        8
+      ]
+    ]
+  },
+  "limitations": [
+    "Original 044 preserved; longer reference is a separate source, not a proven extension of the exact firmware revision.",
+    "Boot loader prefix executed from original bytes with original header staged in RAM; stopped before storage reads.",
+    "Main, boot, OV06 and reference OV09 explicitly staged; original queue initializer executed with zero geometry inputs; context/request prepared; no completion or storage stubs.",
+    "Only NVIC enable-register banks modeled. Initial interrupt enable state assumed zero; no IRQ delivered.",
+    "No persistent write, cold reload, full CID route or successful RPMB reset established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

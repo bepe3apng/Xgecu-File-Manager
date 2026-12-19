@@ -1,0 +1,19 @@
+{
+  "executable": "F:\\XGecu_prog\\Samsung_94_Integration\\software\\dist\\VMX0_13.exe",
+  "bytes": 16957304,
+  "sha256": "bc702e2c7ac6f349f51b52db9e84b1996ae6622c061429a56d245176e4d2ee6a",
+  "images": 13,
+  "exported_kits": 12,
+  "blocked": [
+    "058"
+  ],
+  "checks": {
+    "smoke_vmx0_standalone": "PASS without profile",
+    "window_open_close_exit_code": 0,
+    "archive": "PASS"
+  },
+  "hardware_operations": false,
+  "experimental": true,
+  "profile_required": false,
+  "cid_hardware_verified": false
+}

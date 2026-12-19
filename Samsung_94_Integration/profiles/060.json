@@ -1,0 +1,128 @@
+{
+  "id": "060",
+  "label": "KMK5X000YM-B314.bin",
+  "file": "originals/060_KMK5X000YM-B314.bin",
+  "bytes": 157728,
+  "sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+  "payload_sha256": "1a15ec78f54217834d515bf798ed66ff5f3b7a0610f7278e703ba9a0008bf94e",
+  "comparison_payload_bytes": 157696,
+  "tail_bytes": 32,
+  "format_marker": "VPX0",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KMK5X000YM-B314.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMK5X000YM-B314.bin",
+      "source_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd"
+    },
+    {
+      "name": "KMK5X000YM-B314.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/emmc_fw/KMK5X000YM-B314.bin",
+      "source_sha256": "0607c28cf48b669a480882a6e49b99c04812f9cdc437a0f81cd5ea95a81bcff7"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KMK5X000YM-B314.bin",
+    "payload_sha256": "1a15ec78f54217834d515bf798ed66ff5f3b7a0610f7278e703ba9a0008bf94e",
+    "constants": {
+      "vendor62": [
+        "0x23fc0"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x23fc0",
+        "xref": "0x23eb6",
+        "listing": [
+          "0x23ea6 444c ldr r4, [pc, #0x110]",
+          "0x23ea8 fff7fcfa bl #0x234a4",
+          "0x23eac 4349 ldr r1, [pc, #0x10c]",
+          "0x23eae ca6d ldr r2, [r1, #0x5c]",
+          "0x23eb0 12f4c07f tst.w r2, #0x180",
+          "0x23eb4 09d0 beq #0x23eca",
+          "0x23eb6 424a ldr r2, [pc, #0x108]",
+          "0x23eb8 6868 ldr r0, [r5, #4]",
+          "0x23eba 424d ldr r5, [pc, #0x108]",
+          "0x23ebc 4ff6ff76 movw r6, #0xffff",
+          "0x23ec0 9042 cmp r0, r2",
+          "0x23ec2 21d1 bne #0x23f08",
+          "0x23ec4 a868 ldr r0, [r5, #8]",
+          "0x23ec6 28b1 cbz r0, #0x23ed4",
+          "0x23ec8 1ae0 b #0x23f00",
+          "0x23eca bde8f041 pop.w {r4, r5, r6, r7, r8, lr}",
+          "0x23ece 0c20 movs r0, #0xc",
+          "0x23ed0 fff7f2ba b.w #0x234b8",
+          "0x23ed4 0868 ldr r0, [r1]",
+          "0x23ed6 4868 ldr r0, [r1, #4]",
+          "0x23ed8 8a68 ldr r2, [r1, #8]",
+          "0x23eda ca68 ldr r2, [r1, #0xc]",
+          "0x23edc 2060 str r0, [r4]",
+          "0x23ede 486a ldr r0, [r1, #0x24]",
+          "0x23ee0 394f ldr r7, [pc, #0xe4]",
+          "0x23ee2 a060 str r0, [r4, #8]",
+          "0x23ee4 3869 ldr r0, [r7, #0x10]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x23eca"
+          },
+          {
+            "state": "0x80",
+            "next": "0x23eb6"
+          },
+          {
+            "state": "0x100",
+            "next": "0x23eb6"
+          },
+          {
+            "state": "0x180",
+            "next": "0x23eb6"
+          },
+          {
+            "state": "0x400",
+            "next": "0x23eca"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

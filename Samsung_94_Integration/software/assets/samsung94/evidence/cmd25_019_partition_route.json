@@ -1,0 +1,1507 @@
+{
+  "id": "019",
+  "status": "PASS_CMD25_PARTITION3_RPMB_ROUTE_CLASSIFICATION",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "script_sha256": "35b8de8ee472c09e70d29939d3b9c7919a46554f7125772ebe8aaead6b53aadc",
+  "getter_scenarios": [
+    {
+      "input": 0,
+      "partition_access": 0
+    },
+    {
+      "input": 1,
+      "partition_access": 1
+    },
+    {
+      "input": 2,
+      "partition_access": 2
+    },
+    {
+      "input": 3,
+      "partition_access": 3
+    },
+    {
+      "input": 4,
+      "partition_access": 4
+    },
+    {
+      "input": 5,
+      "partition_access": 5
+    },
+    {
+      "input": 6,
+      "partition_access": 6
+    },
+    {
+      "input": 7,
+      "partition_access": 7
+    },
+    {
+      "input": 8,
+      "partition_access": 0
+    },
+    {
+      "input": 9,
+      "partition_access": 1
+    },
+    {
+      "input": 10,
+      "partition_access": 2
+    },
+    {
+      "input": 11,
+      "partition_access": 3
+    },
+    {
+      "input": 12,
+      "partition_access": 4
+    },
+    {
+      "input": 13,
+      "partition_access": 5
+    },
+    {
+      "input": 14,
+      "partition_access": 6
+    },
+    {
+      "input": 15,
+      "partition_access": 7
+    },
+    {
+      "input": 16,
+      "partition_access": 0
+    },
+    {
+      "input": 17,
+      "partition_access": 1
+    },
+    {
+      "input": 18,
+      "partition_access": 2
+    },
+    {
+      "input": 19,
+      "partition_access": 3
+    },
+    {
+      "input": 20,
+      "partition_access": 4
+    },
+    {
+      "input": 21,
+      "partition_access": 5
+    },
+    {
+      "input": 22,
+      "partition_access": 6
+    },
+    {
+      "input": 23,
+      "partition_access": 7
+    },
+    {
+      "input": 24,
+      "partition_access": 0
+    },
+    {
+      "input": 25,
+      "partition_access": 1
+    },
+    {
+      "input": 26,
+      "partition_access": 2
+    },
+    {
+      "input": 27,
+      "partition_access": 3
+    },
+    {
+      "input": 28,
+      "partition_access": 4
+    },
+    {
+      "input": 29,
+      "partition_access": 5
+    },
+    {
+      "input": 30,
+      "partition_access": 6
+    },
+    {
+      "input": 31,
+      "partition_access": 7
+    },
+    {
+      "input": 32,
+      "partition_access": 0
+    },
+    {
+      "input": 33,
+      "partition_access": 1
+    },
+    {
+      "input": 34,
+      "partition_access": 2
+    },
+    {
+      "input": 35,
+      "partition_access": 3
+    },
+    {
+      "input": 36,
+      "partition_access": 4
+    },
+    {
+      "input": 37,
+      "partition_access": 5
+    },
+    {
+      "input": 38,
+      "partition_access": 6
+    },
+    {
+      "input": 39,
+      "partition_access": 7
+    },
+    {
+      "input": 40,
+      "partition_access": 0
+    },
+    {
+      "input": 41,
+      "partition_access": 1
+    },
+    {
+      "input": 42,
+      "partition_access": 2
+    },
+    {
+      "input": 43,
+      "partition_access": 3
+    },
+    {
+      "input": 44,
+      "partition_access": 4
+    },
+    {
+      "input": 45,
+      "partition_access": 5
+    },
+    {
+      "input": 46,
+      "partition_access": 6
+    },
+    {
+      "input": 47,
+      "partition_access": 7
+    },
+    {
+      "input": 48,
+      "partition_access": 0
+    },
+    {
+      "input": 49,
+      "partition_access": 1
+    },
+    {
+      "input": 50,
+      "partition_access": 2
+    },
+    {
+      "input": 51,
+      "partition_access": 3
+    },
+    {
+      "input": 52,
+      "partition_access": 4
+    },
+    {
+      "input": 53,
+      "partition_access": 5
+    },
+    {
+      "input": 54,
+      "partition_access": 6
+    },
+    {
+      "input": 55,
+      "partition_access": 7
+    },
+    {
+      "input": 56,
+      "partition_access": 0
+    },
+    {
+      "input": 57,
+      "partition_access": 1
+    },
+    {
+      "input": 58,
+      "partition_access": 2
+    },
+    {
+      "input": 59,
+      "partition_access": 3
+    },
+    {
+      "input": 60,
+      "partition_access": 4
+    },
+    {
+      "input": 61,
+      "partition_access": 5
+    },
+    {
+      "input": 62,
+      "partition_access": 6
+    },
+    {
+      "input": 63,
+      "partition_access": 7
+    },
+    {
+      "input": 64,
+      "partition_access": 0
+    },
+    {
+      "input": 65,
+      "partition_access": 1
+    },
+    {
+      "input": 66,
+      "partition_access": 2
+    },
+    {
+      "input": 67,
+      "partition_access": 3
+    },
+    {
+      "input": 68,
+      "partition_access": 4
+    },
+    {
+      "input": 69,
+      "partition_access": 5
+    },
+    {
+      "input": 70,
+      "partition_access": 6
+    },
+    {
+      "input": 71,
+      "partition_access": 7
+    },
+    {
+      "input": 72,
+      "partition_access": 0
+    },
+    {
+      "input": 73,
+      "partition_access": 1
+    },
+    {
+      "input": 74,
+      "partition_access": 2
+    },
+    {
+      "input": 75,
+      "partition_access": 3
+    },
+    {
+      "input": 76,
+      "partition_access": 4
+    },
+    {
+      "input": 77,
+      "partition_access": 5
+    },
+    {
+      "input": 78,
+      "partition_access": 6
+    },
+    {
+      "input": 79,
+      "partition_access": 7
+    },
+    {
+      "input": 80,
+      "partition_access": 0
+    },
+    {
+      "input": 81,
+      "partition_access": 1
+    },
+    {
+      "input": 82,
+      "partition_access": 2
+    },
+    {
+      "input": 83,
+      "partition_access": 3
+    },
+    {
+      "input": 84,
+      "partition_access": 4
+    },
+    {
+      "input": 85,
+      "partition_access": 5
+    },
+    {
+      "input": 86,
+      "partition_access": 6
+    },
+    {
+      "input": 87,
+      "partition_access": 7
+    },
+    {
+      "input": 88,
+      "partition_access": 0
+    },
+    {
+      "input": 89,
+      "partition_access": 1
+    },
+    {
+      "input": 90,
+      "partition_access": 2
+    },
+    {
+      "input": 91,
+      "partition_access": 3
+    },
+    {
+      "input": 92,
+      "partition_access": 4
+    },
+    {
+      "input": 93,
+      "partition_access": 5
+    },
+    {
+      "input": 94,
+      "partition_access": 6
+    },
+    {
+      "input": 95,
+      "partition_access": 7
+    },
+    {
+      "input": 96,
+      "partition_access": 0
+    },
+    {
+      "input": 97,
+      "partition_access": 1
+    },
+    {
+      "input": 98,
+      "partition_access": 2
+    },
+    {
+      "input": 99,
+      "partition_access": 3
+    },
+    {
+      "input": 100,
+      "partition_access": 4
+    },
+    {
+      "input": 101,
+      "partition_access": 5
+    },
+    {
+      "input": 102,
+      "partition_access": 6
+    },
+    {
+      "input": 103,
+      "partition_access": 7
+    },
+    {
+      "input": 104,
+      "partition_access": 0
+    },
+    {
+      "input": 105,
+      "partition_access": 1
+    },
+    {
+      "input": 106,
+      "partition_access": 2
+    },
+    {
+      "input": 107,
+      "partition_access": 3
+    },
+    {
+      "input": 108,
+      "partition_access": 4
+    },
+    {
+      "input": 109,
+      "partition_access": 5
+    },
+    {
+      "input": 110,
+      "partition_access": 6
+    },
+    {
+      "input": 111,
+      "partition_access": 7
+    },
+    {
+      "input": 112,
+      "partition_access": 0
+    },
+    {
+      "input": 113,
+      "partition_access": 1
+    },
+    {
+      "input": 114,
+      "partition_access": 2
+    },
+    {
+      "input": 115,
+      "partition_access": 3
+    },
+    {
+      "input": 116,
+      "partition_access": 4
+    },
+    {
+      "input": 117,
+      "partition_access": 5
+    },
+    {
+      "input": 118,
+      "partition_access": 6
+    },
+    {
+      "input": 119,
+      "partition_access": 7
+    },
+    {
+      "input": 120,
+      "partition_access": 0
+    },
+    {
+      "input": 121,
+      "partition_access": 1
+    },
+    {
+      "input": 122,
+      "partition_access": 2
+    },
+    {
+      "input": 123,
+      "partition_access": 3
+    },
+    {
+      "input": 124,
+      "partition_access": 4
+    },
+    {
+      "input": 125,
+      "partition_access": 5
+    },
+    {
+      "input": 126,
+      "partition_access": 6
+    },
+    {
+      "input": 127,
+      "partition_access": 7
+    },
+    {
+      "input": 128,
+      "partition_access": 0
+    },
+    {
+      "input": 129,
+      "partition_access": 1
+    },
+    {
+      "input": 130,
+      "partition_access": 2
+    },
+    {
+      "input": 131,
+      "partition_access": 3
+    },
+    {
+      "input": 132,
+      "partition_access": 4
+    },
+    {
+      "input": 133,
+      "partition_access": 5
+    },
+    {
+      "input": 134,
+      "partition_access": 6
+    },
+    {
+      "input": 135,
+      "partition_access": 7
+    },
+    {
+      "input": 136,
+      "partition_access": 0
+    },
+    {
+      "input": 137,
+      "partition_access": 1
+    },
+    {
+      "input": 138,
+      "partition_access": 2
+    },
+    {
+      "input": 139,
+      "partition_access": 3
+    },
+    {
+      "input": 140,
+      "partition_access": 4
+    },
+    {
+      "input": 141,
+      "partition_access": 5
+    },
+    {
+      "input": 142,
+      "partition_access": 6
+    },
+    {
+      "input": 143,
+      "partition_access": 7
+    },
+    {
+      "input": 144,
+      "partition_access": 0
+    },
+    {
+      "input": 145,
+      "partition_access": 1
+    },
+    {
+      "input": 146,
+      "partition_access": 2
+    },
+    {
+      "input": 147,
+      "partition_access": 3
+    },
+    {
+      "input": 148,
+      "partition_access": 4
+    },
+    {
+      "input": 149,
+      "partition_access": 5
+    },
+    {
+      "input": 150,
+      "partition_access": 6
+    },
+    {
+      "input": 151,
+      "partition_access": 7
+    },
+    {
+      "input": 152,
+      "partition_access": 0
+    },
+    {
+      "input": 153,
+      "partition_access": 1
+    },
+    {
+      "input": 154,
+      "partition_access": 2
+    },
+    {
+      "input": 155,
+      "partition_access": 3
+    },
+    {
+      "input": 156,
+      "partition_access": 4
+    },
+    {
+      "input": 157,
+      "partition_access": 5
+    },
+    {
+      "input": 158,
+      "partition_access": 6
+    },
+    {
+      "input": 159,
+      "partition_access": 7
+    },
+    {
+      "input": 160,
+      "partition_access": 0
+    },
+    {
+      "input": 161,
+      "partition_access": 1
+    },
+    {
+      "input": 162,
+      "partition_access": 2
+    },
+    {
+      "input": 163,
+      "partition_access": 3
+    },
+    {
+      "input": 164,
+      "partition_access": 4
+    },
+    {
+      "input": 165,
+      "partition_access": 5
+    },
+    {
+      "input": 166,
+      "partition_access": 6
+    },
+    {
+      "input": 167,
+      "partition_access": 7
+    },
+    {
+      "input": 168,
+      "partition_access": 0
+    },
+    {
+      "input": 169,
+      "partition_access": 1
+    },
+    {
+      "input": 170,
+      "partition_access": 2
+    },
+    {
+      "input": 171,
+      "partition_access": 3
+    },
+    {
+      "input": 172,
+      "partition_access": 4
+    },
+    {
+      "input": 173,
+      "partition_access": 5
+    },
+    {
+      "input": 174,
+      "partition_access": 6
+    },
+    {
+      "input": 175,
+      "partition_access": 7
+    },
+    {
+      "input": 176,
+      "partition_access": 0
+    },
+    {
+      "input": 177,
+      "partition_access": 1
+    },
+    {
+      "input": 178,
+      "partition_access": 2
+    },
+    {
+      "input": 179,
+      "partition_access": 3
+    },
+    {
+      "input": 180,
+      "partition_access": 4
+    },
+    {
+      "input": 181,
+      "partition_access": 5
+    },
+    {
+      "input": 182,
+      "partition_access": 6
+    },
+    {
+      "input": 183,
+      "partition_access": 7
+    },
+    {
+      "input": 184,
+      "partition_access": 0
+    },
+    {
+      "input": 185,
+      "partition_access": 1
+    },
+    {
+      "input": 186,
+      "partition_access": 2
+    },
+    {
+      "input": 187,
+      "partition_access": 3
+    },
+    {
+      "input": 188,
+      "partition_access": 4
+    },
+    {
+      "input": 189,
+      "partition_access": 5
+    },
+    {
+      "input": 190,
+      "partition_access": 6
+    },
+    {
+      "input": 191,
+      "partition_access": 7
+    },
+    {
+      "input": 192,
+      "partition_access": 0
+    },
+    {
+      "input": 193,
+      "partition_access": 1
+    },
+    {
+      "input": 194,
+      "partition_access": 2
+    },
+    {
+      "input": 195,
+      "partition_access": 3
+    },
+    {
+      "input": 196,
+      "partition_access": 4
+    },
+    {
+      "input": 197,
+      "partition_access": 5
+    },
+    {
+      "input": 198,
+      "partition_access": 6
+    },
+    {
+      "input": 199,
+      "partition_access": 7
+    },
+    {
+      "input": 200,
+      "partition_access": 0
+    },
+    {
+      "input": 201,
+      "partition_access": 1
+    },
+    {
+      "input": 202,
+      "partition_access": 2
+    },
+    {
+      "input": 203,
+      "partition_access": 3
+    },
+    {
+      "input": 204,
+      "partition_access": 4
+    },
+    {
+      "input": 205,
+      "partition_access": 5
+    },
+    {
+      "input": 206,
+      "partition_access": 6
+    },
+    {
+      "input": 207,
+      "partition_access": 7
+    },
+    {
+      "input": 208,
+      "partition_access": 0
+    },
+    {
+      "input": 209,
+      "partition_access": 1
+    },
+    {
+      "input": 210,
+      "partition_access": 2
+    },
+    {
+      "input": 211,
+      "partition_access": 3
+    },
+    {
+      "input": 212,
+      "partition_access": 4
+    },
+    {
+      "input": 213,
+      "partition_access": 5
+    },
+    {
+      "input": 214,
+      "partition_access": 6
+    },
+    {
+      "input": 215,
+      "partition_access": 7
+    },
+    {
+      "input": 216,
+      "partition_access": 0
+    },
+    {
+      "input": 217,
+      "partition_access": 1
+    },
+    {
+      "input": 218,
+      "partition_access": 2
+    },
+    {
+      "input": 219,
+      "partition_access": 3
+    },
+    {
+      "input": 220,
+      "partition_access": 4
+    },
+    {
+      "input": 221,
+      "partition_access": 5
+    },
+    {
+      "input": 222,
+      "partition_access": 6
+    },
+    {
+      "input": 223,
+      "partition_access": 7
+    },
+    {
+      "input": 224,
+      "partition_access": 0
+    },
+    {
+      "input": 225,
+      "partition_access": 1
+    },
+    {
+      "input": 226,
+      "partition_access": 2
+    },
+    {
+      "input": 227,
+      "partition_access": 3
+    },
+    {
+      "input": 228,
+      "partition_access": 4
+    },
+    {
+      "input": 229,
+      "partition_access": 5
+    },
+    {
+      "input": 230,
+      "partition_access": 6
+    },
+    {
+      "input": 231,
+      "partition_access": 7
+    },
+    {
+      "input": 232,
+      "partition_access": 0
+    },
+    {
+      "input": 233,
+      "partition_access": 1
+    },
+    {
+      "input": 234,
+      "partition_access": 2
+    },
+    {
+      "input": 235,
+      "partition_access": 3
+    },
+    {
+      "input": 236,
+      "partition_access": 4
+    },
+    {
+      "input": 237,
+      "partition_access": 5
+    },
+    {
+      "input": 238,
+      "partition_access": 6
+    },
+    {
+      "input": 239,
+      "partition_access": 7
+    },
+    {
+      "input": 240,
+      "partition_access": 0
+    },
+    {
+      "input": 241,
+      "partition_access": 1
+    },
+    {
+      "input": 242,
+      "partition_access": 2
+    },
+    {
+      "input": 243,
+      "partition_access": 3
+    },
+    {
+      "input": 244,
+      "partition_access": 4
+    },
+    {
+      "input": 245,
+      "partition_access": 5
+    },
+    {
+      "input": 246,
+      "partition_access": 6
+    },
+    {
+      "input": 247,
+      "partition_access": 7
+    },
+    {
+      "input": 248,
+      "partition_access": 0
+    },
+    {
+      "input": 249,
+      "partition_access": 1
+    },
+    {
+      "input": 250,
+      "partition_access": 2
+    },
+    {
+      "input": 251,
+      "partition_access": 3
+    },
+    {
+      "input": 252,
+      "partition_access": 4
+    },
+    {
+      "input": 253,
+      "partition_access": 5
+    },
+    {
+      "input": 254,
+      "partition_access": 6
+    },
+    {
+      "input": 255,
+      "partition_access": 7
+    }
+  ],
+  "getter": [
+    {
+      "pc": "0x5b948",
+      "bytes": "0348",
+      "mnemonic": "ldr",
+      "operands": "r0, [pc, #0xc]"
+    },
+    {
+      "pc": "0x5b94a",
+      "bytes": "0068",
+      "mnemonic": "ldr",
+      "operands": "r0, [r0]"
+    },
+    {
+      "pc": "0x5b94c",
+      "bytes": "90f8d300",
+      "mnemonic": "ldrb.w",
+      "operands": "r0, [r0, #0xd3]"
+    },
+    {
+      "pc": "0x5b950",
+      "bytes": "00f00700",
+      "mnemonic": "and",
+      "operands": "r0, r0, #7"
+    },
+    {
+      "pc": "0x5b954",
+      "bytes": "7047",
+      "mnemonic": "bx",
+      "operands": "lr"
+    }
+  ],
+  "dispatch": [
+    {
+      "pc": "0x40c40",
+      "bytes": "1af082fe",
+      "mnemonic": "bl",
+      "operands": "#0x5b948"
+    },
+    {
+      "pc": "0x40c44",
+      "bytes": "0646",
+      "mnemonic": "mov",
+      "operands": "r6, r0"
+    },
+    {
+      "pc": "0x40c46",
+      "bytes": "0328",
+      "mnemonic": "cmp",
+      "operands": "r0, #3"
+    },
+    {
+      "pc": "0x40c48",
+      "bytes": "10d0",
+      "mnemonic": "beq",
+      "operands": "#0x40c6c"
+    },
+    {
+      "pc": "0x40c4a",
+      "bytes": "1af057fe",
+      "mnemonic": "bl",
+      "operands": "#0x5b8fc"
+    },
+    {
+      "pc": "0x40c4e",
+      "bytes": "02a8",
+      "mnemonic": "add",
+      "operands": "r0, sp, #8"
+    },
+    {
+      "pc": "0x40c50",
+      "bytes": "1af050fd",
+      "mnemonic": "bl",
+      "operands": "#0x5b6f4"
+    },
+    {
+      "pc": "0x40c54",
+      "bytes": "0298",
+      "mnemonic": "ldr",
+      "operands": "r0, [sp, #8]"
+    },
+    {
+      "pc": "0x40c56",
+      "bytes": "10f4e07f",
+      "mnemonic": "tst.w",
+      "operands": "r0, #0x1c0"
+    },
+    {
+      "pc": "0x40c5a",
+      "bytes": "0bd0",
+      "mnemonic": "beq",
+      "operands": "#0x40c74"
+    },
+    {
+      "pc": "0x40c5c",
+      "bytes": "0695",
+      "mnemonic": "str",
+      "operands": "r5, [sp, #0x18]"
+    },
+    {
+      "pc": "0x40c5e",
+      "bytes": "3046",
+      "mnemonic": "mov",
+      "operands": "r0, r6"
+    },
+    {
+      "pc": "0x40c60",
+      "bytes": "0795",
+      "mnemonic": "str",
+      "operands": "r5, [sp, #0x1c]"
+    },
+    {
+      "pc": "0x40c62",
+      "bytes": "1af08ffe",
+      "mnemonic": "bl",
+      "operands": "#0x5b984"
+    },
+    {
+      "pc": "0x40c66",
+      "bytes": "0128",
+      "mnemonic": "cmp",
+      "operands": "r0, #1"
+    },
+    {
+      "pc": "0x40c68",
+      "bytes": "08d0",
+      "mnemonic": "beq",
+      "operands": "#0x40c7c"
+    },
+    {
+      "pc": "0x40c6a",
+      "bytes": "0be0",
+      "mnemonic": "b",
+      "operands": "#0x40c84"
+    },
+    {
+      "pc": "0x40c6c",
+      "bytes": "02f016fe",
+      "mnemonic": "bl",
+      "operands": "#0x4389c"
+    },
+    {
+      "pc": "0x40c70",
+      "bytes": "08b0",
+      "mnemonic": "add",
+      "operands": "sp, #0x20"
+    },
+    {
+      "pc": "0x40c72",
+      "bytes": "70bd",
+      "mnemonic": "pop",
+      "operands": "{r4, r5, r6, pc}"
+    }
+  ],
+  "request_frame_code": [
+    {
+      "pc": "0x438d6",
+      "bytes": "05f5f271",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x1e4"
+    },
+    {
+      "pc": "0x438da",
+      "bytes": "1022",
+      "mnemonic": "movs",
+      "operands": "r2, #0x10"
+    },
+    {
+      "pc": "0x438dc",
+      "bytes": "2046",
+      "mnemonic": "mov",
+      "operands": "r0, r4"
+    },
+    {
+      "pc": "0x438de",
+      "bytes": "17f050fd",
+      "mnemonic": "bl",
+      "operands": "#0x5b382"
+    },
+    {
+      "pc": "0x438e2",
+      "bytes": "0422",
+      "mnemonic": "movs",
+      "operands": "r2, #4"
+    },
+    {
+      "pc": "0x438e4",
+      "bytes": "05f5fa71",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x1f4"
+    },
+    {
+      "pc": "0x438e8",
+      "bytes": "04f11000",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x10"
+    },
+    {
+      "pc": "0x438ec",
+      "bytes": "12f017fb",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x438f0",
+      "bytes": "0222",
+      "mnemonic": "movs",
+      "operands": "r2, #2"
+    },
+    {
+      "pc": "0x438f2",
+      "bytes": "05f5fc71",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x1f8"
+    },
+    {
+      "pc": "0x438f6",
+      "bytes": "04f11400",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x14"
+    },
+    {
+      "pc": "0x438fa",
+      "bytes": "12f010fb",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x438fe",
+      "bytes": "0222",
+      "mnemonic": "movs",
+      "operands": "r2, #2"
+    },
+    {
+      "pc": "0x43900",
+      "bytes": "05f5fd71",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x1fa"
+    },
+    {
+      "pc": "0x43904",
+      "bytes": "04f11600",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x16"
+    },
+    {
+      "pc": "0x43908",
+      "bytes": "12f009fb",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x4390c",
+      "bytes": "0222",
+      "mnemonic": "movs",
+      "operands": "r2, #2"
+    },
+    {
+      "pc": "0x4390e",
+      "bytes": "05f5fe71",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x1fc"
+    },
+    {
+      "pc": "0x43912",
+      "bytes": "04f11800",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x18"
+    },
+    {
+      "pc": "0x43916",
+      "bytes": "12f002fb",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x4391a",
+      "bytes": "0222",
+      "mnemonic": "movs",
+      "operands": "r2, #2"
+    },
+    {
+      "pc": "0x4391c",
+      "bytes": "05f5ff71",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x1fe"
+    },
+    {
+      "pc": "0x43920",
+      "bytes": "04f11a00",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x1a"
+    },
+    {
+      "pc": "0x43924",
+      "bytes": "12f0fbfa",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    }
+  ],
+  "response_frame_code": [
+    {
+      "pc": "0x43224",
+      "bytes": "4ff40071",
+      "mnemonic": "mov.w",
+      "operands": "r1, #0x200"
+    },
+    {
+      "pc": "0x43228",
+      "bytes": "2046",
+      "mnemonic": "mov",
+      "operands": "r0, r4"
+    },
+    {
+      "pc": "0x4322a",
+      "bytes": "18f021f9",
+      "mnemonic": "bl",
+      "operands": "#0x5b470"
+    },
+    {
+      "pc": "0x4322e",
+      "bytes": "688b",
+      "mnemonic": "ldrh",
+      "operands": "r0, [r5, #0x1a]"
+    },
+    {
+      "pc": "0x43230",
+      "bytes": "0222",
+      "mnemonic": "movs",
+      "operands": "r2, #2"
+    },
+    {
+      "pc": "0x43232",
+      "bytes": "0002",
+      "mnemonic": "lsls",
+      "operands": "r0, r0, #8"
+    },
+    {
+      "pc": "0x43234",
+      "bytes": "adf80400",
+      "mnemonic": "strh.w",
+      "operands": "r0, [sp, #4]"
+    },
+    {
+      "pc": "0x43238",
+      "bytes": "01a9",
+      "mnemonic": "add",
+      "operands": "r1, sp, #4"
+    },
+    {
+      "pc": "0x4323a",
+      "bytes": "04f5ff70",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x1fe"
+    },
+    {
+      "pc": "0x4323e",
+      "bytes": "12f06efe",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x43242",
+      "bytes": "0222",
+      "mnemonic": "movs",
+      "operands": "r2, #2"
+    },
+    {
+      "pc": "0x43244",
+      "bytes": "05f11801",
+      "mnemonic": "add.w",
+      "operands": "r1, r5, #0x18"
+    },
+    {
+      "pc": "0x43248",
+      "bytes": "04f5fe70",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x1fc"
+    },
+    {
+      "pc": "0x4324c",
+      "bytes": "12f067fe",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x43250",
+      "bytes": "288b",
+      "mnemonic": "ldrh",
+      "operands": "r0, [r5, #0x18]"
+    },
+    {
+      "pc": "0x43252",
+      "bytes": "30f08000",
+      "mnemonic": "bics",
+      "operands": "r0, r0, #0x80"
+    },
+    {
+      "pc": "0x43256",
+      "bytes": "1dd1",
+      "mnemonic": "bne",
+      "operands": "#0x43294"
+    },
+    {
+      "pc": "0x43258",
+      "bytes": "0422",
+      "mnemonic": "movs",
+      "operands": "r2, #4"
+    },
+    {
+      "pc": "0x4325a",
+      "bytes": "291f",
+      "mnemonic": "subs",
+      "operands": "r1, r5, #4"
+    },
+    {
+      "pc": "0x4325c",
+      "bytes": "04f5fa70",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x1f4"
+    },
+    {
+      "pc": "0x43260",
+      "bytes": "12f05dfe",
+      "mnemonic": "bl",
+      "operands": "#0x55f1e"
+    },
+    {
+      "pc": "0x43264",
+      "bytes": "04f5f270",
+      "mnemonic": "add.w",
+      "operands": "r0, r4, #0x1e4"
+    },
+    {
+      "pc": "0x43268",
+      "bytes": "1022",
+      "mnemonic": "movs",
+      "operands": "r2, #0x10"
+    },
+    {
+      "pc": "0x4326a",
+      "bytes": "2946",
+      "mnemonic": "mov",
+      "operands": "r1, r5"
+    },
+    {
+      "pc": "0x4326c",
+      "bytes": "18f089f8",
+      "mnemonic": "bl",
+      "operands": "#0x5b382"
+    }
+  ],
+  "frame_layout": {
+    "data": "0xc4",
+    "nonce": "0x1e4",
+    "write_counter": "0x1f4",
+    "address": "0x1f8",
+    "block_count": "0x1fa",
+    "result": "0x1fc",
+    "request_response": "0x1fe"
+  },
+  "interpretation": [
+    "Getter reads context byte+0xd3 masked with7, consistent with EXT_CSD PARTITION_CONFIG[211] PARTITION_ACCESS.",
+    "CMD25 partition_access3 branches to0x4389c.",
+    "Request and response fields match standard512-byte RPMB frame layout.",
+    "The previous proposed CMD25(mode3)->0x4389c FFU path is reclassified as RPMB processing, not evidence of firmware download."
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "Only the getter is dynamically executed; request/response handler classification uses original static instructions.",
+    "No MMIO completion, controller reply, source staging, key programming, reset or cold reload is supplied.",
+    "Does not exclude firmware update through a different CMD25 state or handler.",
+    "Does not establish physical command semantics for internal controller descriptors."
+  ]
+}

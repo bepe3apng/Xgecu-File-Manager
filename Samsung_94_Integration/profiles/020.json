@@ -1,0 +1,285 @@
+{
+  "id": "020",
+  "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+  "file": "originals/020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+  "bytes": 258064,
+  "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+  "payload_sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7",
+  "comparison_payload_bytes": 258048,
+  "tail_bytes": 16,
+  "format_marker": "VNC0",
+  "group": "native_bin",
+  "priority": "P1",
+  "aliases": [
+    {
+      "name": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7"
+    },
+    {
+      "name": "KLMBG4GEND-B031_BGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "8dfd13ca7d61b4d02c069ccc67489c3fdf0cb5decfaf964582bd3beb91cbdc34"
+    },
+    {
+      "name": "KLMAG2GEND-B031.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "82055d8f533c174cc8d549f6b21ec116b3738fe793bc2b94425dbce400905b3b"
+    },
+    {
+      "name": "KLMBG4GEND-B031.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "01bcb63bdf0253907f331b31b75d31f5486a1946112a38f8ab23097dc63ec3bb"
+    }
+  ],
+  "historical_status": "experimental_bin",
+  "rpmb_family": "D",
+  "rpmb_ram_evidence": {
+    "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+    "family": "D",
+    "key_loop": "0xc634",
+    "key_reject_branch": "0xc6a2",
+    "counter_check": "0xc6d6",
+    "handler_start": "0xc618",
+    "save_call": "0xc644",
+    "context_pointer": "0x672d4",
+    "request_offset": "0x28",
+    "original_loop": "PASS: 8 words XOR copied; key-present=1; counter unchanged; stopped BEFORE save",
+    "reset_loop": "PASS: key-present=0, all 32 key bytes=0, RAM counter=0; stopped BEFORE original save; validation bypassed for loop test",
+    "original_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 1
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "reset_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 0
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "validation_variant": "legacy CMP/BEQ, r6 context, r7 result",
+    "full_handler": [
+      {
+        "bank": 0,
+        "result": "PASS",
+        "entry": "0xc618",
+        "stopped_before_save": "0xc644",
+        "neighbor_and_request_bytes_preserved": true
+      }
+    ],
+    "patches": [
+      {
+        "offset": "0xc6a2",
+        "old": "1ad0",
+        "new": "00bf",
+        "before": [
+          "0xc6a2 1ad0 beq #0xc6da"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0xc62c",
+        "old": "df4f",
+        "new": "0027",
+        "before": [
+          "0xc62c df4f ldr r7, [pc, #0x37c]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0xc630",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0xc630 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0xc640",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0xc640 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "backend_executed": false
+  },
+  "cid_evidence": {
+    "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+    "payload_sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7",
+    "constants": {
+      "vendor62": [
+        "0x38944"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x38944",
+        "xref": "0x38754",
+        "listing": [
+          "0x38744 7d4c ldr r4, [pc, #0x1f4]",
+          "0x38746 d0f7dff8 bl #0x8908",
+          "0x3874a 7d49 ldr r1, [pc, #0x1f4]",
+          "0x3874c ca6d ldr r2, [r1, #0x5c]",
+          "0x3874e 12f4c07f tst.w r2, #0x180",
+          "0x38752 0ad0 beq #0x3876a",
+          "0x38754 7b4a ldr r2, [pc, #0x1ec]",
+          "0x38756 6868 ldr r0, [r5, #4]",
+          "0x38758 a4f50975 sub.w r5, r4, #0x224",
+          "0x3875c 4ff6ff76 movw r6, #0xffff",
+          "0x38760 9042 cmp r0, r2",
+          "0x38762 24d1 bne #0x387ae",
+          "0x38764 2869 ldr r0, [r5, #0x10]",
+          "0x38766 28b1 cbz r0, #0x38774",
+          "0x38768 1de0 b #0x387a6",
+          "0x3876a bde8f041 pop.w {r4, r5, r6, r7, r8, lr}",
+          "0x3876e 0c20 movs r0, #0xc",
+          "0x38770 d0f703ba b.w #0x8b7a",
+          "0x38774 0868 ldr r0, [r1]",
+          "0x38776 4868 ldr r0, [r1, #4]",
+          "0x38778 8a68 ldr r2, [r1, #8]",
+          "0x3877a ca68 ldr r2, [r1, #0xc]",
+          "0x3877c 2060 str r0, [r4]",
+          "0x3877e 486a ldr r0, [r1, #0x24]",
+          "0x38780 714f ldr r7, [pc, #0x1c4]",
+          "0x38782 a060 str r0, [r4, #8]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x3876a"
+          },
+          {
+            "state": "0x80",
+            "next": "0x38754"
+          },
+          {
+            "state": "0x100",
+            "next": "0x38754"
+          },
+          {
+            "state": "0x180",
+            "next": "0x38754"
+          },
+          {
+            "state": "0x400",
+            "next": "0x3876a"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [
+    {
+      "kind": "plan",
+      "file": "candidates/020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.nonzero.plan.json",
+      "sha256": "98140c339ce157cd77e2c6b0e6ebeb34b118401705d97ddb40d9b985e99a7d08"
+    },
+    {
+      "kind": "file",
+      "file": "candidates/020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.rpmb_nonzero.experimental.native.bin",
+      "sha256": "96acc358a24635d1e5eadf418ed70069a22032a05b22bb1dc794ed2a888b6bdc"
+    },
+    {
+      "kind": "stock_file",
+      "file": "candidates/020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.stock.native.bin",
+      "sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7"
+    }
+  ],
+  "blockers": [
+    "Постоянное сохранение и транспорт загрузки не подтверждены.",
+    "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": true,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "PASS"
+  }
+}

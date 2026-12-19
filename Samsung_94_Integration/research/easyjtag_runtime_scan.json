@@ -1,0 +1,2244 @@
+{
+  "path": "research\\easyjtag_runtime.dmp",
+  "bytes": 173415178,
+  "sha256": "cec3d4c58a5633c5bae506b562e97670126cb2941c92add497bc5c2104140251",
+  "pattern_hits": {
+    "EMMCWorkThreadMoviFirmware": [],
+    "FFU": [
+      "0x1ed99d3",
+      "0x1fabe6c",
+      "0x1fabe92",
+      "0x1fad7e5",
+      "0x1fe157a",
+      "0x226daab",
+      "0x226db61",
+      "0x226db8d",
+      "0x226dbb7",
+      "0x226dc23",
+      "0x226dc7b",
+      "0x226dc91",
+      "0x22d0272",
+      "0x22d0280",
+      "0x22d02d6",
+      "0x22d02e4",
+      "0x2338437",
+      "0x23867a5",
+      "0x238796f",
+      "0x2387997",
+      "0x2388048",
+      "0x23880ba",
+      "0x23880cd",
+      "0x23880ea",
+      "0x23883fb",
+      "0x238840a",
+      "0x23a91c3",
+      "0x2830e74",
+      "0x2ac75d0",
+      "0x2afabc0",
+      "0x2b01a74",
+      "0x3024776"
+    ],
+    "Firmware ID Hash": [
+      "0x2386a70",
+      "0x23879e3"
+    ],
+    "Downloading FFU": [
+      "0x1fad7d9"
+    ],
+    "Checking eMMC FFU options": [
+      "0x23883ed"
+    ],
+    "EasyJtag.exe": [
+      "0x1ed3cae",
+      "0x6a2a719",
+      "0x708dd19",
+      "0x70aa378",
+      "0x70abca8",
+      "0x744aeb8",
+      "0x74819b0",
+      "0x7a69828"
+    ],
+    "FlashToolLib": [],
+    "CMD62": [],
+    "0FAC": [
+      "0x217c42c",
+      "0x2b23fed"
+    ]
+  },
+  "matching_runs": [
+    {
+      "offset": "0xf735a1",
+      "text": "|$$RIFFu"
+    },
+    {
+      "offset": "0x1ed3e52",
+      "text": "Z3X EasyJtag Box JTAG Classic Suite ver. %d.%d.%d.%d (COM%d) Firmware: %d.%d (rev. %d) Hardware ver.%d"
+    },
+    {
+      "offset": "0x1ed3eba",
+      "text": "Z3X EasyJtag Box JTAG Classic Suite ver. %d.%d.%d.%d (WinUSB) Firmware: %d.%d (rev. %d) Hardware ver.%d"
+    },
+    {
+      "offset": "0x1ed44d2",
+      "text": "eMMC/UFS Pinout"
+    },
+    {
+      "offset": "0x1ed723c",
+      "text": "Connect and Identify eMMC"
+    },
+    {
+      "offset": "0x1ed740c",
+      "text": "Select eMMC Image file *.bin"
+    },
+    {
+      "offset": "0x1ed7512",
+      "text": "RPMB (Protected Data Block)"
+    },
+    {
+      "offset": "0x1ed7652",
+      "text": "Select eMMC ROM2 Image file *.bin"
+    },
+    {
+      "offset": "0x1ed7692",
+      "text": "Select eMMC ROM3 Image file *.bin"
+    },
+    {
+      "offset": "0x1ed77ce",
+      "text": "Select eMMC ExtCSD Image file *.bin / *.extcsd"
+    },
+    {
+      "offset": "0x1ed79ae",
+      "text": "Write all eMMC Regions at once"
+    },
+    {
+      "offset": "0x1ed7d8a",
+      "text": "Buy eMMC solderless adapters by MOORC here"
+    },
+    {
+      "offset": "0x1ed80df",
+      "text": "SAMSUNG: eMMC CID Editor"
+    },
+    {
+      "offset": "0x1ed80f8",
+      "text": "SAMSUNG: eMMC CSD Editor"
+    },
+    {
+      "offset": "0x1ed822e",
+      "text": "RPMB Access Key- 32 HEX Chars!"
+    },
+    {
+      "offset": "0x1ed8340",
+      "text": "Dump eMMC FW"
+    },
+    {
+      "offset": "0x1ed8368",
+      "text": "Update eMMC FW"
+    },
+    {
+      "offset": "0x1ed8536",
+      "text": "RPMB Block Size :"
+    },
+    {
+      "offset": "0x1ed86ce",
+      "text": "Warning! All eMMC Data, including extCSD and BOOT areas will be lost!"
+    },
+    {
+      "offset": "0x1ed93ba",
+      "text": "Update Firmware"
+    },
+    {
+      "offset": "0x1ed93e4",
+      "text": "RPMB Key (HEX):"
+    },
+    {
+      "offset": "0x1ed99cc",
+      "text": "bDeviceFFUStatus"
+    },
+    {
+      "offset": "0x1eda6a2",
+      "text": "Read Firmware ( Excl:USERDATA+CACHE)"
+    },
+    {
+      "offset": "0x1edac3a",
+      "text": "eMMC Tool Options"
+    },
+    {
+      "offset": "0x1edad5e",
+      "text": "eMMC Bad Block Retry Count"
+    },
+    {
+      "offset": "0x1edadb0",
+      "text": "eMMC Bad Block Retry Delay"
+    },
+    {
+      "offset": "0x1edae06",
+      "text": "Full eMMC Reinit after Bad Block Detected"
+    },
+    {
+      "offset": "0x1edafce",
+      "text": "Disable High Speed eMMC timing"
+    },
+    {
+      "offset": "0x1edb00a",
+      "text": "eMMC Erase Block Size :"
+    },
+    {
+      "offset": "0x1edb2a9",
+      "text": "eMMC Firmware Reader Mode :"
+    },
+    {
+      "offset": "0x1edba60",
+      "text": "eMMCAIDTEST"
+    },
+    {
+      "offset": "0x1edbce2",
+      "text": "Load External FPGA Firmware"
+    },
+    {
+      "offset": "0x1edbd18",
+      "text": "FPGA FIRMWARE"
+    },
+    {
+      "offset": "0x1edbedd",
+      "text": "rc_emmc_ico"
+    },
+    {
+      "offset": "0x1edfc1e",
+      "text": "Please Update Box Firmware..."
+    },
+    {
+      "offset": "0x1edfcb6",
+      "text": "Failed to update firmware. Software would be closed!"
+    },
+    {
+      "offset": "0x1edfe11",
+      "text": "eMMC extCSD Restore"
+    },
+    {
+      "offset": "0x1edfe7c",
+      "text": "ERP Header major ver. %8.8IX"
+    },
+    {
+      "offset": "0x1edfe99",
+      "text": "ERP Header minor ver. %8.8IX"
+    },
+    {
+      "offset": "0x1ee0162",
+      "text": "EMMC Pinout"
+    },
+    {
+      "offset": "0x1ee0717",
+      "text": "EMMC_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1ee08a6",
+      "text": "Updating firmware (%d%) ..."
+    },
+    {
+      "offset": "0x1ee08f6",
+      "text": "Finish update firmware..."
+    },
+    {
+      "offset": "0x1ee092a",
+      "text": "rc_firmware_gen2_lx9"
+    },
+    {
+      "offset": "0x1ee093f",
+      "text": "rc_firmware_gen2_lx4"
+    },
+    {
+      "offset": "0x1ee0954",
+      "text": "rc_firmware_new"
+    },
+    {
+      "offset": "0x1ee09ae",
+      "text": "f:\\Easy_Jtag_Manager\\EasyJtag\\firmware\\blinkaled.bin"
+    },
+    {
+      "offset": "0x1ee09e3",
+      "text": "Start update firmware..."
+    },
+    {
+      "offset": "0x1ee0b46",
+      "text": "Please Select Correct Firmware..."
+    },
+    {
+      "offset": "0x1ee0b6a",
+      "text": "Starting firmware update procedure..."
+    },
+    {
+      "offset": "0x1ee0bd9",
+      "text": "Failed to update firmware..."
+    },
+    {
+      "offset": "0x1ee0c2e",
+      "text": "Loading box firmware... %s"
+    },
+    {
+      "offset": "0x1ee0cb6",
+      "text": "Failed to update box firmware..."
+    },
+    {
+      "offset": "0x1ee1b86",
+      "text": "%s\\PinoutsEMMC"
+    },
+    {
+      "offset": "0x1ee1c22",
+      "text": "Selected eMMC Interface"
+    },
+    {
+      "offset": "0x1ee1f06",
+      "text": "emmc_skipbadblocks_mode"
+    },
+    {
+      "offset": "0x1ee2006",
+      "text": "emmc_erase_range"
+    },
+    {
+      "offset": "0x1ee2055",
+      "text": "emmc_pinout_select0r_Gen1"
+    },
+    {
+      "offset": "0x1ee206f",
+      "text": "emmc_pinout_select0r_Gen2"
+    },
+    {
+      "offset": "0x1ee2089",
+      "text": "emmc_voltage_select0r_Gen2"
+    },
+    {
+      "offset": "0x1ee20a6",
+      "text": "emmc_voltage_select0r_Gen2Socket"
+    },
+    {
+      "offset": "0x1ee20c7",
+      "text": "emmc_allow_zero_GPx"
+    },
+    {
+      "offset": "0x1ee45a1",
+      "text": "Read RPMB LU GPT Info"
+    },
+    {
+      "offset": "0x1ee45b7",
+      "text": "Read RPMB LU Data"
+    },
+    {
+      "offset": "0x1ee45c9",
+      "text": "Write RPMB LU Data"
+    },
+    {
+      "offset": "0x1ee45dc",
+      "text": "Erase RPMB LU Data"
+    },
+    {
+      "offset": "0x1ee4f3c",
+      "text": "EMMC_Supported"
+    },
+    {
+      "offset": "0x1ee4f4b",
+      "text": "EMMC_Pinout"
+    },
+    {
+      "offset": "0x1ee4f67",
+      "text": "emmc_fw_dump_mode"
+    },
+    {
+      "offset": "0x1efe9ac",
+      "text": "Phone eMMC Name : %s"
+    },
+    {
+      "offset": "0x1efea12",
+      "text": "Phone eMMC CID : %s"
+    },
+    {
+      "offset": "0x1efea76",
+      "text": "Phone eMMC SCD : %s"
+    },
+    {
+      "offset": "0x1f30ceb",
+      "text": "RPMB LU (0x%02X)"
+    },
+    {
+      "offset": "0x1f42218",
+      "text": "Read eMMC Card"
+    },
+    {
+      "offset": "0x1f42227",
+      "text": "Write eMMC Card"
+    },
+    {
+      "offset": "0x1f42246",
+      "text": "btn_emmc_toolbox"
+    },
+    {
+      "offset": "0x1f4226b",
+      "text": "Erase eMMC Card"
+    },
+    {
+      "offset": "0x1f4230a",
+      "text": "Dump eMMC FW"
+    },
+    {
+      "offset": "0x1f42322",
+      "text": "Update eMMC FW"
+    },
+    {
+      "offset": "0x1f42615",
+      "text": "btn_firmware"
+    },
+    {
+      "offset": "0x1f42622",
+      "text": "Update Firmware"
+    },
+    {
+      "offset": "0x1f42939",
+      "text": "emmc_speed_select0r_Gen1"
+    },
+    {
+      "offset": "0x1f429a9",
+      "text": "emmc_speed_select0r_Gen2_isp"
+    },
+    {
+      "offset": "0x1f42a14",
+      "text": "emmc_speed_select0r_Gen2_hs"
+    },
+    {
+      "offset": "0x1f42a62",
+      "text": "emmc_speed_select0r_nand"
+    },
+    {
+      "offset": "0x1f42ae4",
+      "text": "emmc_voltage_select0r_Gen1"
+    },
+    {
+      "offset": "0x1f42b7a",
+      "text": "emmc_voltage_select0r_Gen2"
+    },
+    {
+      "offset": "0x1f42bf6",
+      "text": "emmc_voltage_select0r_Gen2Socket"
+    },
+    {
+      "offset": "0x1f42c3a",
+      "text": "emmc_voltage_select0r_nand"
+    },
+    {
+      "offset": "0x1f42cb8",
+      "text": "emmc_bus_width_select0r"
+    },
+    {
+      "offset": "0x1f42d15",
+      "text": "emmc_fw_dump_mode"
+    },
+    {
+      "offset": "0x1f42d5a",
+      "text": "emmc_pinout_select0r_Gen1"
+    },
+    {
+      "offset": "0x1f42d99",
+      "text": "emmc_pinout_select0r_Gen2"
+    },
+    {
+      "offset": "0x1f43062",
+      "text": "rc_firmware_new"
+    },
+    {
+      "offset": "0x1f43072",
+      "text": "rc_firmware_gen2_lx4"
+    },
+    {
+      "offset": "0x1f43087",
+      "text": "rc_firmware_gen2_lx9"
+    },
+    {
+      "offset": "0x1f4309e",
+      "text": "Press Ctrl for firmware reflash..."
+    },
+    {
+      "offset": "0x1f4407e",
+      "text": "emmc_adress_profile"
+    },
+    {
+      "offset": "0x1f4415e",
+      "text": "emmc_pinout.png"
+    },
+    {
+      "offset": "0x1f4416e",
+      "text": "PinoutsEMMC"
+    },
+    {
+      "offset": "0x1f4421d",
+      "text": "emmc_reset_on_retry"
+    },
+    {
+      "offset": "0x1f44245",
+      "text": "emmc_bank"
+    },
+    {
+      "offset": "0x1f44258",
+      "text": "emmc_debug_output"
+    },
+    {
+      "offset": "0x1f4426a",
+      "text": "emmc_partitions_output"
+    },
+    {
+      "offset": "0x1f442c9",
+      "text": "emmc_disable_emmc_hs_timing"
+    },
+    {
+      "offset": "0x1f442e5",
+      "text": "emmc_allow_zero_GPx"
+    },
+    {
+      "offset": "0x1f442f9",
+      "text": "emmc_writeall_mode"
+    },
+    {
+      "offset": "0x1f4430c",
+      "text": "emmc_usb_powered"
+    },
+    {
+      "offset": "0x1f44329",
+      "text": "emmc_full_verify"
+    },
+    {
+      "offset": "0x1f4433a",
+      "text": "emmc_stop_on_error"
+    },
+    {
+      "offset": "0x1f44361",
+      "text": "emmc_retry_counter"
+    },
+    {
+      "offset": "0x1f44374",
+      "text": "emmc_retry_delay"
+    },
+    {
+      "offset": "0x1f44385",
+      "text": "emmc_erase_range"
+    },
+    {
+      "offset": "0x1f4451a",
+      "text": "%s\\ext_gateware\\%d\\emmc"
+    },
+    {
+      "offset": "0x1f44549",
+      "text": "Firmware/%d/Emmc"
+    },
+    {
+      "offset": "0x1f4455a",
+      "text": "Firmware/%d/Ufs"
+    },
+    {
+      "offset": "0x1f44596",
+      "text": "Default-eMMC.bit"
+    },
+    {
+      "offset": "0x1f445a7",
+      "text": "Use Internal Firmware"
+    },
+    {
+      "offset": "0x1f44656",
+      "text": "Internal firmware will be used for eMMC."
+    },
+    {
+      "offset": "0x1f44682",
+      "text": "Selected external eMMC firmware: "
+    },
+    {
+      "offset": "0x1f446ce",
+      "text": "Internal firmware will be used for UFS."
+    },
+    {
+      "offset": "0x1f446f6",
+      "text": "Selected external UFS firmware: "
+    },
+    {
+      "offset": "0x1f44742",
+      "text": "MyFirmwareApp"
+    },
+    {
+      "offset": "0x1f561a1",
+      "text": "\\PinoutsEMMC\\emmc_pinout.png"
+    },
+    {
+      "offset": "0x1f5623e",
+      "text": "emmc_voltage_select0r_Gen1"
+    },
+    {
+      "offset": "0x1f56259",
+      "text": "emmc_voltage_select0r_Gen2"
+    },
+    {
+      "offset": "0x1f56276",
+      "text": "emmc_voltage_select0r_Gen2Socket"
+    },
+    {
+      "offset": "0x1f56297",
+      "text": "emmc_debug_output"
+    },
+    {
+      "offset": "0x1f562a9",
+      "text": "emmc_partitions_output"
+    },
+    {
+      "offset": "0x1f562c0",
+      "text": "emmc_bank"
+    },
+    {
+      "offset": "0x1f562ca",
+      "text": "emmc_reset_on_retry"
+    },
+    {
+      "offset": "0x1f5631c",
+      "text": "emmc_usb_powered"
+    },
+    {
+      "offset": "0x1f565fe",
+      "text": "File header magic error. Please check your file."
+    },
+    {
+      "offset": "0x1f7800e",
+      "text": "emmc_speed_select0r_nand"
+    },
+    {
+      "offset": "0x1f78027",
+      "text": "emmc_voltage_select0r_nand"
+    },
+    {
+      "offset": "0x1f780fa",
+      "text": "It's toggle NAND to work with it you need to update firmware"
+    },
+    {
+      "offset": "0x1fab7ce",
+      "text": "EMMC_RPMB_%s_%10u_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1fab7f6",
+      "text": "EMMC_GP%d_%s_%10u_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1fab81e",
+      "text": "EMMC_ROM%d_%s_%10u_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1fab868",
+      "text": "Path_eMMC_Read"
+    },
+    {
+      "offset": "0x1fabb3f",
+      "text": "EMMC_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1fabcd6",
+      "text": "This can brick your eMMC , make shure you are know what you are doing! Continue with custom operation ?"
+    },
+    {
+      "offset": "0x1fabe6c",
+      "text": "FFU file...%s"
+    },
+    {
+      "offset": "0x1fabe7a",
+      "text": "You must select a valid FFU file first!"
+    },
+    {
+      "offset": "0x1fac076",
+      "text": "emmc_adress_profile"
+    },
+    {
+      "offset": "0x1fac20e",
+      "text": "This can brick your eMMC if you have not read backup!"
+    },
+    {
+      "offset": "0x1fac25a",
+      "text": "emmc_writeall_mode"
+    },
+    {
+      "offset": "0x1fac5a9",
+      "text": "Path_eMMC_ROM1"
+    },
+    {
+      "offset": "0x1facbcd",
+      "text": "EMMC/SD DECTION CODE= %d"
+    },
+    {
+      "offset": "0x1facbe6",
+      "text": "EMMC/SD Card Information"
+    },
+    {
+      "offset": "0x1facbff",
+      "text": "EMMC/SD NAME: %s"
+    },
+    {
+      "offset": "0x1facc12",
+      "text": "EMMC/SD CID : %08X%08X%08X%08X"
+    },
+    {
+      "offset": "0x1facc32",
+      "text": "EMMC/SD CSD : %08X%08X%08X%08X"
+    },
+    {
+      "offset": "0x1facc51",
+      "text": "EMMC/SD Are not detected"
+    },
+    {
+      "offset": "0x1faccd6",
+      "text": "User has confirmed eMMC NAME: %s , updating firmware..."
+    },
+    {
+      "offset": "0x1facd0e",
+      "text": "Detetcted eMMC NAME: %s , updating firmware..."
+    },
+    {
+      "offset": "0x1facdc2",
+      "text": "emmc_last_service_op"
+    },
+    {
+      "offset": "0x1facdd7",
+      "text": "Path_eMMC_ROM2"
+    },
+    {
+      "offset": "0x1facee2",
+      "text": "Path_eMMC_ROM3"
+    },
+    {
+      "offset": "0x1fad2a3",
+      "text": "Erase eMMC Card"
+    },
+    {
+      "offset": "0x1fad2b3",
+      "text": "Read eMMC Card"
+    },
+    {
+      "offset": "0x1fad2c2",
+      "text": "Write eMMC Card"
+    },
+    {
+      "offset": "0x1fad30e",
+      "text": "emmc_retry_counter"
+    },
+    {
+      "offset": "0x1fad334",
+      "text": "emmc_retry_delay"
+    },
+    {
+      "offset": "0x1fad35c",
+      "text": "emmc_full_verify"
+    },
+    {
+      "offset": "0x1fad36d",
+      "text": "emmc_stop_on_error"
+    },
+    {
+      "offset": "0x1fad380",
+      "text": "emmc_tosiba_mode"
+    },
+    {
+      "offset": "0x1fad3aa",
+      "text": "Running:SAMSUNG: eMMC get boot size..."
+    },
+    {
+      "offset": "0x1fad3d2",
+      "text": "Running:eMMC read gp settings..."
+    },
+    {
+      "offset": "0x1fad492",
+      "text": "emmc_speed_select0r_Gen1"
+    },
+    {
+      "offset": "0x1fad4ab",
+      "text": "emmc_speed_select0r_Gen2_isp"
+    },
+    {
+      "offset": "0x1fad4c8",
+      "text": "emmc_speed_select0r_Gen2_hs"
+    },
+    {
+      "offset": "0x1fad572",
+      "text": "emmc_bus_width_select0r"
+    },
+    {
+      "offset": "0x1fad5ae",
+      "text": "Running:SAMSUNG: eMMC firmware dump..."
+    },
+    {
+      "offset": "0x1fad5e2",
+      "text": "Init OK... Trying to update firmware on a password locked eMMC..."
+    },
+    {
+      "offset": "0x1fad624",
+      "text": "eMMC_Firmware_%s.bin"
+    },
+    {
+      "offset": "0x1fad642",
+      "text": "Firmware file...%s"
+    },
+    {
+      "offset": "0x1fad656",
+      "text": "You must type a valid firmware file first!"
+    },
+    {
+      "offset": "0x1fad73a",
+      "text": "Running:SAMSUNG: eMMC firmware update..."
+    },
+    {
+      "offset": "0x1fad776",
+      "text": "Chip Init OK... Trying to update firmware on a password locked eMMC..."
+    },
+    {
+      "offset": "0x1fad7d9",
+      "text": "Downloading FFU:%s"
+    },
+    {
+      "offset": "0x1fad84a",
+      "text": "%s\\eMMC Firmware\\"
+    },
+    {
+      "offset": "0x1fad89e",
+      "text": "EMMC_OTP%d_%s_%10u_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1fada46",
+      "text": "emmc_disable_emmc_hs_timing"
+    },
+    {
+      "offset": "0x1fada89",
+      "text": "Onbtn_emmc_uploadClick_"
+    },
+    {
+      "offset": "0x1fcf2aa",
+      "text": "UFS_%s_RPMB_%8.8I64X_%8.8I64X.bin"
+    },
+    {
+      "offset": "0x1fcf41e",
+      "text": "Wrong RPMB Key format! Correct value!"
+    },
+    {
+      "offset": "0x1fe128a",
+      "text": "Type eMMC Part Number : "
+    },
+    {
+      "offset": "0x1fe12c2",
+      "text": "emmc_confirm"
+    },
+    {
+      "offset": "0x1fe136a",
+      "text": "Please Remove(Disconnect) eMMC TP Wire Now!"
+    },
+    {
+      "offset": "0x1fe14ce",
+      "text": "Override firmware file:"
+    },
+    {
+      "offset": "0x1fe157a",
+      "text": "FFU File CID"
+    },
+    {
+      "offset": "0x1fe17ea",
+      "text": "%s\\eMMC Firmware\\"
+    },
+    {
+      "offset": "0x20024d6",
+      "text": "eMMC Total Size :"
+    },
+    {
+      "offset": "0x2002536",
+      "text": "FIX GPT to eMMC Size Misalign"
+    },
+    {
+      "offset": "0x2002ac2",
+      "text": "eMMC Total Size : %S"
+    },
+    {
+      "offset": "0x2023991",
+      "text": "Re-Partition eMMC"
+    },
+    {
+      "offset": "0x2023cca",
+      "text": "Save o&nly eMMC Re-Partition info..."
+    },
+    {
+      "offset": "0x20248ba",
+      "text": "OnCMSaveAsRIFFFullFlashClick is selected..."
+    },
+    {
+      "offset": "0x20248e6",
+      "text": "OnCMSaveOnlyEMMCPartitionInfoClick is selected..."
+    },
+    {
+      "offset": "0x2035716",
+      "text": "eMMC Total Size :"
+    },
+    {
+      "offset": "0x2035776",
+      "text": "FIX GPT to eMMC Size Misalign"
+    },
+    {
+      "offset": "0x2035bc4",
+      "text": "eMMC Total Size : %S"
+    },
+    {
+      "offset": "0x2047d60",
+      "text": "eMMC Connection Picture"
+    },
+    {
+      "offset": "0x2058cfc",
+      "text": "Create eMMC Image"
+    },
+    {
+      "offset": "0x206acbe",
+      "text": "RPMB_Secure"
+    },
+    {
+      "offset": "0x208103a",
+      "text": "(asUINT)intfFunc->vfTableIdx == j"
+    },
+    {
+      "offset": "0x210c42e",
+      "text": "ERROR 5 Update Firmware!"
+    },
+    {
+      "offset": "0x210c4de",
+      "text": "Loading eMMC GEN1 Firmware... IO: %d mV"
+    },
+    {
+      "offset": "0x210c506",
+      "text": "Loading eMMC GEN2 Firmware... IO: %d mV"
+    },
+    {
+      "offset": "0x210c52e",
+      "text": "Unknown eMMC Generation... IO: %d mV"
+    },
+    {
+      "offset": "0x210d4c6",
+      "text": "Failed to read persist header..."
+    },
+    {
+      "offset": "0x210edcc",
+      "text": "Header major ver. %8.8IX"
+    },
+    {
+      "offset": "0x210ede5",
+      "text": "Header minor ver. %8.8IX"
+    },
+    {
+      "offset": "0x210edfe",
+      "text": "Header header sz. %8.8IX"
+    },
+    {
+      "offset": "0x210ee17",
+      "text": "Header chunk hdr. %8.8IX"
+    },
+    {
+      "offset": "0x210ee30",
+      "text": "Header block size. %8.8IX"
+    },
+    {
+      "offset": "0x210ee4a",
+      "text": "Header total blk %8.8IX"
+    },
+    {
+      "offset": "0x210ee62",
+      "text": "Header total chunks %8.8I64X"
+    },
+    {
+      "offset": "0x213206e",
+      "text": "Please correct firmware BOS descriptor table"
+    },
+    {
+      "offset": "0x21320b6",
+      "text": "Please correct firmware descriptor table"
+    },
+    {
+      "offset": "0x214083a",
+      "text": "Use Z3X Shell to update Z3X Card firmware."
+    },
+    {
+      "offset": "0x217ba9a",
+      "text": "Skipping firmware loading as requested."
+    },
+    {
+      "offset": "0x217bac2",
+      "text": "MIPI_eMMC0.bit"
+    },
+    {
+      "offset": "0x217bad1",
+      "text": "MIPI_eMMC.bit"
+    },
+    {
+      "offset": "0x217bafb",
+      "text": "Unsupported firmware number: "
+    },
+    {
+      "offset": "0x217c01a",
+      "text": "DeviceProtocolCyUSB::eMMC_Set_Low_Parameter()"
+    },
+    {
+      "offset": "0x217c04a",
+      "text": "DeviceProtocolCyUSB::eMMC_Set_HiSpeed_Parameter()"
+    },
+    {
+      "offset": "0x217c426",
+      "text": "34D16C0FACAE540D8CF2281145DED375"
+    },
+    {
+      "offset": "0x21a5882",
+      "text": "[BOX LOG] IOjy response header mismatch"
+    },
+    {
+      "offset": "0x21a5a02",
+      "text": "[BOX LOG] MEMW response header mismatch"
+    },
+    {
+      "offset": "0x21a5cd6",
+      "text": "[BOX LOG] CID response header mismatch"
+    },
+    {
+      "offset": "0x21a5e32",
+      "text": "[BOX LOG] Parse CID: Invalid response header"
+    },
+    {
+      "offset": "0x21a5fc2",
+      "text": "[BOX LOG] CID raw data response header mismatch"
+    },
+    {
+      "offset": "0x21a60e2",
+      "text": "[BOX LOG] Parse CID raw data: Invalid header (expected 0xA1, got 0x%02X)"
+    },
+    {
+      "offset": "0x21a616e",
+      "text": "[BOX LOG] Firmware: %s"
+    },
+    {
+      "offset": "0x21a6492",
+      "text": "[BOX LOG] RAWD response header mismatch"
+    },
+    {
+      "offset": "0x21a660e",
+      "text": "[BOX LOG] Parse RAWD response: Invalid response header"
+    },
+    {
+      "offset": "0x21a68be",
+      "text": "[BOX LOG] BL_PIN response header mismatch"
+    },
+    {
+      "offset": "0x21a6ada",
+      "text": "[BOX LOG] BL_PIN data response header mismatch"
+    },
+    {
+      "offset": "0x21a6bf2",
+      "text": "[BOX LOG] Parse BL_PIN data: Invalid magic header (expected BABECAFE, got %02X%02X%02X%02X)"
+    },
+    {
+      "offset": "0x21a6c4e",
+      "text": "[BOX LOG] BL_PIN magic header: BABECAFE, data length: 0x%04X, header size: 0x%04X"
+    },
+    {
+      "offset": "0x21a6f86",
+      "text": "[BOX LOG] SNMAC response header mismatch"
+    },
+    {
+      "offset": "0x21a71a2",
+      "text": "[BOX LOG] SNMAC data response header mismatch"
+    },
+    {
+      "offset": "0x21a7366",
+      "text": "[BOX LOG] SNMAC header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21a7722",
+      "text": "[BOX LOG] CMDDAC Generic response header mismatch"
+    },
+    {
+      "offset": "0x21a79de",
+      "text": "[BOX LOG] DAC3 response header mismatch"
+    },
+    {
+      "offset": "0x21a7be2",
+      "text": "[BOX LOG] DAC3 data response header mismatch"
+    },
+    {
+      "offset": "0x21a7d2a",
+      "text": "[BOX LOG] DAC3 header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21a809a",
+      "text": "[BOX LOG] Theme preference response header mismatch"
+    },
+    {
+      "offset": "0x21a8316",
+      "text": "[BOX LOG] Theme preference data response header mismatch"
+    },
+    {
+      "offset": "0x21a8466",
+      "text": "[BOX LOG] Parse theme preference data: Invalid magic header (expected BABEFACE, got %02X%02X%02X%02X)"
+    },
+    {
+      "offset": "0x21a850e",
+      "text": "[BOX LOG] Theme preference magic header: BABEFACE"
+    },
+    {
+      "offset": "0x21a8542",
+      "text": "[BOX LOG] Theme preference header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21a8922",
+      "text": "[BOX LOG] Theme color list response header mismatch"
+    },
+    {
+      "offset": "0x21a8ba6",
+      "text": "[BOX LOG] Theme color list data response header mismatch"
+    },
+    {
+      "offset": "0x21a8cf6",
+      "text": "[BOX LOG] Theme color list header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21a916a",
+      "text": "[BOX LOG] ECC508 serial response header mismatch"
+    },
+    {
+      "offset": "0x21a93de",
+      "text": "[BOX LOG] ECC508 serial data response header mismatch"
+    },
+    {
+      "offset": "0x21a9616",
+      "text": "[BOX LOG] ECC508 header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21a99de",
+      "text": "[BOX LOG] Power enable response header mismatch"
+    },
+    {
+      "offset": "0x21a9c3a",
+      "text": "[BOX LOG] Power enable data response header mismatch"
+    },
+    {
+      "offset": "0x21a9e56",
+      "text": "[BOX LOG] Power header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21aa28a",
+      "text": "[BOX LOG] RAWD delay response header mismatch"
+    },
+    {
+      "offset": "0x21aa61a",
+      "text": "[BOX LOG] RAWD response data response header mismatch"
+    },
+    {
+      "offset": "0x21aa75e",
+      "text": "[BOX LOG] Parse RAWD delay config: Invalid DELAY header"
+    },
+    {
+      "offset": "0x21aa7c6",
+      "text": "[BOX LOG] Delay header: %c%c%c%c%c"
+    },
+    {
+      "offset": "0x21aa906",
+      "text": "[BOX LOG] RAWD response header: %02X %02X %02X %02X %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21ab2f6",
+      "text": "[BOX LOG] System data header: %02X %02X %02X %02X"
+    },
+    {
+      "offset": "0x21ab3fa",
+      "text": "[BOX LOG] Parse SCSI Init final status: Invalid response header"
+    },
+    {
+      "offset": "0x21ed2e6",
+      "text": "ERROR: CURLOPT_HTTPHEADER failed: %s"
+    },
+    {
+      "offset": "0x21fbc52",
+      "text": "Card responce header is not 0x9000 actual %x%x"
+    },
+    {
+      "offset": "0x21fc32b",
+      "text": "Warning: %s has bad header"
+    },
+    {
+      "offset": "0x21fc34a",
+      "text": "Warning: Invalid magic number in header of \"%s\". Read: 0x%x, expected: 0x%x"
+    },
+    {
+      "offset": "0x21fc46e",
+      "text": "VM_PrepareInterpreter: pc > header->codeLength"
+    },
+    {
+      "offset": "0x225be22",
+      "text": "emmc dump %d \"%s\" %s %s"
+    },
+    {
+      "offset": "0x225bfac",
+      "text": "emmc write %d \"%s\" %s"
+    },
+    {
+      "offset": "0x225c006",
+      "text": "JTAG Thread don't support such command type. (eID_EMMC_IDENTIFY)"
+    },
+    {
+      "offset": "0x225c04a",
+      "text": "JTAG Thread don't support such command type. (eID_EMMC_NAND_WRITE)"
+    },
+    {
+      "offset": "0x225c08e",
+      "text": "JTAG Thread don't support such command type. (eID_EMMC_NAND_READ)"
+    },
+    {
+      "offset": "0x225c0d2",
+      "text": "JTAG Thread don't support such command type. (eID_EMMC_NAND_SERVICE)"
+    },
+    {
+      "offset": "0x225c9fb",
+      "text": "header error"
+    },
+    {
+      "offset": "0x225cb1e",
+      "text": "EMMCID: Railgun Samsung Build Type Analysis %x"
+    },
+    {
+      "offset": "0x225cb66",
+      "text": "EMMCID: Railgun Samsung Security Analysis %x"
+    },
+    {
+      "offset": "0x225cbba",
+      "text": "EMMCID: Railgun Samsung Elec. Marker Analysis %x"
+    },
+    {
+      "offset": "0x225cbee",
+      "text": "EMMCID: Detected Samsung Firmware."
+    },
+    {
+      "offset": "0x225cc36",
+      "text": "EMMCID: Railgun LG EL. Marker Analysis %x"
+    },
+    {
+      "offset": "0x225cc66",
+      "text": "EMMCID: Railgun Samsung TFBOOT Analysis %x"
+    },
+    {
+      "offset": "0x225cc9e",
+      "text": "EMMCID: Railgun Android Linux Kernel Detected at offset %x"
+    },
+    {
+      "offset": "0x225ccda",
+      "text": "EMMCID: Android Kernel Offset %X , Size: %X"
+    },
+    {
+      "offset": "0x225cd06",
+      "text": "EMMCID: Railgun Uncopressing Linux MSG Detected at memptr: %x"
+    },
+    {
+      "offset": "0x225cd46",
+      "text": "EMMCID: Android Linux Kernel Piggy Data V1 found : %x "
+    },
+    {
+      "offset": "0x225cd7d",
+      "text": "EMMCID: GZ HDR MAGIC ID : %x "
+    },
+    {
+      "offset": "0x225cd9e",
+      "text": "EMMCID: Compressed Data Start: "
+    },
+    {
+      "offset": "0x225cdbe",
+      "text": "EMMCID: ---------------------- "
+    },
+    {
+      "offset": "0x225cdde",
+      "text": "EMMCID: OutP, Size: %x "
+    },
+    {
+      "offset": "0x225cdf6",
+      "text": "EMMCID: DECOMPRESS RET %x , Size: %x "
+    },
+    {
+      "offset": "0x225ce1e",
+      "text": "EMMCID: Decompressed Data Start: "
+    },
+    {
+      "offset": "0x225ce42",
+      "text": "EMMCID: Android Linux Kernel Version found : %x , %s"
+    },
+    {
+      "offset": "0x225ce7a",
+      "text": "EMMCID: Android Linux Kernel Piggy Data V2 found : %x "
+    },
+    {
+      "offset": "0x225ceb2",
+      "text": "EMMCID: LZO HDR MAGIC ID : %x "
+    },
+    {
+      "offset": "0x225ced2",
+      "text": "EMMCID: Android Linux Kernel end."
+    },
+    {
+      "offset": "0x225cefa",
+      "text": "EMMCID: Railgun Samsung PIT Table Detected at offset %x"
+    },
+    {
+      "offset": "0x225cf32",
+      "text": "EMMCID: Samsung PIT Offset %X , Records Total: %X"
+    },
+    {
+      "offset": "0x225cf66",
+      "text": "EMMCID: Samsung PIT Entry %X , Name: %s (%s ), size %llu"
+    },
+    {
+      "offset": "0x225cfa2",
+      "text": "EMMCID: Samsung PIT ENUM Donetotal size of all blocks %llu"
+    },
+    {
+      "offset": "0x225d012",
+      "text": "EMMCID: Railgun Samsung SBOOT_Ver Analysis %x , DEC0DED: %s"
+    },
+    {
+      "offset": "0x225d05a",
+      "text": "EMMCID: Railgun Samsung ModelIDV1 Field %x , DEC0DED: %s"
+    },
+    {
+      "offset": "0x225d096",
+      "text": "EMMCID: Railgun Samsung ModelIDV2 Field %x , DEC0DED: %s"
+    },
+    {
+      "offset": "0x225d0d2",
+      "text": "EMMCID: Railgun Samsung ModelIDV3 Field %x , DEC0DED: %s"
+    },
+    {
+      "offset": "0x225d10e",
+      "text": "EMMCID: Railgun Android Build 44 Analysis %x"
+    },
+    {
+      "offset": "0x225d13e",
+      "text": "EMMCID: Railgun Android Build 43 Analysis %x"
+    },
+    {
+      "offset": "0x225d16e",
+      "text": "EMMCID: Railgun Android Build 42 Analysis %x"
+    },
+    {
+      "offset": "0x225d19e",
+      "text": "EMMCID: Railgun Android Build 41 Analysis %x"
+    },
+    {
+      "offset": "0x225d1ce",
+      "text": "EMMCID: Railgun Android Build 23 Analysis %x"
+    },
+    {
+      "offset": "0x225d22c",
+      "text": "EMMCID: Image Size %llu"
+    },
+    {
+      "offset": "0x225d246",
+      "text": "EMMCID: Work Size %llu , allocating memory..."
+    },
+    {
+      "offset": "0x225d274",
+      "text": "EMMCID: Seek returned %x"
+    },
+    {
+      "offset": "0x225d28e",
+      "text": "EMMCID: Bytes Read from file %d"
+    },
+    {
+      "offset": "0x225d2ae",
+      "text": "EMMCID: Image Type %d"
+    },
+    {
+      "offset": "0x226d9e8",
+      "text": " unsigned int FastMMCCore::mmc_send_cmd(emmc *mmc, struct emmc_cmd *cmd, struct emmc_data *data) "
+    },
+    {
+      "offset": "0x226da4a",
+      "text": "[MMC] firmware read filed-> %d"
+    },
+    {
+      "offset": "0x226da6a",
+      "text": "is_mmc_support_ffu"
+    },
+    {
+      "offset": "0x226da99",
+      "text": "mmc don't support FFU mode"
+    },
+    {
+      "offset": "0x226db5b",
+      "text": "enter FFU mode fail"
+    },
+    {
+      "offset": "0x226db88",
+      "text": "exit FFU mode fail"
+    },
+    {
+      "offset": "0x226dbb7",
+      "text": "FFU success!"
+    },
+    {
+      "offset": "0x226dbd4",
+      "text": "Firmware install error!"
+    },
+    {
+      "offset": "0x226dbee",
+      "text": "Error in downloading firmware!"
+    },
+    {
+      "offset": "0x226dc1f",
+      "text": "get FFU para fail"
+    },
+    {
+      "offset": "0x226dc7b",
+      "text": "FFU download fw fail"
+    },
+    {
+      "offset": "0x226dc91",
+      "text": "FFU install fw fail"
+    },
+    {
+      "offset": "0x226dd34",
+      "text": " int FastMMCCore::mmc_optimised_write_blocks(emmc *mmc, unsigned int start, unsigned int blkcnt, const void *src,int mode=0) "
+    },
+    {
+      "offset": "0x226de2c",
+      "text": " void FastMMCCore::mmc_set_clock(emmc* mmc, unsigned int clock) "
+    },
+    {
+      "offset": "0x226ded0",
+      "text": " int FastMMCCore::mmc_init(emmc *mmc,bool burst=false) "
+    },
+    {
+      "offset": "0x226df0a",
+      "text": "eMMC >= 4.4 required for enhanced user data area"
+    },
+    {
+      "offset": "0x226df3e",
+      "text": "eMMC required for enhanced user data area"
+    },
+    {
+      "offset": "0x226e18e",
+      "text": "[MMC] RPMB OK response= %x, expected %x"
+    },
+    {
+      "offset": "0x226e212",
+      "text": "Cannot read RPMB write counter"
+    },
+    {
+      "offset": "0x227ea8c",
+      "text": "[BOX LOG] InitEmmcISP()"
+    },
+    {
+      "offset": "0x227eaa4",
+      "text": "[BOX LOG] InitEmmcSocket()"
+    },
+    {
+      "offset": "0x227f0df",
+      "text": "[MMC LOG] eMMC_Init()"
+    },
+    {
+      "offset": "0x227f0f5",
+      "text": "[MMC LOG] eMMC_ReadCID()"
+    },
+    {
+      "offset": "0x227f10e",
+      "text": "[MMC LOG] eMMC_ReadCSD()"
+    },
+    {
+      "offset": "0x227f127",
+      "text": "[MMC LOG] eMMC_Read_extCSD()"
+    },
+    {
+      "offset": "0x227f144",
+      "text": "[MMC LOG] eMMC_EraseBlock()"
+    },
+    {
+      "offset": "0x227f160",
+      "text": "[MMC LOG] eMMC_SetHS()"
+    },
+    {
+      "offset": "0x227f177",
+      "text": "[MMC LOG] eMMC_SetDDR()"
+    },
+    {
+      "offset": "0x227f18f",
+      "text": "[MMC LOG] eMMC_CMD13_CMD16()"
+    },
+    {
+      "offset": "0x227f1ae",
+      "text": "[MMC LOG] eMMC_SetPartition(%d)"
+    },
+    {
+      "offset": "0x22b0eac",
+      "text": "[BOX LOG] InitEmmcISP()"
+    },
+    {
+      "offset": "0x22b0ec4",
+      "text": "[BOX LOG] InitEmmcSocket()"
+    },
+    {
+      "offset": "0x22cf382",
+      "text": "F:\\Easy_Jtag_Manager\\EJ\\src\\EMMCWorkThread2.cpp"
+    },
+    {
+      "offset": "0x22cf767",
+      "text": "box_firmware_version"
+    },
+    {
+      "offset": "0x22cf77c",
+      "text": "emmc_version"
+    },
+    {
+      "offset": "0x22cf789",
+      "text": "emmc_speed"
+    },
+    {
+      "offset": "0x22cf794",
+      "text": "emmc_pinout"
+    },
+    {
+      "offset": "0x22cf7dc",
+      "text": "rpmb_capacity"
+    },
+    {
+      "offset": "0x22d0206",
+      "text": "------------------------- eMMC v5+ -------------------------"
+    },
+    {
+      "offset": "0x22d0272",
+      "text": "FFU features [FFU_FEATURES: 0x%02x]"
+    },
+    {
+      "offset": "0x22d02d6",
+      "text": "FFU Argument [FFU_ARG: 0x%08x]"
+    },
+    {
+      "offset": "0x22d0560",
+      "text": "Firmware version:"
+    },
+    {
+      "offset": "0x22d0572",
+      "text": "[FIRMWARE_VERSION[%d]]: 0x%02x"
+    },
+    {
+      "offset": "0x22d0db2",
+      "text": "HS200 Single Data Rate eMMC @200MHz 1.2VI/O"
+    },
+    {
+      "offset": "0x22d0dde",
+      "text": "HS200 Single Data Rate eMMC @200MHz 1.8VI/O"
+    },
+    {
+      "offset": "0x22d0e0a",
+      "text": "HS Dual Data Rate eMMC @52MHz 1.2VI/O"
+    },
+    {
+      "offset": "0x22d0e32",
+      "text": "HS Dual Data Rate eMMC @52MHz 1.8V or 3VI/O"
+    },
+    {
+      "offset": "0x22d0e5e",
+      "text": "HS eMMC @52MHz - at rated device voltage(s)"
+    },
+    {
+      "offset": "0x22d0e8a",
+      "text": "HS eMMC @26MHz - at rated device voltage(s)"
+    },
+    {
+      "offset": "0x22d11d2",
+      "text": "RPMB Size [RPMB_SIZE_MULT]: 0x%02x"
+    },
+    {
+      "offset": "0x22d23f6",
+      "text": "Loading eMMC Addon Firmware..."
+    },
+    {
+      "offset": "0x22d2416",
+      "text": "Skip loading eMMC Addon Firmware"
+    },
+    {
+      "offset": "0x22d27a5",
+      "text": "Switching EMMC partition..."
+    },
+    {
+      "offset": "0x22d2b5e",
+      "text": "RPMB mmc_switch_part Error, Reason: %s "
+    },
+    {
+      "offset": "0x22d2ba2",
+      "text": "EMMC RPMB Counter: %d"
+    },
+    {
+      "offset": "0x22d2bee",
+      "text": "EMMC Set Key Failed. Status: %d, Reason: %s "
+    },
+    {
+      "offset": "0x22d2c1b",
+      "text": "RPMB Key program success!"
+    },
+    {
+      "offset": "0x22d2cfa",
+      "text": "RPMB Info  mmc_switch_part Error, Reason: %s "
+    },
+    {
+      "offset": "0x22d2d2a",
+      "text": "EMMC RPMB Status: %d, Reason: %s "
+    },
+    {
+      "offset": "0x22d2d4e",
+      "text": "Reading in unauthenticated mode, unable to verify RPMB contents!"
+    },
+    {
+      "offset": "0x22d3ba2",
+      "text": "Your box doesn't support EMMC protocol"
+    },
+    {
+      "offset": "0x22d3c6a",
+      "text": "EMMC Thread don't support such command type. (eID_COMMAND_EXEC_COMMAND)"
+    },
+    {
+      "offset": "0x22d3d86",
+      "text": "Running:SAMSUNG: MoviNAND Firmware extraction..."
+    },
+    {
+      "offset": "0x22d3e6a",
+      "text": "Use firmware update button istead!!!"
+    },
+    {
+      "offset": "0x22d3e8f",
+      "text": "Running:RPMB: Program KEY "
+    },
+    {
+      "offset": "0x22d3f1d",
+      "text": "Running:eMMC: Factory Format"
+    },
+    {
+      "offset": "0x22d3f3a",
+      "text": "Running:eMMC: Factory Format Fix"
+    },
+    {
+      "offset": "0x22d3f7e",
+      "text": "Running:SAMSUNG: BOOT and RPMB resize..."
+    },
+    {
+      "offset": "0x22d47e2",
+      "text": "Init CYUSB Hardware, protocol handle [eMMC Mode]"
+    },
+    {
+      "offset": "0x22d48a2",
+      "text": "%s\\Logs\\EasyEMMCLog_%04d%02d%02d_%02d%02d.txt"
+    },
+    {
+      "offset": "0x22d53b2",
+      "text": "[VFS] emmc_fwrite(%x , %x , %llx)"
+    },
+    {
+      "offset": "0x22d53d6",
+      "text": "emmc_fwrite(ptr * %lX ,%lX , 0x%llX ) overrun"
+    },
+    {
+      "offset": "0x22d5b14",
+      "text": "Header ID: %s"
+    },
+    {
+      "offset": "0x22d5b22",
+      "text": "Warning: Header Size = %u "
+    },
+    {
+      "offset": "0x22d5b3d",
+      "text": "Invalid header size"
+    },
+    {
+      "offset": "0x22d5cea",
+      "text": "Warning: Header Size = %u (expected 92)"
+    },
+    {
+      "offset": "0x22d5d12",
+      "text": "Header Checksum: BAD (read: %08x / calc: %08x)"
+    },
+    {
+      "offset": "0x22d614e",
+      "text": "CustomConfigureEngine from eMMC Thread "
+    },
+    {
+      "offset": "0x22d6f78",
+      "text": "RPMB General failure"
+    },
+    {
+      "offset": "0x22d6f8d",
+      "text": "URL_RPMB_GENERAL"
+    },
+    {
+      "offset": "0x22d6f9e",
+      "text": "RPMB Authentication failure"
+    },
+    {
+      "offset": "0x22d6fba",
+      "text": "URL_RPMB_AUTH"
+    },
+    {
+      "offset": "0x22d6fc8",
+      "text": "RPMB Counter failure"
+    },
+    {
+      "offset": "0x22d6fdd",
+      "text": "URL_RPMB_COUNTER"
+    },
+    {
+      "offset": "0x22d6fee",
+      "text": "RPMB Address failure"
+    },
+    {
+      "offset": "0x22d7003",
+      "text": "URL_RPMB_ADDRESS"
+    },
+    {
+      "offset": "0x22d7014",
+      "text": "RPMB Write failure"
+    },
+    {
+      "offset": "0x22d7027",
+      "text": "URL_RPMB_WRITE"
+    },
+    {
+      "offset": "0x22d7036",
+      "text": "RPMB Read failure"
+    },
+    {
+      "offset": "0x22d7048",
+      "text": "URL_RPMB_READ"
+    },
+    {
+      "offset": "0x22d7056",
+      "text": "RPMB Authentication key not yet programmed"
+    },
+    {
+      "offset": "0x22d7081",
+      "text": "URL_RPMB_KEY"
+    },
+    {
+      "offset": "0x22d708e",
+      "text": "URL_EXT_RPMB_GENERAL"
+    },
+    {
+      "offset": "0x22d70a3",
+      "text": "URL_EXT_RPMB_AUTH"
+    },
+    {
+      "offset": "0x22d70b5",
+      "text": "URL_EXT_RPMB_COUNTER"
+    },
+    {
+      "offset": "0x22d70ca",
+      "text": "URL_EXT_RPMB_ADDRESS"
+    },
+    {
+      "offset": "0x22d70df",
+      "text": "URL_EXT_RPMB_WRITE"
+    },
+    {
+      "offset": "0x22d70f2",
+      "text": "URL_EXT_RPMB_READ"
+    },
+    {
+      "offset": "0x22d7104",
+      "text": "URL_EXT_RPMB_KEY"
+    },
+    {
+      "offset": "0x22d7115",
+      "text": "RPMB Data Verification Error"
+    },
+    {
+      "offset": "0x22d7132",
+      "text": "URL_EXT_RPMB_AUTH_VERIFY"
+    },
+    {
+      "offset": "0x22d7192",
+      "text": "URL_ERROR_EMMC_INIT_FAILED"
+    },
+    {
+      "offset": "0x22d7202",
+      "text": "OCR Ready Timeout Error [Check VCC or eMMC DEAD]"
+    },
+    {
+      "offset": "0x22d74ba",
+      "text": "eMMC >= 4.4 required for enhanced user data area"
+    },
+    {
+      "offset": "0x22d7502",
+      "text": "eMMC required for enhanced user data area"
+    },
+    {
+      "offset": "0x22e80fa",
+      "text": "Could not map header and/or footer into memory."
+    },
+    {
+      "offset": "0x22f888a",
+      "text": "Loading eMMC Addon Firmware..."
+    },
+    {
+      "offset": "0x22f88aa",
+      "text": "Skip loading eMMC Addon Firmware"
+    },
+    {
+      "offset": "0x22f8b66",
+      "text": "Writing eMMC Register..."
+    },
+    {
+      "offset": "0x2309109",
+      "text": "rRPMB Info mmc_init Error, Reason: %s "
+    },
+    {
+      "offset": "0x2309132",
+      "text": "RPMB Info  mmc_switch_part Error, Reason: %s "
+    },
+    {
+      "offset": "0x2309162",
+      "text": "EMMC RPMB is not yet programmed (clear) or %s"
+    },
+    {
+      "offset": "0x2309192",
+      "text": "EMMC RPMB is programmed and written %d times"
+    },
+    {
+      "offset": "0x23091e2",
+      "text": "Loading eMMC GEN1 Firmware... IO: %d mV"
+    },
+    {
+      "offset": "0x230920a",
+      "text": "Loading eMMC GEN2 Firmware... IO: %d mV"
+    },
+    {
+      "offset": "0x2309232",
+      "text": "Loading eMMC GEN3 Firmware... IO: %d mV"
+    },
+    {
+      "offset": "0x2309576",
+      "text": "---------- eMMC Device Information ----------"
+    },
+    {
+      "offset": "0x23095a4",
+      "text": "eMMC CID : %08X%08X%08X%08X"
+    },
+    {
+      "offset": "0x23095c0",
+      "text": "eMMC CSD : %08X%08X%08X%08X"
+    },
+    {
+      "offset": "0x23095de",
+      "text": "eMMC Manufacturer ID: %04X , OEM ID: %04X"
+    },
+    {
+      "offset": "0x230960a",
+      "text": "eMMC Date: %02d/%04d  Rev.0x%X"
+    },
+    {
+      "offset": "0x2309629",
+      "text": "eMMC NAME: %s , S/N: %10u"
+    },
+    {
+      "offset": "0x230964a",
+      "text": "eMMC NAME (HEX): %02X%02X%02X%02X%02X%02X "
+    },
+    {
+      "offset": "0x2309682",
+      "text": "Firmware is <link url=\"sffu://%s\">Updatable</link>"
+    },
+    {
+      "offset": "0x23096cb",
+      "text": "Possible eMMC NAME Mismatch"
+    },
+    {
+      "offset": "0x2309739",
+      "text": "Can't init EMMC, Reason: %s "
+    },
+    {
+      "offset": "0x2309756",
+      "text": "EMMC ROM1 (Main User Data)   Capacity: %lld MB , 0x%llX pages , 0x%llX bytes"
+    },
+    {
+      "offset": "0x23097a6",
+      "text": "EMMC ROM2 (Boot Partition 1) Capacity: %d kB"
+    },
+    {
+      "offset": "0x23097d6",
+      "text": "EMMC ROM3 (Boot Partition 2) Capacity: %d kB"
+    },
+    {
+      "offset": "0x2309806",
+      "text": "EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "offset": "0x2309842",
+      "text": "EMMC ROM1 (Main User Data)   Capacity: %lld MB"
+    },
+    {
+      "offset": "0x2309872",
+      "text": "EMMC Permanent Write Protection: Yes"
+    },
+    {
+      "offset": "0x230989a",
+      "text": "EMMC Permanent Write Protection: No"
+    },
+    {
+      "offset": "0x23098be",
+      "text": "EMMC Temporary Write Protection: Yes"
+    },
+    {
+      "offset": "0x23098e6",
+      "text": "EMMC Temporary Write Protection: No"
+    },
+    {
+      "offset": "0x230990a",
+      "text": "EMMC Password Locked: Yes"
+    },
+    {
+      "offset": "0x2309924",
+      "text": "EMMC Password Locked: No"
+    },
+    {
+      "offset": "0x2309a7e",
+      "text": "EMMC GP%d (Extended Partition %d) Capacity: %dMB"
+    },
+    {
+      "offset": "0x2309ec2",
+      "text": "%s\\eMMC Firmware\\"
+    },
+    {
+      "offset": "0x230fe1a",
+      "text": "eMMC_(JW811)MTFC4GLTEA-0FWTES @FBGA153"
+    },
+    {
+      "offset": "0x231007a",
+      "text": "eMMC_(JW812)MTFC4GMTEA-1FWT @FBGA153"
+    },
+    {
+      "offset": "0x23102da",
+      "text": "eMMC_(JW813)MTFC4GMTEA-1FWTES @FBGA153"
+    },
+    {
+      "offset": "0x231053a",
+      "text": "eMMC_(JW814)MTFC8GLTEA-1FWT @FBGA153"
+    },
+    {
+      "offset": "0x231079a",
+      "text": "eMMC_(JW815)MTFC8GLTEA-1FWTES @FBGA153"
+    },
+    {
+      "offset": "0x23109fa",
+      "text": "eMMC_(JW816)MTFC16GJTEC-2FWT @FBGA169"
+    },
+    {
+      "offset": "0x2310c5a",
+      "text": "eMMC_(JW817)MTFC16GJTEC-2FWTES @FBGA169"
+    },
+    {
+      "offset": "0x2310eba",
+      "text": "eMMC_(JW818)MTFC32GJTED-3FWT @FBGA169"
+    },
+    {
+      "offset": "0x231111a",
+      "text": "eMMC_(JW819)MTFC32GJTED-3FWTES @FBGA169"
+    },
+    {
+      "offset": "0x231137a",
+      "text": "eMMC_(JW820)MTFC64GJTDN-3FWT @FBGA169"
+    },
+    {
+      "offset": "0x23115da",
+      "text": "eMMC_(JW821)MTFC64GJTDN-3FWTES @FBGA169"
+    },
+    {
+      "offset": "0x231183a",
+      "text": "eMMC_(JW822)MTFC4GMVEA-4MIT @FBGA153"
+    },
+    {
+      "offset": "0x2311a9a",
+      "text": "eMMC_(JW835)MTFC4GLTEA-0MWTES @FBGA153"
+    },
+    {
+      "offset": "0x2311cfa",
+      "text": "eMMC_(JW840)MTFC4GLTEA-0MWT @FBGA153"
+    },
+    {
+      "offset": "0x2311f5a",
+      "text": "eMMC_(JW852)MTFC16GJVEC-2MWT @FBGA169"
+    },
+    {
+      "offset": "0x23121ba",
+      "text": "eMMC_(JW857)MTFC4GMVEA-1MWT @FBGA153"
+    },
+    {
+      "offset": "0x231241a",
+      "text": "eMMC_(JW858)MTFC8GLVEA-1MWT @FBGA153"
+    },
+    {
+      "offset": "0x231267a",
+      "text": "eMMC_(JW865)MTFC2GMXEA-WT @FBGA153"
+    },
+    {
+      "offset": "0x23128da",
+      "text": "eMMC_(JW866)MTFC4GMXEA-WT @FBGA153"
+    },
+    {
+      "offset": "0x2312b3a",
+      "text": "eMMC_(JW867)MTFC16GLXAM-WT @FBGA153"
+    },
+    {
+      "offset": "0x2312d9a",
+      "text": "eMMC_(JW868)MTFC32GLXDI-WT @FBGA169"
+    },
+    {
+      "offset": "0x2312ffa",
+      "text": "eMMC_(JW869)MTFC32GLXDM-WT @FBGA153"
+    },
+    {
+      "offset": "0x231325a",
+      "text": "eMMC_(JW870)MTFC8GLXEA-WT @FBGA153"
+    },
+    {
+      "offset": "0x23134ba",
+      "text": "eMMC_(JW871)MTFC16GLXDV-WT @FBGA169"
+    },
+    {
+      "offset": "0x231371a",
+      "text": "eMMC_(JW872)MTFC32GJXED-WT @FBGA169"
+    },
+    {
+      "offset": "0x231397a",
+      "text": "eMMC_(JW884)MTFC64GJXEF-WT @FBGA169"
+    },
+    {
+      "offset": "0x2313bda",
+      "text": "eMMC_(JW894)MTFC32GJVED-3MWT @FBGA169"
+    },
+    {
+      "offset": "0x2313e3a",
+      "text": "eMMC_(JW895)MTFC64GJVDN-3MWT @FBGA169"
+    },
+    {
+      "offset": "0x231409a",
+      "text": "eMMC_(JW896)MTFC2GMVEA-0MWT @FBGA153"
+    },
+    {
+      "offset": "0x23142fa",
+      "text": "eMMC_(JW964)MTFC4GMCDM-1MWTES @FBGA153"
+    },
+    {
+      "offset": "0x231455a",
+      "text": "eMMC_(JW966)MTFC8GLCDM-1MWTES @FBGA153"
+    },
+    {
+      "offset": "0x23147ba",
+      "text": "eMMC_(JW981)MTFC8GLCDM-1MWTZ @FBGA153"
+    },
+    {
+      "offset": "0x2314a1a",
+      "text": "eMMC_(JW983)MTFC4GMDEA-4MIT @FBGA153"
+    },
+    {
+      "offset": "0x2314c7a",
+      "text": "eMMC_(JW998)MTFC4GMDEA-1MWT @FBGA153"
+    },
+    {
+      "offset": "0x2314eda",
+      "text": "eMMC_(JW999)MTFC2GMDEA-0MWT @FBGA153"
+    },
+    {
+      "offset": "0x231513a",
+      "text": "eMMC_(JWA02)MTFC16GJDEC-4MIT @FBGA169"
+    },
+    {
+      "offset": "0x231539a",
+      "text": "eMMC_(JWA03)MTFC8GLDEA-4MIT @FBGA153"
+    },
+    {
+      "offset": "0x23155fa",
+      "text": "eMMC_(JWA04)MTFC32GJDED-4MIT @FBGA169"
+    },
+    {
+      "offset": "0x231585a",
+      "text": "eMMC_(JWA05)MTFC64GJDDN-4MIT @FBGA169"
+    },
+    {
+      "offset": "0x2315aba",
+      "text": "eMMC_(JWA06)MTFC4GLDEA-0MWT @FBGA153"
+    },
+    {
+      "offset": "0x2315d1a",
+      "text": "eMMC_(JWA07)MTFC8GLDEA-1MWT @FBGA153"
+    }
+  ],
+  "pe_header_count": 171,
+  "pe_headers": [
+    "0xbfb8a",
+    "0x1194b3",
+    "0x1194f3",
+    "0x1194ff",
+    "0x11952c",
+    "0x11953f",
+    "0x1ac759",
+    "0x1ac762",
+    "0x1df3d56",
+    "0x1df3d5a",
+    "0x1e0f9eb",
+    "0x252fea2",
+    "0x2ca950b",
+    "0x2cac1cd",
+    "0x2cac30e",
+    "0x2cb0f6c",
+    "0x71a4bba",
+    "0x71bc372",
+    "0x7451bf2",
+    "0x7464bfc",
+    "0x746cc47",
+    "0x747af80",
+    "0x7486c02",
+    "0x74a0c1f",
+    "0x74bbbf2",
+    "0x74c1c02",
+    "0x74c3ea3",
+    "0x74d6c0a",
+    "0x74d9c03",
+    "0x74ecbfa",
+    "0x7506f5b",
+    "0x751d8cd",
+    "0x75c2bfa",
+    "0x75d13f1",
+    "0x75d6c12",
+    "0x76110c8",
+    "0x76120f8",
+    "0x7643c0a",
+    "0x76843f7",
+    "0x76a2c0a",
+    "0x78110b2",
+    "0x7811f57",
+    "0x78557b0",
+    "0x7856c4a",
+    "0x7856cbb",
+    "0x78a0c2a",
+    "0x798484d",
+    "0x799ce2a",
+    "0x79b49d1",
+    "0x79fd862",
+    "0x7a165a2",
+    "0x7a2ea16",
+    "0x7a2ea1e",
+    "0x7a302b9",
+    "0x7a302c1",
+    "0x7ac3c02",
+    "0x7ae0be4",
+    "0x7b1cbf2",
+    "0x7b43b8a",
+    "0x7bd405f",
+    "0x7c05c1a",
+    "0x7c239b0",
+    "0x7c2ec0a",
+    "0x7cf3293",
+    "0x7d2a083",
+    "0x7e55c0a",
+    "0x7e592ac",
+    "0x7e60c02",
+    "0x7e82eb2",
+    "0x7eeac0a",
+    "0x7f1d0d2",
+    "0x7f6bbea",
+    "0x7f75bfa",
+    "0x7fb4c02",
+    "0x7fe0c02",
+    "0x7fe2803",
+    "0x7fe8c0a",
+    "0x801d57a",
+    "0x80fa662",
+    "0x820bc02",
+    "0x820d883",
+    "0x8213bf2",
+    "0x82cfc0a",
+    "0x82f1c82",
+    "0x8330c02",
+    "0x8375151",
+    "0x841bc02",
+    "0x8420d34",
+    "0x8451832",
+    "0x8451dc3",
+    "0x847a1e6",
+    "0x847d9e3",
+    "0x8483f68",
+    "0x84e2c0a",
+    "0x8511fd2",
+    "0x8637c02",
+    "0x868ba1f",
+    "0x870bc02",
+    "0x8846362",
+    "0x896b6d6",
+    "0x89a3c02",
+    "0x89c580e",
+    "0x89e09a8",
+    "0x89fdfc3",
+    "0x8a43c0a",
+    "0x8ac846a",
+    "0x8add323",
+    "0x8b53c0a",
+    "0x8b96c82",
+    "0x8b9b894",
+    "0x8b9bf05",
+    "0x8b9fa17",
+    "0x8ba7961",
+    "0x8ba7f63",
+    "0x8bab9da",
+    "0x8bd8bfa",
+    "0x8bdec0a",
+    "0x8d63579",
+    "0x8f17fcb",
+    "0x9252c0a",
+    "0x9285693",
+    "0x92a80d2",
+    "0x96a3bfa",
+    "0x9981c12",
+    "0x999eacb",
+    "0x99ebbf2",
+    "0x9bdebda",
+    "0x9be5bf2",
+    "0x9c05984",
+    "0x9c15da0",
+    "0x9c49f78",
+    "0x9c4be2a",
+    "0x9c65785",
+    "0x9c8bbea",
+    "0x9cadc02",
+    "0x9d33c02",
+    "0x9dcbf45",
+    "0x9dedc02",
+    "0x9e12c02",
+    "0x9e2d9c2",
+    "0x9e48a7b",
+    "0x9e65c0a",
+    "0x9ebc0ac",
+    "0x9f3fbf4",
+    "0x9f74c02",
+    "0x9f8de74",
+    "0x9ff9bfa",
+    "0xa002c7e",
+    "0xa0044fa",
+    "0xa015bea",
+    "0xa01fbea",
+    "0xa04b986",
+    "0xa06dab4",
+    "0xa0f237a",
+    "0xa0fe474",
+    "0xa136edc",
+    "0xa1edbfa",
+    "0xa279bfa",
+    "0xa295876",
+    "0xa2958d5",
+    "0xa295936",
+    "0xa2c2a20",
+    "0xa2cfbf2",
+    "0xa2e2bc6",
+    "0xa2e8bfa",
+    "0xa2f4bea",
+    "0xa332fd0",
+    "0xa3c3f75",
+    "0xa3e7207",
+    "0xa3ef65b",
+    "0xa459bb3"
+  ]
+}

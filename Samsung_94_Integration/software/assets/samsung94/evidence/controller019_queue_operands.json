@@ -1,0 +1,2441 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PARTIAL_ARM_QUEUE_ABI_VERIFIED_OPERAND_HYPOTHESIS",
+  "scenario_script_sha256": "6f3453624c02b76053f74a3f145246bb678ab758e4342318a0515c661b762c06",
+  "setup_sha256": "3d8559ab172d4f10701ceb73bb858218fd29acd5e381c7c032f664d83602b1f9",
+  "layout_sha256": "b27643250baeca7610d6eff5abb4f27d98537a3c5061e0167e2d656f5dafbd7f",
+  "queue_base": "0x20070a00",
+  "original_initializer_writes": [
+    {
+      "pc": "0x53c64",
+      "field": "ready",
+      "address": "0x20070e78",
+      "value": 1
+    },
+    {
+      "pc": "0x53c68",
+      "field": "handshake",
+      "address": "0x20070f14",
+      "value": 0
+    },
+    {
+      "pc": "0x53c6c",
+      "field": "post_handshake",
+      "address": "0x20070f18",
+      "value": 0
+    },
+    {
+      "pc": "0x53c70",
+      "field": "request_argument",
+      "address": "0x20070e7c",
+      "value": 0
+    },
+    {
+      "pc": "0x53c74",
+      "field": "request_index",
+      "address": "0x20070e80",
+      "value": 0
+    }
+  ],
+  "variants": [
+    {
+      "id": "004",
+      "identical_ids": [
+        "004",
+        "089"
+      ],
+      "source_sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "matches": {
+        "ready": [
+          {
+            "word_index": "0x28",
+            "word": "0xa11e",
+            "upper8": "0x50",
+            "context": [
+              "0x11000",
+              "0x12084",
+              "0xa11e",
+              "0x1e042",
+              "0x1a084",
+              "0x15080",
+              "0x2042",
+              "0x11401"
+            ]
+          },
+          {
+            "word_index": "0xfb6",
+            "word": "0xa31e",
+            "upper8": "0x51",
+            "context": [
+              "0x1e05a",
+              "0xa2d9",
+              "0xa31e",
+              "0x16d7",
+              "0x0",
+              "0x1e00d",
+              "0x1140d",
+              "0xa3d0"
+            ]
+          },
+          {
+            "word_index": "0xfc8",
+            "word": "0x751e",
+            "upper8": "0x3a",
+            "context": [
+              "0x1100c",
+              "0x1757",
+              "0x751e",
+              "0x0",
+              "0x0",
+              "0x1040b",
+              "0xf2c7",
+              "0xa5cb"
+            ]
+          }
+        ],
+        "request_argument": [
+          {
+            "word_index": "0x54d",
+            "word": "0xb51f",
+            "upper8": "0x5a",
+            "context": [
+              "0x1c66",
+              "0x1dc67",
+              "0xb51f",
+              "0xa505",
+              "0x11005",
+              "0x1e005",
+              "0xb144",
+              "0xa176"
+            ]
+          },
+          {
+            "word_index": "0x9c2",
+            "word": "0x531f",
+            "upper8": "0x29",
+            "context": [
+              "0xa44c",
+              "0x830a",
+              "0x531f",
+              "0x16301",
+              "0xe331",
+              "0xa291",
+              "0xd9b9",
+              "0xa1d3"
+            ]
+          }
+        ],
+        "request_index": [
+          {
+            "word_index": "0x80a",
+            "word": "0x1120",
+            "upper8": "0x8",
+            "context": [
+              "0xb002",
+              "0xa026",
+              "0x1120",
+              "0xa4e1",
+              "0xa0c0",
+              "0x13000",
+              "0xa40f",
+              "0xdb5e"
+            ]
+          }
+        ],
+        "handshake": [
+          {
+            "word_index": "0x1e",
+            "word": "0x1745",
+            "upper8": "0xb",
+            "context": [
+              "0x1d53b",
+              "0x2014",
+              "0x1745",
+              "0x0",
+              "0x0",
+              "0x10401",
+              "0xa042",
+              "0x2080"
+            ]
+          },
+          {
+            "word_index": "0x770",
+            "word": "0xaf45",
+            "upper8": "0x57",
+            "context": [
+              "0xddcf",
+              "0x1001",
+              "0xaf45",
+              "0x217e",
+              "0xe144",
+              "0x10641",
+              "0x0",
+              "0x13100"
+            ]
+          },
+          {
+            "word_index": "0x99c",
+            "word": "0xf145",
+            "upper8": "0x78",
+            "context": [
+              "0x1024",
+              "0x4153",
+              "0xf145",
+              "0x1e005",
+              "0x13500",
+              "0xa40e",
+              "0xd9df",
+              "0x14500"
+            ]
+          },
+          {
+            "word_index": "0xb6c",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xa3d0",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x0",
+              "0x1d53b",
+              "0xa64d",
+              "0x2354"
+            ]
+          },
+          {
+            "word_index": "0xd93",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xdda6",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x1e04d",
+              "0x13d00",
+              "0x1e04d",
+              "0x13d00"
+            ]
+          }
+        ],
+        "post_handshake": [
+          {
+            "word_index": "0x78",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x0",
+              "0x10001",
+              "0x1746",
+              "0x74c1",
+              "0x0",
+              "0x0",
+              "0x10001",
+              "0x1e042"
+            ]
+          },
+          {
+            "word_index": "0x682",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x2153",
+              "0xe142",
+              "0x1546",
+              "0x74c5",
+              "0x0",
+              "0x0",
+              "0x10003",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0x74d",
+            "word": "0x12146",
+            "upper8": "0x90",
+            "context": [
+              "0x1614f",
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8"
+            ]
+          },
+          {
+            "word_index": "0x74e",
+            "word": "0x19146",
+            "upper8": "0xc8",
+            "context": [
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8",
+              "0x1a0c4"
+            ]
+          },
+          {
+            "word_index": "0xc22",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0xa18a",
+              "0x1d53b",
+              "0x1546",
+              "0x74c6",
+              "0x21d4",
+              "0x1e014",
+              "0x1e016",
+              "0x10006"
+            ]
+          },
+          {
+            "word_index": "0xe2e",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x1e007",
+              "0xe282",
+              "0x1546",
+              "0x74ca",
+              "0x0",
+              "0x0",
+              "0x10007",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0xfd0",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x162c7",
+              "0x1e3cc",
+              "0x1746",
+              "0x74cb",
+              "0x0",
+              "0x0",
+              "0x1100c",
+              "0xb604"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "017",
+      "identical_ids": [
+        "017",
+        "079"
+      ],
+      "source_sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "matches": {
+        "ready": [
+          {
+            "word_index": "0x28",
+            "word": "0xa11e",
+            "upper8": "0x50",
+            "context": [
+              "0x11000",
+              "0x12084",
+              "0xa11e",
+              "0x1e042",
+              "0x1a084",
+              "0x15080",
+              "0x2042",
+              "0x11401"
+            ]
+          },
+          {
+            "word_index": "0xfa5",
+            "word": "0xa31e",
+            "upper8": "0x51",
+            "context": [
+              "0x1e05a",
+              "0xa2d9",
+              "0xa31e",
+              "0x16d7",
+              "0x0",
+              "0x1e00d",
+              "0x1140d",
+              "0xa3d0"
+            ]
+          },
+          {
+            "word_index": "0xfb7",
+            "word": "0x751e",
+            "upper8": "0x3a",
+            "context": [
+              "0x1100c",
+              "0x1757",
+              "0x751e",
+              "0x0",
+              "0x0",
+              "0x1040b",
+              "0xf2c7",
+              "0xa5cb"
+            ]
+          }
+        ],
+        "request_argument": [
+          {
+            "word_index": "0x53d",
+            "word": "0xb51f",
+            "upper8": "0x5a",
+            "context": [
+              "0x1c66",
+              "0x1dc67",
+              "0xb51f",
+              "0xa505",
+              "0x11005",
+              "0x1e005",
+              "0xb144",
+              "0xa176"
+            ]
+          },
+          {
+            "word_index": "0x9a9",
+            "word": "0x531f",
+            "upper8": "0x29",
+            "context": [
+              "0xa44c",
+              "0x830a",
+              "0x531f",
+              "0x16301",
+              "0xe331",
+              "0xa291",
+              "0xd9a0",
+              "0xa1d3"
+            ]
+          },
+          {
+            "word_index": "0xd1d",
+            "word": "0xdd1f",
+            "upper8": "0x6e",
+            "context": [
+              "0xa2c6",
+              "0x2194",
+              "0xdd1f",
+              "0xa506",
+              "0xe189",
+              "0x10249",
+              "0x1d53b",
+              "0x2254"
+            ]
+          }
+        ],
+        "request_index": [
+          {
+            "word_index": "0x7fa",
+            "word": "0x1120",
+            "upper8": "0x8",
+            "context": [
+              "0xb002",
+              "0xa026",
+              "0x1120",
+              "0xa4e1",
+              "0xa0c0",
+              "0x13000",
+              "0xa40f",
+              "0xdb45"
+            ]
+          }
+        ],
+        "handshake": [
+          {
+            "word_index": "0x1e",
+            "word": "0x1745",
+            "upper8": "0xb",
+            "context": [
+              "0x1d53b",
+              "0x2014",
+              "0x1745",
+              "0x0",
+              "0x0",
+              "0x10401",
+              "0xa042",
+              "0x2080"
+            ]
+          },
+          {
+            "word_index": "0xae",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13300",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1001",
+              "0x0",
+              "0x0"
+            ]
+          },
+          {
+            "word_index": "0xfb",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13300",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1e005",
+              "0x13500",
+              "0xa40e"
+            ]
+          },
+          {
+            "word_index": "0x142",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1000",
+              "0x1d53b",
+              "0x0",
+              "0x102a1",
+              "0x2054"
+            ]
+          },
+          {
+            "word_index": "0x160",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa985",
+              "0x16141",
+              "0xb142",
+              "0xa166",
+              "0x11de"
+            ]
+          },
+          {
+            "word_index": "0x16a",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1000",
+              "0x11ff",
+              "0x0",
+              "0x10255",
+              "0x2154"
+            ]
+          },
+          {
+            "word_index": "0x174",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e1c4",
+              "0x1c101",
+              "0xf13b",
+              "0x1e104",
+              "0x10265"
+            ]
+          },
+          {
+            "word_index": "0x183",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e0c4",
+              "0x1c101",
+              "0xf13b",
+              "0x1ebc4",
+              "0x1c101"
+            ]
+          },
+          {
+            "word_index": "0x19b",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e040",
+              "0xa5c1",
+              "0x16047",
+              "0x1a001",
+              "0xc008"
+            ]
+          },
+          {
+            "word_index": "0x1c9",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1d5e8",
+              "0xa4e4",
+              "0x1d5e4",
+              "0xa4e5",
+              "0xa983"
+            ]
+          },
+          {
+            "word_index": "0x1d6",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa40f",
+              "0xdb88",
+              "0x14100",
+              "0x11fe",
+              "0x1001"
+            ]
+          },
+          {
+            "word_index": "0x214",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x1d504",
+              "0xa4eb",
+              "0x1c66",
+              "0x1e014",
+              "0x0"
+            ]
+          },
+          {
+            "word_index": "0x258",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x1d5b6",
+              "0xa4e9",
+              "0xd264",
+              "0xc040",
+              "0xd262"
+            ]
+          },
+          {
+            "word_index": "0x2e0",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0xa40f",
+              "0xdf8b",
+              "0x1e226",
+              "0xa044",
+              "0x16102"
+            ]
+          },
+          {
+            "word_index": "0x2fa",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x16041",
+              "0xf07f",
+              "0x1d5b6",
+              "0xd301",
+              "0x1d610"
+            ]
+          },
+          {
+            "word_index": "0x32e",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x1e226",
+              "0x1e084",
+              "0x13400",
+              "0xa40f",
+              "0xdb45"
+            ]
+          },
+          {
+            "word_index": "0x333",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x1d610",
+              "0xa4e9",
+              "0x11fe",
+              "0x1d60d",
+              "0xa506"
+            ]
+          },
+          {
+            "word_index": "0x370",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0xa40f",
+              "0xdf8b",
+              "0xa40e",
+              "0xd9be",
+              "0x1e004"
+            ]
+          },
+          {
+            "word_index": "0x3f9",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x1d504",
+              "0xa4eb",
+              "0x1c66",
+              "0x1e014",
+              "0x0"
+            ]
+          },
+          {
+            "word_index": "0x41b",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13400",
+              "0xa40f",
+              "0xdb45",
+              "0x1d5b6",
+              "0xa4e9",
+              "0xd427",
+              "0xc040",
+              "0xd425"
+            ]
+          },
+          {
+            "word_index": "0x467",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1e014",
+              "0x1e500",
+              "0x1d5a4"
+            ]
+          },
+          {
+            "word_index": "0x4e0",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0x1e226",
+              "0x1e085",
+              "0x13500",
+              "0xa40f",
+              "0xdb45"
+            ]
+          },
+          {
+            "word_index": "0x4e5",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0x1b00f",
+              "0xd4c0",
+              "0x5041",
+              "0x1b00f",
+              "0xd4c0"
+            ]
+          },
+          {
+            "word_index": "0x51a",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x10634",
+              "0x510e",
+              "0x16101"
+            ]
+          },
+          {
+            "word_index": "0x548",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0x1e014",
+              "0x1e513",
+              "0xa4c0",
+              "0x10641",
+              "0x10654"
+            ]
+          },
+          {
+            "word_index": "0x5b5",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xacc5",
+              "0x16141",
+              "0xe17a",
+              "0x1c09",
+              "0x0"
+            ]
+          },
+          {
+            "word_index": "0x5e2",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1e0c5",
+              "0x13500",
+              "0x1e005"
+            ]
+          },
+          {
+            "word_index": "0x61a",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0x1e014",
+              "0x0",
+              "0x0",
+              "0x10635",
+              "0x515a"
+            ]
+          },
+          {
+            "word_index": "0x640",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0x1e014",
+              "0xa013",
+              "0x0",
+              "0x10635",
+              "0x5143"
+            ]
+          },
+          {
+            "word_index": "0x699",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0x1e014",
+              "0x1e004",
+              "0xb108",
+              "0xb109",
+              "0x10635"
+            ]
+          },
+          {
+            "word_index": "0x6a6",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1e0c5",
+              "0x13500",
+              "0x1e005"
+            ]
+          },
+          {
+            "word_index": "0x6da",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xacc5",
+              "0x16141",
+              "0xe17a",
+              "0x1c09",
+              "0x0"
+            ]
+          },
+          {
+            "word_index": "0x760",
+            "word": "0xaf45",
+            "upper8": "0x57",
+            "context": [
+              "0xddc0",
+              "0x1001",
+              "0xaf45",
+              "0x217e",
+              "0xe144",
+              "0x10641",
+              "0x0",
+              "0x13100"
+            ]
+          },
+          {
+            "word_index": "0x77a",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1e005",
+              "0x13500",
+              "0xa40e"
+            ]
+          },
+          {
+            "word_index": "0x7ba",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13500",
+              "0xa40f",
+              "0xdb45",
+              "0xa013",
+              "0xad05",
+              "0x514f",
+              "0x11255",
+              "0x1e040"
+            ]
+          },
+          {
+            "word_index": "0x7ea",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1d5a4",
+              "0xc4c5",
+              "0xb4c8"
+            ]
+          },
+          {
+            "word_index": "0x7ff",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1000",
+              "0xa4e2",
+              "0x1e0c0",
+              "0x1c001",
+              "0xf03b"
+            ]
+          },
+          {
+            "word_index": "0x808",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e014",
+              "0x11fe",
+              "0x1e184",
+              "0xe149",
+              "0xa40f"
+            ]
+          },
+          {
+            "word_index": "0x81d",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e014",
+              "0x11fe",
+              "0xac01",
+              "0x2053",
+              "0x11641"
+            ]
+          },
+          {
+            "word_index": "0x84b",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x13100",
+              "0xa40e",
+              "0xd9c6"
+            ]
+          },
+          {
+            "word_index": "0x87b",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x11fe",
+              "0xa040",
+              "0x2013",
+              "0xa022",
+              "0x1e040"
+            ]
+          },
+          {
+            "word_index": "0x883",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x11fe",
+              "0x5048",
+              "0xa040",
+              "0x2013",
+              "0xa022"
+            ]
+          },
+          {
+            "word_index": "0x88c",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x11fe",
+              "0x5048",
+              "0xa040",
+              "0x2013",
+              "0xa022"
+            ]
+          },
+          {
+            "word_index": "0x895",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e02e",
+              "0xa40f",
+              "0xdb88",
+              "0x14000",
+              "0x1000"
+            ]
+          },
+          {
+            "word_index": "0x8ae",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1d5a4",
+              "0xa4e4",
+              "0x1e014"
+            ]
+          },
+          {
+            "word_index": "0x8ef",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1d5a4",
+              "0xa4e4",
+              "0x1e014"
+            ]
+          },
+          {
+            "word_index": "0x917",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0xa40e",
+              "0xd9be",
+              "0x1d5a5",
+              "0xa524",
+              "0x1d5a7"
+            ]
+          },
+          {
+            "word_index": "0x972",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13000",
+              "0xa40f",
+              "0xdb45",
+              "0x1e013",
+              "0xac01",
+              "0x2056",
+              "0x11271",
+              "0xd98c"
+            ]
+          },
+          {
+            "word_index": "0x983",
+            "word": "0xf145",
+            "upper8": "0x78",
+            "context": [
+              "0x1024",
+              "0x4153",
+              "0xf145",
+              "0x1e005",
+              "0x13500",
+              "0xa40e",
+              "0xd9c6",
+              "0x14500"
+            ]
+          },
+          {
+            "word_index": "0x9ca",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0x1d5a4",
+              "0xa4e4",
+              "0xe1c4",
+              "0x1d5a6",
+              "0x11e9"
+            ]
+          },
+          {
+            "word_index": "0x9e3",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0x1e02e",
+              "0xa40f",
+              "0xdb88",
+              "0x14600",
+              "0x13600"
+            ]
+          },
+          {
+            "word_index": "0xb53",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xa3d0",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x0",
+              "0x1d53b",
+              "0xa64d",
+              "0x2354"
+            ]
+          },
+          {
+            "word_index": "0xc7e",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0xa40f",
+              "0xdcbd",
+              "0x1d5a4",
+              "0xa4e4",
+              "0xe204"
+            ]
+          },
+          {
+            "word_index": "0xc99",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0x11fe",
+              "0xa1c6",
+              "0x2193",
+              "0xa1a2",
+              "0x1e046"
+            ]
+          },
+          {
+            "word_index": "0xca1",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0x11fe",
+              "0x51c8",
+              "0xa1c6",
+              "0x2193",
+              "0xa1a2"
+            ]
+          },
+          {
+            "word_index": "0xcaa",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0x11fe",
+              "0x51c8",
+              "0xa1c6",
+              "0x2193",
+              "0xa1a2"
+            ]
+          },
+          {
+            "word_index": "0xcb3",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13600",
+              "0xa40f",
+              "0xdb45",
+              "0x1e02e",
+              "0xa40f",
+              "0xdb88",
+              "0x14600",
+              "0xe23f"
+            ]
+          },
+          {
+            "word_index": "0xd7d",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xdd97",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0xb7cc",
+              "0x1d6d3",
+              "0xe502",
+              "0xa50b"
+            ]
+          },
+          {
+            "word_index": "0xe95",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13b00",
+              "0xa40f",
+              "0xdb45",
+              "0x14b00",
+              "0x0",
+              "0x0",
+              "0xa2d6",
+              "0x14c00"
+            ]
+          },
+          {
+            "word_index": "0xef1",
+            "word": "0xdb45",
+            "upper8": "0x6d",
+            "context": [
+              "0x13b00",
+              "0xa40f",
+              "0xdb45",
+              "0x0",
+              "0x0",
+              "0x0",
+              "0x0",
+              "0xa450"
+            ]
+          }
+        ],
+        "post_handshake": [
+          {
+            "word_index": "0x78",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x0",
+              "0x10001",
+              "0x1746",
+              "0x74c1",
+              "0x0",
+              "0x0",
+              "0x10001",
+              "0x1e042"
+            ]
+          },
+          {
+            "word_index": "0x672",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x2153",
+              "0xe142",
+              "0x1546",
+              "0x74c5",
+              "0x0",
+              "0x0",
+              "0x10003",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0x73d",
+            "word": "0x12146",
+            "upper8": "0x90",
+            "context": [
+              "0x1614f",
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8"
+            ]
+          },
+          {
+            "word_index": "0x73e",
+            "word": "0x19146",
+            "upper8": "0xc8",
+            "context": [
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8",
+              "0x1a0c4"
+            ]
+          },
+          {
+            "word_index": "0xc10",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0xa18a",
+              "0x1d53b",
+              "0x1546",
+              "0x74c6",
+              "0x21d4",
+              "0x1e014",
+              "0x1e016",
+              "0x10006"
+            ]
+          },
+          {
+            "word_index": "0xe1d",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x1e007",
+              "0xe282",
+              "0x1546",
+              "0x74ca",
+              "0x0",
+              "0x0",
+              "0x10007",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0xfbf",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x162c7",
+              "0x1e3cc",
+              "0x1746",
+              "0x74cb",
+              "0x0",
+              "0x0",
+              "0x1100c",
+              "0xb604"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "018",
+      "identical_ids": [
+        "018",
+        "019",
+        "034",
+        "035",
+        "084"
+      ],
+      "source_sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "matches": {
+        "ready": [
+          {
+            "word_index": "0x28",
+            "word": "0xa11e",
+            "upper8": "0x50",
+            "context": [
+              "0x11000",
+              "0x12084",
+              "0xa11e",
+              "0x1e042",
+              "0x1a084",
+              "0x15080",
+              "0x2042",
+              "0x11401"
+            ]
+          },
+          {
+            "word_index": "0xfb9",
+            "word": "0xa31e",
+            "upper8": "0x51",
+            "context": [
+              "0x1e05a",
+              "0xa2d9",
+              "0xa31e",
+              "0x16d7",
+              "0x0",
+              "0x1e00d",
+              "0x1140d",
+              "0xa3d0"
+            ]
+          },
+          {
+            "word_index": "0xfcb",
+            "word": "0x751e",
+            "upper8": "0x3a",
+            "context": [
+              "0x1100c",
+              "0x1757",
+              "0x751e",
+              "0x0",
+              "0x0",
+              "0x1040b",
+              "0xf2c7",
+              "0xa5cb"
+            ]
+          }
+        ],
+        "request_argument": [
+          {
+            "word_index": "0x550",
+            "word": "0xb51f",
+            "upper8": "0x5a",
+            "context": [
+              "0x1c66",
+              "0x1dc67",
+              "0xb51f",
+              "0xa505",
+              "0x11005",
+              "0x1e005",
+              "0xb144",
+              "0xa176"
+            ]
+          },
+          {
+            "word_index": "0x727",
+            "word": "0xd71f",
+            "upper8": "0x6b",
+            "context": [
+              "0x7085",
+              "0x1b4cf",
+              "0xd71f",
+              "0x1e014",
+              "0x0",
+              "0x0",
+              "0x106a7",
+              "0x41c2"
+            ]
+          },
+          {
+            "word_index": "0x9c5",
+            "word": "0x531f",
+            "upper8": "0x29",
+            "context": [
+              "0xa44c",
+              "0x830a",
+              "0x531f",
+              "0x16301",
+              "0xe331",
+              "0xa291",
+              "0xd9bc",
+              "0xa1d3"
+            ]
+          }
+        ],
+        "request_index": [
+          {
+            "word_index": "0x80d",
+            "word": "0x1120",
+            "upper8": "0x8",
+            "context": [
+              "0xb002",
+              "0xa026",
+              "0x1120",
+              "0xa4e1",
+              "0xa0c0",
+              "0x13000",
+              "0xa40f",
+              "0xdb61"
+            ]
+          }
+        ],
+        "handshake": [
+          {
+            "word_index": "0x1e",
+            "word": "0x1745",
+            "upper8": "0xb",
+            "context": [
+              "0x1d53b",
+              "0x2014",
+              "0x1745",
+              "0x0",
+              "0x0",
+              "0x10401",
+              "0xa042",
+              "0x2080"
+            ]
+          },
+          {
+            "word_index": "0x773",
+            "word": "0xaf45",
+            "upper8": "0x57",
+            "context": [
+              "0xddd2",
+              "0x1001",
+              "0xaf45",
+              "0x217e",
+              "0xe144",
+              "0x10641",
+              "0x0",
+              "0x13100"
+            ]
+          },
+          {
+            "word_index": "0x99f",
+            "word": "0xf145",
+            "upper8": "0x78",
+            "context": [
+              "0x1024",
+              "0x4153",
+              "0xf145",
+              "0x1e005",
+              "0x13500",
+              "0xa40e",
+              "0xd9e2",
+              "0x14500"
+            ]
+          },
+          {
+            "word_index": "0xb6f",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xa3d0",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x0",
+              "0x1d53b",
+              "0xa64d",
+              "0x2354"
+            ]
+          },
+          {
+            "word_index": "0xd96",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xdda9",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x1e04d",
+              "0x13d00",
+              "0x1e04d",
+              "0x13d00"
+            ]
+          }
+        ],
+        "post_handshake": [
+          {
+            "word_index": "0x78",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x0",
+              "0x10001",
+              "0x1746",
+              "0x74c1",
+              "0x0",
+              "0x0",
+              "0x10001",
+              "0x1e042"
+            ]
+          },
+          {
+            "word_index": "0x685",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x2153",
+              "0xe142",
+              "0x1546",
+              "0x74c5",
+              "0x0",
+              "0x0",
+              "0x10003",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0x72e",
+            "word": "0xd746",
+            "upper8": "0x6b",
+            "context": [
+              "0x41c2",
+              "0xf1fe",
+              "0xd746",
+              "0xa086",
+              "0xe186",
+              "0x1e00a",
+              "0x15280",
+              "0x19286"
+            ]
+          },
+          {
+            "word_index": "0x750",
+            "word": "0x12146",
+            "upper8": "0x90",
+            "context": [
+              "0x1614f",
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8"
+            ]
+          },
+          {
+            "word_index": "0x751",
+            "word": "0x19146",
+            "upper8": "0xc8",
+            "context": [
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8",
+              "0x1a0c4"
+            ]
+          },
+          {
+            "word_index": "0xc25",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0xa18a",
+              "0x1d53b",
+              "0x1546",
+              "0x74c6",
+              "0x21d4",
+              "0x1e014",
+              "0x1e016",
+              "0x10006"
+            ]
+          },
+          {
+            "word_index": "0xe31",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x1e007",
+              "0xe282",
+              "0x1546",
+              "0x74ca",
+              "0x0",
+              "0x0",
+              "0x10007",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0xfd3",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x162c7",
+              "0x1e3cc",
+              "0x1746",
+              "0x74cb",
+              "0x0",
+              "0x0",
+              "0x1100c",
+              "0xb604"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "026",
+      "identical_ids": [
+        "026"
+      ],
+      "source_sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "matches": {
+        "ready": [
+          {
+            "word_index": "0x28",
+            "word": "0xa11e",
+            "upper8": "0x50",
+            "context": [
+              "0x11000",
+              "0x12084",
+              "0xa11e",
+              "0x1e042",
+              "0x1a084",
+              "0x15080",
+              "0x2042",
+              "0x11401"
+            ]
+          },
+          {
+            "word_index": "0x47f",
+            "word": "0x191e",
+            "upper8": "0xc",
+            "context": [
+              "0x5181",
+              "0xa103",
+              "0x191e",
+              "0xa4c2",
+              "0x9362",
+              "0xa103",
+              "0x70c5",
+              "0x1c0c1"
+            ]
+          },
+          {
+            "word_index": "0x719",
+            "word": "0xd71e",
+            "upper8": "0x6b",
+            "context": [
+              "0xa503",
+              "0x9653",
+              "0xd71e",
+              "0xa40f",
+              "0xdda9",
+              "0xaf42",
+              "0x20be",
+              "0x1e014"
+            ]
+          },
+          {
+            "word_index": "0xf19",
+            "word": "0xa31e",
+            "upper8": "0x51",
+            "context": [
+              "0x1e05a",
+              "0xa2d9",
+              "0xa31e",
+              "0x16d7",
+              "0x0",
+              "0x1e00d",
+              "0x1140d",
+              "0xa3d0"
+            ]
+          },
+          {
+            "word_index": "0xf2b",
+            "word": "0x751e",
+            "upper8": "0x3a",
+            "context": [
+              "0x1100c",
+              "0x1757",
+              "0x751e",
+              "0x0",
+              "0x0",
+              "0x1040b",
+              "0xf2c7",
+              "0xa5cb"
+            ]
+          }
+        ],
+        "request_argument": [
+          {
+            "word_index": "0x524",
+            "word": "0xb51f",
+            "upper8": "0x5a",
+            "context": [
+              "0x1c66",
+              "0x1dc67",
+              "0xb51f",
+              "0xa505",
+              "0x11005",
+              "0x1e005",
+              "0xb144",
+              "0xa176"
+            ]
+          },
+          {
+            "word_index": "0x992",
+            "word": "0x531f",
+            "upper8": "0x29",
+            "context": [
+              "0xa44c",
+              "0x830a",
+              "0x531f",
+              "0x16301",
+              "0xe331",
+              "0xa291",
+              "0xd989",
+              "0xa1d3"
+            ]
+          }
+        ],
+        "request_index": [
+          {
+            "word_index": "0x7e1",
+            "word": "0x1120",
+            "upper8": "0x8",
+            "context": [
+              "0xb002",
+              "0xa026",
+              "0x1120",
+              "0xa4e1",
+              "0xa0c0",
+              "0x13000",
+              "0xa40f",
+              "0xdb2e"
+            ]
+          },
+          {
+            "word_index": "0xdc5",
+            "word": "0xdf20",
+            "upper8": "0x6f",
+            "context": [
+              "0xddc9",
+              "0xa40f",
+              "0xdf20",
+              "0x1e0da",
+              "0x1e05b",
+              "0x1f000",
+              "0x1d6d3",
+              "0xe502"
+            ]
+          }
+        ],
+        "handshake": [
+          {
+            "word_index": "0x1e",
+            "word": "0x1745",
+            "upper8": "0xb",
+            "context": [
+              "0x1d53b",
+              "0x2014",
+              "0x1745",
+              "0x0",
+              "0x0",
+              "0x10401",
+              "0xa042",
+              "0x2080"
+            ]
+          },
+          {
+            "word_index": "0x747",
+            "word": "0xaf45",
+            "upper8": "0x57",
+            "context": [
+              "0xdda9",
+              "0x1001",
+              "0xaf45",
+              "0x217e",
+              "0xe144",
+              "0x10641",
+              "0x0",
+              "0x13100"
+            ]
+          },
+          {
+            "word_index": "0x96c",
+            "word": "0xf145",
+            "upper8": "0x78",
+            "context": [
+              "0x1024",
+              "0x4153",
+              "0xf145",
+              "0x1e005",
+              "0x13500",
+              "0xa40e",
+              "0xd9af",
+              "0x14500"
+            ]
+          },
+          {
+            "word_index": "0xb3c",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xa3d0",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x0",
+              "0x1d53b",
+              "0xa64d",
+              "0x2354"
+            ]
+          },
+          {
+            "word_index": "0xd66",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xdd80",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0xb7cc",
+              "0x1d6d3",
+              "0xe502",
+              "0xa50b"
+            ]
+          }
+        ],
+        "post_handshake": [
+          {
+            "word_index": "0x78",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x0",
+              "0x10001",
+              "0x1746",
+              "0x74c1",
+              "0x0",
+              "0x0",
+              "0x10001",
+              "0x1e042"
+            ]
+          },
+          {
+            "word_index": "0x659",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x2153",
+              "0xe142",
+              "0x1546",
+              "0x74c5",
+              "0x0",
+              "0x0",
+              "0x10003",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0x724",
+            "word": "0x12146",
+            "upper8": "0x90",
+            "context": [
+              "0x1614f",
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8"
+            ]
+          },
+          {
+            "word_index": "0x725",
+            "word": "0x19146",
+            "upper8": "0xc8",
+            "context": [
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8",
+              "0x1a0c4"
+            ]
+          },
+          {
+            "word_index": "0x98c",
+            "word": "0xdd46",
+            "upper8": "0x6e",
+            "context": [
+              "0x13800",
+              "0xa40f",
+              "0xdd46",
+              "0x14a00",
+              "0x1b201",
+              "0x1c241",
+              "0xa44c",
+              "0x830a"
+            ]
+          },
+          {
+            "word_index": "0xbf9",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0xa18a",
+              "0x1d53b",
+              "0x1546",
+              "0x74c6",
+              "0x21d4",
+              "0x1e014",
+              "0x1e016",
+              "0x10006"
+            ]
+          },
+          {
+            "word_index": "0xe06",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x1e007",
+              "0xe282",
+              "0x1546",
+              "0x74ca",
+              "0x0",
+              "0x0",
+              "0x10007",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0xf33",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x162c7",
+              "0x1e3cc",
+              "0x1746",
+              "0x74cb",
+              "0x0",
+              "0x0",
+              "0x1100c",
+              "0xb604"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "086",
+      "identical_ids": [
+        "086"
+      ],
+      "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "matches": {
+        "ready": [
+          {
+            "word_index": "0x28",
+            "word": "0xa11e",
+            "upper8": "0x50",
+            "context": [
+              "0x11000",
+              "0x12084",
+              "0xa11e",
+              "0x1e042",
+              "0x1a084",
+              "0x15080",
+              "0x2042",
+              "0x11401"
+            ]
+          },
+          {
+            "word_index": "0xf9a",
+            "word": "0xa31e",
+            "upper8": "0x51",
+            "context": [
+              "0x1e05a",
+              "0xa2d9",
+              "0xa31e",
+              "0x16d7",
+              "0x0",
+              "0x1e00d",
+              "0x1140d",
+              "0xa3d0"
+            ]
+          },
+          {
+            "word_index": "0xfac",
+            "word": "0x751e",
+            "upper8": "0x3a",
+            "context": [
+              "0x1100c",
+              "0x1757",
+              "0x751e",
+              "0x0",
+              "0x0",
+              "0x1040b",
+              "0xf2c7",
+              "0xa5cb"
+            ]
+          }
+        ],
+        "request_argument": [
+          {
+            "word_index": "0x53a",
+            "word": "0xb51f",
+            "upper8": "0x5a",
+            "context": [
+              "0x1c66",
+              "0x1dc67",
+              "0xb51f",
+              "0xa505",
+              "0x11005",
+              "0x1e005",
+              "0xb144",
+              "0xa176"
+            ]
+          },
+          {
+            "word_index": "0x9a6",
+            "word": "0x531f",
+            "upper8": "0x29",
+            "context": [
+              "0xa44c",
+              "0x830a",
+              "0x531f",
+              "0x16301",
+              "0xe331",
+              "0xa291",
+              "0xd99d",
+              "0xa1d3"
+            ]
+          }
+        ],
+        "request_index": [
+          {
+            "word_index": "0x7f7",
+            "word": "0x1120",
+            "upper8": "0x8",
+            "context": [
+              "0xb002",
+              "0xa026",
+              "0x1120",
+              "0xa4e1",
+              "0xa0c0",
+              "0x13000",
+              "0xa40f",
+              "0xdb42"
+            ]
+          }
+        ],
+        "handshake": [
+          {
+            "word_index": "0x1e",
+            "word": "0x1745",
+            "upper8": "0xb",
+            "context": [
+              "0x1d53b",
+              "0x2014",
+              "0x1745",
+              "0x0",
+              "0x0",
+              "0x10401",
+              "0xa042",
+              "0x2080"
+            ]
+          },
+          {
+            "word_index": "0x75d",
+            "word": "0xaf45",
+            "upper8": "0x57",
+            "context": [
+              "0xddb3",
+              "0x1001",
+              "0xaf45",
+              "0x217e",
+              "0xe144",
+              "0x10641",
+              "0x0",
+              "0x13100"
+            ]
+          },
+          {
+            "word_index": "0x980",
+            "word": "0xf145",
+            "upper8": "0x78",
+            "context": [
+              "0x1024",
+              "0x4153",
+              "0xf145",
+              "0x1e005",
+              "0x13500",
+              "0xa40e",
+              "0xd9c3",
+              "0x14500"
+            ]
+          },
+          {
+            "word_index": "0xb50",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xa3d0",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x0",
+              "0x1d53b",
+              "0xa64d",
+              "0x2354"
+            ]
+          },
+          {
+            "word_index": "0xd77",
+            "word": "0x6345",
+            "upper8": "0x31",
+            "context": [
+              "0xdd8a",
+              "0x1e00d",
+              "0x6345",
+              "0x1122d",
+              "0x1e04d",
+              "0x13d00",
+              "0x1e04d",
+              "0x13d00"
+            ]
+          }
+        ],
+        "post_handshake": [
+          {
+            "word_index": "0x78",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x0",
+              "0x10001",
+              "0x1746",
+              "0x74c1",
+              "0x0",
+              "0x0",
+              "0x10001",
+              "0x1e042"
+            ]
+          },
+          {
+            "word_index": "0x66f",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x2153",
+              "0xe142",
+              "0x1546",
+              "0x74c5",
+              "0x0",
+              "0x0",
+              "0x10003",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0x73a",
+            "word": "0x12146",
+            "upper8": "0x90",
+            "context": [
+              "0x1614f",
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8"
+            ]
+          },
+          {
+            "word_index": "0x73b",
+            "word": "0x19146",
+            "upper8": "0xc8",
+            "context": [
+              "0x4141",
+              "0x12146",
+              "0x19146",
+              "0x6141",
+              "0x13000",
+              "0x1e043",
+              "0x60c8",
+              "0x1a0c4"
+            ]
+          },
+          {
+            "word_index": "0xc06",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0xa18a",
+              "0x1d53b",
+              "0x1546",
+              "0x74c6",
+              "0x21d4",
+              "0x1e014",
+              "0x1e016",
+              "0x10006"
+            ]
+          },
+          {
+            "word_index": "0xe12",
+            "word": "0x1546",
+            "upper8": "0xa",
+            "context": [
+              "0x1e007",
+              "0xe282",
+              "0x1546",
+              "0x74ca",
+              "0x0",
+              "0x0",
+              "0x10007",
+              "0x1d60a"
+            ]
+          },
+          {
+            "word_index": "0xfb4",
+            "word": "0x1746",
+            "upper8": "0xb",
+            "context": [
+              "0x162c7",
+              "0x1e3cc",
+              "0x1746",
+              "0x74cb",
+              "0x0",
+              "0x0",
+              "0x1100c",
+              "0xb604"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "confirmed": [
+    "Original queue initializer replaces five poisoned fields: ready=1, other four=0.",
+    "Stores observed before original STR instructions; final memory checked after return.",
+    "Low9(0x01745)*4=0x514 and low9(0x01746)*4=0x518 are arithmetic identities."
+  ],
+  "hypotheses": [
+    "Some controller words may use a low9 word offset relative to the ARM shared queue.",
+    "The 0x01745,0,0,0x10401 sequence may relate to handshake, but its data flow and instruction boundaries are unknown."
+  ],
+  "limits": [
+    "Partial reset and explicit queue initializer invocation, not continuous startup.",
+    "All classes matching low9 are retained, including likely control-transfer operands; numerical matches can be accidental.",
+    "No instruction class is assigned load/store behavior, register operands, pipeline delay or memory window.",
+    "No native candidate transfer, controller execution, positive handshake, physical transfer, persistence or cold reload established."
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "pid": 13684,
+  "exe": "F:\\XGecu_prog\\OR\\Xgpro.exe",
+  "memory_patches": false,
+  "pin_detect": true,
+  "firmware": "BGA153 ISP1 V4",
+  "windows": [
+    {
+      "hwnd": 17568412,
+      "title": "Xgpro v13.16",
+      "controls": [
+        {
+          "hwnd": 5574418,
+          "id": 59648,
+          "class": "#32770",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 6821040,
+          "id": 1000,
+          "class": "SysListView32",
+          "text": "List1",
+          "enabled": true
+        },
+        {
+          "hwnd": 4658268,
+          "id": 0,
+          "class": "SysHeader32",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 5246066,
+          "id": 1030,
+          "class": "Button",
+          "text": "AUTO-EMMC_4B_1.8V @BGA153",
+          "enabled": true
+        },
+        {
+          "hwnd": 11670320,
+          "id": 1290,
+          "class": "Button",
+          "text": "ZIF/SP.ADP",
+          "enabled": true
+        },
+        {
+          "hwnd": 6752826,
+          "id": 1291,
+          "class": "Button",
+          "text": "ICSP port",
+          "enabled": false
+        },
+        {
+          "hwnd": 18220770,
+          "id": 1258,
+          "class": "Button",
+          "text": "8 Bits",
+          "enabled": false
+        },
+        {
+          "hwnd": 4720428,
+          "id": 1259,
+          "class": "Button",
+          "text": "16 Bits",
+          "enabled": false
+        },
+        {
+          "hwnd": 8983500,
+          "id": 1024,
+          "class": "Button",
+          "text": "ALL",
+          "enabled": false
+        },
+        {
+          "hwnd": 10879182,
+          "id": 1023,
+          "class": "Button",
+          "text": "Sect",
+          "enabled": false
+        },
+        {
+          "hwnd": 14353678,
+          "id": 1274,
+          "class": "Button",
+          "text": "Select IC",
+          "enabled": true
+        },
+        {
+          "hwnd": 9244760,
+          "id": 1135,
+          "class": "Static",
+          "text": "IC Size:",
+          "enabled": true
+        },
+        {
+          "hwnd": 8981082,
+          "id": 1008,
+          "class": "Static",
+          "text": " Auto 0GB - 256GB",
+          "enabled": true
+        },
+        {
+          "hwnd": 8983170,
+          "id": 1278,
+          "class": "Button",
+          "text": "Options",
+          "enabled": true
+        },
+        {
+          "hwnd": 7934506,
+          "id": 1277,
+          "class": "Static",
+          "text": "ChipType:",
+          "enabled": true
+        },
+        {
+          "hwnd": 8521514,
+          "id": 1034,
+          "class": "Static",
+          "text": "ChkSum:",
+          "enabled": true
+        },
+        {
+          "hwnd": 10488746,
+          "id": 1125,
+          "class": "Static",
+          "text": "EMMC",
+          "enabled": true
+        },
+        {
+          "hwnd": 5179870,
+          "id": 1124,
+          "class": "Static",
+          "text": "Not Used",
+          "enabled": true
+        },
+        {
+          "hwnd": 15601044,
+          "id": 1400,
+          "class": "Button",
+          "text": "Erase before",
+          "enabled": false
+        },
+        {
+          "hwnd": 10883820,
+          "id": 1405,
+          "class": "Button",
+          "text": "Verify after",
+          "enabled": false
+        },
+        {
+          "hwnd": 4852244,
+          "id": 1081,
+          "class": "Edit",
+          "text": "",
+          "enabled": false
+        },
+        {
+          "hwnd": 12913548,
+          "id": 1082,
+          "class": "Edit",
+          "text": "",
+          "enabled": false
+        },
+        {
+          "hwnd": 14292568,
+          "id": 1269,
+          "class": "Static",
+          "text": "->",
+          "enabled": true
+        },
+        {
+          "hwnd": 12256286,
+          "id": 1423,
+          "class": "Button",
+          "text": "Skip Blank",
+          "enabled": false
+        },
+        {
+          "hwnd": 13372454,
+          "id": 1279,
+          "class": "Static",
+          "text": "Addr.Range:",
+          "enabled": false
+        },
+        {
+          "hwnd": 127601542,
+          "id": 1076,
+          "class": "Button",
+          "text": "Others",
+          "enabled": true
+        },
+        {
+          "hwnd": 6294628,
+          "id": 1268,
+          "class": "Static",
+          "text": "0x",
+          "enabled": true
+        },
+        {
+          "hwnd": 23402214,
+          "id": 1433,
+          "class": "ScrollBar",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 12390750,
+          "id": 1434,
+          "class": "Button",
+          "text": "Blank Check",
+          "enabled": false
+        },
+        {
+          "hwnd": 3544206,
+          "id": 1436,
+          "class": "Button",
+          "text": "Auto SN_NUM",
+          "enabled": false
+        },
+        {
+          "hwnd": 3345746,
+          "id": 1443,
+          "class": "Button",
+          "text": "Check ID",
+          "enabled": false
+        },
+        {
+          "hwnd": 5244670,
+          "id": 1276,
+          "class": "Button",
+          "text": "Set Interface",
+          "enabled": true
+        },
+        {
+          "hwnd": 8524886,
+          "id": 1126,
+          "class": "Button",
+          "text": "IC Information (No Project opened)",
+          "enabled": true
+        },
+        {
+          "hwnd": 1184730,
+          "id": 1036,
+          "class": "Static",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 50334680,
+          "id": 1145,
+          "class": "Button",
+          "text": "ICSP_VCC Enable",
+          "enabled": false
+        },
+        {
+          "hwnd": 8000436,
+          "id": 1203,
+          "class": "Button",
+          "text": "V",
+          "enabled": true
+        },
+        {
+          "hwnd": 28771590,
+          "id": 1422,
+          "class": "Button",
+          "text": "Pin Detect",
+          "enabled": true
+        },
+        {
+          "hwnd": 6031136,
+          "id": 1241,
+          "class": "Button",
+          "text": "Clear",
+          "enabled": true
+        },
+        {
+          "hwnd": 15404932,
+          "id": 1261,
+          "class": "ListBox",
+          "text": "",
+          "enabled": true,
+          "items": [
+            "",
+            "*************************************************",
+            " 1 Programmer Connected.",
+            "*************************************************",
+            "  Device 1: T48 [TL866-3G] Ver: 00.01.39",
+            "       USB POWER VOLTAGE: 05.02V",
+            "       USB SPEED MODE: USB2.0 HS 480MHZ",
+            "",
+            "*************************************************",
+            "",
+            "  < Analysis  IC >",
+            "",
+            "Adapter:  ADP_EMMC_BGA153  ......OK",
+            "    Pin Detected Passed.",
+            "",
+            "      **********************************",
+            "      * Clock Frequence is 8.000 MHZ   *",
+            "      **********************************",
+            "",
+            "      1..Emmc Initialization ......",
+            "             OCR register : C0FF8080",
+            "      2..Read device CID .......Successed",
+            "      3..Read device CSD .......Successed",
+            "      4..Read device ECSD ......Successed",
+            "",
+            "  <1> -- Production Info.and Device life time--",
+            "",
+            "      MID          : 11",
+            "      PNM          : 064G02",
+            "      Product Date : 12-2019",
+            "      Version      : MMC V5.1",
+            "",
+            "      Device life time Type A : 0%-10% device life time used  ",
+            "      Device life time Type B : 0%-10% device life time used  ",
+            "      Device life time (PRE_EOL_INFO) : Normal",
+            "",
+            "      High Speed Support - DEVICE_TYPE[196]",
+            "",
+            "      High-Speed eMMC at 26 MHz     : YES",
+            "      High-Speed eMMC at 52 MHz     : YES",
+            "      High-Speed DDR eMMC at 52 MHz - 1.8V or 3V I/O  : YES",
+            "      High-Speed DDR eMMC at 52 MHz - 1.2V I/O        : NO",
+            "      HS200 SDR      - 1.8V I/O        : YES",
+            "      HS200 SDR      - 1.2V I/O        : NO",
+            "      HS400 DDR      - 1.8V I/O        : YES",
+            "      HS400 DDR      - 1.2V I/O        : NO",
+            "      HS400 STROBE_SUPPORT[184]        : YES",
+            "",
+            "  <2> -- Partition Size Info.--",
+            "",
+            "      BOOT1 SIZE   : 8192 KB",
+            "      BOOT2 SIZE   : 8192 KB",
+            "      RPMB SIZE    : 4096 KB",
+            "      GPP1 SIZE    : 0 KB",
+            "      GPP2 SIZE    : 0 KB",
+            "      GPP3 SIZE    : 0 KB",
+            "      GPP4 SIZE    : 0 KB",
+            "      USER SIZE    : 59640 MB",
+            "                      ( 0x 0E_8F80_0000 )",
+            "",
+            "  <3> -- RPMB Security and Password --",
+            "",
+            "      Authentication Key not yet programmed, RPMB not used",
+            "",
+            "      Password Protect Features : YES",
+            "      Password Protected        : Not Locked",
+            "",
+            "  <4> -- Write Protection --",
+            "",
+            "      ERASE_GROUP_DEF          : 00",
+            "      Disable  PERM_WP_PROTECT : No",
+            "      User Permanent protection: Enable",
+            "      Whole Chip Permanent Protect  : Not protected",
+            "      Whole Chip Temporary Protect  : Not protected",
+            "      BOOT1 Write Protection Status : Not protected",
+            "      BOOT2 Write Protection Status : Not protected",
+            "",
+            "      Write Protect Group Size : 0x800000 ( 8192 KB )",
+            "",
+            "      User Write Protection Group (0=Not Protected  TE=Temp Protected  PO=Power On Protected  PE=Permanently Protected)",
+            "      ----------------------------------------------------------------------------------------------------------------------",
+            "       WPG  Start Addr.   0  1  2  3  4  5  6  7  8  9  10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31",
+            "      ----------------------------------------------------------------------------------------------------------------------",
+            "      00000 00-00000000   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  ",
+            "      00032 00-10000000   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  ",
+            "",
+            "      ..............",
+            "",
+            "      07424 0E-80000000   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  ",
+            "      ----------------------------------------------------------------------------------------------------------------------",
+            "      USER Partiton --- Not any Write Protected . Total Write Protect Groups : 7455",
+            "",
+            "",
+            "  <5> -- other Informations --",
+            "",
+            "      MAX_READ_BL_LEN   : 512 bytes",
+            "      MAX_WRITE_BL_LEN  : 512 bytes",
+            "      MAX_TRAN_SPEED    : 55.000 MHZ (Normal Mode)",
+            "",
+            "      BOOT_BUS_CONDITIONS[177]    : 00",
+            "      BOOT_CONFIG_PROT[178]       : 00",
+            "      PARTITION_CONFIG[179]       : 38",
+            "      RST_n_FUNCTION[162]         : 01",
+            "      PARTITIONING_SUPPORT[160]   : 07",
+            "",
+            "      ENH_START_ADDR              : 00000000",
+            "      ENH_SIZE_MULT               : 000000",
+            "      MAX_ENH_SIZE_MULT           : 0009B6",
+            "      PARTITIONS_ATTRIBUTE        : 00",
+            "      WR_REL_SET                  : 00",
+            "      WR_REL_PARAM                : 15",
+            "      PARTITION_SETTING_COMPLETED : 00",
+            "",
+            "      HC_WP_GRP_SIZE    : 16",
+            "      HC_ERASE_GRP_SIZE : 1",
+            "      WP_GRP_ENABLE     : 1",
+            "      WP_GRP_SIZE       : 15",
+            "      ERASE_GRP_MULT    : 31",
+            "      ERASE_GRP_SIZE    : 31",
+            "      CCC               : 08F5",
+            "      DSR implemented   : 0",
+            "      PARTITION_ACCESS  : 110 ms",
+            "      ERASED_MEM_CONT   : 00",
+            "      DYNCAP_NEEDED     : 00",
+            "      SECURE_WP_INFO    : 01",
+            "      SEC_ERASE_MULT    : F7",
+            "      ERASE_TIMEOUT_MULT: 11",
+            "      NATIVE_SECTOR_SIZE: 00 (512B)",
+            "      INI_TIMEOUT_AP    : 10000 ms",
+            "      INI_TIMEOUT_EMU       : 0 ms",
+            "",
+            "  <6> -- Result -- View More Information in ECSD and CSD ",
+            "      ----------------------------------------------------------------------------------------------------------------------",
+            "",
+            "      1 . BOOT1 Partition Not be Permanent write-protected, it can be Read or Edited or Erased.",
+            "      2 . BOOT2 Partition Not be Permanent write-protected, it can be Read or Edited or Erased.",
+            "      3 . GPP1 GPP2 GPP3 GPP4 The Partition Invalid",
+            "      4 . USER  Partition Not be Permanent write-protected, it can be Read or Edited or Erased.",
+            "      5 . RPMB  Partition is Blank, not be Used.",
+            "      6 . This chip's content can be completely copied to another chip .",
+            "",
+            "      ----------------------------------------------------------------------------------------------------------------------",
+            ""
+          ]
+        },
+        {
+          "hwnd": 9705422,
+          "id": 1272,
+          "class": "SysTabControl32",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 13372112,
+          "id": 1111,
+          "class": "Static",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 12517616,
+          "id": 1454,
+          "class": "Static",
+          "text": "Vcc Current Imax:",
+          "enabled": true
+        },
+        {
+          "hwnd": 5767282,
+          "id": 1455,
+          "class": "ComboBox",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 14882364,
+          "id": 1242,
+          "class": "Button",
+          "text": "Save Log",
+          "enabled": true
+        },
+        {
+          "hwnd": 7799526,
+          "id": 8028,
+          "class": "msctls_progress32",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 14617784,
+          "id": 8924,
+          "class": "Button",
+          "text": "Analysys IC",
+          "enabled": true
+        },
+        {
+          "hwnd": 9113228,
+          "id": 59392,
+          "class": "ToolbarWindow32",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 3542604,
+          "id": 59393,
+          "class": "msctls_statusbar32",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 11143148,
+          "id": 8024,
+          "class": "Static",
+          "text": "Default Programmer(1): T48 [TL866-3G]",
+          "enabled": true
+        },
+        {
+          "hwnd": 16323590,
+          "id": 59419,
+          "class": "AfxControlBar140s",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 58327286,
+          "id": 59422,
+          "class": "AfxControlBar140s",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 2756740,
+          "id": 59420,
+          "class": "AfxControlBar140s",
+          "text": "",
+          "enabled": true
+        },
+        {
+          "hwnd": 9180768,
+          "id": 59421,
+          "class": "AfxControlBar140s",
+          "text": "",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

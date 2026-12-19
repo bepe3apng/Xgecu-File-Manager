@@ -1,0 +1,52 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "mapping_constraints": [
+    {
+      "file": "0x8384",
+      "runtime": "0x350c",
+      "names_pointer": "0x165a4",
+      "names_file": "0x1b41c"
+    },
+    {
+      "file": "0x848e",
+      "runtime": "0x3616",
+      "names_pointer": "0x165a4",
+      "names_file": "0x1b41c"
+    },
+    {
+      "handler_call": "0x1f6de",
+      "save": "0xf9e4",
+      "save_file": "0x1485c"
+    }
+  ],
+  "loader_literals": {
+    "main_file_0x8000_destination": "0x3188",
+    "candidate_OV06_file_0x35000_destination": "0x1ec48"
+  },
+  "staged_original_handler": {
+    "entry": "0x1f6a4",
+    "stopped_at_save": [
+      "0xf9e4"
+    ],
+    "request_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "context_result_hex": "0100000024051123200115272c0d192b28091d2f34150133301105373c1d093b38190d3f",
+    "xor": "0x20130424",
+    "instructions_limit": 10000
+  },
+  "original_veneer": {
+    "entry": "0x15b02",
+    "stopped_before_external_body": [
+      "0x2001cecc"
+    ]
+  },
+  "limitations": [
+    "Main map supported independently by two absolute name-table lookups and boot destination literal.",
+    "OV06 map supported by relative-call agreement and boot destination literal; selection of that destination for this container record still needs tracing.",
+    "Main and overlay bytes explicitly staged; no loader completion or storage response simulated.",
+    "Context pointer, request, zero slot index and request flag 0x80 explicitly prepared.",
+    "No full save execution, NAND write, CID route, persistence or cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

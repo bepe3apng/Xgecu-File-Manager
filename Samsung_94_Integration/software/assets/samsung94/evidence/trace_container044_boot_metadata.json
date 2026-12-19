@@ -1,0 +1,149 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "scenarios": [
+    {
+      "entry": "0x1982e",
+      "pc": "0x30000",
+      "instructions": 900,
+      "boundaries": [],
+      "error": null,
+      "tail": [
+        "0x198cc",
+        "0x198d0",
+        "0x198d2",
+        "0x198d4",
+        "0x198d8",
+        "0x198cc",
+        "0x198d0",
+        "0x198d2",
+        "0x198d4",
+        "0x198d8",
+        "0x198cc",
+        "0x198d0",
+        "0x198d2",
+        "0x198d4",
+        "0x198d8",
+        "0x198cc",
+        "0x198d0",
+        "0x198d2",
+        "0x198d4",
+        "0x198d8",
+        "0x198da",
+        "0x198de",
+        "0x198e2",
+        "0x1982a"
+      ],
+      "metadata_first_112_bytes": "424f4f54ffffffffffffffffffffffff00000000000000000000000000000000ffffffffff0100040100000000ff000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "metadata_cursor": "00ff0001",
+      "geometry": "0000000000000000000000000000000000000000000000000000000000000000",
+      "metadata_context_pointer": "0x20000000",
+      "queried_geometry_helper": false,
+      "most_frequent": [
+        [
+          "0x256a",
+          160
+        ],
+        [
+          "0x256c",
+          160
+        ],
+        [
+          "0x2570",
+          160
+        ],
+        [
+          "0x2574",
+          160
+        ],
+        [
+          "0x2578",
+          160
+        ],
+        [
+          "0x198cc",
+          4
+        ]
+      ]
+    },
+    {
+      "entry": "0x1948c",
+      "pc": "0x193fc",
+      "instructions": 23,
+      "boundaries": [
+        {
+          "kind": "unmodeled_access",
+          "pc": "0x193fc",
+          "address": "0x4000a010",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "tail": [
+        "0x1948c",
+        "0x1948e",
+        "0x19490",
+        "0x19492",
+        "0x19494",
+        "0x1947c",
+        "0x1947e",
+        "0x19480",
+        "0x19482",
+        "0x19484",
+        "0x1e770",
+        "0x1e772",
+        "0x1e776",
+        "0x1e778",
+        "0x1e77a",
+        "0x19488",
+        "0x1948a",
+        "0x19498",
+        "0x1949a",
+        "0x193f6",
+        "0x193f8",
+        "0x193fa",
+        "0x193fc"
+      ],
+      "metadata_first_112_bytes": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "metadata_cursor": "00000000",
+      "geometry": "0000000000000000000000000000000000000000000000000000000000000000",
+      "metadata_context_pointer": "0x0",
+      "queried_geometry_helper": false,
+      "most_frequent": [
+        [
+          "0x1948c",
+          1
+        ],
+        [
+          "0x1948e",
+          1
+        ],
+        [
+          "0x19490",
+          1
+        ],
+        [
+          "0x19492",
+          1
+        ],
+        [
+          "0x19494",
+          1
+        ],
+        [
+          "0x1947c",
+          1
+        ]
+      ]
+    }
+  ],
+  "limitations": [
+    "Original boot/main/OV04 bytes explicitly staged; this does not execute the overlay loader.",
+    "RAM and geometry initially zero; no fabricated device response, completion, interrupt or storage behavior.",
+    "BOOT initializer results with zero geometry are diagnostic and do not establish valid device geometry.",
+    "No reference continuation used; no persistent write, cold reload, CID route or RPMB reset established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

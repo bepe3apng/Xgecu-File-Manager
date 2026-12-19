@@ -1,0 +1,18 @@
+{
+  "id": "075",
+  "label": "KMQ820013M-B419_16GB@BGA221.bin",
+  "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+  "format_marker": "VPX0",
+  "bytes": 258064,
+  "header": "bebabeba56505830070000000000710018071113000001000000000001000000",
+  "entropy_first64k": 7.6022,
+  "entropy_payload": 7.9464,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

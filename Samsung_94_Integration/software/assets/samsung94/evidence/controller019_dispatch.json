@@ -1,0 +1,704 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "238b8352f9a80ab0c339251b86633c162fa527103d9d70659ff2c1816e4397e8",
+  "status": "PARTIAL_ARM_DOORBELL_VERIFIED_CONTROLLER_DISPATCH_HYPOTHESIS",
+  "candidate_packed_sha256": "3187c2311fee81ca7047d8e4a477c1d441370b289e74f7ca4a30c7b31a3a4e0b",
+  "parameter": "0x37",
+  "arm_doorbell_writes": [
+    {
+      "pc": "0x5535e",
+      "address": "0x4001a148",
+      "value": "0x0"
+    },
+    {
+      "pc": "0x5536c",
+      "address": "0x4001a148",
+      "value": "0xc7"
+    }
+  ],
+  "handshake": 0,
+  "candidate_slots": [
+    {
+      "internal_type": 0,
+      "word_index": "0x37",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 1,
+      "word_index": "0x38",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 2,
+      "word_index": "0x39",
+      "word": "0xd8bc",
+      "upper5": "0xd",
+      "low12": "0x8bc",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e080",
+        "0x13000",
+        "0xa40f",
+        "0xdb61"
+      ]
+    },
+    {
+      "internal_type": 3,
+      "word_index": "0x3a",
+      "word": "0xd462",
+      "upper5": "0xd",
+      "low12": "0x462",
+      "candidate_target_prefix": [
+        "0x1e014",
+        "0x0",
+        "0x0",
+        "0x106f0",
+        "0xc003",
+        "0x116f0"
+      ]
+    },
+    {
+      "internal_type": 4,
+      "word_index": "0x3b",
+      "word": "0xd1f1",
+      "upper5": "0xd",
+      "low12": "0x1f1",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x16af",
+        "0x1d6ae",
+        "0xa4c4",
+        "0x1b101"
+      ]
+    },
+    {
+      "internal_type": 5,
+      "word_index": "0x3c",
+      "word": "0xd0a5",
+      "upper5": "0xd",
+      "low12": "0xa5",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1001",
+        "0x1e003",
+        "0x1e500",
+        "0x11623"
+      ]
+    },
+    {
+      "internal_type": 6,
+      "word_index": "0x3d",
+      "word": "0xd7da",
+      "upper5": "0xd",
+      "low12": "0x7da",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e014",
+        "0x1e043",
+        "0x0",
+        "0x10635"
+      ]
+    },
+    {
+      "internal_type": 7,
+      "word_index": "0x3e",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 8,
+      "word_index": "0x3f",
+      "word": "0xd925",
+      "upper5": "0xd",
+      "low12": "0x925",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e080",
+        "0x13000",
+        "0xa40f",
+        "0xdb61"
+      ]
+    },
+    {
+      "internal_type": 9,
+      "word_index": "0x40",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 10,
+      "word_index": "0x41",
+      "word": "0xd84f",
+      "upper5": "0xd",
+      "low12": "0x84f",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e014",
+        "0x0",
+        "0x0",
+        "0x10631"
+      ]
+    },
+    {
+      "internal_type": 11,
+      "word_index": "0x42",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 12,
+      "word_index": "0x43",
+      "word": "0xd13d",
+      "upper5": "0xd",
+      "low12": "0x13d",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e040",
+        "0x13000",
+        "0xa40f",
+        "0xdb61"
+      ]
+    },
+    {
+      "internal_type": 13,
+      "word_index": "0x44",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 14,
+      "word_index": "0x45",
+      "word": "0xd196",
+      "upper5": "0xd",
+      "low12": "0x196",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e080",
+        "0x13000",
+        "0xa40f",
+        "0xdb61"
+      ]
+    },
+    {
+      "internal_type": 15,
+      "word_index": "0x46",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 16,
+      "word_index": "0x47",
+      "word": "0xd8fd",
+      "upper5": "0xd",
+      "low12": "0x8fd",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x1e080",
+        "0x13000",
+        "0xa40f",
+        "0xdb61"
+      ]
+    },
+    {
+      "internal_type": 17,
+      "word_index": "0x48",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 18,
+      "word_index": "0x49",
+      "word": "0xd50f",
+      "upper5": "0xd",
+      "low12": "0x50f",
+      "candidate_target_prefix": [
+        "0x1e014",
+        "0x0",
+        "0x0",
+        "0x106f0",
+        "0x16008",
+        "0xe007"
+      ]
+    },
+    {
+      "internal_type": 19,
+      "word_index": "0x4a",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 20,
+      "word_index": "0x4b",
+      "word": "0xd78a",
+      "upper5": "0xd",
+      "low12": "0x78a",
+      "candidate_target_prefix": [
+        "0x1e085",
+        "0x13500",
+        "0xa40f",
+        "0xdb61",
+        "0xa40e",
+        "0xd9da"
+      ]
+    },
+    {
+      "internal_type": 21,
+      "word_index": "0x4c",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 22,
+      "word_index": "0x4d",
+      "word": "0xd3eb",
+      "upper5": "0xd",
+      "low12": "0x3eb",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x16af",
+        "0x1d6ae",
+        "0xa4c4",
+        "0x1b101"
+      ]
+    },
+    {
+      "internal_type": 23,
+      "word_index": "0x4e",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 24,
+      "word_index": "0x4f",
+      "word": "0xd874",
+      "upper5": "0xd",
+      "low12": "0x874",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0xa40f",
+        "0xdd89",
+        "0xa40f",
+        "0xdcd6"
+      ]
+    },
+    {
+      "internal_type": 25,
+      "word_index": "0x50",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 26,
+      "word_index": "0x51",
+      "word": "0xd462",
+      "upper5": "0xd",
+      "low12": "0x462",
+      "candidate_target_prefix": [
+        "0x1e014",
+        "0x0",
+        "0x0",
+        "0x106f0",
+        "0xc003",
+        "0x116f0"
+      ]
+    },
+    {
+      "internal_type": 27,
+      "word_index": "0x52",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 28,
+      "word_index": "0x53",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 29,
+      "word_index": "0x54",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 30,
+      "word_index": "0x55",
+      "word": "0xd1f1",
+      "upper5": "0xd",
+      "low12": "0x1f1",
+      "candidate_target_prefix": [
+        "0xa40e",
+        "0xdc64",
+        "0x16af",
+        "0x1d6ae",
+        "0xa4c4",
+        "0x1b101"
+      ]
+    },
+    {
+      "internal_type": 31,
+      "word_index": "0x56",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 32,
+      "word_index": "0x57",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 33,
+      "word_index": "0x58",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 34,
+      "word_index": "0x59",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 35,
+      "word_index": "0x5a",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 36,
+      "word_index": "0x5b",
+      "word": "0xd8db",
+      "upper5": "0xd",
+      "low12": "0x8db",
+      "candidate_target_prefix": [
+        "0x1e002",
+        "0x1d5f0",
+        "0xa4c4",
+        "0x13200",
+        "0xa40e",
+        "0xdc89"
+      ]
+    },
+    {
+      "internal_type": 37,
+      "word_index": "0x5c",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 38,
+      "word_index": "0x5d",
+      "word": "0xd770",
+      "upper5": "0xd",
+      "low12": "0x770",
+      "candidate_target_prefix": [
+        "0xa40f",
+        "0xddd2",
+        "0x1001",
+        "0xaf45",
+        "0x217e",
+        "0xe144"
+      ]
+    },
+    {
+      "internal_type": 39,
+      "word_index": "0x5e",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 40,
+      "word_index": "0x5f",
+      "word": "0xd36d",
+      "upper5": "0xd",
+      "low12": "0x36d",
+      "candidate_target_prefix": [
+        "0x1e044",
+        "0x13400",
+        "0xa40f",
+        "0xdb61",
+        "0xa40f",
+        "0xdf9f"
+      ]
+    },
+    {
+      "internal_type": 41,
+      "word_index": "0x60",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    },
+    {
+      "internal_type": 42,
+      "word_index": "0x61",
+      "word": "0xd0f8",
+      "upper5": "0xd",
+      "low12": "0xf8",
+      "candidate_target_prefix": [
+        "0x1e083",
+        "0x13300",
+        "0xa40f",
+        "0xdb61",
+        "0xa40e",
+        "0xd9da"
+      ]
+    },
+    {
+      "internal_type": 43,
+      "word_index": "0x62",
+      "word": "0x1e0db",
+      "upper5": "0x1e",
+      "low12": "0xdb",
+      "candidate_target_prefix": [
+        "0xa042",
+        "0x16081",
+        "0xa091",
+        "0x40d",
+        "0xa014",
+        "0x1d5ae"
+      ]
+    }
+  ],
+  "upper_d_count": 342,
+  "upper_d_distinct_low12": 134,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "confirmed": [
+    "Original ARM 0x55342..0x55378 writes zero then 0xc7 to 0x4001a148 with original parameter 0x37.",
+    "Execution stops before handshake polling, without completion input.",
+    "Candidate words 0x37..0x62 form 44 slots, each upper5 equal to 0xd or 0x1e."
+  ],
+  "hypotheses": [
+    "0x37 may be the base of a table indexed by internal descriptor type. No controller execution proves this indexing.",
+    "Class 0xd may encode a control transfer with low12 as word target; repeated prefixes support but do not establish the ISA.",
+    "A type6 slot under this hypothesis points to word 0x7da; types3/4 point to 0x462/0x1f1.",
+    "0xc7 could encode a controller entry or operation. Dividing or shifting it into a program address is unverified."
+  ],
+  "limits": [
+    "Partial reset and explicit real queue setup, not continuous startup.",
+    "Candidate source placement remains inferred; no native transfer established.",
+    "No opcode semantics, controller emulation, response, physical transfer, persistence or cold reload established.",
+    "Numerical low12 matches to shared-RAM offsets are not proof of memory access."
+  ]
+}

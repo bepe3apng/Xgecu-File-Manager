@@ -1,0 +1,236 @@
+{
+  "id": "038",
+  "source_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+  "status": "PASS_STAGED_RUNTIME_CID",
+  "entry": "0x76eaa",
+  "context_pointer": "0x67134",
+  "state_base": "0x60000",
+  "cases": [
+    {
+      "state": "0x0",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x0",
+      "input": "00000000000000000000000000000000",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x0",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x0",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "00000000000000000000000000000000",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x42538"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "00000000000000000000000000000000",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "00000000000000000000000000000000",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "00000000000000000000000000000000",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x42538",
+        "0x42540",
+        "0x53310",
+        "0x5a442",
+        "0x5a940"
+      ]
+    }
+  ],
+  "case_count": 20,
+  "overlay": {
+    "file_offset": "0x2b800",
+    "runtime_address": "0x76800",
+    "length": 6144,
+    "record_field": "0x11d",
+    "sha256": "465e9bf089b66194893f72f9b37c8e0408da4909749c7901c1303c2893b5b9cb"
+  },
+  "crc_reference_sha256": "1e2789733dc2abd62891f8a0d7811a5413d821fba5f32de288063f59eb890413",
+  "helper_stubs": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "hardware_operations": false,
+  "limits": [
+    "Original overlay bytes staged after skipped storage read; real descriptor setup, magic check and memcpy execute.",
+    "External scatter input is zero; MMIO is passive RAM.",
+    "CID entry and state are synthetic inputs; dispatcher/unlock command and persistence are not verified."
+  ]
+}

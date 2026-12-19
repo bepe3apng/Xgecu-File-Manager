@@ -1,0 +1,22 @@
+[
+  {
+    "path": "README_CLI_RU.md",
+    "bytes": 1833,
+    "sha256": "423eb46dcc1f884ecaea137254afeea244ccaeb8587f1a87b9e20ca9cdd3a46a"
+  },
+  {
+    "path": "README_RU.md",
+    "bytes": 9921,
+    "sha256": "fc591bf550f39451de1b8ac2c8c680a5218ac5962cdacca4832045aaca830377"
+  },
+  {
+    "path": "T48_SD_CID_Test.exe",
+    "bytes": 8118959,
+    "sha256": "8d02aca39aa45db6a051d1ec2833586b2edba9e46934e0e8ca72e9372cf12b1c"
+  },
+  {
+    "path": "verification.json",
+    "bytes": 435,
+    "sha256": "c4dd20a383cfb5d5e2e33890ba493e1333f70cedf9a719ce71150f7ede4d8bba"
+  }
+]

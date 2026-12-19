@@ -1,0 +1,212 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "script_sha256": "133bc58808d5bed608b16b941f8e7f7b75de4813296cd5209dc2352d0616a2e8",
+  "status": "PARTIAL_ORIGINAL_DISPATCHER_WITH_STAGED_OVLY",
+  "overlay": {
+    "source_file_offset": "0x20200",
+    "staged_source": "0x20020000",
+    "destination": "0x5c000",
+    "bytes": 8192,
+    "sha256": "9df1a8a6c0434006095219a2039bfefbb15dd73d29344c82500f6856f3dd82fe",
+    "copy_result": {
+      "end_pc": "0xf0000",
+      "returned": true,
+      "invalid": [],
+      "error": null
+    },
+    "cmd62_before": [
+      {
+        "pc": "0x5ca94",
+        "instruction": "adds r4, #0xe0"
+      },
+      {
+        "pc": "0x5ca96",
+        "instruction": "cmp r0, #0x10"
+      },
+      {
+        "pc": "0x5ca98",
+        "instruction": "blo #0x5ca84"
+      },
+      {
+        "pc": "0x5ca9a",
+        "instruction": "adds r1, r1, #1"
+      },
+      {
+        "pc": "0x5ca9c",
+        "instruction": "cmp r1, #2"
+      },
+      {
+        "pc": "0x5ca9e",
+        "instruction": "blo #0x5ca6e"
+      },
+      {
+        "pc": "0x5caa0",
+        "instruction": "add.w r0, r4, #0x1220"
+      },
+      {
+        "pc": "0x5caa4",
+        "instruction": "movw r1, #0x1fff"
+      }
+    ],
+    "cmd62_after": [
+      {
+        "pc": "0x5ca94",
+        "instruction": "push {r3, r4, r5, r6, r7, lr}"
+      },
+      {
+        "pc": "0x5ca96",
+        "instruction": "mov r5, r0"
+      },
+      {
+        "pc": "0x5ca98",
+        "instruction": "ldr r4, [pc, #0x2c4]"
+      },
+      {
+        "pc": "0x5ca9a",
+        "instruction": "bl #0x5b8fc"
+      },
+      {
+        "pc": "0x5ca9e",
+        "instruction": "mov r0, sp"
+      },
+      {
+        "pc": "0x5caa0",
+        "instruction": "bl #0x5b6f4"
+      },
+      {
+        "pc": "0x5caa4",
+        "instruction": "ldr r1, [sp]"
+      },
+      {
+        "pc": "0x5caa6",
+        "instruction": "tst.w r1, #0x180"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "end_pc": "0x5b902",
+      "returned": false,
+      "invalid": [],
+      "error": null,
+      "name": "passive_input",
+      "synthetic_mmio": {
+        "0x4000004c": 0,
+        "0x4000005c": 0
+      },
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x41208",
+          "function": "cmd26_wrapper"
+        },
+        {
+          "pc": "0x5b8fc",
+          "function": "wait_input"
+        }
+      ],
+      "cid_buffer_pointer": "0x0"
+    },
+    {
+      "end_pc": "0xf0000",
+      "returned": true,
+      "invalid": [],
+      "error": null,
+      "name": "synthetic_ready_no_status",
+      "synthetic_mmio": {
+        "0x4000004c": 1,
+        "0x4000005c": 0
+      },
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x41208",
+          "function": "cmd26_wrapper"
+        },
+        {
+          "pc": "0x5b8fc",
+          "function": "wait_input"
+        },
+        {
+          "pc": "0x5b6f4",
+          "function": "read_status"
+        },
+        {
+          "pc": "0x4bd64",
+          "function": "clear_status"
+        }
+      ],
+      "cid_buffer_pointer": "0x0"
+    },
+    {
+      "end_pc": "0x5b836",
+      "returned": false,
+      "invalid": [
+        {
+          "pc": "0x5b836",
+          "address": "0x40001014",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "name": "synthetic_ready_status80",
+      "synthetic_mmio": {
+        "0x4000004c": 1,
+        "0x4000005c": 128
+      },
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x41208",
+          "function": "cmd26_wrapper"
+        },
+        {
+          "pc": "0x5b8fc",
+          "function": "wait_input"
+        },
+        {
+          "pc": "0x5b6f4",
+          "function": "read_status"
+        },
+        {
+          "pc": "0x4bd5c",
+          "function": "software_status"
+        },
+        {
+          "pc": "0x55f1e",
+          "function": "copy_input"
+        },
+        {
+          "pc": "0x41d88",
+          "function": "cid_handler"
+        },
+        {
+          "pc": "0x5b8fc",
+          "function": "wait_input"
+        }
+      ],
+      "cid_buffer_pointer": "0x0"
+    }
+  ],
+  "table_unchanged": true,
+  "firmware_patched": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "Partial reset and explicit context/queue initialization reused; continuous startup remains blocked.",
+    "OVLY source bytes are staged explicitly from original file, not read by a completed storage operation.",
+    "MMIO flags and request payload are synthetic; no controller completion or storage success is injected.",
+    "CID pointer/unlock initialization and cold reload remain unverified."
+  ]
+}

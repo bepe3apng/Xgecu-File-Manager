@@ -1,0 +1,1732 @@
+
+USB 00 ADDRESS 2da74
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2da74(void)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  int iVar3;
+  undefined1 auStack_20 [4];
+  undefined4 uStack_1c;
+  
+  cVar1 = *(char *)(_DAT_ram_20009bd8 + 1);
+  if (cVar1 == '\0') {
+    FUN_ram_0002d928(_DAT_ram_20009b30);
+    FUN_ram_0002d82e(auStack_20);
+    iVar3 = _DAT_ram_20009b30;
+    *(undefined4 *)(_DAT_ram_20009b30 + 0x38) = uStack_1c;
+    *(uint *)(iVar3 + 0x3c) = (uint)(*(char *)(gp + -0x7ea) == '\x01');
+    _DAT_ram_20009bb8 = 0x3f;
+    _DAT_ram_20009bc4 = 1;
+    return;
+  }
+  if (cVar1 != '\x01') {
+    if (cVar1 != -0x18) {
+      _DAT_ram_20009bb8 = 0x3f;
+      _DAT_ram_20009bc4 = 1;
+      return;
+    }
+    iVar3 = FUN_ram_0002da06(_DAT_ram_20009bd8 + 8);
+    if (iVar3 != 0) {
+      *(undefined1 *)(_DAT_ram_20009b30 + 1) = 0x10;
+      _DAT_ram_20009bb8 = 0x3f;
+      _DAT_ram_20009bc4 = 1;
+      return;
+    }
+  }
+  iVar3 = _DAT_ram_20009b30;
+  uVar2 = FUN_ram_0002d97a(_DAT_ram_20009b30 + 8);
+  *(undefined1 *)(iVar3 + 1) = uVar2;
+  _DAT_ram_20009bb8 = 0x3f;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 01 ADDRESS 2d146
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d146(void)
+
+{
+  char cVar1;
+  
+  if (_DAT_ram_20009bf0 != 0) {
+    _DAT_ram_20009bbc = 0;
+    return;
+  }
+  cVar1 = *(char *)(_DAT_ram_20009bd8 + 1);
+  if (cVar1 != -0x11) {
+    if (cVar1 != -0x20) {
+      if (cVar1 == -0x13) {
+        FUN_ram_000187f6(0xed,*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009b30 + 8,
+                         *(undefined2 *)(_DAT_ram_20009bd8 + 2));
+        _DAT_ram_20009bb8 = *(ushort *)(_DAT_ram_20009bd8 + 2) + 8;
+      }
+      else {
+        if (cVar1 != -0x14) {
+          return;
+        }
+        FUN_ram_000187f6(0xec,*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009b30,
+                         *(undefined2 *)(_DAT_ram_20009bd8 + 2));
+        _DAT_ram_20009bb8 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+      }
+      _DAT_ram_20009bc4 = 1;
+    }
+    return;
+  }
+  FUN_ram_0001887c(0xef,*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009bd8 + 8,
+                   *(undefined2 *)(_DAT_ram_20009bd8 + 2));
+  return;
+}
+
+
+
+USB 02 ADDRESS 2be12
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2be12(void)
+
+{
+  _DAT_ram_20009c70 = *(undefined4 *)(_DAT_ram_20009bd8 + 8);
+  _DAT_ram_20009c78 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x10);
+  _DAT_ram_20009c74 = *(undefined4 *)(_DAT_ram_20009bd8 + 0xc);
+  _DAT_ram_20009c7c = *(uint *)(_DAT_ram_20009bd8 + 0x14);
+  _DAT_ram_20009c9c = (short)*(undefined4 *)(_DAT_ram_20009bd8 + 0x18);
+  _DAT_ram_20009c84 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x1c);
+  _DAT_ram_20009c90 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x20);
+  _DAT_ram_20009cae = (ushort)_DAT_ram_20009c7c & 1;
+  _DAT_ram_20009cb0 = (ushort)(_DAT_ram_20009c7c >> 1) & 1;
+  return;
+}
+
+
+
+USB 03 ADDRESS 2bfb2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2bfb2(void)
+
+{
+  undefined *puVar1;
+  code *pcVar2;
+  
+  DAT_ram_2000a4d5 = *(undefined1 *)(_DAT_ram_20009bd8 + 2);
+  DAT_ram_2000a4d4 = *(byte *)(_DAT_ram_20009bd8 + 1);
+  DAT_ram_2000a4d6 = *(undefined1 *)(_DAT_ram_20009bd8 + 3);
+  DAT_ram_2000a4d7 = *(undefined1 *)(_DAT_ram_20009bd8 + 4);
+  DAT_ram_2000a4d8 = *(undefined1 *)(_DAT_ram_20009bd8 + 5);
+  DAT_ram_2000a4d9 = *(undefined1 *)(_DAT_ram_20009bd8 + 7);
+  _DAT_ram_2000a4da = *(undefined2 *)(_DAT_ram_20009bd8 + 8);
+  _DAT_ram_2000a4dc = *(undefined2 *)(_DAT_ram_20009bd8 + 10);
+  _DAT_ram_2000a4de = *(undefined2 *)(_DAT_ram_20009bd8 + 0xc);
+  _DAT_ram_2000a4e0 = *(uint *)(_DAT_ram_20009bd8 + 0x10);
+  DAT_ram_2000a4e4 = *(undefined1 *)(_DAT_ram_20009bd8 + 0x16);
+  DAT_ram_2000a4e5 = *(undefined1 *)(_DAT_ram_20009bd8 + 0x15);
+  DAT_ram_2000a4eb = *(undefined1 *)(_DAT_ram_20009bd8 + 0x17);
+  DAT_ram_2000a4e7 = *(undefined1 *)(_DAT_ram_20009bd8 + 6);
+  _DAT_ram_2000a4e8 = *(undefined2 *)(_DAT_ram_20009bd8 + 0xe);
+  DAT_ram_2000a4e6 = *(undefined1 *)(_DAT_ram_20009bd8 + 0x14);
+  _DAT_ram_2000a50a = *(undefined2 *)(_DAT_ram_20009bd8 + 0x36);
+  _DAT_ram_2000a4ec = *(undefined4 *)(_DAT_ram_20009bd8 + 0x18);
+  _DAT_ram_2000a4f0 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x1c);
+  _DAT_ram_2000a4f4 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x20);
+  _DAT_ram_2000a4f8 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x24);
+  _DAT_ram_2000a4fc = *(undefined4 *)(_DAT_ram_20009bd8 + 0x28);
+  _DAT_ram_2000a500 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x2c);
+  _DAT_ram_2000a504 = *(undefined4 *)(_DAT_ram_20009bd8 + 0x30);
+  _DAT_ram_2000a508 = *(undefined **)(_DAT_ram_20009bd8 + 0x34);
+  _DAT_ram_2000a50c = *(undefined4 *)(_DAT_ram_20009bd8 + 0x38);
+  DAT_ram_2000a4ea = *(undefined1 *)(_DAT_ram_20009bd8 + 0x3c);
+  DAT_ram_2000a510 = *(undefined1 *)(_DAT_ram_20009bd8 + 0x3f);
+  if (DAT_ram_2000a4d4 == 0x2d) {
+    _DAT_ram_2000a4e0 = (uint)_DAT_ram_20009c76;
+    if (_DAT_ram_2000a508 == (undefined *)0x0) {
+LAB_ram_0002c09e:
+      puVar1 = (undefined *)0xe6;
+      goto LAB_ram_0002c0f4;
+    }
+  }
+  else if (DAT_ram_2000a4d4 == 0x31) {
+    _DAT_ram_2000a4e0 = 0x100000;
+    puVar1 = (undefined *)0x14a;
+    if (_DAT_ram_2000a508 == (undefined *)0x0) goto LAB_ram_0002c0f4;
+  }
+  else if (_DAT_ram_2000a508 == (undefined *)0x0) {
+    if (DAT_ram_2000a4d4 != 0x2e) {
+      puVar1 = (undefined *)0x12c;
+      if (DAT_ram_2000a4d4 == 0x30) goto LAB_ram_0002c0f4;
+      if (2 < (byte)(DAT_ram_2000a4d4 - 0x2a)) goto LAB_ram_0002c09e;
+    }
+    puVar1 = (undefined *)0xfa;
+    goto LAB_ram_0002c0f4;
+  }
+  puVar1 = _DAT_ram_2000a508;
+  if (&sscratch < _DAT_ram_2000a508) {
+    _DAT_ram_2000a508 = &sscratch;
+    puVar1 = _DAT_ram_2000a508;
+  }
+LAB_ram_0002c0f4:
+  FUN_ram_0002ebf4(puVar1);
+  FUN_ram_000309da(0x55);
+  _DAT_ram_20009b34 = 0;
+  _DAT_ram_20009b40 = 0;
+  _DAT_ram_20009b44 = 0;
+  pcVar2 = *(code **)(((DAT_ram_2000a4d4 & 0x3f) + 0x40) * 4 + 0x20009cc4);
+  *(code **)(gp + -0x240) = pcVar2;
+  (*pcVar2)();
+  FUN_ram_000309da(0x32);
+  return;
+}
+
+
+
+USB 04 ADDRESS 2c142
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c142(void)
+
+{
+  if (_DAT_ram_20009bf0 != 0) {
+    _DAT_ram_20009bbc = 0;
+    return;
+  }
+  FUN_ram_0002f9e6();
+  return;
+}
+
+
+
+USB 05 ADDRESS 2be54
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2be54(void)
+
+{
+  *_DAT_ram_20009b30 = 0;
+  if (_DAT_ram_20009b40 != 1) {
+    (**(code **)(((DAT_ram_2000a4d4 & 0x3f) + 0x80) * 4 + 0x20009cc4))();
+    _DAT_ram_20009bb8 = 0x20;
+    _DAT_ram_20009bc4 = 1;
+  }
+  return;
+}
+
+
+
+USB 06 ADDRESS 2c176
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c176(void)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = _DAT_ram_20009b30;
+  _DAT_ram_20009bb8 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+  *_DAT_ram_20009b30 = *_DAT_ram_20009bd8;
+  if (_DAT_ram_20009b40 != 1) {
+    if (DAT_ram_2000a4d4 == 0x1a) {
+      _DAT_ram_20009bb8 = FUN_ram_0000c482(puVar1 + 8);
+    }
+    else if (DAT_ram_2000a4d4 < 0x1b) {
+      if (DAT_ram_2000a4d4 == 0x18) {
+        _DAT_ram_20009bb8 = FUN_ram_0000d87e(puVar1 + 8);
+      }
+      else if (DAT_ram_2000a4d4 == 0x19) {
+        _DAT_ram_20009bb8 = FUN_ram_0000ee1a(puVar1 + 8);
+      }
+    }
+    else if (DAT_ram_2000a4d4 == 0x1c) {
+      _DAT_ram_20009bb8 = FUN_ram_0000b986(puVar1 + 8);
+    }
+    else if (DAT_ram_2000a4d4 < 0x1c) {
+      _DAT_ram_20009bb8 = FUN_ram_0000bdaa(puVar1 + 8);
+    }
+    else if (DAT_ram_2000a4d4 == 0x31) {
+      _DAT_ram_20009bb8 = FUN_ram_0001ef64();
+    }
+    *(short *)(_DAT_ram_20009b30 + 2) = (short)_DAT_ram_20009bb8;
+    _DAT_ram_20009bb8 = _DAT_ram_20009bb8 + 8;
+    _DAT_ram_20009bc4 = 1;
+  }
+  return;
+}
+
+
+
+USB 07 ADDRESS 2d2ae
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d2ae(void)
+
+{
+  if ((_DAT_ram_20009b40 != 1) && ((byte)(DAT_ram_2000a4d4 - 0x18U) < 5)) {
+    switch(DAT_ram_2000a4d4 - 0x18U) {
+    case 0:
+      FUN_ram_0000d662();
+      return;
+    case 1:
+      FUN_ram_0000eab0();
+      return;
+    case 2:
+      FUN_ram_0000c414();
+      return;
+    case 3:
+      FUN_ram_0000bd50();
+      return;
+    case 4:
+      FUN_ram_0000b952(_DAT_ram_20009bd8 + 8);
+      return;
+    }
+  }
+  return;
+}
+
+
+
+USB 08 ADDRESS 2c23e
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c23e(void)
+
+{
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  char cVar3;
+  uint uVar4;
+  
+  puVar2 = _DAT_ram_20009bd8;
+  puVar1 = _DAT_ram_20009b30;
+  *_DAT_ram_20009b30 = *_DAT_ram_20009bd8;
+  cVar3 = DAT_ram_2000a4d4;
+  uVar4 = (uint)*(ushort *)(puVar2 + 2);
+  _DAT_ram_20009bb8 = uVar4;
+  puVar1[1] = 0;
+  switch(cVar3 + -2) {
+  case '\0':
+    _DAT_ram_20009bb8 = FUN_ram_00011daa(puVar1 + 8);
+    break;
+  case '\x01':
+  case '\r':
+    _DAT_ram_20009bb8 = FUN_ram_0001288c(puVar1 + 8,uVar4);
+    goto LAB_ram_0002c2ec;
+  case '\x02':
+    _DAT_ram_20009bb8 = FUN_ram_000104a0(puVar1 + 8,uVar4 & 0xff);
+    goto LAB_ram_0002c2ec;
+  case '\x04':
+    _DAT_ram_20009bb8 = FUN_ram_0001e632(puVar1 + 8,puVar2 + 0xc);
+    break;
+  case '\x15':
+    _DAT_ram_20009bb8 = FUN_ram_0000f69a(*(undefined4 *)(puVar2 + 4),puVar1 + 8);
+    goto LAB_ram_0002c2ec;
+  case '\x16':
+    _DAT_ram_20009bb8 = FUN_ram_0000d5f2(puVar1 + 8,uVar4 & 0xff);
+    goto LAB_ram_0002c2ec;
+  case '\x17':
+    _DAT_ram_20009bb8 = FUN_ram_0000ee02(puVar1 + 8);
+    goto LAB_ram_0002c2ec;
+  case '\x18':
+    _DAT_ram_20009bb8 = FUN_ram_0000c390(puVar1 + 8,uVar4 & 0xff);
+LAB_ram_0002c2ec:
+    *(short *)(_DAT_ram_20009b30 + 2) = (short)_DAT_ram_20009bb8;
+    break;
+  case '\x19':
+    _DAT_ram_20009bb8 = FUN_ram_0000bcae(puVar1 + 8,uVar4 & 0xff);
+    break;
+  case '\x1a':
+    _DAT_ram_20009bb8 = FUN_ram_0000b518(puVar1 + 8,uVar4 & 0xff);
+    break;
+  case '\x1b':
+    if (DAT_ram_2000a4d6 < '\0') {
+      _DAT_ram_20009bb8 = FUN_ram_00029156();
+    }
+    else {
+      _DAT_ram_20009bb8 = FUN_ram_00028020(puVar1 + 8);
+    }
+    break;
+  case '\x1c':
+    _DAT_ram_20009bb8 = FUN_ram_0002a16e(puVar1 + 8,uVar4 & 0xff);
+    break;
+  case '\x1d':
+    _DAT_ram_20009bb8 = FUN_ram_00022a90(puVar1 + 8,uVar4 & 0xff);
+    break;
+  case '\x1f':
+    _DAT_ram_20009bb8 = FUN_ram_00023cb6(puVar1 + 8);
+    break;
+  case '\"':
+    _DAT_ram_20009bb8 = FUN_ram_00027350(puVar1 + 8);
+    break;
+  case '#':
+    _DAT_ram_20009bb8 = FUN_ram_00025b9c(puVar1 + 8);
+    break;
+  case '/':
+    _DAT_ram_20009bb8 =
+         FUN_ram_0001eff4(&SUB_ram_200008f0,puVar2[1],uVar4,*(undefined4 *)(puVar2 + 4));
+    _DAT_ram_20009bd0 = 3;
+    _DAT_ram_20009c48 = _DAT_ram_20009bb8 + 8;
+    _DAT_ram_20009cc0 = 1;
+    return;
+  }
+  _DAT_ram_20009bc4 = 1;
+  _DAT_ram_20009bb8 = _DAT_ram_20009bb8 + 8;
+  return;
+}
+
+
+
+USB 09 ADDRESS 2c3b6
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c3b6(void)
+
+{
+  if (_DAT_ram_20009b40 != 1) {
+    switch(DAT_ram_2000a4d4 + -2) {
+    case '\0':
+      FUN_ram_00011ff2(*(undefined1 *)(_DAT_ram_20009bd8 + 8),*(undefined1 *)(_DAT_ram_20009bd8 + 9)
+                      );
+      return;
+    case '\x01':
+    case '\r':
+      FUN_ram_000129ca(_DAT_ram_20009bd8 + 8,*(undefined2 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x02':
+      FUN_ram_00010350(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x04':
+      FUN_ram_0001e414(*(undefined2 *)(_DAT_ram_20009bd8 + 8),_DAT_ram_20009bd8 + 0xc,
+                       *(undefined2 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x15':
+      FUN_ram_0000f886(*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009bd8 + 8);
+      return;
+    case '\x16':
+      FUN_ram_0000d330(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x17':
+      FUN_ram_0000eabc(_DAT_ram_20009bd8 + 8);
+      return;
+    case '\x18':
+      FUN_ram_0000c31a(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x19':
+      FUN_ram_0000bc38(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x1a':
+      FUN_ram_0000b8ba(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x1b':
+      if (DAT_ram_2000a4d6 < '\0') {
+        FUN_ram_000290ca();
+        return;
+      }
+      FUN_ram_0002812e(_DAT_ram_20009bd8 + 8);
+      return;
+    case '\x1c':
+      FUN_ram_00029ce0(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x1d':
+      FUN_ram_00022ad2(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '\x1f':
+      FUN_ram_00023b88(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '!':
+      FUN_ram_00026b68(_DAT_ram_20009bd8 + 8);
+      return;
+    case '\"':
+      FUN_ram_00027344(_DAT_ram_20009bd8 + 8,*(undefined1 *)(_DAT_ram_20009bd8 + 2));
+      return;
+    case '#':
+      FUN_ram_000262e2(_DAT_ram_20009bd8 + 8);
+      return;
+    }
+  }
+  return;
+}
+
+
+
+USB 0a ADDRESS 2c526
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c526(void)
+
+{
+  if (_DAT_ram_20009b40 != 1) {
+    if (DAT_ram_2000a4d4 == 0x31) {
+      FUN_ram_0001fb26(_DAT_ram_20009b30,_DAT_ram_20009bd8);
+      _DAT_ram_20009bb8 = 8;
+      _DAT_ram_20009bc4 = 1;
+    }
+    else {
+      if (DAT_ram_2000a4d4 == 0x11) {
+        FUN_ram_0001711e(_DAT_ram_20009bd8 + 8);
+        return;
+      }
+      if (DAT_ram_2000a4d4 < 0x12) {
+        if (DAT_ram_2000a4d4 == 1) {
+          FUN_ram_00010e64(_DAT_ram_20009bd8 + 8,*(undefined2 *)(_DAT_ram_20009bd8 + 2));
+          return;
+        }
+      }
+      else {
+        if (DAT_ram_2000a4d4 == 0x21) {
+          FUN_ram_00023dde(*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009bd8 + 8,
+                           *(undefined1 *)(_DAT_ram_20009bd8 + 2));
+          return;
+        }
+        if (DAT_ram_2000a4d4 == 0x22) {
+          FUN_ram_000252d0(*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009bd8 + 8,
+                           *(undefined1 *)(_DAT_ram_20009bd8 + 2));
+          return;
+        }
+      }
+    }
+  }
+  return;
+}
+
+
+
+USB 0b ADDRESS 2c5fa
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002c5fa(void)
+
+{
+  undefined1 uVar1;
+  
+  _DAT_ram_20009bb8 = 0x40;
+  _DAT_ram_20009bc4 = 1;
+  if (_DAT_ram_20009b40 != 1) {
+    if (DAT_ram_2000a4d4 == 0x11) {
+      _DAT_ram_20009bb8 = FUN_ram_00016fd4(_DAT_ram_20009b30);
+    }
+    else if (DAT_ram_2000a4d4 < 0x12) {
+      if (DAT_ram_2000a4d4 == 1) {
+        FUN_ram_00010ec8(_DAT_ram_20009b30,*(undefined2 *)(_DAT_ram_20009bd8 + 2));
+        _DAT_ram_20009bb8 = 0x20;
+      }
+      else if (DAT_ram_2000a4d4 == 4) {
+        _DAT_ram_20009bb8 = FUN_ram_000101e8(_DAT_ram_20009b30);
+      }
+    }
+    else if (DAT_ram_2000a4d4 == 0x21) {
+      _DAT_ram_20009bb8 =
+           FUN_ram_00023e9a(*(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009b30,
+                            *(undefined1 *)(_DAT_ram_20009bd8 + 2));
+    }
+    else if (DAT_ram_2000a4d4 == 0x2e) {
+      _DAT_ram_20009bb8 = FUN_ram_0002db60(_DAT_ram_20009b30,*(undefined2 *)(_DAT_ram_20009bd8 + 2))
+      ;
+    }
+    else if (DAT_ram_2000a4d4 == 0x16) {
+      _DAT_ram_20009bb8 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+      uVar1 = FUN_ram_0002a472(_DAT_ram_20009b30 + 8,*(undefined4 *)(_DAT_ram_20009bd8 + 4),
+                               &DAT_ram_20009bb8);
+      *(undefined1 *)(_DAT_ram_20009b30 + 1) = uVar1;
+    }
+  }
+  return;
+}
+
+
+
+USB 0c ADDRESS 2d33e
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d33e(void)
+
+{
+  _DAT_ram_20009bf4 = 0;
+  if (DAT_ram_20009c52 == '\0') {
+    if (DAT_ram_20009c51 != '\0') {
+      _DAT_ram_20009c58 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+      _DAT_ram_20009c60 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+      DAT_ram_20009c52 = 1;
+      FUN_ram_0002f6b4(&DAT_ram_200050f0);
+      _DAT_ram_20009bd0 = 2;
+      return;
+    }
+  }
+  else if (DAT_ram_20009c50 != '\0') {
+    _DAT_ram_20009c54 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+    _DAT_ram_20009c5c = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+    DAT_ram_20009c52 = 0;
+    FUN_ram_0002f6b4(&SUB_ram_200008f0);
+    _DAT_ram_20009bd0 = 1;
+    return;
+  }
+  _DAT_ram_20009bbc = 0;
+  return;
+}
+
+
+
+USB 0d ADDRESS 2c854
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c854(void)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  
+  iVar2 = _DAT_ram_20009bd8;
+  _DAT_ram_20009bf4 = 0;
+  if (DAT_ram_2000a4d4 == '1') {
+    uVar1 = *(undefined1 *)(_DAT_ram_20009bd8 + 1);
+    *(undefined4 *)(gp + -0x54c) = 0;
+    *(undefined1 *)(gp + -0x511) = 0;
+    *(undefined1 *)(gp + -0x518) = uVar1;
+    *(undefined4 *)(gp + -0x530) = *(undefined4 *)(iVar2 + 8);
+    *(undefined4 *)(gp + -0x52c) = *(undefined4 *)(iVar2 + 0xc);
+    *(undefined4 *)(gp + -0x548) = *(undefined4 *)(iVar2 + 0x10);
+    *(undefined4 *)(gp + -0x528) = *(undefined4 *)(iVar2 + 0x14);
+    *(undefined4 *)(gp + -0x524) = *(undefined4 *)(iVar2 + 0x18);
+    *(undefined4 *)(gp + -0x520) = *(undefined4 *)(iVar2 + 0x1c);
+    *(undefined4 *)(gp + -0x51c) = *(undefined4 *)(iVar2 + 0x20);
+    *(undefined4 *)(gp + -0x564) = *(undefined4 *)(gp + -0x548);
+    _DAT_ram_20009c3c = *(undefined4 *)(iVar2 + 4);
+    _DAT_ram_20009c38 = *(uint *)(gp + -0x548);
+    _DAT_ram_20009c34 = *(uint *)(gp + -0x548);
+    _DAT_ram_20009c44 = *(int *)(gp + -0x530) * *(int *)(gp + -0x52c);
+  }
+  else {
+    if (DAT_ram_2000a4d4 != '-') {
+      _DAT_ram_20009bc8 = &SUB_ram_200008f0;
+      _DAT_ram_20009bd0 = 3;
+      _DAT_ram_20009be8 = &SUB_ram_200008f0;
+      _DAT_ram_20009bf0 = 1;
+      _DAT_ram_20009bf4 = 0;
+      _DAT_ram_20009c18 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+      _DAT_ram_20009c48 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+      _DAT_ram_20009cc0 = 0;
+      return;
+    }
+    DAT_ram_20009cac = 1;
+    DAT_ram_20009ca2 = 0;
+    _DAT_ram_20009c96 = *(undefined2 *)(_DAT_ram_20009bd8 + 2);
+    _DAT_ram_20009c98 = *(undefined2 *)(_DAT_ram_20009bd8 + 4);
+    _DAT_ram_20009c9a = *(ushort *)(_DAT_ram_20009bd8 + 6);
+    _DAT_ram_20009c3c = FUN_ram_00017f64();
+    _DAT_ram_20009c40 = (uint)_DAT_ram_20009c72 + (uint)_DAT_ram_20009c70;
+    _DAT_ram_20009c34 = (uint)_DAT_ram_20009c9a;
+    _DAT_ram_20009c38 = _DAT_ram_20009c34;
+    _DAT_ram_20009c44 = _DAT_ram_20009c40;
+  }
+  _DAT_ram_20009c44 = _DAT_ram_20009c44 + 0x10;
+  _DAT_ram_20009c30 = 0;
+  _DAT_ram_20009c2c = 0;
+  _DAT_ram_20009c28 = 0;
+  _DAT_ram_20009bd0 = 4;
+  _DAT_ram_20009bf0 = 1;
+  return;
+}
+
+
+
+USB 0e ADDRESS 2bf24
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2bf24(void)
+
+{
+  if (_DAT_ram_20009b40 != 1) {
+    *(undefined1 *)(_DAT_ram_20009b30 + 1) = 0;
+    (**(code **)(((DAT_ram_2000a4d4 & 0x3f) + 0x140) * 4 + 0x20009cc4))();
+    _DAT_ram_20009bb8 = 8;
+    _DAT_ram_20009bc4 = 1;
+  }
+  return;
+}
+
+
+
+USB 0f ADDRESS 2c9a4
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c9a4(void)
+
+{
+  if ((byte)(DAT_ram_2000a4d4 - 0x27U) < 3) {
+    FUN_ram_00008fd0(_DAT_ram_20009bd8 + 8);
+  }
+  FUN_ram_0002f6e4(&DAT_ram_20009b34,0x20);
+  return;
+}
+
+
+
+USB 10 ADDRESS 2beb0
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2beb0(void)
+
+{
+  if (_DAT_ram_20009bf4 == 0) {
+    if (_DAT_ram_20009bf0 != 0) {
+      _DAT_ram_20009bbc = 0;
+      return;
+    }
+    _DAT_ram_20009bf4 = 1;
+  }
+  _DAT_ram_20009c18 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+  _DAT_ram_20009c48 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+  _DAT_ram_20009bc8 = &SUB_ram_200008f0;
+  _DAT_ram_20009be8 = &SUB_ram_200008f0;
+  _DAT_ram_20009cc0 = 0;
+  _DAT_ram_20009bd0 = 3;
+  _DAT_ram_20009bf0 = 1;
+  return;
+}
+
+
+
+USB 11 ADDRESS 2d3b2
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d3b2(void)
+
+{
+  if (_DAT_ram_20009bf4 == 0) {
+    if (_DAT_ram_20009bf0 != 0) {
+      _DAT_ram_20009bbc = 0;
+      return;
+    }
+    _DAT_ram_20009bf4 = 1;
+  }
+  if (DAT_ram_20009c52 == '\0') {
+    if (DAT_ram_20009c51 != '\0') {
+      _DAT_ram_20009c58 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+      _DAT_ram_20009c60 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+      DAT_ram_20009c52 = 1;
+      FUN_ram_0002f6b4(&DAT_ram_200050f0);
+      _DAT_ram_20009bd0 = 2;
+      return;
+    }
+  }
+  else if (DAT_ram_20009c50 != '\0') {
+    _DAT_ram_20009c54 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+    _DAT_ram_20009c5c = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+    DAT_ram_20009c52 = 0;
+    FUN_ram_0002f6b4(&SUB_ram_200008f0);
+    _DAT_ram_20009bd0 = 1;
+    return;
+  }
+  _DAT_ram_20009bbc = 0;
+  return;
+}
+
+
+
+USB 12 ADDRESS 2d700
+
+void usb_handler_2d700(void)
+
+{
+  return;
+}
+
+
+
+USB 13 ADDRESS 2d03a
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d03a(void)
+
+{
+  FUN_ram_000189c8(*(undefined2 *)(_DAT_ram_20009bd8 + 2),_DAT_ram_20009b30);
+  _DAT_ram_20009bb8 = 8;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 14 ADDRESS 2d460
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d460(void)
+
+{
+  if (_DAT_ram_20009b40 == 0) {
+    if (_DAT_ram_20009bf0 == 3) {
+      _DAT_ram_20009bbc = 0;
+      return;
+    }
+    switch(DAT_ram_2000a4d4 + -0x1d) {
+    case '\0':
+      if (DAT_ram_2000a4d6 < '\0') {
+        FUN_ram_000291c8();
+        return;
+      }
+      FUN_ram_000281f0(_DAT_ram_20009bd8 + 8);
+      return;
+    case '\x01':
+      FUN_ram_00029db2(_DAT_ram_20009bd8 + 8);
+      return;
+    case '\x02':
+      FUN_ram_00022b0e(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+      return;
+    case '\x03':
+      FUN_ram_0002566a(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+      return;
+    case '\x04':
+      if (DAT_ram_2000a4d6 < '\0') {
+        FUN_ram_00024b52();
+        return;
+      }
+      FUN_ram_00023844(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+      return;
+    case '\x05':
+      FUN_ram_0002520c(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+      return;
+    case '\x06':
+      FUN_ram_00026ae2(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+      return;
+    case '\b':
+      FUN_ram_00025e82(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+      return;
+    case '\r':
+    case '\x0e':
+      FUN_ram_0000a882();
+      return;
+    case '\x0f':
+      FUN_ram_0000ac2c();
+      return;
+    case '\x14':
+      do {
+      } while (_DAT_ram_20009c6c != 0);
+      FUN_ram_0002f6b4(&SUB_ram_200008f0,
+                       (uint)*(ushort *)(_DAT_ram_20009bd8 + 10) *
+                       (uint)*(ushort *)(_DAT_ram_20009bd8 + 8));
+      do {
+      } while (_DAT_ram_20009c6c != 0);
+      FUN_ram_0001fad4(_DAT_ram_20009bd8,&SUB_ram_200008f0);
+      return;
+    }
+  }
+  return;
+}
+
+
+
+USB 15 ADDRESS 2c9ee
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c9ee(void)
+
+{
+  if (DAT_ram_2000a4d4 == 0x31) {
+    FUN_ram_0001faf8(&SUB_ram_200008f0,_DAT_ram_20009bd8);
+    do {
+    } while (_DAT_ram_20009cb4 != 0);
+    FUN_ram_0002f70c(&SUB_ram_200008f0,
+                     (uint)*(ushort *)(_DAT_ram_20009bd8 + 10) *
+                     (uint)*(ushort *)(_DAT_ram_20009bd8 + 8) + 0x10);
+    do {
+    } while (_DAT_ram_20009cb4 != 0);
+  }
+  else {
+    _DAT_ram_20009bb8 = 0;
+    if (_DAT_ram_20009b40 != 1) {
+      if (DAT_ram_2000a4d4 == 0x1e) {
+        _DAT_ram_20009bb8 = FUN_ram_0002a206(_DAT_ram_20009b30 + 8);
+      }
+      else if (DAT_ram_2000a4d4 < 0x1f) {
+        if (DAT_ram_2000a4d4 == 0x1d) {
+          if (DAT_ram_2000a4d6 < '\0') {
+            _DAT_ram_20009bb8 = FUN_ram_000291fe();
+          }
+          else {
+            _DAT_ram_20009bb8 = FUN_ram_000280fa(_DAT_ram_20009b30 + 8);
+          }
+        }
+      }
+      else if (DAT_ram_2000a4d4 == 0x20) {
+        _DAT_ram_20009bb8 = FUN_ram_000256ca(_DAT_ram_20009b30 + 8);
+      }
+      else if (DAT_ram_2000a4d4 == 0x21) {
+        if (DAT_ram_2000a4d6 < '\0') {
+          _DAT_ram_20009bb8 = FUN_ram_00024c02();
+        }
+        else {
+          _DAT_ram_20009bb8 = FUN_ram_00023a04(_DAT_ram_20009b30 + 8);
+        }
+      }
+      _DAT_ram_20009bb8 = _DAT_ram_20009bb8 + 8;
+      _DAT_ram_20009bc4 = 1;
+    }
+  }
+  return;
+}
+
+
+
+USB 16 ADDRESS 2cb08
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2cb08(void)
+
+{
+  if (_DAT_ram_20009bf0 == 3) {
+    _DAT_ram_20009bbc = 0;
+    return;
+  }
+  _DAT_ram_20009bb8 = 8;
+  if (DAT_ram_2000a4d4 == '\x12') {
+    _DAT_ram_20009bb8 = FUN_ram_0001cf72(_DAT_ram_20009bd8,_DAT_ram_20009b30);
+  }
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 17 ADDRESS 2d622
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d622(void)
+
+{
+  if (DAT_ram_2000a4d4 == '\x12') {
+    FUN_ram_0001d0fc(_DAT_ram_20009bd8);
+    return;
+  }
+  return;
+}
+
+
+
+USB 18 ADDRESS 2cb68
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2cb68(void)
+
+{
+  if (_DAT_ram_20009b40 != 1) {
+    switch(DAT_ram_2000a4d4 + -3) {
+    case '\0':
+    case '\f':
+      FUN_ram_00012aca();
+      return;
+    case '\x02':
+      FUN_ram_00014dee();
+      return;
+    case '\x03':
+      thunk_FUN_ram_0001e540();
+      return;
+    case '\x04':
+    case '\a':
+    case '\n':
+      FUN_ram_00006aae();
+      return;
+    case '\x0f':
+      FUN_ram_0001d224();
+      return;
+    }
+  }
+  return;
+}
+
+
+
+USB 19 ADDRESS 2cbb0
+
+void usb_handler_2cbb0(void)
+
+{
+  if (DAT_ram_2000a4d4 != 7) {
+    if (DAT_ram_2000a4d4 < 8) {
+      if (DAT_ram_2000a4d4 != 5) {
+        return;
+      }
+      FUN_ram_00015122(&SUB_ram_200008f0);
+      return;
+    }
+    if ((DAT_ram_2000a4d4 != 10) && (DAT_ram_2000a4d4 != 0xd)) {
+      return;
+    }
+  }
+  FUN_ram_00006a6e();
+  return;
+}
+
+
+
+USB 1a ADDRESS 2d704
+
+void usb_handler_2d704(void)
+
+{
+  return;
+}
+
+
+
+USB 1b ADDRESS 2d6f8
+
+void usb_handler_2d6f8(void)
+
+{
+  return;
+}
+
+
+
+USB 1c ADDRESS 2d6fa
+
+void usb_handler_2d6fa(void)
+
+{
+  return;
+}
+
+
+
+USB 1d ADDRESS 2cf98
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2cf98(void)
+
+{
+  if ((DAT_ram_2000a4d4 == '*') || (DAT_ram_2000a4d4 == '+')) {
+    FUN_ram_0000a798();
+  }
+  else {
+    FUN_ram_0000acfc(*(undefined2 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009b30,
+                     *(ushort *)(_DAT_ram_20009bd8 + 2) & 0xff);
+  }
+  _DAT_ram_20009bb8 = 0x20;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 1e ADDRESS 2d63e
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d63e(void)
+
+{
+  if ((DAT_ram_2000a4d4 != '*') && (DAT_ram_2000a4d4 != '+')) {
+    FUN_ram_0000aa0a(*(undefined2 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009bd8 + 8,
+                     *(undefined1 *)(_DAT_ram_20009bd8 + 2));
+    return;
+  }
+  FUN_ram_0000a672();
+  return;
+}
+
+
+
+USB 1f ADDRESS 2c706
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c706(void)
+
+{
+  int iVar1;
+  
+  _DAT_ram_20009bf4 = 0;
+  if (DAT_ram_2000a4d4 == '1') {
+    *(undefined1 *)(gp + -0x512) = 1;
+    iVar1 = _DAT_ram_20009bd8;
+    *(undefined1 *)(gp + -0x518) = *(undefined1 *)(_DAT_ram_20009bd8 + 1);
+    *(undefined4 *)(gp + -0x530) = *(undefined4 *)(iVar1 + 8);
+    *(undefined4 *)(gp + -0x52c) = *(undefined4 *)(iVar1 + 0xc);
+    *(undefined4 *)(gp + -0x548) = *(undefined4 *)(iVar1 + 0x10);
+    *(undefined4 *)(gp + -0x528) = *(undefined4 *)(iVar1 + 0x14);
+    *(undefined4 *)(gp + -0x524) = *(undefined4 *)(iVar1 + 0x18);
+    *(undefined4 *)(gp + -0x520) = *(undefined4 *)(iVar1 + 0x1c);
+    *(undefined4 *)(gp + -0x51c) = *(undefined4 *)(iVar1 + 0x20);
+    *(undefined4 *)(gp + -0x564) = *(undefined4 *)(gp + -0x548);
+    _DAT_ram_20009c3c = *(undefined4 *)(iVar1 + 4);
+    _DAT_ram_20009c38 = *(undefined4 *)(gp + -0x548);
+    _DAT_ram_20009c34 = *(undefined4 *)(gp + -0x548);
+    _DAT_ram_20009c44 = *(int *)(gp + -0x530) * *(int *)(gp + -0x52c) + 0x10;
+    _DAT_ram_20009c28 = 0;
+    _DAT_ram_20009c2c = 0;
+    _DAT_ram_20009c30 = 0;
+    FUN_ram_0002f6b4(&SUB_ram_200008f0,_DAT_ram_20009c44);
+    _DAT_ram_20009bd0 = 7;
+    _DAT_ram_20009bf0 = 3;
+  }
+  else {
+    if (DAT_ram_20009c52 == '\0') {
+      if (DAT_ram_20009c51 != '\0') {
+        _DAT_ram_20009c58 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+        _DAT_ram_20009c60 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+        DAT_ram_20009c65 = *(undefined1 *)(_DAT_ram_20009bd8 + 1);
+        DAT_ram_20009c52 = 1;
+        FUN_ram_0002f6b4(&DAT_ram_200050f0);
+        _DAT_ram_20009bd0 = 2;
+        return;
+      }
+    }
+    else if (DAT_ram_20009c50 != '\0') {
+      _DAT_ram_20009c54 = *(undefined4 *)(_DAT_ram_20009bd8 + 4);
+      _DAT_ram_20009c5c = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+      DAT_ram_20009c64 = *(undefined1 *)(_DAT_ram_20009bd8 + 1);
+      DAT_ram_20009c52 = 0;
+      FUN_ram_0002f6b4(&SUB_ram_200008f0);
+      _DAT_ram_20009bd0 = 1;
+      return;
+    }
+    _DAT_ram_20009bbc = 0;
+  }
+  return;
+}
+
+
+
+USB 20 ADDRESS 2d6fc
+
+void usb_handler_2d6fc(void)
+
+{
+  return;
+}
+
+
+
+USB 21 ADDRESS 2d208
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d208(void)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  
+  iVar1 = _DAT_ram_20009b30;
+  if (DAT_ram_2000a4e7 == -0x5d) {
+    FUN_ram_000309da(100);
+    uVar2 = FUN_ram_00021490(_DAT_ram_20009b30,*(undefined1 *)(_DAT_ram_20009bd8 + 1));
+    iVar1 = _DAT_ram_20009b30;
+    *(undefined1 *)(_DAT_ram_20009b30 + 1) = uVar2;
+    iVar4 = 0;
+    puVar5 = (undefined4 *)(iVar1 + 8);
+    do {
+      *puVar5 = *(undefined4 *)(iVar4 + gp + -600);
+      puVar3 = (undefined4 *)(iVar4 + gp + -0x4f4);
+      iVar4 = iVar4 + 4;
+      puVar5[4] = *puVar3;
+      puVar5 = puVar5 + 1;
+    } while (iVar4 != 0x10);
+    _DAT_ram_20009bb8 = 0x28;
+  }
+  else {
+    uVar2 = FUN_ram_0001ee78(_DAT_ram_20009b30,*(undefined1 *)(_DAT_ram_20009bd8 + 1));
+    *(undefined1 *)(iVar1 + 1) = uVar2;
+    _DAT_ram_20009bb8 = 8;
+  }
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 22 ADDRESS 2d5a0
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002d5a0(void)
+
+{
+  _DAT_ram_20009bb8 = 0;
+  _DAT_ram_20009bc4 = 1;
+  if (_DAT_ram_20009b40 != 1) {
+    if (DAT_ram_2000a4d4 == '\x1d') {
+      if (DAT_ram_2000a4d6 < '\0') {
+        _DAT_ram_20009bb8 = FUN_ram_0002907e();
+      }
+      else {
+        _DAT_ram_20009bb8 =
+             FUN_ram_00027fb2(_DAT_ram_20009b30,*(ushort *)(_DAT_ram_20009bd8 + 2) & 0xff);
+      }
+    }
+    else if (DAT_ram_2000a4d4 == '\x1e') {
+      _DAT_ram_20009bb8 = FUN_ram_00029fea(_DAT_ram_20009b30);
+    }
+  }
+  return;
+}
+
+
+
+USB 23 ADDRESS 2be10
+
+void usb_handler_2be10(void)
+
+{
+  return;
+}
+
+
+
+USB 24 ADDRESS 2d0c0
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d0c0(void)
+
+{
+  undefined1 *puVar1;
+  undefined1 *puVar2;
+  undefined1 uVar3;
+  
+  puVar2 = _DAT_ram_20009bd8;
+  puVar1 = _DAT_ram_20009b30;
+  *_DAT_ram_20009b30 = *_DAT_ram_20009bd8;
+  _DAT_ram_20009bb8 = (uint)*(ushort *)(puVar2 + 2);
+  if (8 < _DAT_ram_20009bb8) {
+    _DAT_ram_20009bb8 = _DAT_ram_20009bb8 - 8;
+  }
+  uVar3 = FUN_ram_0002ab30(puVar2[1],puVar2 + 8,puVar1 + 8,*(undefined4 *)(puVar2 + 4),
+                           &DAT_ram_20009bb8);
+  _DAT_ram_20009b30[1] = uVar3;
+  if (*(ushort *)(_DAT_ram_20009bd8 + 2) != 0) {
+    _DAT_ram_20009bc4 = 1;
+    _DAT_ram_20009bb8 = (uint)*(ushort *)(_DAT_ram_20009bd8 + 2);
+  }
+  return;
+}
+
+
+
+USB 25 ADDRESS 2d6fe
+
+void usb_handler_2d6fe(void)
+
+{
+  return;
+}
+
+
+
+USB 26 ADDRESS 2d702
+
+void usb_handler_2d702(void)
+
+{
+  return;
+}
+
+
+
+USB 27 ADDRESS 2d672
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d672(void)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  
+  iVar1 = _DAT_ram_20009b30;
+  if (_DAT_ram_20009bf0 == 3) {
+    _DAT_ram_20009bbc = 0;
+    return;
+  }
+  if (DAT_ram_2000a4d4 == '-') {
+    FUN_ram_000180a4(_DAT_ram_20009bd8 + 8,*(short *)(_DAT_ram_20009bd8 + 2));
+    return;
+  }
+  if (*(short *)(_DAT_ram_20009bd8 + 2) == 0xff) {
+    *(undefined1 *)(_DAT_ram_20009b30 + 1) = 0;
+  }
+  else {
+    uVar2 = FUN_ram_0001f022(*(undefined1 *)(_DAT_ram_20009bd8 + 1),
+                             *(undefined4 *)(_DAT_ram_20009bd8 + 4),_DAT_ram_20009b30);
+    *(undefined1 *)(iVar1 + 1) = uVar2;
+  }
+  _DAT_ram_20009bb8 = 8;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 28 ADDRESS 2cbe8
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002cbe8(void)
+
+{
+  undefined1 *puVar1;
+  
+  FUN_ram_000097be(_DAT_ram_20009bd8,_DAT_ram_20009b30 + 8);
+  puVar1 = _DAT_ram_20009b30;
+  *_DAT_ram_20009b30 = *_DAT_ram_20009bd8;
+  *(undefined2 *)(puVar1 + 2) = 0x18;
+  puVar1[1] = _DAT_ram_20009b40 == 1;
+  _DAT_ram_20009bb8 = 0x20;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 29 ADDRESS 2cc4e
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002cc4e(void)
+
+{
+  undefined1 *puVar1;
+  
+  FUN_ram_0000988a(_DAT_ram_20009b30 + 8);
+  puVar1 = _DAT_ram_20009b30;
+  *_DAT_ram_20009b30 = *_DAT_ram_20009bd8;
+  *(undefined2 *)(puVar1 + 2) = 0x28;
+  _DAT_ram_20009bb8 = 0x30;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 2a ADDRESS 2d706
+
+void usb_handler_2d706(void)
+
+{
+  return;
+}
+
+
+
+USB 2b ADDRESS 2d708
+
+void usb_handler_2d708(void)
+
+{
+  return;
+}
+
+
+
+USB 2c ADDRESS 2d70a
+
+void usb_handler_2d70a(void)
+
+{
+  return;
+}
+
+
+
+USB 2d ADDRESS 2c15a
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2c15a(void)
+
+{
+  DAT_ram_2000a4d6 = 0;
+  _DAT_ram_20009b40 = 0;
+  _DAT_ram_20009b44 = 0;
+  FUN_ram_0002f9e6();
+  return;
+}
+
+
+
+USB 2e ADDRESS 2cc9c
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002cc9c(void)
+
+{
+  int iVar1;
+  
+  iVar1 = _DAT_ram_20009bd8;
+  DAT_ram_2000a4d6 = 0;
+  if (*(short *)(_DAT_ram_20009bd8 + 0x14) != 0) {
+    FUN_ram_0002ebf4();
+    FUN_ram_000309a8(500);
+  }
+  _DAT_ram_20009b40 = 0;
+  _DAT_ram_20009b44 = 0;
+  if (*(ushort *)(_DAT_ram_20009bd8 + 0x16) != 0) {
+    FUN_ram_0002ef8c(*(ushort *)(_DAT_ram_20009bd8 + 0x16) & 0x3f);
+    FUN_ram_000309a8(500);
+  }
+  FUN_ram_0002ec1c(*(undefined4 *)(iVar1 + 8));
+  FUN_ram_0002ee4e(*(undefined2 *)(_DAT_ram_20009bd8 + 0x10));
+  FUN_ram_0003038a(0x40011000,1,0);
+  FUN_ram_000309a8(500);
+  return;
+}
+
+
+
+USB 2f ADDRESS 2cd1e
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002cd1e(void)
+
+{
+  _DAT_ram_20009b40 = 0;
+  _DAT_ram_20009b44 = 0;
+  DAT_ram_2000a4d6 = 0;
+  if (*(char *)(_DAT_ram_20009bd8 + 1) == '\0') {
+    FUN_ram_0002ed60(*(undefined4 *)(_DAT_ram_20009bd8 + 8));
+    FUN_ram_0003038a(0x40010800,0x800,0);
+    FUN_ram_0002ee8c(*(undefined2 *)(_DAT_ram_20009bd8 + 0xc));
+  }
+  else if (*(char *)(_DAT_ram_20009bd8 + 1) == '\x02') {
+    FUN_ram_0002f0e2();
+  }
+  else {
+    FUN_ram_0002ef60(*(undefined1 *)(_DAT_ram_20009bd8 + 8));
+  }
+  FUN_ram_000309a8(500);
+  return;
+}
+
+
+
+USB 30 ADDRESS 2cd94
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002cd94(void)
+
+{
+  int iVar1;
+  
+  iVar1 = _DAT_ram_20009bd8;
+  FUN_ram_0003038a(0x40011000,4,1);
+  FUN_ram_0002ecbe(*(undefined4 *)(iVar1 + 8));
+  FUN_ram_0002ee02(*(undefined2 *)(_DAT_ram_20009bd8 + 0x10));
+  FUN_ram_0003038a(0x40011000,4,0);
+  FUN_ram_000309a8(500);
+  return;
+}
+
+
+
+USB 31 ADDRESS 2cdde
+
+void thunk_FUN_ram_0002f310(void)
+
+{
+  FUN_ram_0002f310();
+  return;
+}
+
+
+
+USB 32 ADDRESS 2cde2
+
+void thunk_FUN_ram_0002f2e2(void)
+
+{
+  FUN_ram_0002f2e2();
+  return;
+}
+
+
+
+USB 33 ADDRESS 2d8ca
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d8ca(void)
+
+{
+  undefined1 *puVar1;
+  
+  puVar1 = _DAT_ram_20009b30;
+  *(undefined2 *)(_DAT_ram_20009b30 + 2) = 0x10;
+  *puVar1 = *_DAT_ram_20009bd8;
+  FUN_ram_000309a8(10000);
+  FUN_ram_0002d82e(_DAT_ram_20009b30 + 8);
+  _DAT_ram_20009bb8 = 0x18;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 34 ADDRESS 2cde6
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2cde6(void)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = _DAT_ram_20009b30;
+  uVar2 = FUN_ram_0002f3f0(*(undefined1 *)(_DAT_ram_20009bd8 + 8),
+                           *(undefined1 *)(_DAT_ram_20009bd8 + 9));
+  *(undefined4 *)(iVar1 + 8) = uVar2;
+  _DAT_ram_20009bb8 = 0xc;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 35 ADDRESS 2ce26
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002ce26(void)
+
+{
+  undefined1 *puVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  
+  puVar1 = _DAT_ram_20009b30;
+  *_DAT_ram_20009b30 = *_DAT_ram_20009bd8;
+  uVar5 = 1;
+  puVar1[1] = _DAT_ram_20009b40 != 0;
+  _DAT_ram_20009b40 = 0;
+  *(undefined4 *)(puVar1 + 8) = 0;
+  *(undefined4 *)(puVar1 + 0xc) = 0;
+  uVar2 = 0;
+  iVar4 = 0;
+  do {
+    iVar3 = FUN_ram_0002f3d4(iVar4);
+    if (iVar3 != 0) {
+      *(uint *)(puVar1 + 8) = *(uint *)(puVar1 + 8) | uVar5;
+      *(uint *)(puVar1 + 0xc) = *(uint *)(puVar1 + 0xc) | uVar2;
+    }
+    iVar4 = iVar4 + 1;
+    uVar2 = uVar5 >> 0x1f | uVar2 << 1;
+    uVar5 = uVar5 << 1;
+  } while (iVar4 != 0x38);
+  _DAT_ram_20009bb8 = 0x10;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 36 ADDRESS 2cec6
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002cec6(void)
+
+{
+  FUN_ram_0002f36c(*(undefined4 *)(_DAT_ram_20009bd8 + 4));
+  if (*(char *)(_DAT_ram_20009bd8 + 1) != '\0') {
+    FUN_ram_0002f384();
+    return;
+  }
+  FUN_ram_0002f3a0(*(undefined4 *)(_DAT_ram_20009bd8 + 4));
+  return;
+}
+
+
+
+USB 37 ADDRESS 2cefa
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2cefa(void)
+
+{
+  DAT_ram_2000a4e5 = 8;
+  DAT_ram_2000a4d4 = 3;
+  _DAT_ram_2000a4ec = 1;
+  _DAT_ram_2000a4de = 10;
+  DAT_ram_2000a4d8 = 0;
+  DAT_ram_2000a4d6 = 0;
+  _DAT_ram_2000a4f0 = 0;
+  DAT_ram_2000a4e6 = 0;
+  if (*(char *)(_DAT_ram_20009bd8 + 8) == '\0') {
+    DAT_ram_2000a4d5 = 0;
+    _DAT_ram_2000a4fc = 0x88000000;
+  }
+  else {
+    DAT_ram_2000a4d5 = 0x20;
+    _DAT_ram_2000a4fc = 0x90000000;
+  }
+  if (*(char *)(_DAT_ram_20009bd8 + 9) != '\0') {
+    DAT_ram_2000a4d5 = DAT_ram_2000a4d5 | 4;
+  }
+  FUN_ram_000130f6();
+  FUN_ram_000309a8(20000);
+  FUN_ram_00012bb2();
+  FUN_ram_0002f9e6();
+  _DAT_ram_20009bb8 = 0xc;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 38 ADDRESS 2d6f6
+
+void usb_handler_2d6f6(void)
+
+{
+  return;
+}
+
+
+
+USB 39 ADDRESS 2d438
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d438(void)
+
+{
+  if (_DAT_ram_20009bf0 == 3) {
+    _DAT_ram_20009bbc = 0;
+    return;
+  }
+  FUN_ram_0002f6e4(&DAT_ram_20009b34,0x20);
+  return;
+}
+
+
+
+USB 3a ADDRESS 2cff6
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2cff6(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_ram_00018922(*(undefined2 *)(_DAT_ram_20009bd8 + 2));
+  if (iVar1 == 0) {
+    *(undefined1 *)(_DAT_ram_20009b30 + 1) = 1;
+  }
+  else {
+    *(undefined1 *)(_DAT_ram_20009b30 + 1) = 0;
+  }
+  _DAT_ram_20009bb8 = 8;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 3b ADDRESS 2d6fe
+
+USB 3c ADDRESS 2d6fe
+
+USB 3d ADDRESS 2db08
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002db08(void)
+
+{
+  int iVar1;
+  
+  FUN_ram_0002d9f8(*(undefined4 *)(_DAT_ram_20009bd8 + 8),*(undefined4 *)(_DAT_ram_20009bd8 + 0xc));
+  FUN_ram_00030214(0x35);
+  FUN_ram_00030220(0x803ff00);
+  thunk_FUN_ram_00030206();
+  iVar1 = _DAT_ram_20009bd8;
+  DAT_ram_20009b34 = 0;
+  *(undefined4 *)(_DAT_ram_20009bd8 + 8) = 0;
+  *(undefined4 *)(iVar1 + 0xc) = 0;
+  FUN_ram_0002f6e4(&DAT_ram_20009b34,0x20);
+  return;
+}
+
+
+
+USB 3e ADDRESS 2d070
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void usb_handler_2d070(void)
+
+{
+  undefined1 uVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  
+  puVar3 = _DAT_ram_20009bd8;
+  puVar2 = _DAT_ram_20009b30;
+  uVar1 = *_DAT_ram_20009bd8;
+  _DAT_ram_20009b30[1] = 0;
+  *puVar2 = uVar1;
+  if (puVar3[1] == '\x01') {
+    FUN_ram_0002e8ce();
+  }
+  else {
+    FUN_ram_0002e826(puVar2 + 8);
+  }
+  _DAT_ram_20009bb8 = 0x10;
+  _DAT_ram_20009bc4 = 1;
+  return;
+}
+
+
+
+USB 3f ADDRESS 2bf7e
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_ram_0002bf7e(void)
+
+{
+  _DAT_ram_40023400 = 0;
+  _DAT_ram_e000e188 = 0x200000;
+  FUN_ram_000309da(0x96);
+  _DAT_ram_e000e048 = 0xbeef0080;
+  return;
+}
+
+

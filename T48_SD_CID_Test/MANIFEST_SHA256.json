@@ -1,0 +1,112 @@
+[
+  {
+    "path": "README_RU.md",
+    "bytes": 9921,
+    "sha256": "fc591bf550f39451de1b8ac2c8c680a5218ac5962cdacca4832045aaca830377"
+  },
+  {
+    "path": "references/evoplus_cid/jni/Android.mk",
+    "bytes": 287,
+    "sha256": "6cb1d319f79756817a3e1b7b543143c61e17059365a7205ef574ff68e0dad531"
+  },
+  {
+    "path": "references/evoplus_cid/jni/evoplus_cid.c",
+    "bytes": 3927,
+    "sha256": "230e73863a8c0333685c08e36e94c5b957040ff009f14dd9a5d5bd8662408abe"
+  },
+  {
+    "path": "references/evoplus_cid/jni/ioctl.h",
+    "bytes": 1119,
+    "sha256": "7d3e691d6455ef8b54909eea8abf1bcb15366dc9d478bd8232370c2e177f7002"
+  },
+  {
+    "path": "references/evoplus_cid/jni/major.h",
+    "bytes": 3979,
+    "sha256": "93093a471d2bdff81e44aca57853ebc202f632961f5dd37cbee7965d318ae708"
+  },
+  {
+    "path": "references/evoplus_cid/jni/mmc.h",
+    "bytes": 1729,
+    "sha256": "4a7d32a3a5c4587f8665b83f983b5bf38045b8e02a16ca94ecfc8c0ab1fab862"
+  },
+  {
+    "path": "references/evoplus_cid/LICENSE",
+    "bytes": 35141,
+    "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+  },
+  {
+    "path": "references/evoplus_cid/README.md",
+    "bytes": 1016,
+    "sha256": "549fb3be89ff7671894f3717a27cb35fda0af1fecb0767d456d67faa5b153a1a"
+  },
+  {
+    "path": "references/native_command_write_excerpt.c",
+    "bytes": 19015,
+    "sha256": "db63051a5ceac852c152970d0491ae2999639aec64b70b32e6d3e21bdb1ae8c3"
+  },
+  {
+    "path": "references/native_response_excerpt.c",
+    "bytes": 2290,
+    "sha256": "62f2c9a38f089cb7c6c409f180833e1b2cbbe95eab6ace366d64328dec2696cd"
+  },
+  {
+    "path": "references/native_sd_init_excerpt.c",
+    "bytes": 21927,
+    "sha256": "e8dcd344b51fdb56e48546e6910a6489f33f8956dda3354f941e17b56d096275"
+  },
+  {
+    "path": "references/native_usb_surface.txt",
+    "bytes": 42572,
+    "sha256": "f5cfa3aa63467f1f4b2fbb495106eeb98a9aafbe0f607d4d3bb6dc80e1401728"
+  },
+  {
+    "path": "references/PROVENANCE.json",
+    "bytes": 601,
+    "sha256": "293a1d95823082e722eed4eadba1c73e4c43ead77c7db6e46c09537ac2c11d51"
+  },
+  {
+    "path": "references/t48_sd_cid_feasibility_ru.md",
+    "bytes": 10209,
+    "sha256": "bb30a1a4fb98ef9c90657aa4ccc4bfccea74cae8ce08c4c75aab0099f8872e23"
+  },
+  {
+    "path": "references/T48SD.jpg",
+    "bytes": 57760,
+    "sha256": "3af22226e10503c548932c8273374219a6d29185afa083895eb263073db62306"
+  },
+  {
+    "path": "results/.gitkeep",
+    "bytes": 5,
+    "sha256": "f01a374e9c81e3db89b3a42940c4d6a5447684986a1296e42bf13f196eed6295"
+  },
+  {
+    "path": "results/offline_validation.json",
+    "bytes": 352,
+    "sha256": "356438bb2d92eec3c4db908029c605c8431fe440293c43f14e01e9d647e2f158"
+  },
+  {
+    "path": "sd_cid_test.py",
+    "bytes": 9787,
+    "sha256": "3981fc112087deb319d354b5f3cff5c7ce4365bf25e0c4c75dcbcc83558cb84c"
+  },
+  {
+    "path": "T48_SD_CID_Test.spec",
+    "bytes": 729,
+    "sha256": "bacaa928fd4da81289d4f5e241b9611219c68fdf4b7e1824542ae87d6f4b986d"
+  },
+  {
+    "path": "test_offline.py",
+    "bytes": 3816,
+    "sha256": "e2eff2e912865f87c87df3f634eb9311c3b5148428bb0106598a96354761bbab"
+  },
+  {
+    "path": "vendor/__init__.py",
+    "bytes": 5,
+    "sha256": "f01a374e9c81e3db89b3a42940c4d6a5447684986a1296e42bf13f196eed6295"
+  },
+  {
+    "path": "vendor/t48_usb.py",
+    "bytes": 9016,
+    "sha256": "4f05186357290b6fb901db5bb12c83aa12654f6b675af6d40d35cc605e410503"
+  }
+]

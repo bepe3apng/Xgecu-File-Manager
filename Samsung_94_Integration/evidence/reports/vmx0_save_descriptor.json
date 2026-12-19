@@ -1,0 +1,83 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "cases": [
+    {
+      "before": 1,
+      "save_boundary": {
+        "descriptor": "0x72000",
+        "chunks": [
+          {
+            "address": 393216,
+            "units": 8
+          },
+          {
+            "address": 401408,
+            "units": 8
+          }
+        ],
+        "counter_address": "0x60f80",
+        "counter": 0
+      },
+      "external_substitutions": [
+        "allocator_return_injected",
+        "address_translation_skipped",
+        "address_translation_skipped"
+      ]
+    },
+    {
+      "before": 37,
+      "save_boundary": {
+        "descriptor": "0x72000",
+        "chunks": [
+          {
+            "address": 393216,
+            "units": 8
+          },
+          {
+            "address": 401408,
+            "units": 8
+          }
+        ],
+        "counter_address": "0x60f80",
+        "counter": 0
+      },
+      "external_substitutions": [
+        "allocator_return_injected",
+        "address_translation_skipped",
+        "address_translation_skipped"
+      ]
+    },
+    {
+      "before": 4294967295,
+      "save_boundary": {
+        "descriptor": "0x72000",
+        "chunks": [
+          {
+            "address": 393216,
+            "units": 8
+          },
+          {
+            "address": 401408,
+            "units": 8
+          }
+        ],
+        "counter_address": "0x60f80",
+        "counter": 0
+      },
+      "external_substitutions": [
+        "allocator_return_injected",
+        "address_translation_skipped",
+        "address_translation_skipped"
+      ]
+    }
+  ],
+  "context_initializer_executed": true,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Storage metadata is synthetic; allocator result and address translator are substituted.",
+    "Original dispatcher, counter wrapper and descriptor builder execute; stop before transfer helper 0x4bac0.",
+    "The descriptor includes the cleared counter, but NAND completion and startup recovery are not verified.",
+    "No VMX0 download transport or self-resetting image is implemented by this trace."
+  ]
+}

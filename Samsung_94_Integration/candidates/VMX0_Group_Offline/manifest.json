@@ -1,0 +1,1016 @@
+{
+  "exported": 11,
+  "reference_id": "086",
+  "validated": 12,
+  "gate_emulation_cases": 216,
+  "blocked": [
+    {
+      "id": "058",
+      "model": "KMK5W000VM-B312.bin",
+      "source_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "reason": "Original checksum does not match the 086 rule; no patch exported.",
+      "stored_checksum": "0x39b24717",
+      "expected_checksum": "0x39adf26b"
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "images": [
+    {
+      "id": "004",
+      "model": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "source": "work\\originals\\004_KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "source_sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "patched_sha256": "b9b415733da1ab15175dcda6ccee22f64028f4254e16bb1b5cc701ee86198b19",
+      "container_bytes": 143376,
+      "payload_bytes": 143360,
+      "tail_bytes": 16,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20de0",
+          "old": "0ad0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "230592cd",
+          "new": "d91792cd"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20df8",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20df8",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20df8",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20df8",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20de2",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20de2",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20de2",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20df8",
+            "patched_next": "0x20de2"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20de2",
+            "patched_next": "0x20de2"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "017",
+      "model": "KLMAG2GEAC-B001.bin",
+      "source": "work\\originals\\017_KLMAG2GEAC-B001.bin",
+      "source_sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "patched_sha256": "6fd7e80d6443e0d76a76fbdd6c33e8470fdefe4864ba65e7641c4fab07de0b5f",
+      "container_bytes": 143392,
+      "payload_bytes": 143360,
+      "tail_bytes": 32,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20bb4",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "4d4dd300",
+          "new": "443ed300"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "018",
+      "model": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "source": "work\\originals\\018_KLMAG2GEAC-B001_3102A8B2.bin",
+      "source_sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "patched_sha256": "ae346b60d557cfa01dea7c853e8ae76b9e07df811c39bb997099c8f8970401cb",
+      "container_bytes": 143376,
+      "payload_bytes": 143360,
+      "tail_bytes": 16,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20bb8",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "3102a8b2",
+          "new": "2ef3a9b2"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20bce",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20bce",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20bce",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20bce",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20bba",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20bba",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20bba",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20bce",
+            "patched_next": "0x20bba"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20bba",
+            "patched_next": "0x20bba"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "019",
+      "model": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "source": "work\\originals\\019_KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "patched_sha256": "f54e0d4149354f59823af614da632391301afe2d5192462babc8ce1e9cda9890",
+      "container_bytes": 143376,
+      "payload_bytes": 143360,
+      "tail_bytes": 16,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20caa",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "f616e9a3",
+          "new": "f616e0b0"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20cc0",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20cc0",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20cc0",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20cc0",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20cac",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20cac",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20cac",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20cc0",
+            "patched_next": "0x20cac"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20cac",
+            "patched_next": "0x20cac"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "026",
+      "model": "KLMAG4FEAB-B002.bin",
+      "source": "work\\originals\\026_KLMAG4FEAB-B002.bin",
+      "source_sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "patched_sha256": "42337c240076c23daa3b5fc717032266420881b05b38c40f5794c5ea7bef8e8e",
+      "container_bytes": 143392,
+      "payload_bytes": 143360,
+      "tail_bytes": 32,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20bb4",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "78c0f34a",
+          "new": "73b1f34a"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "034",
+      "model": "KLMBG4GEAC-B001.bin",
+      "source": "work\\originals\\034_KLMBG4GEAC-B001.bin",
+      "source_sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "patched_sha256": "ebdfb0e041784b76142edc69d16d1176d6aa75908b76912621c05fd1913556ae",
+      "container_bytes": 143392,
+      "payload_bytes": 143360,
+      "tail_bytes": 32,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20c9e",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "3eb7e906",
+          "new": "3eb7d017"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20cb4",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20cb4",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20cb4",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20cb4",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20ca0",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20ca0",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20ca0",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20cb4",
+            "patched_next": "0x20ca0"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20ca0",
+            "patched_next": "0x20ca0"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "035",
+      "model": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "source": "work\\originals\\035_KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "source_sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "patched_sha256": "62fe67a14c52d61f292c13554d09ae6eba40ab3686419f67d3adf2d5ec69b5b5",
+      "container_bytes": 143376,
+      "payload_bytes": 143360,
+      "tail_bytes": 16,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20dec",
+          "old": "0ad0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "421f4259",
+          "new": "580c4259"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "069",
+      "model": "KMN5W000ZM-B207.bin",
+      "source": "work\\originals\\069_KMN5W000ZM-B207.bin",
+      "source_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "patched_sha256": "40debb6369626c10dc2062e1f8d74148f5b39df92fe253886712bf35971070a4",
+      "container_bytes": 143392,
+      "payload_bytes": 143360,
+      "tail_bytes": 32,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20d36",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "1747b239",
+          "new": "1747a508"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20d4c",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20d4c",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20d4c",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20d4c",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20d38",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20d38",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20d38",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20d4c",
+            "patched_next": "0x20d38"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20d38",
+            "patched_next": "0x20d38"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "070",
+      "model": "KMN9W000RM-B203.bin",
+      "source": "work\\originals\\070_KMN9W000RM-B203.bin",
+      "source_sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "patched_sha256": "e7e424ae428026cdb5242f0329b85343a5be581e027d55ddbbaee24bf7f6763c",
+      "container_bytes": 143392,
+      "payload_bytes": 143360,
+      "tail_bytes": 32,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20cb6",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "3373132f",
+          "new": "33732a3e"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20ccc",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20ccc",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20ccc",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20ccc",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20cb8",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20cb8",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20cb8",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20ccc",
+            "patched_next": "0x20cb8"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20cb8",
+            "patched_next": "0x20cb8"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "079",
+      "model": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source": "work\\originals\\079_KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source_sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "patched_sha256": "203c27e4d0a2b78b4df619c484f976c58f3fc83b8b84a4c5ad3f2ada099eaee4",
+      "container_bytes": 143376,
+      "payload_bytes": 143360,
+      "tail_bytes": 16,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20bb4",
+          "old": "09d0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "c30470f3",
+          "new": "daf50ff3"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20bca",
+            "patched_next": "0x20bb6"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20bb6",
+            "patched_next": "0x20bb6"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "084",
+      "model": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "source": "work\\originals\\084_KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "source_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "patched_sha256": "65d4d428d99407ae63c14792a0cb2849df3d7716d1f64faf2fc6865e1d5c2e05",
+      "container_bytes": 143376,
+      "payload_bytes": 143360,
+      "tail_bytes": 16,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20dec",
+          "old": "0ad0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "f35bef88",
+          "new": "c948ef88"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20e04",
+            "patched_next": "0x20dee"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20dee",
+            "patched_next": "0x20dee"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    },
+    {
+      "id": "086",
+      "model": "KMV3W000LM-B310.bin",
+      "source": "work\\originals\\086_KMV3W000LM-B310.bin",
+      "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "patched_sha256": "8599d1461566ad61021122ea3597f73a0265d633ec5d4a1a38788b38f36a3769",
+      "container_bytes": 143392,
+      "payload_bytes": 143360,
+      "tail_bytes": 32,
+      "status": "experimental_offline_only",
+      "hardware_ready": false,
+      "persistence_verified": false,
+      "edits": [
+        {
+          "offset": "0x20ddc",
+          "old": "0ad0",
+          "new": "00bf"
+        },
+        {
+          "offset": "0x22ffc",
+          "old": "404369ab",
+          "new": "5a3069ab"
+        }
+      ],
+      "checks": {
+        "source_sha256": true,
+        "original_checksum": true,
+        "patched_checksum": true,
+        "tail_preserved": true,
+        "bounded_gate_cases": [
+          {
+            "state": "0x0",
+            "original_next": "0x20df4",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x1",
+            "original_next": "0x20df4",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x2",
+            "original_next": "0x20df4",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x8",
+            "original_next": "0x20df4",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x80",
+            "original_next": "0x20dde",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x100",
+            "original_next": "0x20dde",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x180",
+            "original_next": "0x20dde",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0x200",
+            "original_next": "0x20df4",
+            "patched_next": "0x20dde"
+          },
+          {
+            "state": "0xffffffff",
+            "original_next": "0x20dde",
+            "patched_next": "0x20dde"
+          }
+        ]
+      },
+      "limitations": [
+        "Executed only TST/BEQ or TST/NOP in file coordinates.",
+        "No full dispatcher, validator, backend or transport execution for this adaptation.",
+        "No proof of CID write, RPMB reset, key preservation or persistence."
+      ]
+    }
+  ]
+}

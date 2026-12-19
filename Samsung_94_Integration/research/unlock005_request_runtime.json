@@ -1,0 +1,104 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PASS_STAGED_REQUEST_TO_GATE_BOUNDARY",
+  "entry": "0x70bfe",
+  "case_count": 6,
+  "cases": [
+    {
+      "token": "0xef50",
+      "armed": false,
+      "gate_state": 0,
+      "trace": [
+        "0x70bfe",
+        "0x40dc8"
+      ],
+      "stop": "0x41956",
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef50",
+      "armed": true,
+      "gate_state": 1,
+      "trace": [
+        "0x70bfe",
+        "0x40dc8",
+        "0x70c74",
+        "0x70876",
+        "0x4b07c",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084"
+      ],
+      "stop": "0x41956",
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xcced82",
+      "armed": false,
+      "gate_state": 0,
+      "trace": [
+        "0x70bfe",
+        "0x40dc8"
+      ],
+      "stop": "0x41956",
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xcced82",
+      "armed": true,
+      "gate_state": 1,
+      "trace": [
+        "0x70bfe",
+        "0x40dc8",
+        "0x70c74",
+        "0x70876",
+        "0x4b07c",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084"
+      ],
+      "stop": "0x41956",
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef51",
+      "armed": false,
+      "gate_state": 0,
+      "trace": [
+        "0x70bfe",
+        "0x40dc8"
+      ],
+      "stop": "0x41956",
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef51",
+      "armed": true,
+      "gate_state": 0,
+      "trace": [
+        "0x70bfe",
+        "0x40dc8",
+        "0x70c74",
+        "0x70876",
+        "0x4b07c"
+      ],
+      "stop": "0x41956",
+      "command_table_unchanged": true
+    }
+  ],
+  "helper_stubs": false,
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "full_dispatch_verified": false,
+  "synthetic_mmio": {
+    "0x4000004c": 1,
+    "0x4000005c": "0x180"
+  },
+  "limits": [
+    "Original parts are manually staged after boot scatter, not loaded continuously.",
+    "Request and armed RAM state are synthetic. Ready/status MMIO values are supplied inputs, not controller completion evidence.",
+    "Actual wrapper, ready poll and gate decoder execute to 0x41956 before response handling. Caller dispatch, response, CID route and persistence remain unverified."
+  ]
+}

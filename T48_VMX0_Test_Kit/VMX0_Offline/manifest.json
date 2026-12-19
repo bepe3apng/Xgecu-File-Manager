@@ -1,0 +1,23 @@
+{
+  "model": "KMV3W000LM-B310",
+  "format": "VMX0",
+  "status": "experimental_offline_only",
+  "hardware_ready": false,
+  "persistence_verified": false,
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "patched_sha256": "8599d1461566ad61021122ea3597f73a0265d633ec5d4a1a38788b38f36a3769",
+  "container_bytes": 143392,
+  "payload_bytes": 143360,
+  "edits": [
+    {
+      "offset": "0x20ddc",
+      "old": "0ad0",
+      "new": "00bf"
+    },
+    {
+      "offset": "0x22ffc",
+      "old": "404369ab",
+      "new": "5a3069ab"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "0x44f72",
+  "nvic_model": {
+    "initial_enabled": "zero; diagnostic assumption",
+    "semantics": "ISER set, ICER clear; both read enabled state; no IRQ delivery",
+    "events": [
+      {
+        "pc": "0x51a5a",
+        "instruction": "ldr.w",
+        "address": "0xe000e184",
+        "value": "0x0"
+      },
+      {
+        "pc": "0x51a68",
+        "instruction": "str.w",
+        "address": "0xe000e184",
+        "value": "0xff"
+      }
+    ]
+  },
+  "pc": "0x4b730",
+  "code_hook_hits": 1192,
+  "events": [
+    {
+      "kind": "unmodeled_access",
+      "pc": "0x4b730",
+      "access": 20,
+      "address": "0x64",
+      "size": 4
+    }
+  ],
+  "tail": [
+    "0x52aa4",
+    "0x52aa6",
+    "0x52aa8",
+    "0x52a5e",
+    "0x52a60",
+    "0x52a64",
+    "0x52a66",
+    "0x52a68",
+    "0x52a6a",
+    "0x52a6e",
+    "0x52aac",
+    "0x52aae",
+    "0x52ab0",
+    "0x52ab2",
+    "0x52ab4",
+    "0x52ab6",
+    "0x52ac2",
+    "0x52ac4",
+    "0x4b724",
+    "0x4b726",
+    "0x4b728",
+    "0x4b72a",
+    "0x4b72c",
+    "0x4b730"
+  ],
+  "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+  "payload_matches_current_glob": true,
+  "limitations": [
+    "Native original reset/scatter ran to application initializer boundary; firmware was explicitly staged.",
+    "Reset suffix and save are separate diagnostic entries; prerequisite read and full application initialization were not completed.",
+    "Original BOOT/GLOB bytes used; geometry/runtime state comes only from native scatter, not a proven initialized controller.",
+    "Prepared destination buffer0x20010000 is an explicit diagnostic save input.",
+    "Only NVIC enable banks modeled, initial enabled zero is diagnostic; no IRQ, storage response, successful callback or persistent backing store.",
+    "No full CID route, permanent RPMB reset or independent cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

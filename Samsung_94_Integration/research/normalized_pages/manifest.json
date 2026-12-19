@@ -1,0 +1,47 @@
+{
+  "images": [
+    {
+      "id": "003",
+      "source_sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "data_sha256": "38d0bc8361e04a661bb3995b537b5a72f6efece0de6f0ce408648b33fb64110a",
+      "source_bytes": 270336,
+      "data_bytes": 262144,
+      "pages": 512,
+      "spare_hex": "1501004d34473159430bf317d25c214d",
+      "artifact": "research\\normalized_pages\\003.data512.bin",
+      "reconstruction": "PASS",
+      "file_to_data_formula": "(file_offset // 528)*512 + (file_offset % 528), only when remainder <512",
+      "data_to_file_formula": "(data_offset // 512)*528 + (data_offset % 512)",
+      "load_profile_verified": false
+    },
+    {
+      "id": "049",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "data_sha256": "814e26937c37dd4b42794de5d6975683b2cace85f283484050c3f365d74611ba",
+      "source_bytes": 270336,
+      "data_bytes": 262144,
+      "pages": 512,
+      "spare_hex": "150100464e31324d4206f7b79cd26307",
+      "artifact": "research\\normalized_pages\\049.data512.bin",
+      "reconstruction": "PASS",
+      "file_to_data_formula": "(file_offset // 528)*512 + (file_offset % 528), only when remainder <512",
+      "data_to_file_formula": "(data_offset // 512)*528 + (data_offset % 512)",
+      "load_profile_verified": false
+    },
+    {
+      "id": "080",
+      "source_sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "data_sha256": "a687cd929a84e95a76ef5b7a161e40f734274f80a722892b98d35d7c34741121",
+      "source_bytes": 270336,
+      "data_bytes": 262144,
+      "pages": 512,
+      "spare_hex": "15010052345a3141420267e141c5a1bb",
+      "artifact": "research\\normalized_pages\\080.data512.bin",
+      "reconstruction": "PASS",
+      "file_to_data_formula": "(file_offset // 528)*512 + (file_offset % 528), only when remainder <512",
+      "data_to_file_formula": "(data_offset // 512)*528 + (data_offset % 512)",
+      "load_profile_verified": false
+    }
+  ],
+  "hardware_operations": false
+}

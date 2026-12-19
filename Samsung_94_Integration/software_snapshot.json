@@ -1,0 +1,1144 @@
+{
+  "source": "F:\\XGecu_prog\\emmc_continue",
+  "files": [
+    {
+      "file": "AGENTS.md",
+      "bytes": 34053,
+      "sha256": "1641cc21491c71e67260f65f71be93bfee710a87355a4c593ca5757c3271f98b"
+    },
+    {
+      "file": "gpt.bin",
+      "bytes": 17408,
+      "sha256": "6621d1786cf93c9b4df3a9247b1919d63fd2c720e04a321a4f5636314e7cc4f9"
+    },
+    {
+      "file": "gpt_table.bin",
+      "bytes": 17408,
+      "sha256": "173d39084580f47174aaf0c57259e59fdec60df378a0e4c093932115166ea375"
+    },
+    {
+      "file": "gui.kv",
+      "bytes": 58651,
+      "sha256": "a050895e68313738e0a2710a5809ca730b8960b4c6b44441aca9a32ce3f6b2ca"
+    },
+    {
+      "file": "gui.py",
+      "bytes": 44767,
+      "sha256": "81d6a113b447bb2bc97f807f439b57742d4c3afeb982ddfc3081d558299f186c"
+    },
+    {
+      "file": "image_processor.py",
+      "bytes": 4317,
+      "sha256": "a9b7269d496beae840bc297106dbd950836d4670ceccf4eea6f6217398e1787d"
+    },
+    {
+      "file": "MT6768_Android_scatter.txt",
+      "bytes": 23750,
+      "sha256": "0f342f219412bf8949a6c6a3c1e958bb2161b3d526223df68ca920ace7db98c9"
+    },
+    {
+      "file": "MT6789_Android_scatter.xml",
+      "bytes": 114262,
+      "sha256": "05d0edb43834a5bcdaa59d0936f5a49bfce96b89dc476ad6d715388ab8bd4900"
+    },
+    {
+      "file": "orchestrator.py",
+      "bytes": 16313,
+      "sha256": "aaa3dbc8c517dd4b1e631f86c2d83f446517f697738e47ebe7252560252aa88e"
+    },
+    {
+      "file": "packaging_runtime.py",
+      "bytes": 164,
+      "sha256": "05e172d4f05d3f65f7d0597a733677e23049a73c975dca50f7757e66c09052f3"
+    },
+    {
+      "file": "README.md",
+      "bytes": 10037,
+      "sha256": "99b8aec08393349c13d6daf811f8c3e9a1773bcb0e19da639767945a19919f95"
+    },
+    {
+      "file": "scatter_to_gpt.py",
+      "bytes": 9280,
+      "sha256": "e5211e185666bb8ed6f9490855119925516055506b5616dff9cd48e28e132dda"
+    },
+    {
+      "file": "smoke_autoconfig.py",
+      "bytes": 5389,
+      "sha256": "bd12e2e599b9d90d563058e4ef1066b3433c66f668653c267b20bbe49fc1b7c7"
+    },
+    {
+      "file": "smoke_benchmark.py",
+      "bytes": 3595,
+      "sha256": "5871a3751a1ecf9b37e0d8ab35875458da13bb2d8e5654abe5f2c55461723d52"
+    },
+    {
+      "file": "smoke_extcsd.py",
+      "bytes": 18267,
+      "sha256": "74419fcddb79b77fc2f5eb1d790395d1f497bf4e60b0608c7a2aa857ddbdf4e5"
+    },
+    {
+      "file": "smoke_firmware.py",
+      "bytes": 5968,
+      "sha256": "1774e6d8834b936729d4b116e88ccd4a864d76b22fd9b3ac17eb3e5f46e1f27b"
+    },
+    {
+      "file": "smoke_init_hs.py",
+      "bytes": 3109,
+      "sha256": "ed9a57a46f1c5c6a8626a9e9459ff0538e2f2ac7b2e2629d6d4b8cd0d91ba0ef"
+    },
+    {
+      "file": "smoke_layers.py",
+      "bytes": 2499,
+      "sha256": "39a57f4357485c841f8eb991a1f9f245aa9181edefabf858a5962160d34f49ea"
+    },
+    {
+      "file": "smoke_legacy_capacity.py",
+      "bytes": 2575,
+      "sha256": "b6bbfb7e0ab2481941e98be849b0ce63da4002c74ec342b418c4c30c2b82bb7f"
+    },
+    {
+      "file": "smoke_rpmb.py",
+      "bytes": 12399,
+      "sha256": "cf91eafec38e885f72ec1cc5c8414dcf4477838a54950b4c37a13043e4cadd84"
+    },
+    {
+      "file": "smoke_rpmb_auth.py",
+      "bytes": 3251,
+      "sha256": "c8da4b04ea9004243fa8e407548adfeb83891ab0fc9b18892c9761ce9152b753"
+    },
+    {
+      "file": "smoke_service.py",
+      "bytes": 26910,
+      "sha256": "6d1a5c846042502b82177884e2529e27475e3b903bbe4dc3fe1c4bb069a68683"
+    },
+    {
+      "file": "smoke_stop.py",
+      "bytes": 6585,
+      "sha256": "06e10a61b389f5741607022e02cf184af2d6d9f674ce5fc5c9fc4ebcde10bc98"
+    },
+    {
+      "file": "smoke_verification.py",
+      "bytes": 19051,
+      "sha256": "bd12a5bc5dc79ec13a8f5c82e943be3e4e86318d4f7db0f06bd0b876d660a3b7"
+    },
+    {
+      "file": "smoke_vmx0_service.py",
+      "bytes": 5903,
+      "sha256": "287c381b7739fe2a7067179f0174ab2e33ff7ec69c9c83f0d6c19342ed2bda8d"
+    },
+    {
+      "file": "speed_graph.py",
+      "bytes": 1456,
+      "sha256": "c2ad75c52b10c6599bdeb352d2034374c69d81d8ac6775882af2a20d7b6c827f"
+    },
+    {
+      "file": "T48_eMMC.spec",
+      "bytes": 1346,
+      "sha256": "afd091810b92f924ce164b209497302a21896372025c872233d5ecd9d779e5a6"
+    },
+    {
+      "file": "T48_eMMC_debug.spec",
+      "bytes": 1227,
+      "sha256": "832bae04a8de4ad3aaddac7cb761c5999360c28aa0ccdffbb934900a190408e8"
+    },
+    {
+      "file": "t48_usb.py",
+      "bytes": 9016,
+      "sha256": "4f05186357290b6fb901db5bb12c83aa12654f6b675af6d40d35cc605e410503"
+    },
+    {
+      "file": "ui_emmc_service.py",
+      "bytes": 18459,
+      "sha256": "e57ac10ec0273869e81730a5a4af7fcf285d0cfe3dd5c52d27e3a1c9b8015248"
+    },
+    {
+      "file": "ui_log.py",
+      "bytes": 2854,
+      "sha256": "48b7eb3b2a197aa38a21210ea307b0fe99f58ca0c4f43701f0d4bd0ae78dce5c"
+    },
+    {
+      "file": "ui_theme.py",
+      "bytes": 3186,
+      "sha256": "d569677c9aa27cccb3e71b65c3ffc94b7e2dfa0da58886ec9aa8122ff35d3aa8"
+    },
+    {
+      "file": "modes/emmc_mode.py",
+      "bytes": 3075,
+      "sha256": "503901b4a48fb040d116f313b7880ddd7e4f5a6bf8a1ccc6fa00d37307ce695f"
+    },
+    {
+      "file": "modes/nand_mode.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "modes/spi_mode.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "modes/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "modes/emmc/autoconfig.py",
+      "bytes": 5913,
+      "sha256": "7686bf2bd701f3f052420db881a3923bd695231d2b489b3aacd5a55f29969ce1"
+    },
+    {
+      "file": "modes/emmc/benchmark.py",
+      "bytes": 3593,
+      "sha256": "54ee0dfab36529951514ad6e030027b8c36644261c2f15452f32ed62aa467de1"
+    },
+    {
+      "file": "modes/emmc/extcsd.py",
+      "bytes": 8059,
+      "sha256": "e04dce56520a1c1d22e470db854bdeaf0d83d7c76177ebc31ebb676db7ce515c"
+    },
+    {
+      "file": "modes/emmc/firmware.py",
+      "bytes": 9183,
+      "sha256": "dce1ec2c0dae0e3e79c8ec8df4100cc7292d6f32a6718a791e301d6a175755e1"
+    },
+    {
+      "file": "modes/emmc/operations.py",
+      "bytes": 37948,
+      "sha256": "4b449e08f51ace38291559c91be9dc0b49a8e60a7700d70218ba3642adf1bed9"
+    },
+    {
+      "file": "modes/emmc/partitions.py",
+      "bytes": 3956,
+      "sha256": "2502ccdceabe8aedcc0522af026e536fd39653d9bf71e00d9f195f4b3e561216"
+    },
+    {
+      "file": "modes/emmc/protocol.py",
+      "bytes": 5731,
+      "sha256": "5dfb4c429400c9e35c5bcf4cf8f3e8b47e2344835fc8ee897dc00982cccfc41e"
+    },
+    {
+      "file": "modes/emmc/registers.py",
+      "bytes": 4537,
+      "sha256": "e2231dca0ffa379607d04692a25076241b216a74e417c90733b41e57ca3cd056"
+    },
+    {
+      "file": "modes/emmc/register_archive.py",
+      "bytes": 1406,
+      "sha256": "b457926392fe1603ac520d9636098ff12adc1467c291b1dc26b45afd4ccb5f78"
+    },
+    {
+      "file": "modes/emmc/report.py",
+      "bytes": 2018,
+      "sha256": "3d6a35bb723610c811792780e57955584a7fa76276ae65c8ddcb97b4347ce5fb"
+    },
+    {
+      "file": "modes/emmc/rpmb.py",
+      "bytes": 13525,
+      "sha256": "2d5ef8b21e46eec6d2e25aa94c1cdc1dbc5e60bb77930cfdcfea04e1d05d6ae8"
+    },
+    {
+      "file": "modes/emmc/rpmb_auth.py",
+      "bytes": 1333,
+      "sha256": "bddc06b4b1edddc0c5573928b3e6f9b58cfdc1d0e67bc5ffcd54cd1bb012d8f7"
+    },
+    {
+      "file": "modes/emmc/service.py",
+      "bytes": 20986,
+      "sha256": "a408ac3582f55240ac5093f2bfebb2c919ea042f65a08f968aa762507577b003"
+    },
+    {
+      "file": "modes/emmc/session.py",
+      "bytes": 17287,
+      "sha256": "4b79fd47df107108b6d39302219f0fdd7e231c1ced76d325abc66257c6e5a47f"
+    },
+    {
+      "file": "modes/emmc/verification.py",
+      "bytes": 3441,
+      "sha256": "82b645255776f023a57602d73c432efedccb9d70dad06448dd9135c8da808826"
+    },
+    {
+      "file": "modes/emmc/vmx0_offline.py",
+      "bytes": 3577,
+      "sha256": "c51f3498da9908f3744170e9198402e568fbc5c704ff66195dc2fcbbde88cbf8"
+    },
+    {
+      "file": "modes/emmc/vmx0_service.py",
+      "bytes": 8337,
+      "sha256": "3bcbadf1cf4cd5545d11877c66180d5593620ad090239fc388f20a5fa5b981b7"
+    },
+    {
+      "file": "modes/emmc/write_files.py",
+      "bytes": 4125,
+      "sha256": "b99beffb0a3471d2bd3674b32dff637fbb11358d72279af7349b18692cd7352a"
+    },
+    {
+      "file": "modes/emmc/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "assets/logo_bright.svg",
+      "bytes": 1611,
+      "sha256": "9c545689f800d6d1a980a0e94e2d206e1721ff2a14922e5e6fe015deaf577dfc"
+    },
+    {
+      "file": "assets/logo_technical.svg",
+      "bytes": 921,
+      "sha256": "b967db9510fcfa43b026183027a43683575a00f61f5819ade6c4220ebfaf5f37"
+    },
+    {
+      "file": "assets/RobotoMono-OFL.txt",
+      "bytes": 4395,
+      "sha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215"
+    },
+    {
+      "file": "assets/RobotoMono-Regular.ttf",
+      "bytes": 125748,
+      "sha256": "af0bff7599c3df3831755c16e39b3c496df74b8c8d8a1161b14dc8461be17cb4"
+    },
+    {
+      "file": "assets/xgecu_prog.ico",
+      "bytes": 23398,
+      "sha256": "9dd67a3a9493ef69134743dc55443fe032b8f8c3b343807f8bc5df8d3c3934a7"
+    },
+    {
+      "file": "assets/xgecu_prog.png",
+      "bytes": 9604,
+      "sha256": "28161d8a0e9cda22dc6504b22f363c7c8c920f540a4b1ff2333ecc112632df4d"
+    },
+    {
+      "file": "assets/firmware/000.bin",
+      "bytes": 307216,
+      "sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9"
+    },
+    {
+      "file": "assets/firmware/001.bin",
+      "bytes": 258064,
+      "sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2"
+    },
+    {
+      "file": "assets/firmware/002.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/003.bin",
+      "bytes": 258064,
+      "sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73"
+    },
+    {
+      "file": "assets/firmware/004.bin",
+      "bytes": 258064,
+      "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+    },
+    {
+      "file": "assets/firmware/005.bin",
+      "bytes": 307216,
+      "sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0"
+    },
+    {
+      "file": "assets/firmware/006.bin",
+      "bytes": 307216,
+      "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+    },
+    {
+      "file": "assets/firmware/007.bin",
+      "bytes": 524304,
+      "sha256": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943"
+    },
+    {
+      "file": "assets/firmware/008.bin",
+      "bytes": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+    },
+    {
+      "file": "assets/firmware/009.bin",
+      "bytes": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+    },
+    {
+      "file": "assets/firmware/010.bin",
+      "bytes": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+    },
+    {
+      "file": "assets/firmware/011.bin",
+      "bytes": 307216,
+      "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d"
+    },
+    {
+      "file": "assets/firmware/012.bin",
+      "bytes": 307216,
+      "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d"
+    },
+    {
+      "file": "assets/firmware/013.bin",
+      "bytes": 307216,
+      "sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3"
+    },
+    {
+      "file": "assets/firmware/014.bin",
+      "bytes": 520208,
+      "sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18"
+    },
+    {
+      "file": "assets/firmware/015.bin",
+      "bytes": 524304,
+      "sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f"
+    },
+    {
+      "file": "assets/firmware/016.bin",
+      "bytes": 307216,
+      "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+    },
+    {
+      "file": "assets/firmware/017.bin",
+      "bytes": 520208,
+      "sha256": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e"
+    },
+    {
+      "file": "assets/firmware/018.bin",
+      "bytes": 524304,
+      "sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21"
+    },
+    {
+      "file": "assets/firmware/019.bin",
+      "bytes": 307216,
+      "sha256": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48"
+    },
+    {
+      "file": "assets/firmware/020.bin",
+      "bytes": 307216,
+      "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+    },
+    {
+      "file": "assets/firmware/021.bin",
+      "bytes": 307216,
+      "sha256": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743"
+    },
+    {
+      "file": "assets/firmware/022.bin",
+      "bytes": 307216,
+      "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+    },
+    {
+      "file": "assets/firmware/023.bin",
+      "bytes": 520208,
+      "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134"
+    },
+    {
+      "file": "assets/firmware/024.bin",
+      "bytes": 524304,
+      "sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21"
+    },
+    {
+      "file": "assets/firmware/025.bin",
+      "bytes": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+    },
+    {
+      "file": "assets/firmware/026.bin",
+      "bytes": 524304,
+      "sha256": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8"
+    },
+    {
+      "file": "assets/firmware/027.bin",
+      "bytes": 520208,
+      "sha256": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf"
+    },
+    {
+      "file": "assets/firmware/028.bin",
+      "bytes": 524304,
+      "sha256": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae"
+    },
+    {
+      "file": "assets/firmware/029.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/030.bin",
+      "bytes": 307216,
+      "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+    },
+    {
+      "file": "assets/firmware/031.bin",
+      "bytes": 307216,
+      "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+    },
+    {
+      "file": "assets/firmware/032.bin",
+      "bytes": 258064,
+      "sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2"
+    },
+    {
+      "file": "assets/firmware/033.bin",
+      "bytes": 307216,
+      "sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2"
+    },
+    {
+      "file": "assets/firmware/034.bin",
+      "bytes": 307216,
+      "sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5"
+    },
+    {
+      "file": "assets/firmware/035.bin",
+      "bytes": 307216,
+      "sha256": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5"
+    },
+    {
+      "file": "assets/firmware/036.bin",
+      "bytes": 307216,
+      "sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433"
+    },
+    {
+      "file": "assets/firmware/037.bin",
+      "bytes": 307216,
+      "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+    },
+    {
+      "file": "assets/firmware/038.bin",
+      "bytes": 307216,
+      "sha256": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435"
+    },
+    {
+      "file": "assets/firmware/039.bin",
+      "bytes": 524304,
+      "sha256": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431"
+    },
+    {
+      "file": "assets/firmware/040.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/041.bin",
+      "bytes": 524304,
+      "sha256": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7"
+    },
+    {
+      "file": "assets/firmware/042.bin",
+      "bytes": 524304,
+      "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323"
+    },
+    {
+      "file": "assets/firmware/043.bin",
+      "bytes": 524304,
+      "sha256": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690"
+    },
+    {
+      "file": "assets/firmware/044.bin",
+      "bytes": 524304,
+      "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323"
+    },
+    {
+      "file": "assets/firmware/045.bin",
+      "bytes": 258064,
+      "sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b"
+    },
+    {
+      "file": "assets/firmware/046.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/047.bin",
+      "bytes": 307216,
+      "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+    },
+    {
+      "file": "assets/firmware/048.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/049.bin",
+      "bytes": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+    },
+    {
+      "file": "assets/firmware/050.bin",
+      "bytes": 258064,
+      "sha256": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8"
+    },
+    {
+      "file": "assets/firmware/051.bin",
+      "bytes": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+    },
+    {
+      "file": "assets/firmware/052.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/053.bin",
+      "bytes": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+    },
+    {
+      "file": "assets/firmware/054.bin",
+      "bytes": 258064,
+      "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+    },
+    {
+      "file": "assets/firmware/055.bin",
+      "bytes": 258064,
+      "sha256": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e"
+    },
+    {
+      "file": "assets/firmware/056.bin",
+      "bytes": 258064,
+      "sha256": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854"
+    },
+    {
+      "file": "assets/firmware/057.bin",
+      "bytes": 258064,
+      "sha256": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8"
+    },
+    {
+      "file": "assets/firmware/058.bin",
+      "bytes": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+    },
+    {
+      "file": "assets/firmware/059.bin",
+      "bytes": 307248,
+      "sha256": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9"
+    },
+    {
+      "file": "assets/firmware/060.bin",
+      "bytes": 307216,
+      "sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9"
+    },
+    {
+      "file": "assets/firmware/061.bin",
+      "bytes": 258064,
+      "sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2"
+    },
+    {
+      "file": "assets/firmware/062.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/063.bin",
+      "bytes": 307216,
+      "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+    },
+    {
+      "file": "assets/firmware/064.bin",
+      "bytes": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+    },
+    {
+      "file": "assets/firmware/065.bin",
+      "bytes": 258064,
+      "sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73"
+    },
+    {
+      "file": "assets/firmware/066.bin",
+      "bytes": 258064,
+      "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+    },
+    {
+      "file": "assets/firmware/067.bin",
+      "bytes": 307216,
+      "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+    },
+    {
+      "file": "assets/firmware/068.bin",
+      "bytes": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+    },
+    {
+      "file": "assets/firmware/069.bin",
+      "bytes": 307216,
+      "sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0"
+    },
+    {
+      "file": "assets/firmware/070.bin",
+      "bytes": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+    },
+    {
+      "file": "assets/firmware/071.bin",
+      "bytes": 307216,
+      "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d"
+    },
+    {
+      "file": "assets/firmware/072.bin",
+      "bytes": 307216,
+      "sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3"
+    },
+    {
+      "file": "assets/firmware/073.bin",
+      "bytes": 520208,
+      "sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18"
+    },
+    {
+      "file": "assets/firmware/074.bin",
+      "bytes": 524304,
+      "sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f"
+    },
+    {
+      "file": "assets/firmware/075.bin",
+      "bytes": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+    },
+    {
+      "file": "assets/firmware/0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7.bin",
+      "bytes": 524304,
+      "sha256": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7"
+    },
+    {
+      "file": "assets/firmware/076.bin",
+      "bytes": 307216,
+      "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+    },
+    {
+      "file": "assets/firmware/077.bin",
+      "bytes": 307216,
+      "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+    },
+    {
+      "file": "assets/firmware/078.bin",
+      "bytes": 307216,
+      "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+    },
+    {
+      "file": "assets/firmware/079.bin",
+      "bytes": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+    },
+    {
+      "file": "assets/firmware/080.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/081.bin",
+      "bytes": 307216,
+      "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+    },
+    {
+      "file": "assets/firmware/082.bin",
+      "bytes": 258064,
+      "sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2"
+    },
+    {
+      "file": "assets/firmware/083.bin",
+      "bytes": 307216,
+      "sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5"
+    },
+    {
+      "file": "assets/firmware/084.bin",
+      "bytes": 307216,
+      "sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2"
+    },
+    {
+      "file": "assets/firmware/085.bin",
+      "bytes": 307216,
+      "sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433"
+    },
+    {
+      "file": "assets/firmware/086.bin",
+      "bytes": 307216,
+      "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+    },
+    {
+      "file": "assets/firmware/087.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/088.bin",
+      "bytes": 258064,
+      "sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b"
+    },
+    {
+      "file": "assets/firmware/089.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/090.bin",
+      "bytes": 307216,
+      "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+    },
+    {
+      "file": "assets/firmware/091.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/092.bin",
+      "bytes": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+    },
+    {
+      "file": "assets/firmware/093.bin",
+      "bytes": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+    },
+    {
+      "file": "assets/firmware/094.bin",
+      "bytes": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+    },
+    {
+      "file": "assets/firmware/095.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/096.bin",
+      "bytes": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+    },
+    {
+      "file": "assets/firmware/097.bin",
+      "bytes": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+    },
+    {
+      "file": "assets/firmware/098.bin",
+      "bytes": 258064,
+      "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+    },
+    {
+      "file": "assets/firmware/099.bin",
+      "bytes": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+    },
+    {
+      "file": "assets/firmware/14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2.bin",
+      "bytes": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+    },
+    {
+      "file": "assets/firmware/1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18.bin",
+      "bytes": 520208,
+      "sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18"
+    },
+    {
+      "file": "assets/firmware/2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8.bin",
+      "bytes": 524304,
+      "sha256": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8"
+    },
+    {
+      "file": "assets/firmware/240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690.bin",
+      "bytes": 524304,
+      "sha256": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690"
+    },
+    {
+      "file": "assets/firmware/249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f.bin",
+      "bytes": 524304,
+      "sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f"
+    },
+    {
+      "file": "assets/firmware/30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73.bin",
+      "bytes": 258064,
+      "sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73"
+    },
+    {
+      "file": "assets/firmware/342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8.bin",
+      "bytes": 258064,
+      "sha256": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8"
+    },
+    {
+      "file": "assets/firmware/349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98.bin",
+      "bytes": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+    },
+    {
+      "file": "assets/firmware/37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9.bin",
+      "bytes": 307248,
+      "sha256": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9"
+    },
+    {
+      "file": "assets/firmware/3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e.bin",
+      "bytes": 258064,
+      "sha256": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e"
+    },
+    {
+      "file": "assets/firmware/411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e.bin",
+      "bytes": 520208,
+      "sha256": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e"
+    },
+    {
+      "file": "assets/firmware/49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435.bin",
+      "bytes": 307216,
+      "sha256": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435"
+    },
+    {
+      "file": "assets/firmware/4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943.bin",
+      "bytes": 524304,
+      "sha256": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943"
+    },
+    {
+      "file": "assets/firmware/528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b.bin",
+      "bytes": 258064,
+      "sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b"
+    },
+    {
+      "file": "assets/firmware/58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5.bin",
+      "bytes": 307216,
+      "sha256": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5"
+    },
+    {
+      "file": "assets/firmware/59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb.bin",
+      "bytes": 307216,
+      "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+    },
+    {
+      "file": "assets/firmware/5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c.bin",
+      "bytes": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+    },
+    {
+      "file": "assets/firmware/604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48.bin",
+      "bytes": 307216,
+      "sha256": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48"
+    },
+    {
+      "file": "assets/firmware/6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae.bin",
+      "bytes": 524304,
+      "sha256": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae"
+    },
+    {
+      "file": "assets/firmware/6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2.bin",
+      "bytes": 258064,
+      "sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2"
+    },
+    {
+      "file": "assets/firmware/6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2.bin",
+      "bytes": 258064,
+      "sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2"
+    },
+    {
+      "file": "assets/firmware/71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5.bin",
+      "bytes": 307216,
+      "sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5"
+    },
+    {
+      "file": "assets/firmware/738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822.bin",
+      "bytes": 307216,
+      "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+    },
+    {
+      "file": "assets/firmware/79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854.bin",
+      "bytes": 258064,
+      "sha256": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854"
+    },
+    {
+      "file": "assets/firmware/79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396.bin",
+      "bytes": 307216,
+      "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+    },
+    {
+      "file": "assets/firmware/8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743.bin",
+      "bytes": 307216,
+      "sha256": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743"
+    },
+    {
+      "file": "assets/firmware/83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf.bin",
+      "bytes": 520208,
+      "sha256": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf"
+    },
+    {
+      "file": "assets/firmware/8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3.bin",
+      "bytes": 307216,
+      "sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3"
+    },
+    {
+      "file": "assets/firmware/9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781.bin",
+      "bytes": 307216,
+      "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+    },
+    {
+      "file": "assets/firmware/9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433.bin",
+      "bytes": 307216,
+      "sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433"
+    },
+    {
+      "file": "assets/firmware/a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193.bin",
+      "bytes": 258064,
+      "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+    },
+    {
+      "file": "assets/firmware/a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0.bin",
+      "bytes": 307216,
+      "sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0"
+    },
+    {
+      "file": "assets/firmware/a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2.bin",
+      "bytes": 307216,
+      "sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2"
+    },
+    {
+      "file": "assets/firmware/b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7.bin",
+      "bytes": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+    },
+    {
+      "file": "assets/firmware/c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d.bin",
+      "bytes": 307216,
+      "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d"
+    },
+    {
+      "file": "assets/firmware/catalog.json",
+      "bytes": 9961,
+      "sha256": "692da6097dc0f4ef57c152b38303eebf4b26656558bb7cf5a037d45d0de64cb7"
+    },
+    {
+      "file": "assets/firmware/ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095.bin",
+      "bytes": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+    },
+    {
+      "file": "assets/firmware/dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21.bin",
+      "bytes": 524304,
+      "sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21"
+    },
+    {
+      "file": "assets/firmware/df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8.bin",
+      "bytes": 258064,
+      "sha256": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8"
+    },
+    {
+      "file": "assets/firmware/e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431.bin",
+      "bytes": 524304,
+      "sha256": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431"
+    },
+    {
+      "file": "assets/firmware/ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2.bin",
+      "bytes": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+    },
+    {
+      "file": "assets/firmware/f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134.bin",
+      "bytes": 520208,
+      "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134"
+    },
+    {
+      "file": "assets/firmware/f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9.bin",
+      "bytes": 307216,
+      "sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9"
+    },
+    {
+      "file": "assets/firmware/fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323.bin",
+      "bytes": 524304,
+      "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323"
+    },
+    {
+      "file": "assets/firmware/rpmb_reset_plans.json",
+      "bytes": 97488,
+      "sha256": "bda038aa0e841a5d26b6dd49bc4025530341d3e4fcce3668688d75f9a1492ca8"
+    },
+    {
+      "file": "assets/vmx0/086_KMV3W000LM-B310.bin",
+      "bytes": 143392,
+      "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc"
+    },
+    {
+      "file": "docs/ARCHITECTURE.md",
+      "bytes": 17603,
+      "sha256": "be0a496168ad8697dabfb77960cf6503497548f515b4e011fa44623b3a4774f9"
+    },
+    {
+      "file": "docs/BUILD.md",
+      "bytes": 9959,
+      "sha256": "4f0f90d0459c0a27954dbd0f3b36cfe0f90fe4b4a6b2e78bbac80a9be240d21c"
+    },
+    {
+      "file": "docs/EMMC_TESTS.md",
+      "bytes": 2102,
+      "sha256": "d48828604ff03d291acd56192663773ddfa6c8f78317a172157085b24aaeb7af"
+    },
+    {
+      "file": "docs/EXT_CSD.md",
+      "bytes": 12171,
+      "sha256": "42b32e3b811218d52862608501930fb8ea5d6ec013bfe9c6addb68c4eba4ffb6"
+    },
+    {
+      "file": "docs/FIRMWARE_CID.md",
+      "bytes": 27185,
+      "sha256": "eb6c1c568874e57b72bdc90a987a0c87fac66cd77823c164db3847143d19bb85"
+    },
+    {
+      "file": "docs/HIGH_SPEED_DIAGNOSTIC_2026-11-10.md",
+      "bytes": 11789,
+      "sha256": "5753537a273c9e10aa46abb87a104dc4e6f873dad79902ebf164ffe977048289"
+    },
+    {
+      "file": "docs/HIGH_SPEED_NEW_CHIP_2026-11-10.md",
+      "bytes": 4486,
+      "sha256": "0954b6e5c3683e153105547c2b67042255b23e0e58c096b30fbcf16aaa66ef0e"
+    },
+    {
+      "file": "docs/INIT_ALGORITHMS_COMPARISON_2026-11-10.md",
+      "bytes": 10308,
+      "sha256": "77d88f4928334161b414ac88710ef1d7f76ef18a87f5f92d4e2c035b26b626b6"
+    },
+    {
+      "file": "docs/OPERATIONS.md",
+      "bytes": 17388,
+      "sha256": "588b6b21f00e565034c9dfd8a0aa480d5d104a9beba39a73c2636fce57d3ec38"
+    },
+    {
+      "file": "docs/RESEARCH.md",
+      "bytes": 12167,
+      "sha256": "6da78b1e52d34d2f62a5a3c3c1523cc61fa7e7ddd7c86e461a6371534092fcbc"
+    },
+    {
+      "file": "docs/RPMB_RESET.md",
+      "bytes": 9469,
+      "sha256": "87936ca07690d444750435e24b33fd3dac7f5c20631d5d510f92f52670e64954"
+    },
+    {
+      "file": "docs/SPEED_AUTOCONFIG_4BIT.md",
+      "bytes": 5469,
+      "sha256": "94aa963dab9716853acb2a2a36f5c3b62b91821fb57ca6caa92bdc7cf99f441f"
+    },
+    {
+      "file": "docs/TESTING.md",
+      "bytes": 21348,
+      "sha256": "2268760a3defe41bf45631417bc1df92cf656fec8a6f929d88a82b4e8a002944"
+    },
+    {
+      "file": "docs/TROUBLESHOOTING.md",
+      "bytes": 28074,
+      "sha256": "baa974b1fd2606cc1d83b56c37b50b8d216c0bc764a7c25f4cbc5cef29fb2218"
+    },
+    {
+      "file": "docs/USB_HANG_DIAGNOSTIC_2026-11-10.md",
+      "bytes": 9017,
+      "sha256": "9206c0b6509c33d6d8f386202f647763a30d41aa69381bc67183d10e4190a3bd"
+    },
+    {
+      "file": "docs/USER_GUIDE.md",
+      "bytes": 17377,
+      "sha256": "b4f947cd431fd63c5b2e980141421c31e9636d3db61ecf089d06bcd18c04849d"
+    },
+    {
+      "file": "dist/T48_eMMC.exe",
+      "bytes": 55899939,
+      "sha256": "43d89d78cfe281c32b35ef2c8c557324359114511a335b60b2a0fc3ae3be971b"
+    },
+    {
+      "file": "dist/T48_eMMC.build.json",
+      "bytes": 555,
+      "sha256": "b35619474951fc2b98de686bb117c8cc29ec8e5721b2e5057b79fc2597e8264c"
+    }
+  ],
+  "exclusions": [
+    "build caches",
+    "hardware dumps and probe logs",
+    "Ghidra projects",
+    "firmware_candidates",
+    "probe scripts",
+    "USB keys"
+  ],
+  "modified": false
+}

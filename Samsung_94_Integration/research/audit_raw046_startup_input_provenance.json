@@ -1,0 +1,90 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "original reset vector0x40181",
+  "cases": [
+    {
+      "initial_ram_poison": "0xa5",
+      "pc": "0x412a4",
+      "code_hook_hits": 13761,
+      "native_copies": [
+        {
+          "source": "0x20010000",
+          "destination": "0x6732c",
+          "bytes": 132,
+          "source_equals_destination": true,
+          "all_poison": true,
+          "sha256": "c9684485701dd34af6728ebd298e7d7c12caeb15ee97305661fa27ba7f4a9b66"
+        },
+        {
+          "source": "0x20010400",
+          "destination": "0x673b0",
+          "bytes": 152,
+          "source_equals_destination": true,
+          "all_poison": true,
+          "sha256": "f3bfdc705808e891ca4baf83f0c8c58bdf1ad7a12a0d847b719a0bcba255128c"
+        }
+      ],
+      "selected_loader_index4_words": [
+        "0xa5a5a5a5",
+        "0xa5a5a5a5",
+        "0xa5a5a5a5"
+      ],
+      "events": [
+        {
+          "kind": "before_first_peripheral_write_sequence",
+          "pc": "0x412a4"
+        }
+      ]
+    },
+    {
+      "initial_ram_poison": "0x5a",
+      "pc": "0x412a4",
+      "code_hook_hits": 13761,
+      "native_copies": [
+        {
+          "source": "0x20010000",
+          "destination": "0x6732c",
+          "bytes": 132,
+          "source_equals_destination": true,
+          "all_poison": true,
+          "sha256": "e9483323f0c36c8a3eb4c5eb4e8f0820ff021e95ce40d030a579a1ae15331397"
+        },
+        {
+          "source": "0x20010400",
+          "destination": "0x673b0",
+          "bytes": 152,
+          "source_equals_destination": true,
+          "all_poison": true,
+          "sha256": "8a8a4033e517e9dc82ee38c0560e28b096397fd01c499659d94b221be82a9756"
+        }
+      ],
+      "selected_loader_index4_words": [
+        "0x5a5a5a5a",
+        "0x5a5a5a5a",
+        "0x5a5a5a5a"
+      ],
+      "events": [
+        {
+          "kind": "before_first_peripheral_write_sequence",
+          "pc": "0x412a4"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Before any peripheral response, native startup copies0x84 bytes from0x20010000 to0x6732c through0x410f8.",
+    "Native startup copies0x98 bytes from0x20010400 to0x673b0 through0x412a0.",
+    "Selected loader descriptor index4 at0x67418 inherits the uninitialized source bytes; neither diagnostic pattern supplies a real descriptor.",
+    "Register0x4000a010 is not the only startup gap: startup consumes external RAM before the first peripheral write."
+  ],
+  "limitations": [
+    "RAM patterns are diagnostic absence markers, not real startup inputs or candidate working configurations.",
+    "Firmware staged from original; physical loading and writer of source RAM blocks are not executed.",
+    "Source-byte equality and pattern propagation establish data provenance only, not field semantics or host ownership.",
+    "No storage data, controller response, IRQ or helper substitution supplied.",
+    "No full CID route, permanent RPMB reset or independent cold read established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

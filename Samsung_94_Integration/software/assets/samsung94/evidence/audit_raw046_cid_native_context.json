@@ -1,0 +1,87 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "native_scatter_hits": 13640,
+  "initializer": {
+    "entry": "0x42792",
+    "helper": "0x4b0ec",
+    "pointer_slot": "0x67300",
+    "pointer_value": "0x60d30",
+    "code_hook_hits": 6,
+    "static_caller": "0x4e008 within0x4dfe2; prerequisite0x5b170 not executed"
+  },
+  "dispatch_suffix": {
+    "entry": "0x5a858",
+    "command_structure": "0x20018000",
+    "buffer": "0x20010000",
+    "cases": [
+      {
+        "case": "original_flags_cmd26",
+        "command": 26,
+        "input_flags": "0x40",
+        "boundary": [
+          "0x59938"
+        ],
+        "code_hook_hits": 24,
+        "calls": [
+          "0x42a14"
+        ],
+        "events": [],
+        "flags_after": "0x40",
+        "context_cid": "0f535c900f1506424d32313346000115",
+        "input_after": "000102030405060708090a0b0c0d0e0f",
+        "register_backing": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "r0": "0x10000"
+      },
+      {
+        "case": "diagnostic_enabled_cmd26",
+        "command": 26,
+        "input_flags": "0x41",
+        "boundary": [
+          "0x5a8a2"
+        ],
+        "code_hook_hits": 1408,
+        "calls": [
+          "0x42a14",
+          "0x4b110",
+          "0x4b1f0",
+          "0x40aca",
+          "0x598cc"
+        ],
+        "events": [],
+        "flags_after": "0x40",
+        "context_cid": "470102030405060708090a0b0c0d0e0f",
+        "input_after": "470102030405060708090a0b0c0d0e0f",
+        "register_backing": "470102030405060708090a0b0c0d0e0f",
+        "r0": "0x1"
+      },
+      {
+        "case": "original_flags_cmd27",
+        "command": 27,
+        "input_flags": "0x40",
+        "boundary": [
+          "0x5a89c"
+        ],
+        "code_hook_hits": 7,
+        "calls": [],
+        "events": [],
+        "flags_after": "0x40",
+        "context_cid": "0f535c900f1506424d32313346000115",
+        "input_after": "000102030405060708090a0b0c0d0e0f",
+        "register_backing": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "r0": "0x1b"
+      }
+    ]
+  },
+  "limitations": [
+    "Firmware explicitly staged at0x40000; reset/scatter executed only to0x41432.",
+    "Context initializer separately entered; full startup/prerequisite0x5b170 has not completed.",
+    "Native command26 comparison suffix entered with diagnostic r9/r7; command fetch, DMA, allocation, readiness and full caller route not executed.",
+    "Original flag0x40 rejects CID change; enabled0x41 is an explicit diagnostic input, not a reachable-state proof.",
+    "MMIO page is passive write backing only. Enabled path uses native four-word writer; observed backing bytes are not hardware readback.",
+    "Command26 updates BOOT-backed context and register backing; no storage save or cold load established by these paths.",
+    "No permanent CID change, authenticated RPMB key reset or independent cold reload proven."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

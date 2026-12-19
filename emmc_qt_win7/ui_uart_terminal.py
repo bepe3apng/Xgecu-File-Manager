@@ -81,13 +81,16 @@ class UartTerminalDialog(W.QDialog):
         self.ending.addItems(self.ENDINGS.keys())
         self.send_button = W.QPushButton("Отправить")
         self.send_button.clicked.connect(self._send)
+        help_button = W.QPushButton("Помощь")
+        help_button.clicked.connect(self._show_pinout)
         close = W.QPushButton("Закрыть")
         close.clicked.connect(self.reject)
-        for button in (self.connect_button, clear, self.send_button, close):
+        for button in (self.connect_button, clear, self.send_button, help_button, close):
             button.setAutoDefault(False)
         row.addWidget(self.input, 1)
         row.addWidget(self.ending)
         row.addWidget(self.send_button)
+        row.addWidget(help_button)
         row.addWidget(close)
         layout.addLayout(row)
         self.status = W.QLabel("Отключено")
@@ -103,6 +106,39 @@ class UartTerminalDialog(W.QDialog):
         self.timer.timeout.connect(self._refresh_rx)
         window.bridge.busy.connect(self._busy_changed)
         self._update_controls()
+
+    def _show_pinout(self):
+        dialog = W.QDialog(self)
+        dialog.setWindowTitle("UART · Распиновка ISP T48")
+        layout = W.QVBoxLayout(dialog)
+        pinout = W.QLabel(
+            "Pinout:\n"
+            "7   TX (PC10)   RX внешнего устройства\n"
+            "5   RX (PC11)   TX внешнего устройства\n"
+            "16  GND         GND внешнего устройства\n"
+            "\n"
+            "              ISP T48\n"
+            "        +---------------+\n"
+            " GND <--| 16 o     o 15 |\n"
+            "        | 14 o     o 13 |\n"
+            "        | 12 o     o 11 |\n"
+            "        | 10 o     o  9 |\n"
+            "        |  8 o     o  7 |---- TX T48 ----> RX устройства\n"
+            "        |  6 o     o  5 |<--- RX T48 ----- TX устройства\n"
+            "        |  4 o     o  3 |\n"
+            "        |  2 o     o  1 |\n"
+            "        +---------------+"
+        )
+        pinout.setTextFormat(C.Qt.PlainText)
+        pinout.setFont(G.QFont("Consolas", 10))
+        pinout.setTextInteractionFlags(C.Qt.TextSelectableByMouse | C.Qt.TextSelectableByKeyboard)
+        layout.addWidget(pinout)
+        buttons = W.QDialogButtonBox(W.QDialogButtonBox.Close)
+        buttons.button(W.QDialogButtonBox.Close).setText("Закрыть")
+        buttons.rejected.connect(dialog.reject)
+        layout.addWidget(buttons)
+        dialog.exec_()
+        dialog.deleteLater()
 
     def _update_controls(self):
         active = self.outbound is not None

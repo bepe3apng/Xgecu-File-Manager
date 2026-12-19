@@ -1,0 +1,234 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "931f7dafa1fb372a368c0704754208b087512f7595b4a41c538dc3a7637ec688",
+  "setup_sha256": "ffa4ea480bb0424f03e485c50ae18119f13bf8a23245e2ee25ef2339a6c612d8",
+  "native_controller_initializer": {
+    "entry": "0x60478",
+    "returned": true,
+    "instructions": 27,
+    "bindings": {
+      "0x0": "0x40002000",
+      "0x4": "0x4000e000",
+      "0x8": "0x40016000",
+      "0xc": "0x40008000",
+      "0x10": "0x400100d8",
+      "0x14": "0xe000e000",
+      "0x18": "0x4000a000"
+    }
+  },
+  "cases": [
+    {
+      "index": 1,
+      "instructions": 145,
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x6269c",
+          "address": "0x4000201c",
+          "instruction": "ldr",
+          "operands": "r1, [r0, #0x1c]"
+        }
+      ],
+      "descriptor": "00000000000000000300000000000000020000000100000000000000000000000000000005000000000000000000000000000000000000000000000000000000",
+      "tail": [
+        "0x6038c",
+        "0x6038e",
+        "0x60392",
+        "0x60394",
+        "0x60396",
+        "0x6039a",
+        "0x6039c",
+        "0x603a0",
+        "0x603a2",
+        "0x603a4",
+        "0x603a6",
+        "0x603a8",
+        "0x603ba",
+        "0x603bc",
+        "0x61086",
+        "0x6108a",
+        "0x6108c",
+        "0x6108e",
+        "0x61090",
+        "0x61092",
+        "0x61094",
+        "0x62698",
+        "0x6269a",
+        "0x6269c"
+      ]
+    },
+    {
+      "index": 2,
+      "instructions": 145,
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x6269c",
+          "address": "0x4000201c",
+          "instruction": "ldr",
+          "operands": "r1, [r0, #0x1c]"
+        }
+      ],
+      "descriptor": "0000000000000000030000000000000002000000010000000000000000000000000000000d000000000000000000000000000000000000000000000000000000",
+      "tail": [
+        "0x6038c",
+        "0x6038e",
+        "0x60392",
+        "0x60394",
+        "0x60396",
+        "0x6039a",
+        "0x6039c",
+        "0x603a0",
+        "0x603a2",
+        "0x603a4",
+        "0x603a6",
+        "0x603a8",
+        "0x603ba",
+        "0x603bc",
+        "0x61086",
+        "0x6108a",
+        "0x6108c",
+        "0x6108e",
+        "0x61090",
+        "0x61092",
+        "0x61094",
+        "0x62698",
+        "0x6269a",
+        "0x6269c"
+      ]
+    },
+    {
+      "index": 3,
+      "instructions": 145,
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x6269c",
+          "address": "0x4000201c",
+          "instruction": "ldr",
+          "operands": "r1, [r0, #0x1c]"
+        }
+      ],
+      "descriptor": "0000000000000000030000000000000002000000010000000000000000000000000000000f000000000000000000000000000000000000000000000000000000",
+      "tail": [
+        "0x6038c",
+        "0x6038e",
+        "0x60392",
+        "0x60394",
+        "0x60396",
+        "0x6039a",
+        "0x6039c",
+        "0x603a0",
+        "0x603a2",
+        "0x603a4",
+        "0x603a6",
+        "0x603a8",
+        "0x603ba",
+        "0x603bc",
+        "0x61086",
+        "0x6108a",
+        "0x6108c",
+        "0x6108e",
+        "0x61090",
+        "0x61092",
+        "0x61094",
+        "0x62698",
+        "0x6269a",
+        "0x6269c"
+      ]
+    },
+    {
+      "index": 4,
+      "instructions": 145,
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x6269c",
+          "address": "0x4000201c",
+          "instruction": "ldr",
+          "operands": "r1, [r0, #0x1c]"
+        }
+      ],
+      "descriptor": "00000000000000000300000000000000020000000100000000000000000000000000000011000000000000000000000000000000000000000000000000000000",
+      "tail": [
+        "0x6038c",
+        "0x6038e",
+        "0x60392",
+        "0x60394",
+        "0x60396",
+        "0x6039a",
+        "0x6039c",
+        "0x603a0",
+        "0x603a2",
+        "0x603a4",
+        "0x603a6",
+        "0x603a8",
+        "0x603ba",
+        "0x603bc",
+        "0x61086",
+        "0x6108a",
+        "0x6108c",
+        "0x6108e",
+        "0x61090",
+        "0x61092",
+        "0x61094",
+        "0x62698",
+        "0x6269a",
+        "0x6269c"
+      ]
+    },
+    {
+      "index": 5,
+      "instructions": 149,
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x6269c",
+          "address": "0x4000201c",
+          "instruction": "ldr",
+          "operands": "r1, [r0, #0x1c]"
+        }
+      ],
+      "descriptor": "00000000000000000300000000000000020000000100000000000000000000000000000013000000000000000000000000000000000000000000000000000000",
+      "tail": [
+        "0x6038c",
+        "0x6038e",
+        "0x60392",
+        "0x60394",
+        "0x60396",
+        "0x6039a",
+        "0x6039c",
+        "0x603a0",
+        "0x603a2",
+        "0x603a4",
+        "0x603a6",
+        "0x603a8",
+        "0x603ba",
+        "0x603bc",
+        "0x61086",
+        "0x6108a",
+        "0x6108c",
+        "0x6108e",
+        "0x61090",
+        "0x61092",
+        "0x61094",
+        "0x62698",
+        "0x6269a",
+        "0x6269c"
+      ]
+    }
+  ],
+  "findings": [
+    "Native runtime initializer supplies controller MMIO pointers without prepared binding table.",
+    "All five selectors execute native memset, address packing and command dispatch continuously to readiness read 0x4000201c at PC 0x6269c.",
+    "This read precedes the NAND command stores in 0x61086; no request completion or ready value supplied."
+  ],
+  "limitations": [
+    "Diagnostic entries after native scatter; split loader placement and container header explicitly staged.",
+    "Controller pointer initialization is not production NAND geometry.",
+    "Device readiness, NAND transfer, full reset continuity, persistent storage and independent cold read remain unverified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

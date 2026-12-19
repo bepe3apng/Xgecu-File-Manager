@@ -1,0 +1,136 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "validator": "0x44a6e",
+  "checksum_loop": "0x44b02..0x44b20",
+  "payload_bytes": 143360,
+  "chunk_bytes": 28672,
+  "cases": [
+    {
+      "name": "original",
+      "accepted": true,
+      "chunks": 5,
+      "save_calls": [
+        {
+          "selector": 1,
+          "offset": 0
+        },
+        {
+          "selector": 1,
+          "offset": 4
+        },
+        {
+          "selector": 1,
+          "offset": 8
+        },
+        {
+          "selector": 1,
+          "offset": 12
+        },
+        {
+          "selector": 1,
+          "offset": 16
+        }
+      ],
+      "error": []
+    },
+    {
+      "name": "gate_patch",
+      "accepted": true,
+      "chunks": 5,
+      "save_calls": [
+        {
+          "selector": 1,
+          "offset": 0
+        },
+        {
+          "selector": 1,
+          "offset": 4
+        },
+        {
+          "selector": 1,
+          "offset": 8
+        },
+        {
+          "selector": 1,
+          "offset": 12
+        },
+        {
+          "selector": 1,
+          "offset": 16
+        }
+      ],
+      "error": []
+    },
+    {
+      "name": "corrupt_data",
+      "accepted": false,
+      "chunks": 5,
+      "save_calls": [
+        {
+          "selector": 1,
+          "offset": 0
+        },
+        {
+          "selector": 1,
+          "offset": 4
+        },
+        {
+          "selector": 1,
+          "offset": 8
+        },
+        {
+          "selector": 1,
+          "offset": 12
+        }
+      ],
+      "error": [
+        2
+      ]
+    },
+    {
+      "name": "corrupt_checksum",
+      "accepted": false,
+      "chunks": 5,
+      "save_calls": [
+        {
+          "selector": 1,
+          "offset": 0
+        },
+        {
+          "selector": 1,
+          "offset": 4
+        },
+        {
+          "selector": 1,
+          "offset": 8
+        },
+        {
+          "selector": 1,
+          "offset": 12
+        }
+      ],
+      "error": [
+        2
+      ]
+    },
+    {
+      "name": "wrong_magic",
+      "accepted": false,
+      "chunks": 1,
+      "save_calls": [],
+      "error": [
+        2
+      ]
+    }
+  ],
+  "command_mask": "0xff810000",
+  "command_comparison": "0xc7810000",
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Host transfer 0x44734 is replaced by synthetic 0x7000-byte receives; readiness helpers are skipped.",
+    "Current device magic is supplied from the independent original header; SRAM/MMIO are synthetic.",
+    "Intermediate storage helper 0x446de is stubbed; execution stops before final installation at 0x44b58.",
+    "This proves validator behavior, not hardware download, NAND completion, startup recovery or RPMB reset."
+  ]
+}

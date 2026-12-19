@@ -1,0 +1,126 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "b194e454d699415cf25e5a0cfae9c75e6800f9d0b7afc9e1508d025efefb55a1",
+  "setup_source_sha256": "3d8559ab172d4f10701ceb73bb858218fd29acd5e381c7c032f664d83602b1f9",
+  "status": "PASS_METADATA_READ_TO_HANDSHAKE_BOUNDARY",
+  "case_count": 1,
+  "milestones": [
+    {
+      "pc": "0x5d29e",
+      "name": "metadata_loader"
+    },
+    {
+      "pc": "0x48f7c",
+      "name": "read_wrapper"
+    },
+    {
+      "pc": "0x4c0e2",
+      "name": "allocate_wrapper"
+    },
+    {
+      "pc": "0x4bea0",
+      "name": "descriptor_builder"
+    },
+    {
+      "pc": "0x4c138",
+      "name": "queue_wrapper"
+    },
+    {
+      "pc": "0x55392",
+      "name": "submission"
+    },
+    {
+      "pc": "0x55342",
+      "name": "doorbell_submission"
+    },
+    {
+      "pc": "0x5537c",
+      "name": "handshake_wait"
+    }
+  ],
+  "descriptor": {
+    "address": "0x20070000",
+    "words": [
+      "0x0",
+      "0x3",
+      "0x0",
+      "0x8194",
+      "0x3",
+      "0x0",
+      "0x60000",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x10",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x4c4d5",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x1200",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x800",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ]
+  },
+  "boundary": [],
+  "final_pc": "0x5537c",
+  "tail": [
+    "0x55382",
+    "0x5537c",
+    "0x55380",
+    "0x55382",
+    "0x5537c",
+    "0x55380",
+    "0x55382",
+    "0x5537c",
+    "0x55380",
+    "0x55382",
+    "0x5537c",
+    "0x55380",
+    "0x55382",
+    "0x5537c",
+    "0x55380",
+    "0x55382"
+  ],
+  "error": null,
+  "context_address": "0x60f5c",
+  "context_unchanged": true,
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Original metadata loader 0x5d29e and actual allocator/builder/queue run without firmware patches or helper stubs.",
+    "Setup reuses partial original reset followed by explicit context and queue initialization; continuous startup is not established.",
+    "Two candidate blocks 0x12/0x34 and geometry word 0x70e04=1 are synthetic input. Context is a synthetic sentinel, not a key.",
+    "Stops at first real storage MMIO read 0x400021b0. No controller response, page data, completion or handshake is injected.",
+    "Descriptor type 3 and field 0x8194 are internal protocol values, not proven physical eMMC commands. Buffer association alone does not prove successful metadata loading or cold reload.",
+    "Passive continuation retains MMIO writes as RAM for 15000 instructions and stops at handshake polling. No storage response or completion event is modeled; the earlier first-MMIO stop is preserved separately."
+  ],
+  "first_boundary": [
+    {
+      "pc": "0x553ae",
+      "address": "0x400021b0",
+      "size": 4,
+      "access": 19
+    }
+  ],
+  "handshake": 0,
+  "passive_mmio_pages": [
+    "0x40002000",
+    "0x4001a000"
+  ]
+}

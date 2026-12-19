@@ -1,0 +1,23 @@
+{
+  "id": "066",
+  "label": "KMKZS000VM-BA04.bin",
+  "sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+  "format_marker": "unresolved",
+  "bytes": 131104,
+  "header": "c15762569e3182c41ff9f1b1ca9722e9a4d522a8933d33299ab090468d63563d",
+  "entropy_first64k": 7.9947,
+  "entropy_payload": 6.3641,
+  "literal_occurrences": [
+    {
+      "offset": "0x16438",
+      "kind": "vendor_entry"
+    }
+  ],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

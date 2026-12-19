@@ -1,0 +1,31 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "cmd6_handler": "0x5bbe4",
+  "switch_dispatcher": "0x41cba",
+  "cases": [
+    {
+      "argument": "0x31e0100",
+      "handler_result": 0,
+      "mode_handler_reached": [],
+      "download_handler_installed": false,
+      "mode_byte": 0
+    },
+    {
+      "argument": "0x3850100",
+      "handler_result": 1,
+      "mode_handler_reached": [
+        "0x41ab2"
+      ],
+      "download_handler_installed": true,
+      "mode_byte": 1
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Synthetic EXT_CSD pointer/support bit and transfer state 0x180; readiness helper skipped.",
+    "Executes original CMD6 argument extraction and switch dispatcher; stops before R1 completion.",
+    "Existing SCV3 source permits index 30 but rejects index 133; no T48 firmware is changed.",
+    "Does not prove compatibility of the original VMX0 image with the target chip boot ROM/current firmware."
+  ]
+}

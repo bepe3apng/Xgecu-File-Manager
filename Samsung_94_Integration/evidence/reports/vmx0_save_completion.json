@@ -1,0 +1,30 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "before": 37,
+  "counter": 0,
+  "returned_to_caller": true,
+  "events": [
+    {
+      "operation": 4,
+      "chunks": [
+        [
+          "0x60000",
+          8
+        ],
+        [
+          "0x62000",
+          8
+        ]
+      ],
+      "state": "0x7069c"
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Storage metadata is synthetic; allocator and address translation are substituted.",
+    "Submission 0x4bac0 is replaced by a completed slot with status=0; no NAND operation executes.",
+    "Original completion waiter 0x4bc66 and remaining reset control flow execute.",
+    "Only the supplied success path is covered; NAND failures, retries and startup recovery are unverified."
+  ]
+}

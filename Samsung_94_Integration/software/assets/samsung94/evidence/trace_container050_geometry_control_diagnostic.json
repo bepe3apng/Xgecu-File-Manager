@@ -1,0 +1,1150 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "d53ddad740e1f2c60b1eecc85a7a97e6fe57d2dd36763559ba3b4050db2f2a29",
+  "setup_sha256": "ffa4ea480bb0424f03e485c50ae18119f13bf8a23245e2ee25ef2339a6c612d8",
+  "cases": [
+    {
+      "mode": 0,
+      "diagnostic_input": "00000000010000000100000007070101",
+      "instructions": 316,
+      "stop_pc": "0x51460",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51460",
+          "address": "0x4000a02c",
+          "instruction": "ldr",
+          "operands": "r2, [r0, #0x2c]"
+        }
+      ],
+      "control_stores": [
+        {
+          "pc": "0x5141c",
+          "value": "0x100"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x100"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8100"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8500"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8700"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x700"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x300"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x100"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x101"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8101"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8501"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8701"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x701"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x301"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x101"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x102"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8102"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8502"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8702"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x702"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x302"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x102"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x103"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8103"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8503"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8703"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x703"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x303"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x103"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x104"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8104"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8504"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8704"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x704"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x304"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x104"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x105"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8105"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8505"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8705"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x705"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x305"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x105"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x106"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8106"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8506"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8706"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x706"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x306"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x106"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x107"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8107"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8507"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8707"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x707"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x307"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x107"
+        },
+        {
+          "pc": "0x5145e",
+          "value": "0x0"
+        }
+      ],
+      "conditional_control_reads": [
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x100"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8100"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8500"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8700"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x700"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x300"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x101"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8101"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8501"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8701"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x701"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x301"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x102"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8102"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8502"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8702"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x702"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x302"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x103"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8103"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8503"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8703"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x703"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x303"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x104"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8104"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8504"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8704"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x704"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x304"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x105"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8105"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8505"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8705"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x705"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x305"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x106"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8106"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8506"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8706"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x706"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x306"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x107"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8107"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8507"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8707"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x707"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x307"
+        }
+      ],
+      "reached": [],
+      "tail": [
+        "0x51426",
+        "0x51428",
+        "0x5142c",
+        "0x5142e",
+        "0x51430",
+        "0x51434",
+        "0x51436",
+        "0x51438",
+        "0x5143c",
+        "0x5143e",
+        "0x51440",
+        "0x51444",
+        "0x51446",
+        "0x51448",
+        "0x5144c",
+        "0x5144e",
+        "0x51450",
+        "0x51454",
+        "0x51456",
+        "0x51458",
+        "0x5145a",
+        "0x5145c",
+        "0x5145e",
+        "0x51460"
+      ]
+    },
+    {
+      "mode": 4,
+      "diagnostic_input": "04000000010000000100000007070101",
+      "instructions": 316,
+      "stop_pc": "0x51460",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51460",
+          "address": "0x4000a02c",
+          "instruction": "ldr",
+          "operands": "r2, [r0, #0x2c]"
+        }
+      ],
+      "control_stores": [
+        {
+          "pc": "0x5141c",
+          "value": "0x100"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x100"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8100"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8500"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8700"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x700"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x300"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x100"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x101"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8101"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8501"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8701"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x701"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x301"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x101"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x102"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8102"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8502"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8702"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x702"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x302"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x102"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x103"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8103"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8503"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8703"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x703"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x303"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x103"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x104"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8104"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8504"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8704"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x704"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x304"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x104"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x105"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8105"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8505"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8705"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x705"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x305"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x105"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x106"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8106"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8506"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8706"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x706"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x306"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x106"
+        },
+        {
+          "pc": "0x51424",
+          "value": "0x107"
+        },
+        {
+          "pc": "0x5142c",
+          "value": "0x8107"
+        },
+        {
+          "pc": "0x51434",
+          "value": "0x8507"
+        },
+        {
+          "pc": "0x5143c",
+          "value": "0x8707"
+        },
+        {
+          "pc": "0x51444",
+          "value": "0x707"
+        },
+        {
+          "pc": "0x5144c",
+          "value": "0x307"
+        },
+        {
+          "pc": "0x51454",
+          "value": "0x107"
+        },
+        {
+          "pc": "0x5145e",
+          "value": "0x0"
+        }
+      ],
+      "conditional_control_reads": [
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x100"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8100"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8500"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8700"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x700"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x300"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x101"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8101"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8501"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8701"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x701"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x301"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x102"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8102"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8502"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8702"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x702"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x302"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x103"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8103"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8503"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8703"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x703"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x303"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x104"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8104"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8504"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8704"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x704"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x304"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x105"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8105"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8505"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8705"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x705"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x305"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x106"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8106"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8506"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8706"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x706"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x306"
+        },
+        {
+          "pc": "0x51426",
+          "assumed_readback": "0x107"
+        },
+        {
+          "pc": "0x5142e",
+          "assumed_readback": "0x8107"
+        },
+        {
+          "pc": "0x51436",
+          "assumed_readback": "0x8507"
+        },
+        {
+          "pc": "0x5143e",
+          "assumed_readback": "0x8707"
+        },
+        {
+          "pc": "0x51446",
+          "assumed_readback": "0x707"
+        },
+        {
+          "pc": "0x5144e",
+          "assumed_readback": "0x307"
+        }
+      ],
+      "reached": [],
+      "tail": [
+        "0x51426",
+        "0x51428",
+        "0x5142c",
+        "0x5142e",
+        "0x51430",
+        "0x51434",
+        "0x51436",
+        "0x51438",
+        "0x5143c",
+        "0x5143e",
+        "0x51440",
+        "0x51444",
+        "0x51446",
+        "0x51448",
+        "0x5144c",
+        "0x5144e",
+        "0x51450",
+        "0x51454",
+        "0x51456",
+        "0x51458",
+        "0x5145a",
+        "0x5145c",
+        "0x5145e",
+        "0x51460"
+      ]
+    }
+  ],
+  "capture_instructions": [
+    {
+      "pc": "0x51460",
+      "bytes": "c26a",
+      "mnemonic": "ldr",
+      "operands": "r2, [r0, #0x2c]"
+    },
+    {
+      "pc": "0x51462",
+      "bytes": "bb49",
+      "mnemonic": "ldr",
+      "operands": "r1, [pc, #0x2ec]"
+    },
+    {
+      "pc": "0x51464",
+      "bytes": "0a65",
+      "mnemonic": "str",
+      "operands": "r2, [r1, #0x50]"
+    },
+    {
+      "pc": "0x51466",
+      "bytes": "026b",
+      "mnemonic": "ldr",
+      "operands": "r2, [r0, #0x30]"
+    },
+    {
+      "pc": "0x51468",
+      "bytes": "4a65",
+      "mnemonic": "str",
+      "operands": "r2, [r1, #0x54]"
+    },
+    {
+      "pc": "0x5146a",
+      "bytes": "406b",
+      "mnemonic": "ldr",
+      "operands": "r0, [r0, #0x34]"
+    },
+    {
+      "pc": "0x5146c",
+      "bytes": "8865",
+      "mnemonic": "str",
+      "operands": "r0, [r1, #0x58]"
+    },
+    {
+      "pc": "0x5146e",
+      "bytes": "7047",
+      "mnemonic": "bx",
+      "operands": "lr"
+    }
+  ],
+  "reset_poll_instructions": [
+    {
+      "pc": "0x524a0",
+      "bytes": "6649",
+      "mnemonic": "ldr",
+      "operands": "r1, [pc, #0x198]"
+    },
+    {
+      "pc": "0x524a2",
+      "bytes": "0968",
+      "mnemonic": "ldr",
+      "operands": "r1, [r1]"
+    },
+    {
+      "pc": "0x524a4",
+      "bytes": "c861",
+      "mnemonic": "str",
+      "operands": "r0, [r1, #0x1c]"
+    },
+    {
+      "pc": "0x524a6",
+      "bytes": "0122",
+      "mnemonic": "movs",
+      "operands": "r2, #1"
+    },
+    {
+      "pc": "0x524a8",
+      "bytes": "8a63",
+      "mnemonic": "str",
+      "operands": "r2, [r1, #0x38]"
+    },
+    {
+      "pc": "0x524aa",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524ac",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524ae",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524b0",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524b2",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524b4",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524b6",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524b8",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524ba",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524bc",
+      "bytes": "00bf",
+      "mnemonic": "nop",
+      "operands": ""
+    },
+    {
+      "pc": "0x524be",
+      "bytes": "604a",
+      "mnemonic": "ldr",
+      "operands": "r2, [pc, #0x180]"
+    },
+    {
+      "pc": "0x524c0",
+      "bytes": "1040",
+      "mnemonic": "ands",
+      "operands": "r0, r2"
+    },
+    {
+      "pc": "0x524c2",
+      "bytes": "ca69",
+      "mnemonic": "ldr",
+      "operands": "r2, [r1, #0x1c]"
+    },
+    {
+      "pc": "0x524c4",
+      "bytes": "0242",
+      "mnemonic": "tst",
+      "operands": "r2, r0"
+    },
+    {
+      "pc": "0x524c6",
+      "bytes": "fcd1",
+      "mnemonic": "bne",
+      "operands": "#0x524c2"
+    },
+    {
+      "pc": "0x524c8",
+      "bytes": "7047",
+      "mnemonic": "bx",
+      "operands": "lr"
+    }
+  ],
+  "external_capture": [
+    {
+      "register": "0x4000a02c",
+      "destination": "0x6efc4"
+    },
+    {
+      "register": "0x4000a030",
+      "destination": "0x6efc8"
+    },
+    {
+      "register": "0x4000a034",
+      "destination": "0x6efcc"
+    }
+  ],
+  "limitations": [
+    "Synthetic input and explicitly staged main/part2 after native scatter; no continuous reset claim.",
+    "Control register 0x4000a028 alone uses assumed last-written-value readback. Its actual hardware semantics are NOT established.",
+    "All other external reads retain the strict guard; first capture read 0x4000a02c stops before execution.",
+    "58 control stores and 48 conditional reads describe a diagnostic sequence, not observed device behavior.",
+    "Reset polling requires device semantics: passive last-write memory cannot establish self-clearing command bits.",
+    "NAND ID, production geometry, DMA completion, persistent writes and independent cold read remain unverified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

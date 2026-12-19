@@ -1,0 +1,2519 @@
+{
+  "status": "STATIC_COMPARISON_ONLY",
+  "root": "C:\\Program Files\\Z3X\\EASYJTAG",
+  "catalog_sha256": "601bb560ef3f69d9e2a721fd40b4ea1b2186b214ab63b73dbb49ebe7569002da",
+  "script_sha256": "f4ae44d1f0889d4d0c610dd9577bcc18d15aa5dfbf50bf08f6a7192c49d0fe6d",
+  "summary": {
+    "total_files": 201,
+    "exact_files": 91,
+    "unmatched_vmx_files": 8,
+    "same_prefix_only_files": 49
+  },
+  "files": [
+    {
+      "name": "ffu.txt",
+      "size": 4621,
+      "sha256": "d9bd34644a490dcb0a348468d429e599392954051000ee13fdd36dac54ac992c",
+      "exact_ids": []
+    },
+    {
+      "name": "FW_CFG.bin",
+      "size": 1008,
+      "sha256": "9c6373294f38efc202acded17fd498f337ab69078cd0f6356a764a3584eedb15",
+      "exact_ids": []
+    },
+    {
+      "name": "KLM4G1FE3B-B001.bin",
+      "size": 131104,
+      "sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+      "exact_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "size": 131088,
+      "sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60",
+      "exact_ids": [
+        "002"
+      ]
+    },
+    {
+      "name": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "size": 270336,
+      "sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "exact_ids": [
+        "003"
+      ]
+    },
+    {
+      "name": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "size": 143376,
+      "sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "exact_ids": [
+        "004"
+      ]
+    },
+    {
+      "name": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "size": 258064,
+      "sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "exact_ids": [
+        "005"
+      ]
+    },
+    {
+      "name": "KLM8G1GETF-B041_DAC6ECAC.bin",
+      "size": 307216,
+      "sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLM8G1WE4A-A001.bin",
+      "size": 131104,
+      "sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28",
+      "exact_ids": [
+        "006"
+      ]
+    },
+    {
+      "name": "KLM8G1WE4A-A001_00000000.bin",
+      "size": 131088,
+      "sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54",
+      "exact_ids": [
+        "007"
+      ]
+    },
+    {
+      "name": "KLM8G1WEMB-B011.bin",
+      "size": 157728,
+      "sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "exact_ids": [
+        "008"
+      ]
+    },
+    {
+      "name": "KLM8G1WEMB-B031.bin",
+      "size": 157728,
+      "sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "exact_ids": [
+        "009"
+      ]
+    },
+    {
+      "name": "KLM8G2FB3B-D001.bin",
+      "size": 131104,
+      "sha256": "d9e73ea916dc76d7fadb1781783e4df1e7ceaf59d74968ba56c8d4b40c8b0a5a",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KLM8G2FE3B-B001.bin",
+      "size": 131104,
+      "sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde",
+      "exact_ids": [
+        "010"
+      ]
+    },
+    {
+      "name": "KLM8G2YE4C-C001.bin",
+      "size": 131104,
+      "sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+      "exact_ids": [
+        "011"
+      ]
+    },
+    {
+      "name": "KLM8G2YE4C-C001_M8G2YC_VHX0_08041A38.bin",
+      "size": 131088,
+      "sha256": "7e8bc74008eaf57aaef78e276c248d52a40d02e7a351bbb4b2543b1ac9d6c3f7",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "011"
+      ]
+    },
+    {
+      "name": "KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.bin",
+      "size": 258064,
+      "sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMAG1JENB-B041_AJNB4R_VNC0_BABAK_NURI_0CBF71D8.bin",
+      "size": 258064,
+      "sha256": "f08fc79e6812d94c34a09719f781024713d996c38ba0878113a1a989cfbafb86",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMAG2GE2A-A001.bin",
+      "size": 131104,
+      "sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe",
+      "exact_ids": [
+        "012"
+      ]
+    },
+    {
+      "name": "KLMAG2GE2A-A001_90010000.bin",
+      "size": 131088,
+      "sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+      "exact_ids": [
+        "013"
+      ]
+    },
+    {
+      "name": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "size": 131088,
+      "sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9",
+      "exact_ids": [
+        "014"
+      ]
+    },
+    {
+      "name": "KLMAG2GE4A-A001.bin",
+      "size": 131104,
+      "sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded",
+      "exact_ids": [
+        "015"
+      ]
+    },
+    {
+      "name": "KLMAG2GE4A-A002.bin",
+      "size": 131104,
+      "sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6",
+      "exact_ids": [
+        "016"
+      ]
+    },
+    {
+      "name": "KLMAG2GEAC-B001.bin",
+      "size": 143392,
+      "sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "exact_ids": [
+        "017"
+      ]
+    },
+    {
+      "name": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "size": 143376,
+      "sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "exact_ids": [
+        "018"
+      ]
+    },
+    {
+      "name": "KLMAG2GEAC-B002.bin",
+      "size": 143392,
+      "sha256": "c4179d03b024ea911290faad931796f48d1c48481b7fed7976000875e0acd34e",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "017"
+      ],
+      "vmx_comparison": {
+        "closest_id": "017",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143369,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375,
+          143376,
+          143377,
+          143378,
+          143379,
+          143380,
+          143381,
+          143382,
+          143383,
+          143384,
+          143385,
+          143386,
+          143387,
+          143388,
+          143389,
+          143390,
+          143391
+        ],
+        "extra_bytes": 0,
+        "installed_tail": "1501024d414732474303134dba88311b36aaca1f108165c772ad47e3be7f1587",
+        "original_tail": "1501024d4147324743005a67987f617daf202b897218caa6a126d1430aca2c4c"
+      }
+    },
+    {
+      "name": "KLMAG2GEAC-B002_MAG2GC_VMX0_BABAK_NURI_4D4DD300.bin",
+      "size": 143376,
+      "sha256": "3c3e5abb7fb1a1a737a56b17c7a40549700d5bab8fc8c46e2517b3847402a5ce",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "017"
+      ],
+      "vmx_comparison": {
+        "closest_id": "017",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143362,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375
+        ],
+        "extra_bytes": -16,
+        "installed_tail": "1501004d4147324743006cd06165a0c3",
+        "original_tail": "1501024d4147324743005a67987f617daf202b897218caa6a126d1430aca2c4c"
+      }
+    },
+    {
+      "name": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "size": 143376,
+      "sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "exact_ids": [
+        "019"
+      ]
+    },
+    {
+      "name": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "size": 258064,
+      "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "exact_ids": [
+        "020"
+      ]
+    },
+    {
+      "name": "KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.bin",
+      "size": 258064,
+      "sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMAG2WE4A-A002.bin",
+      "size": 131104,
+      "sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e",
+      "exact_ids": [
+        "021"
+      ]
+    },
+    {
+      "name": "KLMAG2WEMB-B031.bin",
+      "size": 157728,
+      "sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "exact_ids": [
+        "022"
+      ]
+    },
+    {
+      "name": "KLMAG2WEPD_Rev00.bin",
+      "size": 258064,
+      "sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+      "exact_ids": [
+        "023"
+      ]
+    },
+    {
+      "name": "KLMAG4FE4B-B002.bin",
+      "size": 131104,
+      "sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+      "exact_ids": [
+        "024"
+      ]
+    },
+    {
+      "name": "KLMAG4FE4B-B002_B12F2825.bin",
+      "size": 131088,
+      "sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683",
+      "exact_ids": [
+        "025"
+      ]
+    },
+    {
+      "name": "KLMAG4FEAB-B002.bin",
+      "size": 143392,
+      "sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "exact_ids": [
+        "026"
+      ]
+    },
+    {
+      "name": "KLMAG4FEJA-A001.bin",
+      "size": 131104,
+      "sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2",
+      "exact_ids": [
+        "027"
+      ]
+    },
+    {
+      "name": "KLMAG4FEJA-A001_4968834C.bin",
+      "size": 131088,
+      "sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746",
+      "exact_ids": [
+        "028"
+      ]
+    },
+    {
+      "name": "KLMAG4FEJA-A001_V2.bin",
+      "size": 131584,
+      "sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c",
+      "exact_ids": [
+        "029"
+      ]
+    },
+    {
+      "name": "KLMAG4FEJA-A002.bin",
+      "size": 131104,
+      "sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303",
+      "exact_ids": [
+        "030"
+      ]
+    },
+    {
+      "name": "KLMAG4FEJA-A002_C824CE1F.bin",
+      "size": 131088,
+      "sha256": "487b31418232e644cba1b2f5a8191e0292d4f2a4e111819656f4a19dd6bc9f20",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "030"
+      ]
+    },
+    {
+      "name": "KLMAG4FEJA-A003.bin",
+      "size": 131584,
+      "sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+      "exact_ids": [
+        "031"
+      ]
+    },
+    {
+      "name": "KLMBG2JENB-B041_1508485F.bin",
+      "size": 258064,
+      "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMBG2JETD-B041_BJTD4R_Rev9.bin",
+      "size": 307216,
+      "sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMBG2JETD-B041_BJTD4R_VCT0_FARSHAD_RAS_4FEE09E4.bin",
+      "size": 307216,
+      "sha256": "454a2a404bcd73959a0e14d98420fd872db971a1f0854874d81f15a24a94d030",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMBG4GE2A-A001.bin",
+      "size": 131104,
+      "sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "exact_ids": [
+        "032"
+      ]
+    },
+    {
+      "name": "KLMBG4GE2A-A001_90010000.bin",
+      "size": 130064,
+      "sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb",
+      "exact_ids": [
+        "033"
+      ]
+    },
+    {
+      "name": "KLMBG4GE4A-A001.bin",
+      "size": 131104,
+      "sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "exact_ids": [
+        "032"
+      ]
+    },
+    {
+      "name": "KLMBG4GEAC-B001.bin",
+      "size": 143392,
+      "sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "exact_ids": [
+        "034"
+      ]
+    },
+    {
+      "name": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "size": 143376,
+      "sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "exact_ids": [
+        "035"
+      ]
+    },
+    {
+      "name": "KLMBG4GEND-B031_BGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "size": 258064,
+      "sha256": "8dfd13ca7d61b4d02c069ccc67489c3fdf0cb5decfaf964582bd3beb91cbdc34",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "020"
+      ]
+    },
+    {
+      "name": "KLMBG4WE4A-A001.bin",
+      "size": 131104,
+      "sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c",
+      "exact_ids": [
+        "036"
+      ]
+    },
+    {
+      "name": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "size": 202768,
+      "sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "exact_ids": [
+        "037"
+      ]
+    },
+    {
+      "name": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "size": 202768,
+      "sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "exact_ids": [
+        "038"
+      ]
+    },
+    {
+      "name": "KLMBG8FE4B-B001.bin",
+      "size": 131104,
+      "sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a",
+      "exact_ids": [
+        "039"
+      ]
+    },
+    {
+      "name": "KLMBG8FE4B-B001_847F2A25.bin",
+      "size": 131088,
+      "sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c",
+      "exact_ids": [
+        "040"
+      ]
+    },
+    {
+      "name": "KLMCG2KCTA-B041_V2.bin",
+      "size": 524304,
+      "sha256": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2KETM-B041_CKTM4R.bin",
+      "size": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2KETM-B041_CKTM4R_V1.bin",
+      "size": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2KETM-B041_CKTM4R_V2.bin",
+      "size": 307216,
+      "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2KETM-B041_CKTM4R_V3.bin",
+      "size": 307216,
+      "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2KETM-B041_CKTM4R_V7.bin",
+      "size": 307216,
+      "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.bin",
+      "size": 307216,
+      "sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2UCTA-B04164GB_V2.bin",
+      "size": 520208,
+      "sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.bin",
+      "size": 524304,
+      "sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG4JETD-B041_D7353DCE.bin",
+      "size": 307216,
+      "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KLMCG8GE4A-A001.bin",
+      "size": 131104,
+      "sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+      "exact_ids": [
+        "041"
+      ]
+    },
+    {
+      "name": "KLMCG8GE4A-A001_00000000.bin",
+      "size": 131088,
+      "sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3",
+      "exact_ids": [
+        "042"
+      ]
+    },
+    {
+      "name": "KLMCG8GEAC-B001_3EB7E906.bin",
+      "size": 143376,
+      "sha256": "d99a8be6cc2f41f17ca9ac3a19409bc9b130619409c247c8f677985602fb0e27",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "034"
+      ],
+      "vmx_comparison": {
+        "closest_id": "034",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143362,
+          143364,
+          143366,
+          143369,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375
+        ],
+        "extra_bytes": -16,
+        "installed_tail": "1501004d43473847430355ce4d4e71bb",
+        "original_tail": "1501024d42473447430076014cf0515d7b540bbca28da8d05a8d849a8dea2b6e"
+      }
+    },
+    {
+      "name": "KLMCG8GEND-B031_7697F6B1.bin",
+      "size": 258064,
+      "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "exact_ids": [
+        "043"
+      ]
+    },
+    {
+      "name": "KLMCG8WEBD_CWBD3R_VNX1.bin",
+      "size": 202768,
+      "sha256": "3d8ccb05d08dfb612232015d25ea98a1d37f030d915d0a1c7d58e4aae957927b",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "038"
+      ]
+    },
+    {
+      "name": "KLMDG4UCTA-B041_128G_REV0.bin",
+      "size": 520208,
+      "sha256": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KM3H6001CA-B515_8DD5A951.bin",
+      "size": 524304,
+      "sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KM4X60002M-B321.bin",
+      "size": 307216,
+      "sha256": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDD60018M-B320_32GB+LPDDR424Gb@FBGA254.bin",
+      "size": 307216,
+      "sha256": "1b7ac09a5782df3eb3ccb52cbca4d492b3d46bed2f53ac451502c89a056960ce",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDD60018M-B320_REV0.bin",
+      "size": 260112,
+      "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "exact_ids": [
+        "044"
+      ]
+    },
+    {
+      "name": "KMDD60018M-B320_REV2.bin",
+      "size": 307216,
+      "sha256": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDD60018M_B320_DD68MB_VCT0_8_0.bin",
+      "size": 307216,
+      "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+      "size": 520208,
+      "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "044"
+      ]
+    },
+    {
+      "name": "KMDH6001DA-B422_DH6DAB _VCT0_SURIYAS1_8DD5A951.bin",
+      "size": 524304,
+      "sha256": "aa26013eefb68503cb35e25d9bb0226efe93bb91a587c03d17051a7389b38782",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDH6001DA-B422_REV0.bin",
+      "size": 260112,
+      "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "exact_ids": [
+        "044"
+      ]
+    },
+    {
+      "name": "KMDH6001DM-B422_64212EB8.bin",
+      "size": 307216,
+      "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDP60018M_B425_DP68MB_VCT0__8_0.bin",
+      "size": 524304,
+      "sha256": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDP6001DA-B425_DP6DAB_Rev1.bin",
+      "size": 520208,
+      "sha256": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDP6001DA-B425_DP6DAB_Rev3.bin",
+      "size": 524304,
+      "sha256": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMDX60018M-B425_DX68MB",
+      "size": 1048592,
+      "sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "exact_ids": [
+        "045"
+      ]
+    },
+    {
+      "name": "KMDX60018M-B425_DX68MB.bin",
+      "size": 1048592,
+      "sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "exact_ids": [
+        "045"
+      ]
+    },
+    {
+      "name": "KMF310012M-B305_F312MB_Rev06.bin",
+      "size": 262160,
+      "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "exact_ids": [
+        "046"
+      ]
+    },
+    {
+      "name": "KMF5X0005A-A210_038C1651.bin",
+      "size": 157712,
+      "sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "exact_ids": [
+        "047"
+      ]
+    },
+    {
+      "name": "KMF720012M-F722MB_B214_VPX0.bin",
+      "size": 258064,
+      "sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+      "exact_ids": [
+        "048"
+      ]
+    },
+    {
+      "name": "KMFE10012M-B214_FE12MB_VNC0_BABAK_NURI_0CBF71D8.bin",
+      "size": 258064,
+      "sha256": "e159b68f174118d26c78b05bedbef63113d73d1338ce512ef2c9d503e2b5c2ed",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMFE60012M-B214_16GB@BGA221.bin",
+      "size": 307216,
+      "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMFE60012M-B214_FE62MB_VCT0.bin",
+      "size": 307216,
+      "sha256": "47bb92bc7e6cadb8e214c5fe90d3ad6d633b47e77f0cef8992ee6a2fc34df3fd",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.bin",
+      "size": 258064,
+      "sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "size": 270336,
+      "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "exact_ids": [
+        "049"
+      ]
+    },
+    {
+      "name": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "size": 258064,
+      "sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "exact_ids": [
+        "050"
+      ]
+    },
+    {
+      "name": "KMFN60012M_FN62MB_2017_Rev_0x0.bin",
+      "size": 307216,
+      "sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMFN60012M_FN62MB_2019_Rev_0x0.bin",
+      "size": 307216,
+      "sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "size": 258064,
+      "sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+      "exact_ids": [
+        "051"
+      ]
+    },
+    {
+      "name": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "size": 258064,
+      "sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6",
+      "exact_ids": [
+        "052"
+      ]
+    },
+    {
+      "name": "KMGD6001BM-B421.bin",
+      "size": 307216,
+      "sha256": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMGD6001BM-B421_32G.bin",
+      "size": 307216,
+      "sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMGD6001BM-B421_QE63MB_VCT0_SURIYAS1_D7353DCE.bin",
+      "size": 307216,
+      "sha256": "bf0d531d949cb3b9a3e2440cf507bd97c3c7b25069c7ea7b11d6790af60909be",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMGD6001BM-B421_Rev5.bin",
+      "size": 307216,
+      "sha256": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMGP6001BM-B514_GP6BMB.bin",
+      "size": 524304,
+      "sha256": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMI2U000MA-B800.bin",
+      "size": 131104,
+      "sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237",
+      "exact_ids": [
+        "053"
+      ]
+    },
+    {
+      "name": "KMI8U000MA-B605.bin",
+      "size": 131104,
+      "sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991",
+      "exact_ids": [
+        "054"
+      ]
+    },
+    {
+      "name": "KMJ5U000WA-B409.bin",
+      "size": 131104,
+      "sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e",
+      "exact_ids": [
+        "055"
+      ]
+    },
+    {
+      "name": "KMJ5U000WM-B409.bin",
+      "size": 131104,
+      "sha256": "74804f4d86ffc70716175cedf7bad9647dd28702e79965353123fc49b00d6ba9",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "006"
+      ]
+    },
+    {
+      "name": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "size": 157712,
+      "sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "exact_ids": [
+        "056"
+      ]
+    },
+    {
+      "name": "KMJJS000WA-B409.bin",
+      "size": 131104,
+      "sha256": "cd6298a386b7dab6b2e15b2a9260fab83d4a7645cd03c6818edde78b80a471da",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KMJJS000WM-B409.bin",
+      "size": 131104,
+      "sha256": "accc05a96f2960a9de5ba51a29ac98ab9079480e2e5f721c80d964acc710e76e",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KMK2U000VM-B604.bin",
+      "size": 131104,
+      "sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33",
+      "exact_ids": [
+        "057"
+      ]
+    },
+    {
+      "name": "KMK3U000VM-B410.bin",
+      "size": 131104,
+      "sha256": "955ea98d129ebbf08e45f2749cf49640493ba377b45e1918347f81eccb86372d",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "041"
+      ]
+    },
+    {
+      "name": "KMK5U000VM-B309.bin",
+      "size": 131104,
+      "sha256": "30779ebd8a599b7095e496485079b6730aa12b65174191158539c2bba95fbf0d",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "006"
+      ]
+    },
+    {
+      "name": "KMK5U000VM-B309_K5U00M_VHX1_1A74041A.bin",
+      "size": 131088,
+      "sha256": "a8671a465519e937318155ccb59f3da65b5ba754908e3554f28a2c1b79b8f02d",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "006"
+      ]
+    },
+    {
+      "name": "KMK5W000VM-B312.bin",
+      "size": 143392,
+      "sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "exact_ids": [
+        "058"
+      ]
+    },
+    {
+      "name": "KMK5X000VM-B314.bin",
+      "size": 157728,
+      "sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "exact_ids": [
+        "059"
+      ]
+    },
+    {
+      "name": "KMK5X000YM-B314.bin",
+      "size": 157728,
+      "sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "exact_ids": [
+        "060"
+      ]
+    },
+    {
+      "name": "KMK7U000VM-B309.bin",
+      "size": 131104,
+      "sha256": "2e736a5f7dcb91a5847341ca9389a57f12c6ab6c55c9f6d54563eff9c14b2cc1",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "006"
+      ]
+    },
+    {
+      "name": "KMK7X000VM-B314.bin",
+      "size": 157728,
+      "sha256": "4cdaa2988ac377e48ec933a3f1d7aa9c126139520c947fee3d9eda27968bca10",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "009"
+      ]
+    },
+    {
+      "name": "KMK8U000VM-B410.bin",
+      "size": 131104,
+      "sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a",
+      "exact_ids": [
+        "061"
+      ]
+    },
+    {
+      "name": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "size": 157712,
+      "sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "exact_ids": [
+        "062"
+      ]
+    },
+    {
+      "name": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "size": 157712,
+      "sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "exact_ids": [
+        "063"
+      ]
+    },
+    {
+      "name": "KMK8X000VM-B412_K8XVMB_VPX0_R1_05_BABAK_NURI_7FABE277_.bin",
+      "size": 157712,
+      "sha256": "25e1012f5e1b5d635fd25aea5cb847899c71b049b36aaf6f82a1a34c9565518d",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "062"
+      ]
+    },
+    {
+      "name": "KMKJS000VM-B309.bin",
+      "size": 131104,
+      "sha256": "00159833649ada206c74993b8adc4a169decc078010559952d4698aa9d2954f3",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KMKTS000VM-B604.bin",
+      "size": 131104,
+      "sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+      "exact_ids": [
+        "064"
+      ]
+    },
+    {
+      "name": "KMKUS000VM-B410.bin",
+      "size": 131104,
+      "sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1",
+      "exact_ids": [
+        "065"
+      ]
+    },
+    {
+      "name": "KMKYL000VM-B603_KYL00M_C824CE1F.bin",
+      "size": 131088,
+      "sha256": "479848da27b0584a2354f062a37db306ae24dc6a58430b6975ef4a357f75db3e",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "030"
+      ]
+    },
+    {
+      "name": "KMKZS000VM-BA04.bin",
+      "size": 131104,
+      "sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+      "exact_ids": [
+        "066"
+      ]
+    },
+    {
+      "name": "KML5U000HM-B505.bin",
+      "size": 131104,
+      "sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d",
+      "exact_ids": [
+        "067"
+      ]
+    },
+    {
+      "name": "KML5U000HM-B505_00000000.bin",
+      "size": 131088,
+      "sha256": "4fdde97de56942a90866299401b6038f7c95c355e338321be4d44d9a7c222574",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "067"
+      ]
+    },
+    {
+      "name": "KML7U000HM-B505.bin",
+      "size": 131104,
+      "sha256": "b2161b3f33aeb04e8b43c1f79b1175e264d9477fcd5b2d6ff1bf381db8318bc4",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "055"
+      ]
+    },
+    {
+      "name": "KML7U000HM-B505_44041A54.bin",
+      "size": 131088,
+      "sha256": "80f8e7fb8804ba274abe9e039ad2337986b58b07dc73b00990f68125b3fd84f9",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "055"
+      ]
+    },
+    {
+      "name": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "size": 157712,
+      "sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "exact_ids": [
+        "068"
+      ]
+    },
+    {
+      "name": "KMN5U000ZM-B203.bin",
+      "size": 131104,
+      "sha256": "eca0073c26312e209e6f44839dbb208468bdb352f822a2b0e47aa8cc5534f672",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "006"
+      ]
+    },
+    {
+      "name": "KMN5W000ZM-B207.bin",
+      "size": 143392,
+      "sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "exact_ids": [
+        "069"
+      ]
+    },
+    {
+      "name": "KMN5X000ZM-B209.bin",
+      "size": 157728,
+      "sha256": "f3cc4d5762e75de72ac6dd7695b11ee8222535d47d9778f194a6d957b2a3657f",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "059"
+      ]
+    },
+    {
+      "name": "KMN9W000RM-B203.bin",
+      "size": 143392,
+      "sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "exact_ids": [
+        "070"
+      ]
+    },
+    {
+      "name": "KMN9W000RM-B205_3373132F.bin",
+      "size": 143376,
+      "sha256": "aa5769be866c12ad31dd42f8297931a4961a9a2305d0c655afd89f7786893974",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "070"
+      ],
+      "vmx_comparison": {
+        "closest_id": "070",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143362,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375
+        ],
+        "extra_bytes": -16,
+        "installed_tail": "1501004e3957524d4201f77f8641c0a3",
+        "original_tail": "1501024e3957524d42013824d3f2b0131b85323de81f468300fc8c147876ad0b"
+      }
+    },
+    {
+      "name": "KMNJS000ZM-B205.bin",
+      "size": 131104,
+      "sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8",
+      "exact_ids": [
+        "071"
+      ]
+    },
+    {
+      "name": "KMNJS000ZM-B205_NJS00M_FFFFFFFF.bin",
+      "size": 131088,
+      "sha256": "9a98dbf8a3f6184d773296ab34d10c7d0d376b5bd3accb8ff7751e8d3c9783cb",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "071"
+      ]
+    },
+    {
+      "name": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "size": 258064,
+      "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "exact_ids": [
+        "072"
+      ]
+    },
+    {
+      "name": "KMQ31000SM-B417_Q31SMB_BABAK_NURI_53B9B37C.bin",
+      "size": 258064,
+      "sha256": "e8b082004eaa11de264b72b7dc6ddb7f140f428e45d33c98962a3d6cd73b9538",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "050"
+      ]
+    },
+    {
+      "name": "KMQ310013B-B419_Q313BB.bin",
+      "size": 258064,
+      "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQ310013M-B419_Q313MB_53B9B37C.bin",
+      "size": 258064,
+      "sha256": "623f8fb4bd255dc6d72a56c77ad1aec1760ebb83b1948679f9b780077275bdb9",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "050"
+      ]
+    },
+    {
+      "name": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "size": 258064,
+      "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "exact_ids": [
+        "073"
+      ]
+    },
+    {
+      "name": "KMQ310013M-B419_Q313MB_VNC0_R1_06_BABAK_NURI_F2E15A33.bin",
+      "size": 258064,
+      "sha256": "a201773153c37562908a7eecbfe8c2b7a546be5375aeb8ef5c571a869b881736",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "072"
+      ]
+    },
+    {
+      "name": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "size": 258064,
+      "sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+      "exact_ids": [
+        "074"
+      ]
+    },
+    {
+      "name": "KMQ7X000SA-B315_Q7XSAB_VPX0_BABAK_NURI_00C15DB1.bin",
+      "size": 157712,
+      "sha256": "5a9331a3694caf71b0305a96314b575651afe27da84dec39c206ea037306b9b2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "009"
+      ]
+    },
+    {
+      "name": "KMQ820013M-B419_16GB@BGA221.bin",
+      "size": 258064,
+      "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+      "exact_ids": [
+        "075"
+      ]
+    },
+    {
+      "name": "KMQ820013M-B419_Q823MB.bin",
+      "size": 258064,
+      "sha256": "8c300f830a62612aa55b2f4c349402a8d61c7f7ca5e96ce9fe35c381f7307283",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "023"
+      ]
+    },
+    {
+      "name": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "size": 157712,
+      "sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "exact_ids": [
+        "076"
+      ]
+    },
+    {
+      "name": "KMQD60013M-B318-Rev1.bin",
+      "size": 524304,
+      "sha256": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQD60013M-B318-Rev3.bin",
+      "size": 524304,
+      "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQD60013M-B318_QD63MB.bin",
+      "size": 524304,
+      "sha256": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQD60013M-Rev3.bin",
+      "size": 524304,
+      "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.bin",
+      "size": 258064,
+      "sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQE60006M-B318_QE66MB_VNC0_BABAK_NURI_C0B41D21.bin",
+      "size": 258064,
+      "sha256": "52c122cf39fe8f2e6837b5cb4515d247b1c9c223d027cad21108cd49f5d5fb06",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQE60013M-B318_4FEE09E4.bin",
+      "size": 307216,
+      "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQN10006B-B318_QN16BB_VNC0_BABAK_NURI_C0B41D21.bin",
+      "size": 258064,
+      "sha256": "b7b659a046b3ebe844471a63b997be98fa2d7c8724474266d0454a26f1f59180",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "size": 258064,
+      "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "exact_ids": [
+        "077"
+      ]
+    },
+    {
+      "name": "KMQN1000SM-B316_F4B17E9F.bin",
+      "size": 258064,
+      "sha256": "6bafc30590b87d36894ca5684b785b05126faccd41fc60e874cb435327c463ad",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "005"
+      ]
+    },
+    {
+      "name": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "size": 258064,
+      "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "exact_ids": [
+        "078"
+      ]
+    },
+    {
+      "name": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "size": 143376,
+      "sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "exact_ids": [
+        "079"
+      ]
+    },
+    {
+      "name": "KMQX10013M-B419_32GB.bin",
+      "size": 258064,
+      "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMQX10013M-B419_Rev07.bin",
+      "size": 258064,
+      "sha256": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMR310001M-B611_R311MB_VNC0_BABAK_NURI_7697F6B1.bin",
+      "size": 258064,
+      "sha256": "52941081a1401419083a10fdebc689ae8cecc3ad92483fe7d7238989b2a1fc33",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "043"
+      ]
+    },
+    {
+      "name": "KMR31000BA-B61416GB@BGA221.bin",
+      "size": 258064,
+      "sha256": "cff9c36c08c1d9d194cdbc3279ad55725cda55d360f57bfeeab025ce729a2cf1",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "050"
+      ]
+    },
+    {
+      "name": "KMR31000BA-B614_R31BAB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "size": 258064,
+      "sha256": "49909d0fbf7f9430e6c5d8efe8ba93b3a0ec3b489c2194ba00059382f005e71c",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "050"
+      ]
+    },
+    {
+      "name": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "size": 270336,
+      "sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "exact_ids": [
+        "080"
+      ]
+    },
+    {
+      "name": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "size": 202768,
+      "sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "exact_ids": [
+        "081"
+      ]
+    },
+    {
+      "name": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "size": 262160,
+      "sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "exact_ids": [
+        "082"
+      ]
+    },
+    {
+      "name": "KMR820001M-B60916GB+LPDDR316Gb@BGA221.bin",
+      "size": 258064,
+      "sha256": "8217d3af3b2e27309d44f8598c6ef7a73d05c87c59ab4f44dadc171233195fd8",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "075"
+      ]
+    },
+    {
+      "name": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "size": 157712,
+      "sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "exact_ids": [
+        "083"
+      ]
+    },
+    {
+      "name": "KMRC10014M-B809_64GB@BGA221.bin",
+      "size": 258064,
+      "sha256": "6b809f01d6350df0aac74cd7ae43ab818f8d1a194e4c885771b24e04457cc522",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRE1000BM-B512_16GB@BGA221.bin",
+      "size": 258064,
+      "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRH60014M-B614_RH64MB_VCT0_64212EB8.bin",
+      "size": 307216,
+      "sha256": "21d6d48bcc7e6d30de8b5adcd48831b727d58437fb6b82a96d2d9aa933ddb71f",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "size": 143376,
+      "sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "exact_ids": [
+        "084"
+      ]
+    },
+    {
+      "name": "KMRNW0001M-B509_8GB@BGA221.bin",
+      "size": 143376,
+      "sha256": "6fa199d2e1bc22efc073f9017b34106acd67e0b140ae6868a4052d1778c955d2",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "084"
+      ],
+      "vmx_comparison": {
+        "closest_id": "084",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375
+        ],
+        "extra_bytes": 0,
+        "installed_tail": "150100524e5730304d0b990dc87a425f",
+        "original_tail": "150100524e5730304d0b276ece673233"
+      }
+    },
+    {
+      "name": "KMRX1000BM-B614_RX1BMB_VNC0_BABAK_NURI_1508485F.bin",
+      "size": 258064,
+      "sha256": "a967c2f351d585d0306997194602e90fac63bf5cc61f36790e8607343a88c271",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRX10014M-B614_Rev01.bin",
+      "size": 258064,
+      "sha256": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRX10014M-B614_Rev0F.bin",
+      "size": 258064,
+      "sha256": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRX10014M-B614_RX14MB_Rev0.bin",
+      "size": 258064,
+      "sha256": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMRX60014M-B614_RX64MB.bin",
+      "size": 307216,
+      "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98",
+      "exact_ids": [],
+      "same_first_128KiB_ids": []
+    },
+    {
+      "name": "KMS5U000KM-B308.bin",
+      "size": 131104,
+      "sha256": "bbedb114b191d44a2b43b11de17d071a1c1d9dc54d71fcac4ef2162978a8a783",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "067"
+      ]
+    },
+    {
+      "name": "KMS5X000KM-B313.bin",
+      "size": 157728,
+      "sha256": "d1ce5fd5a7b265f203cb94516243305e140cb7dd9d1b012945f98e8efbfeb550",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "059"
+      ]
+    },
+    {
+      "name": "KMSJS000KA-B308.bin",
+      "size": 131104,
+      "sha256": "3ddd1f5bfc411c6a480268e02b7c8e3fe97ab26afdc7458a6abda681d4e2c522",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KMSJS000KM-B308.bin",
+      "size": 131104,
+      "sha256": "ce16531d991a00feb6743d51030a37dfb693345e04ca49505bc894a3631c77df",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "071"
+      ]
+    },
+    {
+      "name": "KMV2W000LM-B506.bin",
+      "size": 143392,
+      "sha256": "2b2afb99fbb866e359ffb4d28f86b50e7d5bbac9fc95afa95b395fa364319db3",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "017"
+      ],
+      "vmx_comparison": {
+        "closest_id": "017",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143363,
+          143364,
+          143365,
+          143366,
+          143367,
+          143368,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375,
+          143376,
+          143377,
+          143378,
+          143379,
+          143380,
+          143381,
+          143382,
+          143383,
+          143384,
+          143385,
+          143386,
+          143387,
+          143388,
+          143389,
+          143390,
+          143391
+        ],
+        "extra_bytes": 0,
+        "installed_tail": "15010256325730304d0069d0466a906b70cca7a840bbbbf416486f9756affe71",
+        "original_tail": "1501024d4147324743005a67987f617daf202b897218caa6a126d1430aca2c4c"
+      }
+    },
+    {
+      "name": "KMV2W000LM-B506_3EB7E906.bin",
+      "size": 143376,
+      "sha256": "6a53299df9b207af3b08a5ada954c8c3a62eab66fc185e716f0f8b2330cae17a",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "034"
+      ],
+      "vmx_comparison": {
+        "closest_id": "034",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143362,
+          143363,
+          143364,
+          143365,
+          143366,
+          143367,
+          143368,
+          143369,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375
+        ],
+        "extra_bytes": -16,
+        "installed_tail": "15010056325730304d034381dcb16115",
+        "original_tail": "1501024d42473447430076014cf0515d7b540bbca28da8d05a8d849a8dea2b6e"
+      }
+    },
+    {
+      "name": "KMV3U000LM-B304.bin",
+      "size": 131104,
+      "sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686",
+      "exact_ids": [
+        "085"
+      ]
+    },
+    {
+      "name": "KMV3W000LM-B310.bin",
+      "size": 143392,
+      "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "exact_ids": [
+        "086"
+      ]
+    },
+    {
+      "name": "KMV3W000LM-B310_4D4DD300.bin",
+      "size": 143376,
+      "sha256": "7423287ac57ef1c5f1204684ece647a19037849c5ef75b9859643ebf8eafe8a9",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "017"
+      ],
+      "vmx_comparison": {
+        "closest_id": "017",
+        "identical_prefix_bytes": 143360,
+        "candidate_equal": true,
+        "overlay_equal": true,
+        "common_length_changed_offsets": [
+          143362,
+          143363,
+          143364,
+          143365,
+          143366,
+          143367,
+          143368,
+          143370,
+          143371,
+          143372,
+          143373,
+          143374,
+          143375
+        ],
+        "extra_bytes": -16,
+        "installed_tail": "15010056335730304d00d160478d5049",
+        "original_tail": "1501024d4147324743005a67987f617daf202b897218caa6a126d1430aca2c4c"
+      }
+    },
+    {
+      "name": "KMVIS000LM-B503.bin",
+      "size": 131104,
+      "sha256": "3f7ae2d5795d43b3111a5fa758efae4a8adccd261bfd606bcc0a1f7787842cac",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "064"
+      ]
+    },
+    {
+      "name": "KMVTU000LM-B503.bin",
+      "size": 131104,
+      "sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05",
+      "exact_ids": [
+        "087"
+      ]
+    },
+    {
+      "name": "KMVTU000LM-B503.zip",
+      "size": 88515,
+      "sha256": "e97479d9653e70c6e322300674108f5550a07b21d1725388c7aa6e4fe6a648ea",
+      "exact_ids": []
+    },
+    {
+      "name": "KMVUS000LA-B304.bin",
+      "size": 131104,
+      "sha256": "24afc4ce7dc5567d233d5649de11350994d555414db8e082b377c3dfba29d8e5",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "001"
+      ]
+    },
+    {
+      "name": "KMVUS000LM-B304.bin",
+      "size": 131104,
+      "sha256": "ca7d9ed1208999a8a6b86f67d2cbd5b20905e78cbfa4f3bfd4924bd63bd19f67",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "071"
+      ]
+    },
+    {
+      "name": "KMVWU000LM-B900.bin",
+      "size": 131104,
+      "sha256": "0d6246680633807252f0f3679d8b3f65ed38955e96c7754953b5a611168251fb",
+      "exact_ids": [],
+      "same_first_128KiB_ids": [
+        "039"
+      ]
+    },
+    {
+      "name": "KMVYL000LM-B503.bin",
+      "size": 131104,
+      "sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078",
+      "exact_ids": [
+        "088"
+      ]
+    }
+  ],
+  "pe": [
+    {
+      "name": "EasyJtag.exe",
+      "sha256": "7715584069c37c864f5f859990667dfa5c3c4315154ae88ef9745c829e56d092",
+      "resources": [
+        {
+          "path": [
+            3,
+            1,
+            1033
+          ],
+          "size": 744
+        },
+        {
+          "path": [
+            3,
+            2,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            3,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            4,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            5,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            6,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            7,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            8,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            9,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            10,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            11,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            12,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            13,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            14,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            15,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            16,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            17,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            18,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            19,
+            1033
+          ],
+          "size": 744
+        },
+        {
+          "path": [
+            3,
+            20,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            21,
+            1033
+          ],
+          "size": 3752
+        },
+        {
+          "path": [
+            3,
+            22,
+            1033
+          ],
+          "size": 2216
+        },
+        {
+          "path": [
+            3,
+            23,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            24,
+            1033
+          ],
+          "size": 54704
+        },
+        {
+          "path": [
+            3,
+            25,
+            1033
+          ],
+          "size": 16936
+        },
+        {
+          "path": [
+            3,
+            26,
+            1033
+          ],
+          "size": 9640
+        },
+        {
+          "path": [
+            3,
+            27,
+            1033
+          ],
+          "size": 4264
+        },
+        {
+          "path": [
+            3,
+            28,
+            1033
+          ],
+          "size": 1128
+        },
+        {
+          "path": [
+            3,
+            29,
+            1033
+          ],
+          "size": 744
+        },
+        {
+          "path": [
+            3,
+            30,
+            1033
+          ],
+          "size": 296
+        },
+        {
+          "path": [
+            3,
+            31,
+            1033
+          ],
+          "size": 3752
+        },
+        {
+          "path": [
+            3,
+            32,
+            1033
+          ],
+          "size": 2216
+        },
+        {
+          "path": [
+            3,
+            33,
+            1033
+          ],
+          "size": 1384
+        },
+        {
+          "path": [
+            3,
+            34,
+            1033
+          ],
+          "size": 54704
+        },
+        {
+          "path": [
+            3,
+            35,
+            1033
+          ],
+          "size": 16936
+        },
+        {
+          "path": [
+            3,
+            36,
+            1033
+          ],
+          "size": 9640
+        },
+        {
+          "path": [
+            3,
+            37,
+            1033
+          ],
+          "size": 4264
+        },
+        {
+          "path": [
+            3,
+            38,
+            1033
+          ],
+          "size": 1128
+        },
+        {
+          "path": [
+            14,
+            "EXE_ICON",
+            1033
+          ],
+          "size": 146
+        },
+        {
+          "path": [
+            14,
+            "ICO_TREE_EASY",
+            1033
+          ],
+          "size": 146
+        },
+        {
+          "path": [
+            14,
+            "WXICON_AAA",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_CDROM",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_CLOSED_FOLDER",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_COMPUTER",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_DRIVE",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_FILE",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_FLOPPY",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_OPEN_FOLDER",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            14,
+            "WXICON_SMALL_REMOVEABLE",
+            1033
+          ],
+          "size": 34
+        },
+        {
+          "path": [
+            16,
+            1,
+            1033
+          ],
+          "size": 852
+        },
+        {
+          "path": [
+            24,
+            1,
+            1033
+          ],
+          "size": 634
+        }
+      ],
+      "exports": [
+        {
+          "name": "pcre2_code_copy_16",
+          "rva": "0x10a6820"
+        },
+        {
+          "name": "pcre2_code_copy_with_tables_16",
+          "rva": "0x10a6890"
+        },
+        {
+          "name": "pcre2_code_free_16",
+          "rva": "0x10a6960"
+        },
+        {
+          "name": "pcre2_compile_16",
+          "rva": "0x10a7510"
+        },
+        {
+          "name": "pcre2_compile_context_copy_16",
+          "rva": "0x10ac560"
+        },
+        {
+          "name": "pcre2_compile_context_create_16",
+          "rva": "0x10ac3b0"
+        },
+        {
+          "name": "pcre2_compile_context_free_16",
+          "rva": "0x10ac690"
+        },
+        {
+          "name": "pcre2_config_16",
+          "rva": "0x10ac190"
+        },
+        {
+          "name": "pcre2_convert_context_copy_16",
+          "rva": "0x10ac630"
+        },
+        {
+          "name": "pcre2_convert_context_create_16",
+          "rva": "0x10ac4c0"
+        },
+        {
+          "name": "pcre2_convert_context_free_16",
+          "rva": "0x10ac6d0"
+        },
+        {
+          "name": "pcre2_general_context_copy_16",
+          "rva": "0x10ac520"
+        },
+        {
+          "name": "pcre2_general_context_create_16",
+          "rva": "0x10ac360"
+        },
+        {
+          "name": "pcre2_general_context_free_16",
+          "rva": "0x10ac670"
+        },
+        {
+          "name": "pcre2_get_error_message_16",
+          "rva": "0x10ac8e0"
+        },
+        {
+          "name": "pcre2_get_mark_16",
+          "rva": "0x10b9d10"
+        },
+        {
+          "name": "pcre2_get_match_data_size_16",
+          "rva": "0x10b9d50"
+        },
+        {
+          "name": "pcre2_get_ovector_count_16",
+          "rva": "0x10b9d30"
+        },
+        {
+          "name": "pcre2_get_ovector_pointer_16",
+          "rva": "0x10b9d20"
+        },
+        {
+          "name": "pcre2_get_startchar_16",
+          "rva": "0x10b9d40"
+        },
+        {
+          "name": "pcre2_jit_compile_16",
+          "rva": "0x10acb60"
+        },
+        {
+          "name": "pcre2_jit_free_unused_memory_16",
+          "rva": "0x10acbd0"
+        },
+        {
+          "name": "pcre2_jit_match_16",
+          "rva": "0x10acba0"
+        },
+        {
+          "name": "pcre2_jit_stack_assign_16",
+          "rva": "0x10acbf0"
+        },
+        {
+          "name": "pcre2_jit_stack_create_16",
+          "rva": "0x10acbe0"
+        },
+        {
+          "name": "pcre2_jit_stack_free_16",
+          "rva": "0x10acc00"
+        },
+        {
+          "name": "pcre2_match_16",
+          "rva": "0x10ad050"
+        },
+        {
+          "name": "pcre2_match_context_copy_16",
+          "rva": "0x10ac5c0"
+        },
+        {
+          "name": "pcre2_match_context_create_16",
+          "rva": "0x10ac430"
+        },
+        {
+          "name": "pcre2_match_context_free_16",
+          "rva": "0x10ac6b0"
+        },
+        {
+          "name": "pcre2_match_data_create_16",
+          "rva": "0x10b9c50"
+        },
+        {
+          "name": "pcre2_match_data_create_from_pattern_16",
+          "rva": "0x10b9c90"
+        },
+        {
+          "name": "pcre2_match_data_free_16",
+          "rva": "0x10b9cd0"
+        },
+        {
+          "name": "pcre2_set_bsr_16",
+          "rva": "0x10ac700"
+        },
+        {
+          "name": "pcre2_set_callout_16",
+          "rva": "0x10ac7b0"
+        },
+        {
+          "name": "pcre2_set_character_tables_16",
+          "rva": "0x10ac6f0"
+        },
+        {
+          "name": "pcre2_set_compile_extra_options_16",
+          "rva": "0x10ac780"
+        },
+        {
+          "name": "pcre2_set_compile_recursion_guard_16",
+          "rva": "0x10ac790"
+        },
+        {
+          "name": "pcre2_set_depth_limit_16",
+          "rva": "0x10ac810"
+        },
+        {
+          "name": "pcre2_set_glob_escape_16",
+          "rva": "0x10ac880"
+        },
+        {
+          "name": "pcre2_set_glob_separator_16",
+          "rva": "0x10ac850"
+        },
+        {
+          "name": "pcre2_set_heap_limit_16",
+          "rva": "0x10ac7f0"
+        },
+        {
+          "name": "pcre2_set_match_limit_16",
+          "rva": "0x10ac800"
+        },
+        {
+          "name": "pcre2_set_max_pattern_length_16",
+          "rva": "0x10ac730"
+        },
+        {
+          "name": "pcre2_set_newline_16",
+          "rva": "0x10ac740"
+        },
+        {
+          "name": "pcre2_set_offset_limit_16",
+          "rva": "0x10ac820"
+        },
+        {
+          "name": "pcre2_set_parens_nest_limit_16",
+          "rva": "0x10ac770"
+        },
+        {
+          "name": "pcre2_set_recursion_limit_16",
+          "rva": "0x10ac830"
+        },
+        {
+          "name": "pcre2_set_recursion_memory_management_16",
+          "rva": "0x10ac840"
+        },
+        {
+          "name": "pcre2_set_substitute_callout_16",
+          "rva": "0x10ac7d0"
+        }
+      ]
+    },
+    {
+      "name": "EasyAPI.dll",
+      "sha256": "e1bc6f5082315f37e08f8ac338bbd4c0867fb511d6c7486080927fd9d2eb1e21",
+      "resources": [
+        {
+          "path": [
+            16,
+            1,
+            1033
+          ],
+          "size": 884
+        }
+      ],
+      "exports": [
+        {
+          "name": "CloseUSB@0",
+          "rva": "0x6513"
+        },
+        {
+          "name": "DllMain@12",
+          "rva": "0x65fa"
+        },
+        {
+          "name": "GetBoxFirmwareChar@4",
+          "rva": "0x65a7"
+        },
+        {
+          "name": "GetBoxSerial@4",
+          "rva": "0x6528"
+        },
+        {
+          "name": "GetPluginVersion@4",
+          "rva": "0x64ac"
+        },
+        {
+          "name": "Get_eMMCNAMEChar@4",
+          "rva": "0x65cf"
+        },
+        {
+          "name": "OpenUSB@12",
+          "rva": "0x64e0"
+        },
+        {
+          "name": "emmc_fread@16",
+          "rva": "0x61ee"
+        },
+        {
+          "name": "get_emmc_block_count@4",
+          "rva": "0x5fe0"
+        },
+        {
+          "name": "get_emmc_name@4",
+          "rva": "0x6087"
+        },
+        {
+          "name": "mmc_erase_blocks@8",
+          "rva": "0x60b7"
+        },
+        {
+          "name": "mmc_init@4",
+          "rva": "0x6480"
+        },
+        {
+          "name": "mmc_optimised_write_blocks@12",
+          "rva": "0x6173"
+        },
+        {
+          "name": "mmc_read_blocks@12",
+          "rva": "0x60f1"
+        },
+        {
+          "name": "mmc_set_clock@4",
+          "rva": "0x64b8"
+        },
+        {
+          "name": "mmc_switch_part@4",
+          "rva": "0x644d"
+        },
+        {
+          "name": "mmc_write_blocks@12",
+          "rva": "0x6132"
+        },
+        {
+          "name": "parse_mbr_type@4",
+          "rva": "0x62f9"
+        }
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "File counts are not counts of unique firmware or distinct algorithms.",
+    "First128KiB equality alone does not establish complete payload equality.",
+    "VMX comparisons separately assert equality of all first0x23000 bytes, including controller candidate and OVLY.",
+    "PE exports and resources do not reveal packed function bodies.",
+    "CHM directory was parsed separately; hh extraction produced no files, page contents unread.",
+    "No controller ISA, positive handshake, native placement, persistent reset or cold reload demonstrated."
+  ]
+}

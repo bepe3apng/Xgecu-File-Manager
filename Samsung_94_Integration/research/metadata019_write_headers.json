@@ -1,0 +1,170 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "86f37576a98b3da0b478571c61d9106faa80e8c8aa41f638855bf13a362c8cdc",
+  "setup_sha256": "3d8559ab172d4f10701ceb73bb858218fd29acd5e381c7c032f664d83602b1f9",
+  "status": "PASS_ACTUAL_BACKEND_HEADER_PREPARATION_TO_MMIO",
+  "cases": [
+    {
+      "initial_generation": 5,
+      "next_generation": 4,
+      "descriptor": "0x20070000",
+      "descriptor_words": [
+        "0x0",
+        "0x4",
+        "0x0",
+        "0x394",
+        "0x3",
+        "0x0",
+        "0x60000",
+        "0x62000",
+        "0x0",
+        "0x0",
+        "0x8",
+        "0x8",
+        "0x0",
+        "0x0",
+        "0x4c4d5",
+        "0x0"
+      ],
+      "header_records": [
+        {
+          "address": "0x20070070",
+          "words": [
+            "0xffff0000",
+            "0x4",
+            "0x4f42"
+          ],
+          "descriptor_index": 0,
+          "duplicate": 0
+        },
+        {
+          "address": "0x2007007c",
+          "words": [
+            "0xffff0000",
+            "0x4",
+            "0x4f42"
+          ],
+          "descriptor_index": 0,
+          "duplicate": 1
+        },
+        {
+          "address": "0x200700ac",
+          "words": [
+            "0xffff0000",
+            "0x4",
+            "0x4f42"
+          ],
+          "descriptor_index": 1,
+          "duplicate": 0
+        },
+        {
+          "address": "0x200700b8",
+          "words": [
+            "0xffff0000",
+            "0x4",
+            "0x4f42"
+          ],
+          "descriptor_index": 1,
+          "duplicate": 1
+        }
+      ],
+      "boundary": [
+        {
+          "pc": "0x553ae",
+          "address": "0x400021b0",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "cid_unchanged": true
+    },
+    {
+      "initial_generation": 0,
+      "next_generation": 4294967295,
+      "descriptor": "0x20070000",
+      "descriptor_words": [
+        "0x0",
+        "0x4",
+        "0x0",
+        "0x394",
+        "0x3",
+        "0x0",
+        "0x60000",
+        "0x62000",
+        "0x0",
+        "0x0",
+        "0x8",
+        "0x8",
+        "0x0",
+        "0x0",
+        "0x4c4d5",
+        "0x0"
+      ],
+      "header_records": [
+        {
+          "address": "0x20070070",
+          "words": [
+            "0xffff0000",
+            "0xffffffff",
+            "0x4f42"
+          ],
+          "descriptor_index": 0,
+          "duplicate": 0
+        },
+        {
+          "address": "0x2007007c",
+          "words": [
+            "0xffff0000",
+            "0xffffffff",
+            "0x4f42"
+          ],
+          "descriptor_index": 0,
+          "duplicate": 1
+        },
+        {
+          "address": "0x200700ac",
+          "words": [
+            "0xffff0000",
+            "0xffffffff",
+            "0x4f42"
+          ],
+          "descriptor_index": 1,
+          "duplicate": 0
+        },
+        {
+          "address": "0x200700b8",
+          "words": [
+            "0xffff0000",
+            "0xffffffff",
+            "0x4f42"
+          ],
+          "descriptor_index": 1,
+          "duplicate": 1
+        }
+      ],
+      "boundary": [
+        {
+          "pc": "0x553ae",
+          "address": "0x400021b0",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "cid_unchanged": true
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "storage_read_executed": false,
+  "storage_write_completed": false,
+  "limits": [
+    "Partial reset and explicit real context/queue initialization; no continuous startup.",
+    "Metadata page, candidate blocks 0x12/0x34, allocator free mask, generation and CID sentinel are synthetic inputs.",
+    "Original save wrapper/backend/allocator/builder/queue execute without firmware patches or helper stubs.",
+    "Four header records are observed in RAM before first storage MMIO. Their physical NAND/OOB encoding and transfer are unverified.",
+    "No controller response, handshake or completion is supplied; generation rollover alone does not establish recovery correctness."
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "images": [
+    {
+      "id": "008",
+      "source_sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4af02",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "d81b81ca16dd8f6a951da4bb09fa606eb1310d06d84fb8257f6164be63c769f6",
+      "copy_site": "0x4b002",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "009",
+      "source_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4af32",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "1dc718ca8e7dce6ec9b48dbee8a7d8c5c542230a0e3675f2b8e51861a7d8bd73",
+      "copy_site": "0x4b032",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "022",
+      "source_sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4ae20",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "3b12756d562b3e090decdddbda918f18fcaeb53350daa51df026331b49ea8d51",
+      "copy_site": "0x4af20",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "047",
+      "source_sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4aefe",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "c650352000a71a1711cc55a2b92ce1dd895570ec04c5d43bcecf72e4d08dda48",
+      "copy_site": "0x4affe",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "056",
+      "source_sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4af46",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "99da856a728fa26a90cf607f78ce79633a8dc75216bcfb3e7a620fd5e2e901d2",
+      "copy_site": "0x4b046",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "059",
+      "source_sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4af32",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "1dc718ca8e7dce6ec9b48dbee8a7d8c5c542230a0e3675f2b8e51861a7d8bd73",
+      "copy_site": "0x4b032",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "060",
+      "source_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4b080",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "1103ab2218dcc55be15072d979b6e957aae74bb658a27aabde9912d09a99aebe",
+      "copy_site": "0x4b180",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "062",
+      "source_sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4ae0c",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "f56fe71ffc5ca7ee5e55e3b398a72fdd99462411782326a7ea6636404a1487d3",
+      "copy_site": "0x4af0c",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "063",
+      "source_sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4adf0",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "4cca27b490f125819fd8fb2f4c5c46a3365f79cb4e3477cefaa82dd56aac796c",
+      "copy_site": "0x4aef0",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "068",
+      "source_sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4af02",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "ac92e460d49d8b7ab5fd13b9845a7a431c642935289d0e5dfda22d1c52acc7eb",
+      "copy_site": "0x4b002",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "076",
+      "source_sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4adf0",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "3ac2a1c98ad2c3408f875af696e345df2094cb1dc2b6dd661e7d2be4b1cbe1a7",
+      "copy_site": "0x4aee8",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    },
+    {
+      "id": "083",
+      "source_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "entry": "0x4ae0c",
+      "selector": 1,
+      "table_size": 14336,
+      "table_record": 18,
+      "file_offset": "0x1f800",
+      "runtime_address": "0x73400",
+      "length": 14336,
+      "payload_sha256": "d5d197542d53e7dd2f78801ec0e28afdede25361a50f40a3c5f374f793bcd690",
+      "copy_site": "0x4af0c",
+      "storage_read_executed": false,
+      "allocator_executed": false,
+      "synthetic_source": "0x30002000",
+      "executed_segments": [
+        "selector and descriptor-table setup",
+        "post-read magic check and real memcpy"
+      ]
+    }
+  ],
+  "limits": [
+    "Staged bytes are original OVL1 bytes; storage reader and allocation are not executed.",
+    "This proves selector/table/copy placement with staged storage input, not a complete startup or hardware loading path."
+  ],
+  "hardware_operations": false
+}

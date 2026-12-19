@@ -1,0 +1,13 @@
+{
+  "exe": "F:\\XGecu_prog\\Samsung_94_Integration\\software\\dist\\T48_eMMC.exe",
+  "bytes": 67554818,
+  "sha256": "68ebea7baa3511274de60bed631431717fdcfc8a1c10e6c8d01e195dea7b1748",
+  "registry_images": 94,
+  "embedded_originals_sha256": "PASS",
+  "registry_module_included": true,
+  "window": "Xgecu Prog",
+  "icon_present": true,
+  "exit_code": 0,
+  "hardware_operations": false,
+  "scope": "Read-only registry and offline research export; full CID/RPMB94 support incomplete"
+}

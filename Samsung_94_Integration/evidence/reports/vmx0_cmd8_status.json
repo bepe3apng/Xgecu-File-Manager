@@ -1,0 +1,117 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "cmd8_handler": "0x5bc66",
+  "status_setter": "0x41aa8",
+  "staging_buffer": "0x200a0000",
+  "cases": [
+    {
+      "status": 0,
+      "blocked": false,
+      "copy_calls": [
+        [
+          "0x200a0000",
+          "0x70020",
+          512
+        ]
+      ],
+      "staged_status": 0,
+      "standard_status": 165,
+      "substitutions": [
+        "0x4c152",
+        "0x5d8a8",
+        "0x5d7fc",
+        "0x5b1a0",
+        "0x4b6a0"
+      ]
+    },
+    {
+      "status": 0,
+      "blocked": true,
+      "copy_calls": [],
+      "staged_status": 204,
+      "standard_status": 204,
+      "substitutions": [
+        "0x4c152",
+        "0x5d8a8",
+        "0x5d7fc",
+        "0x5b1a0",
+        "0x4b6a0"
+      ]
+    },
+    {
+      "status": 1,
+      "blocked": false,
+      "copy_calls": [
+        [
+          "0x200a0000",
+          "0x70020",
+          512
+        ]
+      ],
+      "staged_status": 1,
+      "standard_status": 165,
+      "substitutions": [
+        "0x4c152",
+        "0x5d8a8",
+        "0x5d7fc",
+        "0x5b1a0",
+        "0x4b6a0"
+      ]
+    },
+    {
+      "status": 1,
+      "blocked": true,
+      "copy_calls": [],
+      "staged_status": 204,
+      "standard_status": 204,
+      "substitutions": [
+        "0x4c152",
+        "0x5d8a8",
+        "0x5d7fc",
+        "0x5b1a0",
+        "0x4b6a0"
+      ]
+    },
+    {
+      "status": 3,
+      "blocked": false,
+      "copy_calls": [
+        [
+          "0x200a0000",
+          "0x70020",
+          512
+        ]
+      ],
+      "staged_status": 3,
+      "standard_status": 165,
+      "substitutions": [
+        "0x4c152",
+        "0x5d8a8",
+        "0x5d7fc",
+        "0x5b1a0",
+        "0x4b6a0"
+      ]
+    },
+    {
+      "status": 3,
+      "blocked": true,
+      "copy_calls": [],
+      "staged_status": 204,
+      "standard_status": 204,
+      "substitutions": [
+        "0x4c152",
+        "0x5d8a8",
+        "0x5d7fc",
+        "0x5b1a0",
+        "0x4b6a0"
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "limitations": [
+    "Original setter, CMD8 copy helper and staging-field clears execute.",
+    "Interrupt/state query, readiness helper and two health-byte getters are substituted.",
+    "Stops before 0x41060: physical response/data transmission and host CMD8 readback are not verified.",
+    "This is not firmware installation, restart, NAND persistence or key verification."
+  ]
+}

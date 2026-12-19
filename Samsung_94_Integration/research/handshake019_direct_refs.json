@@ -1,0 +1,34 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "method": "Decode one Thumb instruction at every even file offset; collect direct memory operands with immediate offset 0x514",
+  "references": [
+    {
+      "file_offset": "0x13c68",
+      "runtime_address": "0x53c68",
+      "instruction": "str.w r3, [r0, #0x514]",
+      "bytes": "c0f81435"
+    },
+    {
+      "file_offset": "0x1537c",
+      "runtime_address": "0x5537c",
+      "instruction": "ldr.w r1, [r0, #0x514]",
+      "bytes": "d0f81415"
+    },
+    {
+      "file_offset": "0x15384",
+      "runtime_address": "0x55384",
+      "instruction": "str.w r3, [r0, #0x514]",
+      "bytes": "c0f81435"
+    }
+  ],
+  "absolute_handshake_literal_offsets": [],
+  "conclusion": "Only direct-offset initialization/clear stores and polling load found. No direct-offset set-to-one writer established.",
+  "limits": [
+    "This is a syntactic scan, including data regions; reachability is not established by this scan.",
+    "Aliased base addresses, register-indexed stores, DMA/controller writes and code outside this image remain unresolved.",
+    "The absence of a direct-offset writer does not prove a hardware writer or any controller ISA."
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,142 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "reference_sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+  "nvic_model": {
+    "initial_enabled": "all zero; diagnostic assumption",
+    "semantics": "ISER set/ICER clear; both read enable state; no IRQ delivery",
+    "events": [
+      {
+        "pc": "0x1432",
+        "instruction": "ldr.w",
+        "address": "0xe000e184",
+        "value": "0x0"
+      },
+      {
+        "pc": "0x1446",
+        "instruction": "str.w",
+        "address": "0xe000e184",
+        "value": "0x0"
+      }
+    ]
+  },
+  "setup": [
+    {
+      "entry": "0xa04",
+      "pc": "0x30000",
+      "instructions": 4,
+      "events": [],
+      "tail": [
+        "0xa04",
+        "0xa06",
+        "0xa0a",
+        "0xa0c"
+      ],
+      "error": null
+    },
+    {
+      "entry": "0xd24",
+      "pc": "0x30000",
+      "instructions": 85,
+      "events": [],
+      "tail": [
+        "0xd68",
+        "0xd6a",
+        "0xd6c",
+        "0xd70",
+        "0xd74",
+        "0xd60",
+        "0xd64",
+        "0xd68",
+        "0xd6a",
+        "0xd6c",
+        "0xd70",
+        "0xd74",
+        "0xd60",
+        "0xd64",
+        "0xd68",
+        "0xd6a",
+        "0xd6c",
+        "0xd70",
+        "0xd74",
+        "0xd76"
+      ],
+      "error": null
+    },
+    {
+      "entry": "0x5d80",
+      "pc": "0x30000",
+      "instructions": 486,
+      "events": [],
+      "tail": [
+        "0x5dec",
+        "0x5df0",
+        "0x5df4",
+        "0x5df8",
+        "0x5dfc",
+        "0x2728",
+        "0x272a",
+        "0x272c",
+        "0x272e",
+        "0x2508",
+        "0x250c",
+        "0x2510",
+        "0x2514",
+        "0x251c",
+        "0x251e",
+        "0x2546",
+        "0x254a",
+        "0x2554",
+        "0x2556",
+        "0x255a"
+      ],
+      "error": null
+    }
+  ],
+  "read_entry": {
+    "entry": "0x2001d97c",
+    "pc": "0x2940",
+    "instructions": 278,
+    "events": [
+      {
+        "kind": "unmodeled_access",
+        "pc": "0x2940",
+        "access": 19,
+        "address": "0x6000c810",
+        "size": 2
+      }
+    ],
+    "tail": [
+      "0x6094",
+      "0x6096",
+      "0x6098",
+      "0x609a",
+      "0x60c4",
+      "0x60c6",
+      "0x60c8",
+      "0x60ca",
+      "0x60cc",
+      "0x60ce",
+      "0x60d0",
+      "0x2920",
+      "0x2922",
+      "0x2924",
+      "0x2926",
+      "0x2946",
+      "0x294a",
+      "0x294e",
+      "0x2952",
+      "0x2940"
+    ],
+    "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+  },
+  "descriptor_prefix": "0300000000000000000000003f5f000000000000b80200000100000028000000000000000000000000000000002802200000000000000000000000000000000000000000000000000000000001000000",
+  "limitations": [
+    "Reference OV09 explicitly staged; exact revision tail identity unproven.",
+    "Diagnostic read parameters: internal block0x28,one page,destination0x20022800; no caller completion claimed.",
+    "Descriptor window is passive diagnostic storage, not a controller model. All peripheral response reads remain unmapped.",
+    "RAM begins zero; geometry and startup contexts not supplied. NVIC enable semantics modeled; no IRQ delivery. No write, persistent reset or cold read executed."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

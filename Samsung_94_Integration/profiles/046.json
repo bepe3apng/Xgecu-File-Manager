@@ -1,0 +1,262 @@
+{
+  "id": "046",
+  "label": "KMF310012M-B305_F312MB_Rev06.bin",
+  "file": "originals/046_KMF310012M-B305_F312MB_Rev06.bin",
+  "bytes": 262160,
+  "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "payload_sha256": "3524608b8430e4cfa52ff8a15b5af88ff137e4350ab7c4cc3738cfd7f887406f",
+  "comparison_payload_bytes": 262144,
+  "tail_bytes": 16,
+  "format_marker": "VNC0",
+  "group": "plan_only",
+  "priority": "P0",
+  "aliases": [
+    {
+      "name": "KMF310012M-B305_F312MB_Rev06.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMF310012M-B305_F312MB_Rev06.bin",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961"
+    }
+  ],
+  "historical_status": "plan_only",
+  "rpmb_family": "D",
+  "rpmb_ram_evidence": {
+    "label": "KMF310012M-B305_F312MB_Rev06.bin",
+    "family": "D",
+    "key_loop": "0x330c",
+    "key_reject_branch": "0x337a",
+    "counter_check": "0x33ae",
+    "handler_start": "0x32f0",
+    "save_call": "0x331c",
+    "context_pointer": "0x6730c",
+    "request_offset": "0x28",
+    "original_loop": "PASS: 8 words XOR copied; key-present=1; counter unchanged; stopped BEFORE save",
+    "reset_loop": "PASS: key-present=0, all 32 key bytes=0, RAM counter=0; stopped BEFORE original save; validation bypassed for loop test",
+    "original_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 1
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "reset_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 0
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "validation_variant": "legacy CMP/BEQ, r6 context, r7 result",
+    "full_handler": [
+      {
+        "bank": 0,
+        "result": "PASS",
+        "entry": "0x32f0",
+        "stopped_before_save": "0x331c",
+        "neighbor_and_request_bytes_preserved": true
+      }
+    ],
+    "patches": [
+      {
+        "offset": "0x337a",
+        "old": "1ad0",
+        "new": "00bf",
+        "before": [
+          "0x337a 1ad0 beq #0x33b2"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x3304",
+        "old": "df4f",
+        "new": "0027",
+        "before": [
+          "0x3304 df4f ldr r7, [pc, #0x37c]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0x3308",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0x3308 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x3318",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x3318 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "backend_executed": false
+  },
+  "cid_evidence": {
+    "label": "KMF310012M-B305_F312MB_Rev06.bin",
+    "payload_sha256": "3524608b8430e4cfa52ff8a15b5af88ff137e4350ab7c4cc3738cfd7f887406f",
+    "constants": {
+      "vendor62": [
+        "0x26fb0",
+        "0x26ff0",
+        "0x27030",
+        "0x27070",
+        "0x270b0",
+        "0x30dfc"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x30dfc",
+        "xref": "0x30c32",
+        "listing": [
+          "0x30c22 744c ldr r4, [pc, #0x1d0]",
+          "0x30c24 d0f7a4f9 bl #0xf70",
+          "0x30c28 7349 ldr r1, [pc, #0x1cc]",
+          "0x30c2a ca6d ldr r2, [r1, #0x5c]",
+          "0x30c2c 12f4c07f tst.w r2, #0x180",
+          "0x30c30 0ad0 beq #0x30c48",
+          "0x30c32 724a ldr r2, [pc, #0x1c8]",
+          "0x30c34 6868 ldr r0, [r5, #4]",
+          "0x30c36 a4f50975 sub.w r5, r4, #0x224",
+          "0x30c3a 4ff6ff76 movw r6, #0xffff",
+          "0x30c3e 9042 cmp r0, r2",
+          "0x30c40 24d1 bne #0x30c8c",
+          "0x30c42 2869 ldr r0, [r5, #0x10]",
+          "0x30c44 28b1 cbz r0, #0x30c52",
+          "0x30c46 1de0 b #0x30c84",
+          "0x30c48 bde8f041 pop.w {r4, r5, r6, r7, r8, lr}",
+          "0x30c4c 0c20 movs r0, #0xc",
+          "0x30c4e d0f7c8ba b.w #0x11e2",
+          "0x30c52 0868 ldr r0, [r1]",
+          "0x30c54 4868 ldr r0, [r1, #4]",
+          "0x30c56 8a68 ldr r2, [r1, #8]",
+          "0x30c58 ca68 ldr r2, [r1, #0xc]",
+          "0x30c5a 2060 str r0, [r4]",
+          "0x30c5c 486a ldr r0, [r1, #0x24]",
+          "0x30c5e 684f ldr r7, [pc, #0x1a0]",
+          "0x30c60 a060 str r0, [r4, #8]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x30c48"
+          },
+          {
+            "state": "0x80",
+            "next": "0x30c32"
+          },
+          {
+            "state": "0x100",
+            "next": "0x30c32"
+          },
+          {
+            "state": "0x180",
+            "next": "0x30c32"
+          },
+          {
+            "state": "0x400",
+            "next": "0x30c48"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [
+    {
+      "kind": "plan",
+      "file": "candidates/046_KMF310012M-B305_F312MB_Rev06.nonzero.plan.json",
+      "sha256": "0437e0b1fa658fad1497a34627ece543636747a43830e54b75e7ed64fe59d94c"
+    }
+  ],
+  "blockers": [
+    "Container/checksum/load profile unresolved; byte patch plan only",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": true,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "PASS"
+  }
+}

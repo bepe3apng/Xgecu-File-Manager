@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "settings": "THGA / 8 MHz / 1-bit / VCCQ 1.8 V",
+  "journal": "F:\\XGecu_prog\\Samsung_94_Integration\\software\\dist\\VMX0_12\\vmx0_logs\\emmc_service_1794939213679756200_8d9ff0a7a96c43dc83696b72e82664d9.jsonl",
+  "readbacks": [],
+  "error": "RuntimeError('T48 не найден или занят')"
+}

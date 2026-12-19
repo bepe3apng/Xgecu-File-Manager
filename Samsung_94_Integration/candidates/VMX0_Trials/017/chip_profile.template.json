@@ -1,0 +1,13 @@
+{
+  "id": "017",
+  "model": "KLMAG2GEAC-B001.bin",
+  "source_sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+  "reviewed": false,
+  "compatibility_evidence": "",
+  "firmware": null,
+  "csd": null,
+  "sec_count": null,
+  "boot_size_mult": null,
+  "rpmb_size_mult": null,
+  "ext_csd_rev": null
+}

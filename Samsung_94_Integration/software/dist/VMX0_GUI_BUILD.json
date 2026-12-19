@@ -1,0 +1,23 @@
+{
+  "executable": "T48_eMMC.exe",
+  "bytes": 72721026,
+  "sha256": "094ccd30eb0c6914635de74b3c814dfc29222be6cf2e37a544cfdc1274979200",
+  "build": "PyInstaller T48_eMMC.spec",
+  "checks": {
+    "service_smoke": "PASS including VMX0 GUI: 13 images, three stages, blocked 058/missing profile",
+    "service_dispatch": "PASS with mocked run_trial and STOP callback",
+    "archive": "VMX0 trial module, manifest, 12 patched payloads present",
+    "window_title": "Xgecu Prog",
+    "exit_code": 0
+  },
+  "hardware_operations": false,
+  "limitations": [
+    "058 blocked by original checksum",
+    "Per-chip compatibility profiles require review",
+    "No hardware transport or persistence verification",
+    "Packaged VMX0_TRIALS_RU.md describes the preceding API-only preparation; GUI entry is documented in software/docs/FIRMWARE_CID.md"
+  ],
+  "warnings": [
+    "Optional Kivy gstplayer dependencies glib/gobject/gstreamer unresolved; application startup and exit passed"
+  ]
+}

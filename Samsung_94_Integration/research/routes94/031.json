@@ -1,0 +1,23 @@
+{
+  "id": "031",
+  "label": "KLMAG4FEJA-A003.bin",
+  "sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+  "format_marker": "unresolved",
+  "bytes": 131584,
+  "header": "0800000002000000010000000000000000000000000000000000000000000000",
+  "entropy_first64k": 3.4041,
+  "entropy_payload": 6.2695,
+  "literal_occurrences": [
+    {
+      "offset": "0x45f8",
+      "kind": "vendor_entry"
+    }
+  ],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

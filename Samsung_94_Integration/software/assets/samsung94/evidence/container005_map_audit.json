@@ -1,0 +1,112 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PARTIAL_MAP_ORDER_AND_TABLE_AUDIT",
+  "independent_decode": {
+    "output_bytes": 812,
+    "consumed_bytes": 347,
+    "sha256": "6248867246b36efb312c962c06d0bd73ee33886fc01f5847d18cca9cc9d52e25",
+    "matches_unicorn": true,
+    "cmd26": "0x5a967"
+  },
+  "stage_orders": [
+    {
+      "order": "boot_scatter_then_parts",
+      "final_pc": "0x4025c",
+      "error": null,
+      "cmd26": "0x5a967",
+      "table_sha256": "6248867246b36efb312c962c06d0bd73ee33886fc01f5847d18cca9cc9d52e25",
+      "matches_independent_boot_decode": true
+    },
+    {
+      "order": "parts_then_scatter",
+      "final_pc": "0x4025c",
+      "error": null,
+      "cmd26": "0x0",
+      "table_sha256": "3666ba694577bbf5fedcdf8778e8d5fda6d521f5de1ab9cac975cfc9f1eafc5f",
+      "matches_independent_boot_decode": false
+    }
+  ],
+  "overwritten_scatter_sources": [
+    {
+      "address": "0x43a44",
+      "bytes": 1024,
+      "boot_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+      "main_sha256": "894d0c61644b54fd782d86bbb23b8c385e411755372bf77d7f612aee1d79141e",
+      "equal": false
+    },
+    {
+      "address": "0x43e44",
+      "bytes": 348,
+      "boot_sha256": "222a98fbaa57a8cee1fe260ea84fae9b396d61217f9e0331aecd5ba093616fc3",
+      "main_sha256": "2dca2fb74ebb2b9048a440ea0d7304ad5ec0d297a06b1d29612aec7fa9792312",
+      "equal": false
+    }
+  ],
+  "static_branch_heuristic": {
+    "candidate_calls": 370,
+    "search_shift_min": -512,
+    "search_shift_max": 512,
+    "top_scores": [
+      {
+        "push_matches": 235,
+        "shift": 0
+      },
+      {
+        "push_matches": 27,
+        "shift": 460
+      },
+      {
+        "push_matches": 24,
+        "shift": -360
+      },
+      {
+        "push_matches": 23,
+        "shift": 324
+      },
+      {
+        "push_matches": 23,
+        "shift": -318
+      },
+      {
+        "push_matches": 23,
+        "shift": -414
+      },
+      {
+        "push_matches": 22,
+        "shift": 194
+      },
+      {
+        "push_matches": 22,
+        "shift": -204
+      },
+      {
+        "push_matches": 21,
+        "shift": 136
+      },
+      {
+        "push_matches": 21,
+        "shift": -476
+      },
+      {
+        "push_matches": 20,
+        "shift": 390
+      },
+      {
+        "push_matches": 20,
+        "shift": 364
+      }
+    ]
+  },
+  "hardware_operations": false,
+  "firmware_modified": false,
+  "full_runtime_map_verified": false,
+  "persistence_verified": false,
+  "limits": [
+    "Both staging orders are prepared-memory experiments; neither executes storage loading.",
+    "Independent decoding confirms boot table bytes, not their suitability after main loading.",
+    "Halfword branch/prologue scores are a static heuristic and may include false instruction decodes; they do not prove the runtime map.",
+    "Loading main before boot scatter completes but decodes code bytes into the command table. Completion alone is not a valid startup criterion.",
+    "Loading main after boot scatter overwrites the boot selector and scatter sources. Actual boot-to-main transition and table replacement remain unresolved."
+  ]
+}

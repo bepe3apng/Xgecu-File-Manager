@@ -1,0 +1,5859 @@
+{
+  "summary": {
+    "images": 94,
+    "reference": "050",
+    "format_counts": {
+      "unresolved": 22,
+      "VHX1": 6,
+      "VMX0": 14,
+      "VNC0": 11,
+      "VPX0": 21,
+      "VHX0": 11,
+      "VH20": 4,
+      "VNX1": 5
+    },
+    "same_format_ids": [
+      "005",
+      "020",
+      "043",
+      "046",
+      "049",
+      "050",
+      "072",
+      "073",
+      "077",
+      "078",
+      "093"
+    ],
+    "same_part_count_ids": [
+      "005",
+      "020",
+      "043",
+      "050",
+      "072",
+      "073",
+      "077",
+      "078",
+      "093"
+    ],
+    "all_windows_exact_ids": [
+      "050"
+    ],
+    "window_exact_ids": {
+      "counter_clear_helpers": [
+        "043",
+        "046",
+        "049",
+        "050",
+        "078"
+      ],
+      "counter_prerequisite": [
+        "043",
+        "046",
+        "049",
+        "050",
+        "078"
+      ],
+      "counter_save_wrapper": [
+        "043",
+        "046",
+        "049",
+        "050",
+        "078"
+      ],
+      "metadata_reader": [
+        "043",
+        "046",
+        "049",
+        "050",
+        "078"
+      ],
+      "glob_save": [
+        "046",
+        "050"
+      ],
+      "storage_request": [
+        "043",
+        "046",
+        "050",
+        "078"
+      ],
+      "context_binding": [
+        "050"
+      ],
+      "metadata_initializer_prefix": [
+        "043",
+        "050",
+        "078"
+      ],
+      "vendor_entry_prefix": [
+        "046",
+        "049",
+        "050"
+      ]
+    },
+    "part_exact_ids": {
+      "0": [
+        "050"
+      ],
+      "1": [
+        "046",
+        "050"
+      ],
+      "2": [
+        "050"
+      ],
+      "3": [
+        "005",
+        "020",
+        "043",
+        "050",
+        "077",
+        "078"
+      ],
+      "4": [
+        "046",
+        "050"
+      ],
+      "5": [
+        "046",
+        "050"
+      ]
+    }
+  },
+  "reference_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "654e93916e4dd4b9ca4dfc21ce904f9420a9cf56055bb9a3ae78efb6861d4034",
+  "windows": [
+    {
+      "name": "counter_clear_helpers",
+      "part": 1,
+      "reference_runtime": "0x42e46",
+      "reference_file_offset": "0xc17e",
+      "bytes": 32,
+      "sha256": "8fc03c53d33aab6c0228e3ab02defc3a00ac00d39f7b5cdb203c533d4c2881ef"
+    },
+    {
+      "name": "counter_prerequisite",
+      "part": 1,
+      "reference_runtime": "0x46200",
+      "reference_file_offset": "0xf538",
+      "bytes": 144,
+      "sha256": "5e314b46821f32cfbf9544c0eae157cd0f580174c23b46445c9c7fb854b6476f"
+    },
+    {
+      "name": "counter_save_wrapper",
+      "part": 1,
+      "reference_runtime": "0x46f9e",
+      "reference_file_offset": "0x102d6",
+      "bytes": 58,
+      "sha256": "e333dec403cc5212ef3b7f54a4b32eedf6e711abf81da85ef73535d31327142d"
+    },
+    {
+      "name": "metadata_reader",
+      "part": 1,
+      "reference_runtime": "0x44608",
+      "reference_file_offset": "0xd940",
+      "bytes": 180,
+      "sha256": "0007544688ff1aa4fda10181b8c14985a8e5b7420d9f6d51ca06d079abdbc851"
+    },
+    {
+      "name": "glob_save",
+      "part": 1,
+      "reference_runtime": "0x44f72",
+      "reference_file_offset": "0xe2aa",
+      "bytes": 156,
+      "sha256": "d93b03fc606e612c72871f3394d2aaf06fb2ebbec08741543d3d8e037bfcd2c4"
+    },
+    {
+      "name": "storage_request",
+      "part": 1,
+      "reference_runtime": "0x44972",
+      "reference_file_offset": "0xdcaa",
+      "bytes": 198,
+      "sha256": "d7738cc722cef0c7803d2f4c89d010b3dfcce37a8d208ae2a2e7527a6575d544"
+    },
+    {
+      "name": "context_binding",
+      "part": 2,
+      "reference_runtime": "0x5a6c8",
+      "reference_file_offset": "0x26a48",
+      "bytes": 10,
+      "sha256": "1bc57a3caefb251b9426d0b750b4dd5874f19cf7b6a402f26b0f8c2fe2aebc53"
+    },
+    {
+      "name": "metadata_initializer_prefix",
+      "part": 2,
+      "reference_runtime": "0x5aa4e",
+      "reference_file_offset": "0x26dce",
+      "bytes": 48,
+      "sha256": "a55940226f0d450b4271bd1b3395b5c86caa1f40e63965945337c694a53e0be0"
+    },
+    {
+      "name": "vendor_entry_prefix",
+      "part": 5,
+      "reference_runtime": "0x70882",
+      "reference_file_offset": "0x3bbc2",
+      "bytes": 128,
+      "sha256": "edc1354d294bcc62cfa9d1a099ffda1721b6a6d8a950ce794d76fdc636d19cf6"
+    }
+  ],
+  "images": [
+    {
+      "id": "001",
+      "label": "KLM4G1FE3B-B001.bin",
+      "source_sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "002",
+      "label": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "source_sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60",
+      "format_marker": "unresolved",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "003",
+      "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "source_sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "format_marker": "VHX1",
+      "bytes": 270336,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "004",
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "source_sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "format_marker": "VMX0",
+      "bytes": 143376,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "005",
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [
+        3
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": [
+            "0x2d800"
+          ]
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16288,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1152,
+          "compared_bytes": 16288
+        },
+        {
+          "part": 1,
+          "bytes": 102460,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 3563,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 14592,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1787,
+          "compared_bytes": 14592
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "reference_bytes": 24732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 24732,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 14280,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 964,
+          "compared_bytes": 14280
+        },
+        {
+          "part": 5,
+          "bytes": 11764,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 416,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "label": "KLM8G1WE4A-A001.bin",
+      "source_sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28",
+      "format_marker": "VHX1",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "007",
+      "label": "KLM8G1WE4A-A001_00000000.bin",
+      "source_sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54",
+      "format_marker": "VHX1",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "008",
+      "label": "KLM8G1WEMB-B011.bin",
+      "source_sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "format_marker": "VPX0",
+      "bytes": 157728,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "009",
+      "label": "KLM8G1WEMB-B031.bin",
+      "source_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "format_marker": "VPX0",
+      "bytes": 157728,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "010",
+      "label": "KLM8G2FE3B-B001.bin",
+      "source_sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "011",
+      "label": "KLM8G2YE4C-C001.bin",
+      "source_sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "012",
+      "label": "KLMAG2GE2A-A001.bin",
+      "source_sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe",
+      "format_marker": "VH20",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "013",
+      "label": "KLMAG2GE2A-A001_90010000.bin",
+      "source_sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+      "format_marker": "VH20",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "014",
+      "label": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "source_sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9",
+      "format_marker": "VH20",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "015",
+      "label": "KLMAG2GE4A-A001.bin",
+      "source_sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "016",
+      "label": "KLMAG2GE4A-A002.bin",
+      "source_sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "017",
+      "label": "KLMAG2GEAC-B001.bin",
+      "source_sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "018",
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "source_sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "format_marker": "VMX0",
+      "bytes": 143376,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "019",
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "format_marker": "VMX0",
+      "bytes": 143376,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "020",
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [
+        3
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": [
+            "0x2d800"
+          ]
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16288,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1153,
+          "compared_bytes": 16288
+        },
+        {
+          "part": 1,
+          "bytes": 102460,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 3563,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 14592,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1788,
+          "compared_bytes": 14592
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "reference_bytes": 24732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 24732,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 14280,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 964,
+          "compared_bytes": 14280
+        },
+        {
+          "part": 5,
+          "bytes": 11764,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 416,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "label": "KLMAG2WE4A-A002.bin",
+      "source_sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "022",
+      "label": "KLMAG2WEMB-B031.bin",
+      "source_sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "format_marker": "VPX0",
+      "bytes": 157728,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "023",
+      "label": "KLMAG2WEPD_Rev00.bin",
+      "source_sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+      "format_marker": "VPX0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 69,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 47,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 65,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 52,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 56,
+          "compared_bytes": 14336
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "label": "KLMAG4FE4B-B002.bin",
+      "source_sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "025",
+      "label": "KLMAG4FE4B-B002_B12F2825.bin",
+      "source_sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683",
+      "format_marker": "VHX0",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "026",
+      "label": "KLMAG4FEAB-B002.bin",
+      "source_sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "027",
+      "label": "KLMAG4FEJA-A001.bin",
+      "source_sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "028",
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "source_sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746",
+      "format_marker": "unresolved",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "029",
+      "label": "KLMAG4FEJA-A001_V2.bin",
+      "source_sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c",
+      "format_marker": "unresolved",
+      "bytes": 131584,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "030",
+      "label": "KLMAG4FEJA-A002.bin",
+      "source_sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "031",
+      "label": "KLMAG4FEJA-A003.bin",
+      "source_sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+      "format_marker": "unresolved",
+      "bytes": 131584,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "032",
+      "label": "KLMBG4GE2A-A001.bin",
+      "source_sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "033",
+      "label": "KLMBG4GE2A-A001_90010000.bin",
+      "source_sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb",
+      "format_marker": "VH20",
+      "bytes": 130064,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "034",
+      "label": "KLMBG4GEAC-B001.bin",
+      "source_sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "035",
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "source_sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "format_marker": "VMX0",
+      "bytes": 143376,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "036",
+      "label": "KLMBG4WE4A-A001.bin",
+      "source_sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "037",
+      "label": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "source_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "format_marker": "VNX1",
+      "bytes": 202768,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "038",
+      "label": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "source_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "format_marker": "VNX1",
+      "bytes": 202768,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "039",
+      "label": "KLMBG8FE4B-B001.bin",
+      "source_sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "040",
+      "label": "KLMBG8FE4B-B001_847F2A25.bin",
+      "source_sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c",
+      "format_marker": "VHX0",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "041",
+      "label": "KLMCG8GE4A-A001.bin",
+      "source_sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "042",
+      "label": "KLMCG8GE4A-A001_00000000.bin",
+      "source_sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3",
+      "format_marker": "unresolved",
+      "bytes": 131088,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "043",
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [
+        3
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": [
+            "0x2d800"
+          ]
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [
+          "0xc17a"
+        ],
+        "counter_prerequisite": [
+          "0xf534"
+        ],
+        "counter_save_wrapper": [
+          "0x102d2"
+        ],
+        "metadata_reader": [
+          "0xd93c"
+        ],
+        "glob_save": [],
+        "storage_request": [
+          "0xdca6"
+        ],
+        "context_binding": [],
+        "metadata_initializer_prefix": [
+          "0x26dce"
+        ],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 6,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16732,
+          "reference_bytes": 16732,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 16673,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 101432,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 10335,
+          "compared_bytes": 101432
+        },
+        {
+          "part": 2,
+          "bytes": 15232,
+          "reference_bytes": 15232,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 14846,
+          "compared_bytes": 15232
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "reference_bytes": 24732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 24732,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 15044,
+          "reference_bytes": 15044,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 14674,
+          "compared_bytes": 15044
+        },
+        {
+          "part": 5,
+          "bytes": 11732,
+          "reference_bytes": 11732,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 11451,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "044",
+      "label": "KMDD60018M-B320_REV0.bin",
+      "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "format_marker": "unresolved",
+      "bytes": 260112,
+      "validated_part_table": false,
+      "part_count": 0,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "045",
+      "label": "KMDX60018M-B425_DX68MB",
+      "source_sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "format_marker": "unresolved",
+      "bytes": 1048592,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "046",
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "format_marker": "VNC0",
+      "bytes": 262160,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [
+        1,
+        4,
+        5
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": [
+            "0x14c8"
+          ]
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": [
+            "0x1a480"
+          ]
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": [
+            "0x304c0"
+          ]
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [
+          "0x2e46"
+        ],
+        "counter_prerequisite": [
+          "0x6200"
+        ],
+        "counter_save_wrapper": [
+          "0x6f9e"
+        ],
+        "metadata_reader": [
+          "0x4608"
+        ],
+        "glob_save": [
+          "0x4f72"
+        ],
+        "storage_request": [
+          "0x4972"
+        ],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": [
+          "0x30882"
+        ]
+      },
+      "exact_window_count": 7,
+      "aligned_parts": []
+    },
+    {
+      "id": "047",
+      "label": "KMF5X0005A-A210_038C1651.bin",
+      "source_sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "048",
+      "label": "KMF720012M-F722MB_B214_VPX0.bin",
+      "source_sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+      "format_marker": "VPX0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 68,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 43,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 58,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 67,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 62,
+          "compared_bytes": 14336
+        }
+      ]
+    },
+    {
+      "id": "049",
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "format_marker": "VNC0",
+      "bytes": 270336,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [
+          "0x2fb6"
+        ],
+        "counter_prerequisite": [
+          "0x6510"
+        ],
+        "counter_save_wrapper": [
+          "0x730e"
+        ],
+        "metadata_reader": [
+          "0x4838"
+        ],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": [
+          "0x320c2"
+        ]
+      },
+      "exact_window_count": 5,
+      "aligned_parts": []
+    },
+    {
+      "id": "050",
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": [
+            "0x3800"
+          ]
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": [
+            "0xa800"
+          ]
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": [
+            "0x26800"
+          ]
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": [
+            "0x2d800"
+          ]
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": [
+            "0x34800"
+          ]
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": [
+            "0x3b800"
+          ]
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [
+          "0xc17e"
+        ],
+        "counter_prerequisite": [
+          "0xf538"
+        ],
+        "counter_save_wrapper": [
+          "0x102d6"
+        ],
+        "metadata_reader": [
+          "0xd940"
+        ],
+        "glob_save": [
+          "0xe2aa"
+        ],
+        "storage_request": [
+          "0xdcaa"
+        ],
+        "context_binding": [
+          "0x26a48"
+        ],
+        "metadata_initializer_prefix": [
+          "0x26dce"
+        ],
+        "vendor_entry_prefix": [
+          "0x3bbc2"
+        ]
+      },
+      "exact_window_count": 9,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16732,
+          "reference_bytes": 16732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 16732,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 101436,
+          "reference_bytes": 101436,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 101436,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 15232,
+          "reference_bytes": 15232,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 15232,
+          "compared_bytes": 15232
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "reference_bytes": 24732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 24732,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 15044,
+          "reference_bytes": 15044,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 15044,
+          "compared_bytes": 15044
+        },
+        {
+          "part": 5,
+          "bytes": 11732,
+          "reference_bytes": 11732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 11732,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "051",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "source_sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+      "format_marker": "VPX0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 7,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 112012,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 65,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 19700,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 75,
+          "compared_bytes": 19700
+        },
+        {
+          "part": 2,
+          "bytes": 17380,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 64,
+          "compared_bytes": 15232
+        },
+        {
+          "part": 3,
+          "bytes": 8148,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 35,
+          "compared_bytes": 8148
+        },
+        {
+          "part": 4,
+          "bytes": 11944,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 51,
+          "compared_bytes": 11944
+        },
+        {
+          "part": 5,
+          "bytes": 3584,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 11,
+          "compared_bytes": 3584
+        }
+      ]
+    },
+    {
+      "id": "052",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "source_sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6",
+      "format_marker": "VPX0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 7,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 112004,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 63,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 19696,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 81,
+          "compared_bytes": 19696
+        },
+        {
+          "part": 2,
+          "bytes": 17376,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 52,
+          "compared_bytes": 15232
+        },
+        {
+          "part": 3,
+          "bytes": 8148,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 36,
+          "compared_bytes": 8148
+        },
+        {
+          "part": 4,
+          "bytes": 11944,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 50,
+          "compared_bytes": 11944
+        },
+        {
+          "part": 5,
+          "bytes": 3588,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 10,
+          "compared_bytes": 3588
+        }
+      ]
+    },
+    {
+      "id": "053",
+      "label": "KMI2U000MA-B800.bin",
+      "source_sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "054",
+      "label": "KMI8U000MA-B605.bin",
+      "source_sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "055",
+      "label": "KMJ5U000WA-B409.bin",
+      "source_sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e",
+      "format_marker": "VHX1",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "056",
+      "label": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "source_sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "057",
+      "label": "KMK2U000VM-B604.bin",
+      "source_sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "058",
+      "label": "KMK5W000VM-B312.bin",
+      "source_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "059",
+      "label": "KMK5X000VM-B314.bin",
+      "source_sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "format_marker": "VPX0",
+      "bytes": 157728,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "060",
+      "label": "KMK5X000YM-B314.bin",
+      "source_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "format_marker": "VPX0",
+      "bytes": 157728,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "061",
+      "label": "KMK8U000VM-B410.bin",
+      "source_sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "062",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "source_sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "063",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "source_sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "064",
+      "label": "KMKTS000VM-B604.bin",
+      "source_sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "065",
+      "label": "KMKUS000VM-B410.bin",
+      "source_sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "066",
+      "label": "KMKZS000VM-BA04.bin",
+      "source_sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "067",
+      "label": "KML5U000HM-B505.bin",
+      "source_sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d",
+      "format_marker": "VHX1",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "068",
+      "label": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "source_sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "069",
+      "label": "KMN5W000ZM-B207.bin",
+      "source_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "070",
+      "label": "KMN9W000RM-B203.bin",
+      "source_sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "071",
+      "label": "KMNJS000ZM-B205.bin",
+      "source_sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "072",
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16316,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1132,
+          "compared_bytes": 16316
+        },
+        {
+          "part": 1,
+          "bytes": 102564,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 3371,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 14492,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1012,
+          "compared_bytes": 14492
+        },
+        {
+          "part": 3,
+          "bytes": 24772,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 17703,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 13944,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 725,
+          "compared_bytes": 13944
+        },
+        {
+          "part": 5,
+          "bytes": 12432,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 380,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "073",
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "source_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16916,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 700,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 103296,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 2432,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 14584,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1017,
+          "compared_bytes": 14584
+        },
+        {
+          "part": 3,
+          "bytes": 24796,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 17700,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 14616,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 745,
+          "compared_bytes": 14616
+        },
+        {
+          "part": 5,
+          "bytes": 12392,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 382,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "074",
+      "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "source_sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+      "format_marker": "VPX0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 65,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 62,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 62,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 66,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 62,
+          "compared_bytes": 14336
+        }
+      ]
+    },
+    {
+      "id": "075",
+      "label": "KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+      "format_marker": "VPX0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 70,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 41,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 65,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 53,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 57,
+          "compared_bytes": 14336
+        }
+      ]
+    },
+    {
+      "id": "076",
+      "label": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "source_sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "077",
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [
+        3
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": [
+            "0x2d800"
+          ]
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16332,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 1152,
+          "compared_bytes": 16332
+        },
+        {
+          "part": 1,
+          "bytes": 102824,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 3359,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 14524,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 972,
+          "compared_bytes": 14524
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "reference_bytes": 24732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 24732,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 14468,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 711,
+          "compared_bytes": 14468
+        },
+        {
+          "part": 5,
+          "bytes": 12432,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 381,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "078",
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "format_marker": "VNC0",
+      "bytes": 258064,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [
+        3
+      ],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": [
+            "0x2d800"
+          ]
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [
+          "0xc17a"
+        ],
+        "counter_prerequisite": [
+          "0xf534"
+        ],
+        "counter_save_wrapper": [
+          "0x102d2"
+        ],
+        "metadata_reader": [
+          "0xd93c"
+        ],
+        "glob_save": [],
+        "storage_request": [
+          "0xdca6"
+        ],
+        "context_binding": [],
+        "metadata_initializer_prefix": [
+          "0x26dce"
+        ],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 6,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16732,
+          "reference_bytes": 16732,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 16672,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 101432,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 10335,
+          "compared_bytes": 101432
+        },
+        {
+          "part": 2,
+          "bytes": 15232,
+          "reference_bytes": 15232,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 14845,
+          "compared_bytes": 15232
+        },
+        {
+          "part": 3,
+          "bytes": 24732,
+          "reference_bytes": 24732,
+          "same_size": true,
+          "exact": true,
+          "equal_aligned_bytes": 24732,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 15044,
+          "reference_bytes": 15044,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 14674,
+          "compared_bytes": 15044
+        },
+        {
+          "part": 5,
+          "bytes": 11732,
+          "reference_bytes": 11732,
+          "same_size": true,
+          "exact": false,
+          "equal_aligned_bytes": 11449,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "079",
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source_sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "format_marker": "VMX0",
+      "bytes": 143376,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "080",
+      "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "source_sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "format_marker": "VNX1",
+      "bytes": 270336,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "081",
+      "label": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "source_sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "format_marker": "VNX1",
+      "bytes": 202768,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "082",
+      "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "source_sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "format_marker": "VNX1",
+      "bytes": 262160,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "083",
+      "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "source_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "format_marker": "VPX0",
+      "bytes": 157712,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "084",
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "source_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "format_marker": "VMX0",
+      "bytes": 143376,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "085",
+      "label": "KMV3U000LM-B304.bin",
+      "source_sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "086",
+      "label": "KMV3W000LM-B310.bin",
+      "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "format_marker": "VMX0",
+      "bytes": 143392,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "087",
+      "label": "KMVTU000LM-B503.bin",
+      "source_sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05",
+      "format_marker": "VHX0",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "088",
+      "label": "KMVYL000LM-B503.bin",
+      "source_sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078",
+      "format_marker": "unresolved",
+      "bytes": 131104,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "089",
+      "label": "KLM4G1FEAC-B031.bin",
+      "source_sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90",
+      "format_marker": "VMX0",
+      "bytes": 143408,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "090",
+      "label": "KLM4G1FEPD-B031.bin",
+      "source_sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b",
+      "format_marker": "VPX0",
+      "bytes": 258096,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 65,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 46,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 59,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 50,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 63,
+          "compared_bytes": 14336
+        }
+      ]
+    },
+    {
+      "id": "091",
+      "label": "KLM8G1WE4A-A001_rev0A.bin",
+      "source_sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca",
+      "format_marker": "VHX1",
+      "bytes": 131120,
+      "validated_part_table": false,
+      "part_count": null,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": []
+    },
+    {
+      "id": "092",
+      "label": "KMFJ20005A-B213.bin",
+      "source_sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44",
+      "format_marker": "VPX0",
+      "bytes": 258096,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 70,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 45,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 60,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 52,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 60,
+          "compared_bytes": 14336
+        }
+      ]
+    },
+    {
+      "id": "093",
+      "label": "KMR310001M-B611_1EAAD24F.bin",
+      "source_sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b",
+      "format_marker": "VNC0",
+      "bytes": 258096,
+      "validated_part_table": true,
+      "part_count": 6,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 16316,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 78,
+          "compared_bytes": 16316
+        },
+        {
+          "part": 1,
+          "bytes": 102564,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 385,
+          "compared_bytes": 101436
+        },
+        {
+          "part": 2,
+          "bytes": 14492,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 58,
+          "compared_bytes": 14492
+        },
+        {
+          "part": 3,
+          "bytes": 24772,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 95,
+          "compared_bytes": 24732
+        },
+        {
+          "part": 4,
+          "bytes": 13944,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 47,
+          "compared_bytes": 13944
+        },
+        {
+          "part": 5,
+          "bytes": 12432,
+          "reference_bytes": 11732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 46,
+          "compared_bytes": 11732
+        }
+      ]
+    },
+    {
+      "id": "094",
+      "label": "KMR820001M-B609_9750711F.bin",
+      "source_sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b",
+      "format_marker": "VPX0",
+      "bytes": 258096,
+      "validated_part_table": true,
+      "part_count": 5,
+      "exact_reference_parts": [],
+      "part_matches": [
+        {
+          "reference_part": 0,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 1,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 2,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 3,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 4,
+          "exact_occurrences": []
+        },
+        {
+          "reference_part": 5,
+          "exact_occurrences": []
+        }
+      ],
+      "window_matches": {
+        "counter_clear_helpers": [],
+        "counter_prerequisite": [],
+        "counter_save_wrapper": [],
+        "metadata_reader": [],
+        "glob_save": [],
+        "storage_request": [],
+        "context_binding": [],
+        "metadata_initializer_prefix": [],
+        "vendor_entry_prefix": []
+      },
+      "exact_window_count": 0,
+      "aligned_parts": [
+        {
+          "part": 0,
+          "bytes": 111616,
+          "reference_bytes": 16732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 63,
+          "compared_bytes": 16732
+        },
+        {
+          "part": 1,
+          "bytes": 14336,
+          "reference_bytes": 101436,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 48,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 2,
+          "bytes": 14336,
+          "reference_bytes": 15232,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 55,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 3,
+          "bytes": 14336,
+          "reference_bytes": 24732,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 51,
+          "compared_bytes": 14336
+        },
+        {
+          "part": 4,
+          "bytes": 14336,
+          "reference_bytes": 15044,
+          "same_size": false,
+          "exact": false,
+          "equal_aligned_bytes": 63,
+          "compared_bytes": 14336
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Exact matches locate byte sequences in files; reachability, runtime placement, context provenance and persistence are not inferred.",
+    "Absence of an exact match can result from relocated BL/literals or equivalent instructions; it does not prove absence of a semantic route.",
+    "Same part count, format and aligned-byte similarity are not compatibility proofs.",
+    "Reference vendor overlay placement is diagnostic; no new runtime map is established.",
+    "No working44 implementation was changed or revalidated; no firmware candidates or hardware were modified."
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false
+}

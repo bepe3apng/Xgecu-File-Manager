@@ -125,8 +125,29 @@ class Ext4:
             number = candidates[0]["inode"]
         return number
 
+    def directory_size(self, number):
+        pending, seen = [number], set()
+        total = 0
+        while pending:
+            current = pending.pop()
+            if current in seen:
+                raise ValueError("Повторная ссылка на каталог ext4")
+            seen.add(current)
+            for entry in self.directory(current):
+                if entry["name"] in (".", ".."):
+                    continue
+                inode = entry["inode"]
+                mode, size, _ = self.inode(inode)
+                kind = mode & 0xf000
+                if kind == 0x4000:
+                    pending.append(inode)
+                elif kind == 0x8000:
+                    total += size
+        return total
 
-def inspect(image, offset, size, internal="/", destination=None, cancel=None, progress=None):
+
+def inspect(image, offset, size, internal="/", destination=None, cancel=None, progress=None,
+            *, include_directory_sizes=False):
     with open(image, "rb") as stream:
         fs = Ext4(stream, offset, size, cancel)
         number = fs.resolve(internal)
@@ -142,7 +163,14 @@ def inspect(image, offset, size, internal="/", destination=None, cancel=None, pr
                 if "/" in row["name"] or "\0" in row["name"]:
                     raise ValueError("Некорректное имя ext4")
                 entry_mode, entry_size, _ = fs.inode(row["inode"])
-                row.update(size=entry_size, kind={0x4000: "directory", 0x8000: "file"}.get(entry_mode & 0xf000, "other"))
+                kind = {0x4000: "directory", 0x8000: "file",
+                        0xa000: "symlink"}.get(entry_mode & 0xf000, "other")
+                row.update(size=entry_size, kind=kind)
+                if include_directory_sizes and kind == "directory":
+                    try:
+                        row["directory_size"] = fs.directory_size(row["inode"])
+                    except (ValueError, OSError) as error:
+                        row["directory_size_error"] = str(error)
                 report["entries"].append(row)
         elif mode & 0xf000 == 0x8000:
             _, data = fs.content(number)

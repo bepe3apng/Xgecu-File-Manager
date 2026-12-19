@@ -1,0 +1,1024 @@
+{
+  "images": [
+    {
+      "id": "005",
+      "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x42270",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "020",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x42270",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "043",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x4232c",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "050",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x4232c",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "072",
+      "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x422b2",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "073",
+      "source_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x42222",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "077",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x422b6",
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "078",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "status": "PASS_STAGED_DISPATCH62_SEQUENCE",
+      "case_count": 6,
+      "cases": [
+        {
+          "valid_arm": true,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x2",
+              "gate_state": 1,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": true,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ec",
+              "armed_state": "0xa",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x2",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef50",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef50",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xcced82",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xcced82",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        },
+        {
+          "valid_arm": false,
+          "token": "0xef51",
+          "stages": [
+            {
+              "value": "0xefac62ed",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            },
+            {
+              "value": "0xef51",
+              "armed_state": "0x0",
+              "gate_state": 0,
+              "returned": true
+            }
+          ],
+          "command_table_unchanged": true
+        }
+      ],
+      "error": null,
+      "dispatcher": "0x4232c",
+      "helper_stubs": false,
+      "persistence_verified": false
+    }
+  ],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "synthetic_mmio": {
+    "0x4000004c": 1,
+    "0x4000005c": "0x180"
+  },
+  "limits": [
+    "Actual reset scatter and dispatcher execute; main/part2/OVL2 are manually staged at prior selector destinations.",
+    "Context pointer and ready/status MMIO are synthetic inputs. Response return in this model does not prove physical completion.",
+    "Armed state begins zero and is set by the first request, then gate by the second.",
+    "Internal command 62 does not establish physical command numbering. CID dispatch, continuous loading, persistent RPMB reset and cold reload remain unverified."
+  ]
+}

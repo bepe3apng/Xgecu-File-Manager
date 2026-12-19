@@ -1,0 +1,169 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "47546e41bd9f395cb6d968616d3f231f10755112bb0e1f4cc8c5893cdbd06752",
+  "status": "PARTIAL_REAL_METADATA_PREFIX_TO_CMD26_SAVE",
+  "case_count": 1,
+  "metadata_initialization_prefix": {
+    "entry": "0x5d1e4",
+    "stop_before": "0x5d232",
+    "header_words": [
+      "0x544f4f42",
+      "0xfffffffd",
+      "0xffffffff",
+      "0xffffffff",
+      "0x0",
+      "0x400101",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x1f"
+    ],
+    "gate": 0,
+    "metadata_zeroing_and_defaults_executed": true,
+    "initializer_returned": false
+  },
+  "cid_initializer": {
+    "end_pc": "0xf0000",
+    "returned": true,
+    "error": null,
+    "invalid": [],
+    "milestones": [
+      {
+        "pc": "0x5c1fe",
+        "function": "cid_initializer"
+      },
+      {
+        "pc": "0x4b698",
+        "function": "metadata_pointer_getter"
+      },
+      {
+        "pc": "0x41a3e",
+        "function": "cid_defaults"
+      },
+      {
+        "pc": "0x5c102",
+        "function": "csd_defaults"
+      },
+      {
+        "pc": "0x417c6",
+        "function": "ext_csd_defaults"
+      }
+    ],
+    "cid_pointer": "0x60d3c",
+    "gate": "0x0"
+  },
+  "overlay_copy": {
+    "end_pc": "0xf0000",
+    "returned": true,
+    "error": null,
+    "invalid": [],
+    "milestones": [],
+    "cid_pointer": "0x60d3c",
+    "gate": "0x0"
+  },
+  "steps": [
+    {
+      "end_pc": "0xf0000",
+      "returned": true,
+      "error": null,
+      "invalid": [],
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x5ca94",
+          "function": "cmd62"
+        }
+      ],
+      "cid_pointer": "0x60d3c",
+      "gate": "0x0",
+      "command": 62,
+      "argument": "0xefac62ec",
+      "cid_before": "6bbf300504110530564d583030000115",
+      "cid_after": "6bbf300504110530564d583030000115"
+    },
+    {
+      "end_pc": "0xf0000",
+      "returned": true,
+      "error": null,
+      "invalid": [],
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x5ca94",
+          "function": "cmd62"
+        },
+        {
+          "pc": "0x5c6ae",
+          "function": "unlock_selector"
+        }
+      ],
+      "cid_pointer": "0x60d3c",
+      "gate": "0x1",
+      "command": 62,
+      "argument": "0xcced82",
+      "cid_before": "6bbf300504110530564d583030000115",
+      "cid_after": "6bbf300504110530564d583030000115"
+    },
+    {
+      "end_pc": "0x4c7cc",
+      "returned": false,
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "invalid": [
+        {
+          "pc": "0x4c7cc",
+          "address": "0x4000a01c",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x41208",
+          "function": "cmd26_wrapper"
+        },
+        {
+          "pc": "0x41d88",
+          "function": "cid_handler"
+        },
+        {
+          "pc": "0x4b66c",
+          "function": "save"
+        },
+        {
+          "pc": "0x45a30",
+          "function": "backend"
+        }
+      ],
+      "cid_pointer": "0x60d3c",
+      "gate": "0x0",
+      "command": 26,
+      "argument": "0x0",
+      "cid_before": "6bbf300504110530564d583030000115",
+      "cid_after": "c90e0d0c0b0a09080706050403020100"
+    }
+  ],
+  "first_storage_descriptor": null,
+  "gate_assigned_by_test": false,
+  "table_unchanged": true,
+  "firmware_patched": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "Partial reset/context/queue setup reused. Actual metadata initializer executes only 0x5d1e4..0x5d230, stopping before its first following helper; full initializer does not return.",
+    "Then CID initializer is invoked explicitly with original caller constants, followed by real OVLY copy of explicitly staged original bytes. Continuous startup order remains unverified.",
+    "Metadata/gate bytes are initialized by original code, not test writes. Geometry 0x70e04=1, allocator mask, request and ready/status MMIO remain synthetic inputs.",
+    "Candidate-block selection and storage initialization after metadata prefix are incomplete; first storage request need not be payload write.",
+    "No controller response, handshake or storage completion is injected. CID RAM mutation and entry to save are not proof of persistence or cold reload."
+  ]
+}

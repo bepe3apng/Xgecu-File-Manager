@@ -1,0 +1,120 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "e382fd0454294afeb38fb941fb68caf503af1b5c5b9d281bc6b2233d8a7e44fb",
+  "parent_script_sha256": "26e7a233988c7708320ad59e2cd385eb6f18a72f8697d911cc783f15ce72dee5",
+  "cases": [
+    {
+      "synthetic_count": 0,
+      "synthetic_divisor": 1,
+      "candidate": 1,
+      "entry": "0x5c586",
+      "instructions": 16,
+      "stop_pc": "0x90000",
+      "returned_to_sentinel": true,
+      "r0": "0x0",
+      "reached": [],
+      "events": [],
+      "error": null
+    },
+    {
+      "synthetic_count": 1,
+      "synthetic_divisor": 1,
+      "candidate": 1,
+      "entry": "0x5c586",
+      "instructions": 172,
+      "stop_pc": "0x51a5a",
+      "returned_to_sentinel": false,
+      "r0": "0x1",
+      "reached": [
+        "0x5c650",
+        "0x53464"
+      ],
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51a5a",
+          "address": "0xe000e184",
+          "instruction": "ldr.w",
+          "operands": "r1, [r2, #0x184]"
+        }
+      ],
+      "error": null
+    },
+    {
+      "synthetic_count": 2,
+      "synthetic_divisor": 1,
+      "candidate": 1,
+      "entry": "0x5c586",
+      "instructions": 172,
+      "stop_pc": "0x51a5a",
+      "returned_to_sentinel": false,
+      "r0": "0x1",
+      "reached": [
+        "0x5c650",
+        "0x53464"
+      ],
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51a5a",
+          "address": "0xe000e184",
+          "instruction": "ldr.w",
+          "operands": "r1, [r2, #0x184]"
+        }
+      ],
+      "error": null
+    }
+  ],
+  "checked_instructions": [
+    {
+      "pc": "0x5c590",
+      "bytes": "9969",
+      "mnemonic": "ldr",
+      "operands": "r1, [r3, #0x18]"
+    },
+    {
+      "pc": "0x5c594",
+      "bytes": "b0fbf1fb",
+      "mnemonic": "udiv",
+      "operands": "fp, r0, r1"
+    },
+    {
+      "pc": "0x5c5a0",
+      "bytes": "17e0",
+      "mnemonic": "b",
+      "operands": "#0x5c5d2"
+    },
+    {
+      "pc": "0x5c5ac",
+      "bytes": "00f050f8",
+      "mnemonic": "bl",
+      "operands": "#0x5c650"
+    },
+    {
+      "pc": "0x5c5d2",
+      "bytes": "daf80400",
+      "mnemonic": "ldr.w",
+      "operands": "r0, [sl, #4]"
+    },
+    {
+      "pc": "0x5c5d8",
+      "bytes": "e3d8",
+      "mnemonic": "bhi",
+      "operands": "#0x5c5a2"
+    }
+  ],
+  "findings": [
+    "Zero geometry count makes native 0x5c586 return0 without calling block probe0x5c650.",
+    "Counts1/2 with the same nonzero divisor reach native probe and stop at an unresolved external read.",
+    "Fallback treats a zero result as acceptance at 0x5ac4e/0x5ac78, so candidate selection under absent geometry does not prove successful NAND probing."
+  ],
+  "limitations": [
+    "Direct diagnostic entry after native scatter, staged parts and original binding initializer; enclosing startup not executed.",
+    "Count and divisor are synthetic controls, not production geometry or a model of NAND.",
+    "No device result, ready value, IRQ or completion supplied. Returned0 with count0 is explicitly a bypass result, not device success.",
+    "Physical candidate validity, durable RPMB reset and independent cold read remain unverified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,4504 @@
+{
+  "images": [
+    {
+      "file": "KLM4G1FETE-B041.rpmb.experimental.native.bin",
+      "source": "KLM4G1FETE-B041.bin",
+      "source_sha256": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9",
+      "sha256": "1fa67479daf7cde94859ac0081c1c9b7d9cfcb4d798c07d6b46c8c62613edbc9",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x33938",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x33938 d2b9 cbnz r2, #0x33970"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x33650",
+          "old": "9b4e",
+          "new": "0026",
+          "before": [
+            "0x33650 9b4e ldr r6, [pc, #0x26c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x33652",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x33652 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x33662",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x33662 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x33638",
+          "stopped_before_save": "0x33666",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLM8G1GETF-B041_DAC6ECAC.rpmb.experimental.native.bin",
+      "source": "KLM8G1GETF-B041_DAC6ECAC.bin",
+      "source_sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9",
+      "sha256": "f460f4bbd1521653aee33ffbff821fcdfce118fe220d6eb0e6baddd779550151",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x3382c",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x3382c d2b9 cbnz r2, #0x33864"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x33544",
+          "old": "9c4e",
+          "new": "0026",
+          "before": [
+            "0x33544 9c4e ldr r6, [pc, #0x270]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x33546",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x33546 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x33556",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x33556 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x3352c",
+          "stopped_before_save": "0x3355a",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.rpmb.experimental.native.bin",
+      "source": "KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.bin",
+      "source_sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2",
+      "sha256": "0e5cd4babcf4fb153a969430345d1014cbbf89903353a2a9d5e82e3ae09c60e8",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2da30",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x2da30 d2b9 cbnz r2, #0x2da68"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2d92e",
+          "old": "c64f",
+          "new": "0027",
+          "before": [
+            "0x2d92e c64f ldr r7, [pc, #0x318]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2d932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2d942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2d942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2d91a",
+          "stopped_before_save": "0x2d946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.rpmb.experimental.native.bin",
+      "source": "KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.bin",
+      "source_sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73",
+      "sha256": "12e811f04c04fedece32a1a164eb903f98d41f0bc3f7af273be2540481b9c9fc",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2c636",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2c636 d1b9 cbnz r1, #0x2c66e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c52e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c52e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c532",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c532 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c542",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c542 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c51a",
+          "stopped_before_save": "0x2c546",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMBG2JENB-B041_1508485F.rpmb.experimental.native.bin",
+      "source": "KLMBG2JENB-B041_1508485F.bin",
+      "source_sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193",
+      "sha256": "bf75bf0e69517411092480696084a27dfe0fb16bc0b3b393e45968ee8d255f5c",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2c636",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2c636 d1b9 cbnz r1, #0x2c66e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c52e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c52e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c532",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c532 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c542",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c542 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c51a",
+          "stopped_before_save": "0x2c546",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMBG2JETD-B041_BJTD4R_Rev9.rpmb.experimental.native.bin",
+      "source": "KLMBG2JETD-B041_BJTD4R_Rev9.bin",
+      "source_sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0",
+      "sha256": "a88c5796500ed00c7d07816bea4a450dcb0348fde5b2ccc42e3dcee3c9af48d1",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x33978",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x33978 d2b9 cbnz r2, #0x339b0"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x33690",
+          "old": "9c4e",
+          "new": "0026",
+          "before": [
+            "0x33690 9c4e ldr r6, [pc, #0x270]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x33692",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x33692 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x336a2",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x336a2 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x33678",
+          "stopped_before_save": "0x336a6",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG2KCTA-B041_V2.rpmb.experimental.native.bin",
+      "source": "KLMCG2KCTA-B041_V2.bin",
+      "source_sha256": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943",
+      "sha256": "f3b26e1e380f129ee947bf5374d0ed5d8e5db45b4b7a76d3366c84d12585248f",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35de8",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35de8 eab9 cbnz r2, #0x35e26"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a80",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a82",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a92",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a92 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG2KETM-B041_CKTM4R.rpmb.experimental.native.bin",
+      "source": "KLMCG2KETM-B041_CKTM4R.bin",
+      "source_sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095",
+      "sha256": "d26824b5ebd3207208867e442bb45f49b7590194155d0f659535649fdb3fd11b",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG2KETM-B041_CKTM4R_V3.rpmb.experimental.native.bin",
+      "source": "KLMCG2KETM-B041_CKTM4R_V3.bin",
+      "source_sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d",
+      "sha256": "541b8a9d2058bbd81246a11278d704522fa1f64c73f9210b08fc29fb04c78e96",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.rpmb.experimental.native.bin",
+      "source": "KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.bin",
+      "source_sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3",
+      "sha256": "801245283430d2d425950e2ea2d6a09f6ed7240d4ac724ed82daf1059ee0e807",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG2UCTA-B04164GB_V2.rpmb.experimental.native.bin",
+      "source": "KLMCG2UCTA-B04164GB_V2.bin",
+      "source_sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18",
+      "sha256": "bcbc5739886d40af8aabb77d4ccad63bc42183235b09c098fbd04c2e2cadfde0",
+      "bytes": 520192,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35e00",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35e00 eab9 cbnz r2, #0x35e3e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a98",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a98 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a9a",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a9a 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35aaa",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35aaa 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.rpmb.experimental.native.bin",
+      "source": "KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.bin",
+      "source_sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f",
+      "sha256": "d9033135107b368e24d880185927b74923564f55a7694bd85c0918765290aa41",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35da6",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35da6 eab9 cbnz r2, #0x35de4"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a3a",
+          "old": "894e",
+          "new": "0026",
+          "before": [
+            "0x35a3a 894e ldr r6, [pc, #0x224]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a3c",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a3c 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a4c",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a4c 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a16",
+          "stopped_before_save": "0x35a50",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a16",
+          "stopped_before_save": "0x35a50",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a16",
+          "stopped_before_save": "0x35a50",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a16",
+          "stopped_before_save": "0x35a50",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMCG4JETD-B041_D7353DCE.rpmb.experimental.native.bin",
+      "source": "KLMCG4JETD-B041_D7353DCE.bin",
+      "source_sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396",
+      "sha256": "370a6169b1b7065d895ce8eb3ae3743e20b78352bedea4cb6822e0ea62a8359a",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x3382c",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x3382c d2b9 cbnz r2, #0x33864"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x33544",
+          "old": "9c4e",
+          "new": "0026",
+          "before": [
+            "0x33544 9c4e ldr r6, [pc, #0x270]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x33546",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x33546 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x33556",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x33556 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x3352c",
+          "stopped_before_save": "0x3355a",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KLMDG4UCTA-B041_128G_REV0.rpmb.experimental.native.bin",
+      "source": "KLMDG4UCTA-B041_128G_REV0.bin",
+      "source_sha256": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e",
+      "sha256": "eb372050b4181dffcb8a0beaee49c38aeb350ce30590eed256c35a28c479a18a",
+      "bytes": 520192,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35e00",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35e00 eab9 cbnz r2, #0x35e3e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a98",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a98 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a9a",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a9a 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35aaa",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35aaa 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a74",
+          "stopped_before_save": "0x35aae",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KM3H6001CA-B515_8DD5A951.rpmb.experimental.native.bin",
+      "source": "KM3H6001CA-B515_8DD5A951.bin",
+      "source_sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21",
+      "sha256": "722fc3a2d0c004e71efd6c7f7cbeb074372edad148e6b9abb1089efa3018ab98",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35de8",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35de8 eab9 cbnz r2, #0x35e26"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a80",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a82",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a92",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a92 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KM4X60002M-B321.rpmb.experimental.native.bin",
+      "source": "KM4X60002M-B321.bin",
+      "source_sha256": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48",
+      "sha256": "bc8e830d41ded374c6e1831e3b324fce3af6f12f77b862fa57e060410c090677",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x33a44",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x33a44 d2b9 cbnz r2, #0x33a7c"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x3375c",
+          "old": "9b4e",
+          "new": "0026",
+          "before": [
+            "0x3375c 9b4e ldr r6, [pc, #0x26c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x3375e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x3375e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x3376e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x3376e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x33744",
+          "stopped_before_save": "0x33772",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDD60018M-B320_REV2.rpmb.experimental.native.bin",
+      "source": "KMDD60018M-B320_REV2.bin",
+      "source_sha256": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743",
+      "sha256": "d54c7bce79766890a3d2281b6ee82795a219d00998352e312845347d246b494e",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDD60018M_B320_DD68MB_VCT0_8_0.rpmb.experimental.native.bin",
+      "source": "KMDD60018M_B320_DD68MB_VCT0_8_0.bin",
+      "source_sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb",
+      "sha256": "ba8258ee4528d9cd14bf7deed86ed4adf469d41dc033a1f353d17bae34b7a6a7",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDH6001DA-B42264+32LPDDR4@FBGA254.rpmb.experimental.native.bin",
+      "source": "KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+      "source_sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+      "sha256": "13a56a2487e96275db6826a8a63be73cbca68b8127702471e978da063aab5e8d",
+      "bytes": 520192,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35de8",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35de8 eab9 cbnz r2, #0x35e26"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a80",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a82",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a92",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a92 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDH6001DM-B422_64212EB8.rpmb.experimental.native.bin",
+      "source": "KMDH6001DM-B422_64212EB8.bin",
+      "source_sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7",
+      "sha256": "08a3f82c11a95ce9f8a9ec9dd4e75d9f00a56b10dee1e1b6f305618086288d77",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDP60018M_B425_DP68MB_VCT0__8_0.rpmb.experimental.native.bin",
+      "source": "KMDP60018M_B425_DP68MB_VCT0__8_0.bin",
+      "source_sha256": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8",
+      "sha256": "de9d47624d55bfcbb9145ff46d34a9ad3b95f07191f82feffd0b57da63e68afa",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35df4",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35df4 eab9 cbnz r2, #0x35e32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a8c",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a8e",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a9e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a9e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDP6001DA-B425_DP6DAB_Rev1.rpmb.experimental.native.bin",
+      "source": "KMDP6001DA-B425_DP6DAB_Rev1.bin",
+      "source_sha256": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf",
+      "sha256": "e21e8b1c95a43d59c4eb13231481b9075c95adaa3ae46012680b67dd20feb344",
+      "bytes": 520192,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35df4",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35df4 eab9 cbnz r2, #0x35e32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a8c",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a8e",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a9e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a9e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMDP6001DA-B425_DP6DAB_Rev3.rpmb.experimental.native.bin",
+      "source": "KMDP6001DA-B425_DP6DAB_Rev3.bin",
+      "source_sha256": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae",
+      "sha256": "34b0ac6cd12acc167b26f855e56552a4aa1665d950211d169f939129a20dddb8",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35df4",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35df4 eab9 cbnz r2, #0x35e32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a8c",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a8e",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a9e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a9e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMFE60012M-B214_16GB@BGA221.rpmb.experimental.native.bin",
+      "source": "KMFE60012M-B214_16GB@BGA221.bin",
+      "source_sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781",
+      "sha256": "cd105d013657c84dfed761b63a75e018c8c0a4c7bd0077b37f2ee694be50d26d",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x3382c",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x3382c d2b9 cbnz r2, #0x33864"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x33544",
+          "old": "9c4e",
+          "new": "0026",
+          "before": [
+            "0x33544 9c4e ldr r6, [pc, #0x270]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x33546",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x33546 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x33556",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x33556 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x3352c",
+          "stopped_before_save": "0x3355a",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.rpmb.experimental.native.bin",
+      "source": "KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.bin",
+      "source_sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2",
+      "sha256": "e8418358c4023a40145fc0d61410a8b5b7d90b2ed344e7837ccae579d05e88b1",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2da30",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x2da30 d2b9 cbnz r2, #0x2da68"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2d92e",
+          "old": "c64f",
+          "new": "0027",
+          "before": [
+            "0x2d92e c64f ldr r7, [pc, #0x318]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2d932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2d942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2d942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2d91a",
+          "stopped_before_save": "0x2d946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMFN60012M_FN62MB_2017_Rev_0x0.rpmb.experimental.native.bin",
+      "source": "KMFN60012M_FN62MB_2017_Rev_0x0.bin",
+      "source_sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2",
+      "sha256": "befa5d4f80c957464ac70f5e1b45bc7779156f33c289917c4c1f0e067ad671a1",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x338bc",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x338bc d2b9 cbnz r2, #0x338f4"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x335d4",
+          "old": "9b4e",
+          "new": "0026",
+          "before": [
+            "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x335d6",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x335e6",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x335e6 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x335bc",
+          "stopped_before_save": "0x335ea",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMFN60012M_FN62MB_2019_Rev_0x0.rpmb.experimental.native.bin",
+      "source": "KMFN60012M_FN62MB_2019_Rev_0x0.bin",
+      "source_sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5",
+      "sha256": "e9c4a683541ea5ab4ff38bf17f4b966b7e8c0cf4517b9924a83b2a1947fb2928",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x338bc",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x338bc d2b9 cbnz r2, #0x338f4"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x335d4",
+          "old": "9b4e",
+          "new": "0026",
+          "before": [
+            "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x335d6",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x335e6",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x335e6 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x335bc",
+          "stopped_before_save": "0x335ea",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMGD6001BM-B421.rpmb.experimental.native.bin",
+      "source": "KMGD6001BM-B421.bin",
+      "source_sha256": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5",
+      "sha256": "bc960a3d79564fa210cc5402d1049c188b967ae5bfcdcdeae86ea30675341cc7",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMGD6001BM-B421_32G.rpmb.experimental.native.bin",
+      "source": "KMGD6001BM-B421_32G.bin",
+      "source_sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433",
+      "sha256": "9511bd75cf8b0e1a71e16f0852d4e6500c5392e804372ce86d76a139b38d41c9",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMGD6001BM-B421_Rev5.rpmb.experimental.native.bin",
+      "source": "KMGD6001BM-B421_Rev5.bin",
+      "source_sha256": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435",
+      "sha256": "b176d482ad4be1af62816dae43af794ddf9a4671975b8ae3856d7b04623937eb",
+      "bytes": 307200,
+      "family": "B",
+      "patches": [
+        {
+          "offset": "0x479fa",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x479fa d2b9 cbnz r2, #0x47a32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x4770c",
+          "old": "8f4e",
+          "new": "0026",
+          "before": [
+            "0x4770c 8f4e ldr r6, [pc, #0x23c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x4770e",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x4770e 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x4771e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x4771e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x476f2",
+          "stopped_before_save": "0x47722",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMGP6001BM-B514_GP6BMB.rpmb.experimental.native.bin",
+      "source": "KMGP6001BM-B514_GP6BMB.bin",
+      "source_sha256": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431",
+      "sha256": "1f99ca9825333d030bc17c0716cdaea1a5af8f0a7c56dad360d0cc5d2021b895",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35df4",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35df4 eab9 cbnz r2, #0x35e32"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a8c",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a8c 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a8e",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a8e 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a9e",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a9e 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a68",
+          "stopped_before_save": "0x35aa2",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQ310013B-B419_Q313BB.rpmb.experimental.native.bin",
+      "source": "KMQ310013B-B419_Q313BB.bin",
+      "source_sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2",
+      "sha256": "93cb8808ca0f874701b579b84a1dc975ced8f85001e5157332cad29488d67b3d",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2da30",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x2da30 d2b9 cbnz r2, #0x2da68"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2d92e",
+          "old": "c64f",
+          "new": "0027",
+          "before": [
+            "0x2d92e c64f ldr r7, [pc, #0x318]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2d932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2d942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2d942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2d91a",
+          "stopped_before_save": "0x2d946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQD60013M-B318-Rev1.rpmb.experimental.native.bin",
+      "source": "KMQD60013M-B318-Rev1.bin",
+      "source_sha256": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7",
+      "sha256": "413ca3798434d5f8efac083561f34aeaedd7ca54b30c53c88aca921b8f37deaf",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35de8",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35de8 eab9 cbnz r2, #0x35e26"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a80",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a82",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a92",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a92 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQD60013M-B318_QD63MB.rpmb.experimental.native.bin",
+      "source": "KMQD60013M-B318_QD63MB.bin",
+      "source_sha256": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690",
+      "sha256": "acaefb1139446572172b15075fc1834e3098efeeb6c67ebd7bb9d668dcfe887e",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35de8",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35de8 eab9 cbnz r2, #0x35e26"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a80",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a82",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a92",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a92 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQD60013M-Rev3.rpmb.experimental.native.bin",
+      "source": "KMQD60013M-Rev3.bin",
+      "source_sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323",
+      "sha256": "40c7746f6622ac08a367c4135bf6c5f1d9d331a9e21728401dd53716f1cd943c",
+      "bytes": 524288,
+      "family": "C",
+      "patches": [
+        {
+          "offset": "0x35de8",
+          "old": "eab9",
+          "new": "00bf",
+          "before": [
+            "0x35de8 eab9 cbnz r2, #0x35e26"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x35a80",
+          "old": "7f4e",
+          "new": "0026",
+          "before": [
+            "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x35a82",
+          "old": "55f82020",
+          "new": "00225a62",
+          "before": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0022 movs r2, #0",
+            "0x2 5a62 str r2, [r3, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x35a92",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x35a92 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 1,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 2,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        },
+        {
+          "bank": 3,
+          "result": "PASS",
+          "entry": "0x35a5c",
+          "stopped_before_save": "0x35a96",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.rpmb.experimental.native.bin",
+      "source": "KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.bin",
+      "source_sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b",
+      "sha256": "520747c12462ee1d827546b90b074e53d7cf2359e62667a345b7c159a7b73dd2",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2ca36",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c92e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c92e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c91a",
+          "stopped_before_save": "0x2c946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQE60013M-B318_4FEE09E4.rpmb.experimental.native.bin",
+      "source": "KMQE60013M-B318_4FEE09E4.bin",
+      "source_sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822",
+      "sha256": "7f7b1c62ff152327cc089b4722a5e4d4841d1061ff79a380a40fdefd6e1c3f9d",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x338bc",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x338bc d2b9 cbnz r2, #0x338f4"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x335d4",
+          "old": "9b4e",
+          "new": "0026",
+          "before": [
+            "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x335d6",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x335e6",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x335e6 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x335bc",
+          "stopped_before_save": "0x335ea",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQX10013M-B419_32GB.rpmb.experimental.native.bin",
+      "source": "KMQX10013M-B419_32GB.bin",
+      "source_sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2",
+      "sha256": "7bcaf9739e68e420564bdaf423544dfe7c7325dc9143dcf5beda3b8aa707da42",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2ca36",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c92e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c92e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c91a",
+          "stopped_before_save": "0x2c946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMQX10013M-B419_Rev07.rpmb.experimental.native.bin",
+      "source": "KMQX10013M-B419_Rev07.bin",
+      "source_sha256": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8",
+      "sha256": "515cc183a23b59d27aee432091b14b4410a956e3f4d265d1089f041bd31a04e3",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2ca36",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c92e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c92e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c91a",
+          "stopped_before_save": "0x2c946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMRE1000BM-B512_16GB@BGA221.rpmb.experimental.native.bin",
+      "source": "KMRE1000BM-B512_16GB@BGA221.bin",
+      "source_sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c",
+      "sha256": "15eedac4d98cbe8fd2007d853eb00b57cbd80013609ae2cb3e51f0ee36c22322",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2ca36",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2ca36 d1b9 cbnz r1, #0x2ca6e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c92e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c92e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c91a",
+          "stopped_before_save": "0x2c946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMRX10014M-B614_Rev01.rpmb.experimental.native.bin",
+      "source": "KMRX10014M-B614_Rev01.bin",
+      "source_sha256": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e",
+      "sha256": "a713fbbdc2305a2de129506c0f95d381a2c9d4569274ae5e32c1dab4f5bea17d",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2c636",
+          "old": "d1b9",
+          "new": "00bf",
+          "before": [
+            "0x2c636 d1b9 cbnz r1, #0x2c66e"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c52e",
+          "old": "c84f",
+          "new": "0027",
+          "before": [
+            "0x2c52e c84f ldr r7, [pc, #0x320]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c532",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c532 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c542",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c542 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c51a",
+          "stopped_before_save": "0x2c546",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMRX10014M-B614_Rev0F.rpmb.experimental.native.bin",
+      "source": "KMRX10014M-B614_Rev0F.bin",
+      "source_sha256": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854",
+      "sha256": "5fdcb68f528c6768a86fc894aac31c186c7f17f2ff18e7c38b030057e77bdc45",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2ca34",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x2ca34 d2b9 cbnz r2, #0x2ca6c"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2c932",
+          "old": "c64f",
+          "new": "0027",
+          "before": [
+            "0x2c932 c64f ldr r7, [pc, #0x318]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2c936",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2c936 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2c946",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2c946 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2c91e",
+          "stopped_before_save": "0x2c94a",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMRX10014M-B614_RX14MB_Rev0.rpmb.experimental.native.bin",
+      "source": "KMRX10014M-B614_RX14MB_Rev0.bin",
+      "source_sha256": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8",
+      "sha256": "6cf01599c152cef5cfe7deefcc546d2d1d44f1bdb8ed7ddb7f27bea13e3d1a6e",
+      "bytes": 258048,
+      "family": "D",
+      "patches": [
+        {
+          "offset": "0x2da30",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x2da30 d2b9 cbnz r2, #0x2da68"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x2d92e",
+          "old": "c64f",
+          "new": "0027",
+          "before": [
+            "0x2d92e c64f ldr r7, [pc, #0x318]"
+          ],
+          "after": [
+            "0x0 0027 movs r7, #0"
+          ]
+        },
+        {
+          "offset": "0x2d932",
+          "old": "53f82100",
+          "new": "00205062",
+          "before": [
+            "0x2d932 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0",
+            "0x2 5062 str r0, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x2d942",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x2d942 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x2d91a",
+          "stopped_before_save": "0x2d946",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    },
+    {
+      "file": "KMRX60014M-B614_RX64MB.rpmb.experimental.native.bin",
+      "source": "KMRX60014M-B614_RX64MB.bin",
+      "source_sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98",
+      "sha256": "96af6ab717406c021e0b95d992b29a3df7e3280b47bb9d4ce0654ce850e4c12a",
+      "bytes": 307200,
+      "family": "A",
+      "patches": [
+        {
+          "offset": "0x338bc",
+          "old": "d2b9",
+          "new": "00bf",
+          "before": [
+            "0x338bc d2b9 cbnz r2, #0x338f4"
+          ],
+          "after": [
+            "0x0 00bf nop "
+          ]
+        },
+        {
+          "offset": "0x335d4",
+          "old": "9b4e",
+          "new": "0026",
+          "before": [
+            "0x335d4 9b4e ldr r6, [pc, #0x26c]"
+          ],
+          "after": [
+            "0x0 0026 movs r6, #0"
+          ]
+        },
+        {
+          "offset": "0x335d6",
+          "old": "53f82010",
+          "new": "00215162",
+          "before": [
+            "0x335d6 53f82010 ldr.w r1, [r3, r0, lsl #2]"
+          ],
+          "after": [
+            "0x0 0021 movs r1, #0",
+            "0x2 5162 str r1, [r2, #0x24]"
+          ]
+        },
+        {
+          "offset": "0x335e6",
+          "old": "0120",
+          "new": "0020",
+          "before": [
+            "0x335e6 0120 movs r0, #1"
+          ],
+          "after": [
+            "0x0 0020 movs r0, #0"
+          ]
+        }
+      ],
+      "full_handler": [
+        {
+          "bank": 0,
+          "result": "PASS",
+          "entry": "0x335bc",
+          "stopped_before_save": "0x335ea",
+          "neighbor_and_request_bytes_preserved": true
+        }
+      ],
+      "validation": [
+        {
+          "case": "clean",
+          "result": 0
+        },
+        {
+          "case": "key_set",
+          "result": 0
+        },
+        {
+          "case": "counter_nonzero",
+          "result": 1
+        },
+        {
+          "case": "field_1f4",
+          "result": 1
+        },
+        {
+          "case": "field_1f8",
+          "result": 1
+        },
+        {
+          "case": "field_1fa",
+          "result": 1
+        },
+        {
+          "case": "field_1fc",
+          "result": 1
+        }
+      ],
+      "persistence_verified": false,
+      "save_backend_executed": false
+    }
+  ],
+  "hardware_operations": false,
+  "full_handler_cases": 83,
+  "validation_cases": 308
+}

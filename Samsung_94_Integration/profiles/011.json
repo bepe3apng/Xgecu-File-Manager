@@ -1,0 +1,107 @@
+{
+  "id": "011",
+  "label": "KLM8G2YE4C-C001.bin",
+  "file": "originals/011_KLM8G2YE4C-C001.bin",
+  "bytes": 131104,
+  "sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+  "payload_sha256": "481c2b37bc106d3a183728222ecc8d2f7157ce3c64254563fa74bcb1866b1751",
+  "comparison_payload_bytes": 131072,
+  "tail_bytes": 32,
+  "format_marker": "VHX0",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KLM8G2YE4C-C001.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLM8G2YE4C-C001.bin",
+      "source_sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b"
+    },
+    {
+      "name": "KLM8G2YE4C-C001_M8G2YC_VHX0_08041A38.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLM8G2YE4C-C001_M8G2YC_VHX0_08041A38.bin",
+      "source_sha256": "7e8bc74008eaf57aaef78e276c248d52a40d02e7a351bbb4b2543b1ac9d6c3f7"
+    },
+    {
+      "name": "KLM8G2YE4C-C001.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KLM8G2YE4C-C001_M8G2YC_VHX0_08041A38.bin",
+      "source_sha256": "088db76a8ec599c6cb3766e7042fd66433d1e2eb579654c4886f293b1af43b56"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KLM8G2YE4C-C001.bin",
+    "payload_sha256": "481c2b37bc106d3a183728222ecc8d2f7157ce3c64254563fa74bcb1866b1751",
+    "constants": {
+      "vendor62": [
+        "0x877c"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x877c",
+        "xref": "0x8490",
+        "listing": [
+          "0x8480 cdf80080 str.w r8, [sp]",
+          "0x8484 01a8 add r0, sp, #4",
+          "0x8486 cdf80480 str.w r8, [sp, #4]",
+          "0x848a 14f053f9 bl #0x1c734",
+          "0x848e 0198 ldr r0, [sp, #4]",
+          "0x8490 ba49 ldr r1, [pc, #0x2e8]",
+          "0x8492 00f12006 add.w r6, r0, #0x20",
+          "0x8496 d9f80400 ldr.w r0, [sb, #4]",
+          "0x849a 4ff6ff77 movw r7, #0xffff",
+          "0x849e 8842 cmp r0, r1",
+          "0x84a0 22d1 bne #0x84e8",
+          "0x84a2 2868 ldr r0, [r5]",
+          "0x84a4 c8b9 cbnz r0, #0x84da",
+          "0x84a6 02a8 add r0, sp, #8",
+          "0x84a8 01f00eff bl #0xa2c8",
+          "0x84ac 0398 ldr r0, [sp, #0xc]",
+          "0x84ae 2060 str r0, [r4]",
+          "0x84b0 04f10800 add.w r0, r4, #8",
+          "0x84b4 01f02cff bl #0xa310",
+          "0x84b8 201d adds r0, r4, #4",
+          "0x84ba 01f09fff bl #0xa3fc",
+          "0x84be 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

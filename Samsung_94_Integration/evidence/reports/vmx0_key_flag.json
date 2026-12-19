@@ -1,0 +1,70 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "cases": [
+    {
+      "initial_counter": 1,
+      "changes": [
+        {
+          "command": "0xfac0051",
+          "flag": 1,
+          "counter": 0,
+          "save_selector": 2
+        },
+        {
+          "command": "0xfac0050",
+          "flag": 0,
+          "counter": 0,
+          "save_selector": 2
+        }
+      ],
+      "read_counter_result": 7,
+      "key_material_erased": false
+    },
+    {
+      "initial_counter": 37,
+      "changes": [
+        {
+          "command": "0xfac0051",
+          "flag": 1,
+          "counter": 0,
+          "save_selector": 2
+        },
+        {
+          "command": "0xfac0050",
+          "flag": 0,
+          "counter": 0,
+          "save_selector": 2
+        }
+      ],
+      "read_counter_result": 7,
+      "key_material_erased": false
+    },
+    {
+      "initial_counter": 4294967295,
+      "changes": [
+        {
+          "command": "0xfac0051",
+          "flag": 1,
+          "counter": 0,
+          "save_selector": 2
+        },
+        {
+          "command": "0xfac0050",
+          "flag": 0,
+          "counter": 0,
+          "save_selector": 2
+        }
+      ],
+      "read_counter_result": 7,
+      "key_material_erased": false
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Synthetic context; both commands stop before the save backend.",
+    "Command 0x50 clears key-present state, not the stored key bytes.",
+    "Result 7 establishes logical key absence, not counter zero or physical key erasure.",
+    "No NAND, restart, installed firmware or transport is exercised."
+  ]
+}

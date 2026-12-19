@@ -1,0 +1,153 @@
+{
+  "runtime_sha256": "03ace750baae66263ea26aab0bfb8759b738d6df49f3a7e373e90d2efe3e30bc",
+  "overlay_sha256": "9df1a8a6c0434006095219a2039bfefbb15dd73d29344c82500f6856f3dd82fe",
+  "overlay_source_staged": true,
+  "overlay_copy_executed": true,
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PARTIAL_OVERLAY_CALLEE_SHARED_POINTER_MMIO_AUDIT",
+  "case_count": 0,
+  "scenario_source_sha256": "866f61c343533e5aedd5ee93db253ea98adb49fbb43f72cd616015fd6b925d63",
+  "engine_sha256": "cfdad29d0525669c7b6945bca096c8e8718ca908c7a626046ac214eb9380d21a",
+  "indexed_engine_sha256": "4a835b497a0549dabdbfc170256db2109b53bd9b14469ee127263494b2994f16",
+  "followed_calls": 6662,
+  "unresolved_calls": 8,
+  "depth_limited_calls": 367,
+  "seed_count": 2054,
+  "state_limited_seeds": 319,
+  "positive_control": {
+    "pc": "0x5535e",
+    "address": "0x4001a148",
+    "value": 0,
+    "found": true
+  },
+  "queue_window": [
+    "0x20070000",
+    "0x20080000"
+  ],
+  "candidates": [
+    {
+      "pc": "0x5535e",
+      "address": "0x4001a148",
+      "value": "0x0",
+      "instruction": "str.w r3, [r4, #0x148]",
+      "seed": "0x55348",
+      "path": [
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        },
+        {
+          "pc": "0x55358",
+          "instruction": "str.w r2, [r0, #0x480]"
+        },
+        {
+          "pc": "0x5535c",
+          "instruction": "movs r3, #0"
+        },
+        {
+          "pc": "0x5535e",
+          "instruction": "str.w r3, [r4, #0x148]"
+        }
+      ],
+      "queue_pointer_value": false
+    },
+    {
+      "pc": "0x5536c",
+      "address": "0x4001a148",
+      "value": "0xc7",
+      "instruction": "str.w r1, [r4, #0x148]",
+      "seed": "0x55348",
+      "path": [
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        },
+        {
+          "pc": "0x55358",
+          "instruction": "str.w r2, [r0, #0x480]"
+        },
+        {
+          "pc": "0x5535c",
+          "instruction": "movs r3, #0"
+        },
+        {
+          "pc": "0x5535e",
+          "instruction": "str.w r3, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55362",
+          "instruction": "ldr r1, [pc, #0x3e4]"
+        },
+        {
+          "pc": "0x55364",
+          "instruction": "movs r5, #0x59"
+        },
+        {
+          "pc": "0x55366",
+          "instruction": "ldr r1, [r1]"
+        },
+        {
+          "pc": "0x55368",
+          "instruction": "add.w r1, r5, r1, lsl #1"
+        },
+        {
+          "pc": "0x5536c",
+          "instruction": "str.w r1, [r4, #0x148]"
+        }
+      ],
+      "queue_pointer_value": false
+    }
+  ],
+  "queue_pointer_candidates": [],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Real partial reset and queue-init snapshot reused; no earlier report is overwritten.",
+    "Each halfword literal-load seed is explored at most 512 states, 96 instructions per path, within the source image. Both conditional outcomes are followed without proving predicates.",
+    "Follows direct calls and known register call targets, carrying known argument registers, at most three call levels. Stops at returns: no post-call continuation or stack reload dataflow is modeled. Constant register indexes and LSL/LSR/ASR are resolved; unknown indexes, writeback addressing, external code and DMA remain unresolved.",
+    "Snapshot dereferences are assumed constants for this search; actual device values can differ. Decoding can include data or instruction interiors.",
+    "Candidates are static possibilities, not executed writes. Positive control detects the known doorbell zero store. Pointer candidates do not establish controller semantics or persistence."
+  ]
+}

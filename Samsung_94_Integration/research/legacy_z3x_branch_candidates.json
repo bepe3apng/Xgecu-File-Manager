@@ -1,0 +1,1429 @@
+{
+  "summary": {
+    "images": 94,
+    "exact_hash_matches": 88,
+    "same_name_files": 87,
+    "size_counts": {
+      "131104": 28,
+      "131088": 8,
+      "270336": 3,
+      "143376": 6,
+      "258064": 14,
+      "157728": 5,
+      "143392": 7,
+      "131584": 2,
+      "130064": 1,
+      "202768": 3,
+      "260112": 1,
+      "1048592": 1,
+      "262160": 2,
+      "157712": 7,
+      "143408": 1,
+      "258096": 4,
+      "131120": 1
+    },
+    "branch_policy": "Точное совпадение SHA256 с установленным EasyJTAG-файлом подтверждает принадлежность к его базе; ветка Z3X Signed Firmware/FFU5 требует отдельного распознавания загрузчиком."
+  },
+  "rows": [
+    {
+      "id": "001",
+      "label": "KLM4G1FE3B-B001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLM4G1FE3B-B001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM4G1FE3B-B001.bin"
+      ],
+      "head16": "0004050049010200a5280200a7280200",
+      "tail32": "1501004d3447314642104610fbb311c1254841e74f3b826d665403cb524dfb6c"
+    },
+    {
+      "id": "002",
+      "label": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "unresolved",
+      "installed_name": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM4G1FE3B-B001_FFFFFFFF.bin"
+      ],
+      "head16": "0004050049010200c5280200c7280200",
+      "tail32": "ffffffffffffffffffffffffffffffff1501004d344731464210c604060b311d"
+    },
+    {
+      "id": "003",
+      "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "bytes": 270336,
+      "tail_bytes": 0,
+      "format_marker": "VHX1",
+      "installed_name": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM4G1YE4C-B001_M4G1YC_VHX1.bin"
+      ],
+      "head16": "0000080001010400199504001b950400",
+      "tail32": "0000000000000000000000008b0204001501004d34473159430bf317d25c214d"
+    },
+    {
+      "id": "004",
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "bytes": 143376,
+      "tail_bytes": 16,
+      "format_marker": "VMX0",
+      "installed_name": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin"
+      ],
+      "head16": "00400700810104000d3a04000f3a0400",
+      "tail32": "000000000000000000000000230592cd1501004d38473147430a0d44c096c17d"
+    },
+    {
+      "id": "005",
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin"
+      ],
+      "head16": "bebabeba564e43300e00000001008100",
+      "tail32": "000000000000000000000000f4b17e9f15010038474e443352012942fc39c1d1"
+    },
+    {
+      "id": "006",
+      "label": "KLM8G1WE4A-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX1",
+      "installed_name": "KLM8G1WE4A-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G1WE4A-A001.bin"
+      ],
+      "head16": "000008000101040021a5040023a50400",
+      "tail32": "1501004d38473157410ab0dd9483c08644a22f105cbd14d75336f98477e0d64b"
+    },
+    {
+      "id": "007",
+      "label": "KLM8G1WE4A-A001_00000000.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "VHX1",
+      "installed_name": "KLM8G1WE4A-A001_00000000.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G1WE4A-A001_00000000.bin"
+      ],
+      "head16": "0000080001010400199504001b950400",
+      "tail32": "041ab0044100000000000000000000001501004d3847315741562011072658f1"
+    },
+    {
+      "id": "008",
+      "label": "KLM8G1WEMB-B011.bin",
+      "bytes": 157728,
+      "tail_bytes": 32,
+      "format_marker": "VPX0",
+      "installed_name": "KLM8G1WEMB-B011.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G1WEMB-B011.bin"
+      ],
+      "head16": "00dc070041010400a11a0400a31a0400",
+      "tail32": "15010238574d4231520036434a1831b31d58a8fa286224be4d682eb76802cd71"
+    },
+    {
+      "id": "009",
+      "label": "KLM8G1WEMB-B031.bin",
+      "bytes": 157728,
+      "tail_bytes": 32,
+      "format_marker": "VPX0",
+      "installed_name": "KLM8G1WEMB-B031.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G1WEMB-B031.bin"
+      ],
+      "head16": "00dc0700410104009d1a04009f1a0400",
+      "tail32": "15010238574d423352003c545b17315110208d39cb65c45246305c3b64a86218"
+    },
+    {
+      "id": "010",
+      "label": "KLM8G2FE3B-B001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLM8G2FE3B-B001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G2FE3B-B001.bin"
+      ],
+      "head16": "0004050049010200c5280200c7280200",
+      "tail32": "1501004d38473246420e4c1c518e908cbf0f7398681006ede1a6504f244ef688"
+    },
+    {
+      "id": "011",
+      "label": "KLM8G2YE4C-C001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KLM8G2YE4C-C001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLM8G2YE4C-C001.bin"
+      ],
+      "head16": "0000080001010400619e0400639e0400",
+      "tail32": "1501004d3847325943004e10455250f5c687174877a0a2b5dde9fd81237f1211"
+    },
+    {
+      "id": "012",
+      "label": "KLMAG2GE2A-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VH20",
+      "installed_name": "KLMAG2GE2A-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GE2A-A001.bin"
+      ],
+      "head16": "00200a00010404004dd204004fd20400",
+      "tail32": "1501024d41473247410711044ab36f9b0569c630f172395a293c30e4647ad51d"
+    },
+    {
+      "id": "013",
+      "label": "KLMAG2GE2A-A001_90010000.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "VH20",
+      "installed_name": "KLMAG2GE2A-A001_90010000.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GE2A-A001_90010000.bin"
+      ],
+      "head16": "00200a00010404004dd204004fd20400",
+      "tail32": "ffffffff9001000090010000900100001501004d41473247410711044ab36f9b"
+    },
+    {
+      "id": "014",
+      "label": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "VH20",
+      "installed_name": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin"
+      ],
+      "head16": "00200a0001040400b5d20400b7d20400",
+      "tail32": "20f708002077080020f70800207708001501004d414732474103d9da43f260e9"
+    },
+    {
+      "id": "015",
+      "label": "KLMAG2GE4A-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG2GE4A-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GE4A-A001.bin"
+      ],
+      "head16": "000008000104040045b0040047b00400",
+      "tail32": "1501004d4147324741121e10ce81af3aa6beb2355f01263f94894e62e9d249aa"
+    },
+    {
+      "id": "016",
+      "label": "KLMAG2GE4A-A002.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KLMAG2GE4A-A002.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GE4A-A002.bin"
+      ],
+      "head16": "000008000104040045b3040047b30400",
+      "tail32": "1501004d4147324741071c6d75d11196a9ffebd500d779032007c0970a906c1d"
+    },
+    {
+      "id": "017",
+      "label": "KLMAG2GEAC-B001.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KLMAG2GEAC-B001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GEAC-B001.bin"
+      ],
+      "head16": "00400700810104001d4004001f400400",
+      "tail32": "1501024d4147324743005a67987f617daf202b897218caa6a126d1430aca2c4c"
+    },
+    {
+      "id": "018",
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "bytes": 143376,
+      "tail_bytes": 16,
+      "format_marker": "VMX0",
+      "installed_name": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GEAC-B001_3102A8B2.bin"
+      ],
+      "head16": "0040070081010400d13e0400d33e0400",
+      "tail32": "0000000000000000000000003102a8b21501004d414732474302f30ff319401d"
+    },
+    {
+      "id": "019",
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "bytes": 143376,
+      "tail_bytes": 16,
+      "format_marker": "VMX0",
+      "installed_name": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin"
+      ],
+      "head16": "0040070081010400fd3f0400ff3f0400",
+      "tail32": "000000000000000000000000f616e9a31501004d4147324743053f0d8e02a121"
+    },
+    {
+      "id": "020",
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin"
+      ],
+      "head16": "bebabeba564e43300e00000001007100",
+      "tail32": "0000000000000000000000005cb2269f15010041474e44335201f908bc0c3213"
+    },
+    {
+      "id": "021",
+      "label": "KLMAG2WE4A-A002.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KLMAG2WE4A-A002.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2WE4A-A002.bin"
+      ],
+      "head16": "0000080001010400f9950400fb950400",
+      "tail32": "1501004d4147325741024b130921110f850b164ad84ae78c15961168c11f33d1"
+    },
+    {
+      "id": "022",
+      "label": "KLMAG2WEMB-B031.bin",
+      "bytes": 157728,
+      "tail_bytes": 32,
+      "format_marker": "VPX0",
+      "installed_name": "KLMAG2WEMB-B031.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2WEMB-B031.bin"
+      ],
+      "head16": "00dc070041010400e5160400e7160400",
+      "tail32": "15010241574d423352003d424c2131c93f82fae4a9ae14cbfb73443248c57ada"
+    },
+    {
+      "id": "023",
+      "label": "KLMAG2WEPD_Rev00.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KLMAG2WEPD_Rev00.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG2WEPD_Rev00.bin"
+      ],
+      "head16": "bebabeba565058300700000000007100",
+      "tail32": "333c750b886142878753d4eb2da080701501004157504433520092bdfcac7377"
+    },
+    {
+      "id": "024",
+      "label": "KLMAG4FE4B-B002.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG4FE4B-B002.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FE4B-B002.bin"
+      ],
+      "head16": "00000800010404001dd404001fd40400",
+      "tail32": "1501004d4147344642f70714f102af0a6ef215aa8738d20ac10d5751e7618f42"
+    },
+    {
+      "id": "025",
+      "label": "KLMAG4FE4B-B002_B12F2825.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "VHX0",
+      "installed_name": "KLMAG4FE4B-B002_B12F2825.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FE4B-B002_B12F2825.bin"
+      ],
+      "head16": "00000800010204002dd604002fd60400",
+      "tail32": "000000000000000000000000b12f28251501004d4147344642f724173d55afcd"
+    },
+    {
+      "id": "026",
+      "label": "KLMAG4FEAB-B002.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KLMAG4FEAB-B002.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FEAB-B002.bin"
+      ],
+      "head16": "00400700810104001d4004001f400400",
+      "tail32": "1501024d4147344642f7f705d1dbafebf95a665fabd9d8be22bc7c38097d25f6"
+    },
+    {
+      "id": "027",
+      "label": "KLMAG4FEJA-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG4FEJA-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FEJA-A001.bin"
+      ],
+      "head16": "a0ff0400856d020021c6020023c60200",
+      "tail32": "1501004d4147344641095902ce6f2e372d7da3047387053fd254273e729b273d"
+    },
+    {
+      "id": "028",
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG4FEJA-A001_4968834C.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FEJA-A001_4968834C.bin"
+      ],
+      "head16": "a0ff0400c56d020069c602006bc60200",
+      "tail32": "f053ff9d88bb0b21818075b44968834c1501004d41473446410e9d1d48613e8d"
+    },
+    {
+      "id": "029",
+      "label": "KLMAG4FEJA-A001_V2.bin",
+      "bytes": 131584,
+      "tail_bytes": 0,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG4FEJA-A001_V2.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FEJA-A001_V2.bin"
+      ],
+      "head16": "08000000030000000000000000000000",
+      "tail32": "87a54081fd704cdefbeb9158fd4b127b8f76005053723dc552db475daebf1231"
+    },
+    {
+      "id": "030",
+      "label": "KLMAG4FEJA-A002.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG4FEJA-A002.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FEJA-A002.bin"
+      ],
+      "head16": "a0ff0400096a0200c5c20200c7c20200",
+      "tail32": "1501004d414734464112581125809e8c1eadae2685b54ae6ea245bfa3217444e"
+    },
+    {
+      "id": "031",
+      "label": "KLMAG4FEJA-A003.bin",
+      "bytes": 131584,
+      "tail_bytes": 0,
+      "format_marker": "unresolved",
+      "installed_name": "KLMAG4FEJA-A003.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMAG4FEJA-A003.bin"
+      ],
+      "head16": "08000000020000000100000000000000",
+      "tail32": "1bd8760ead2129af888e06f13ba1ae3f6c086ba9608285ee7041c65934311394"
+    },
+    {
+      "id": "032",
+      "label": "KLMBG4GE2A-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLMBG4GE2A-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4GE2A-A001.bin",
+        "KLMBG4GE4A-A001.bin"
+      ],
+      "head16": "000008000104040095af040097af0400",
+      "tail32": "1501004d42473447410617b42c61bf487759b76400674528de4a41b15a71090c"
+    },
+    {
+      "id": "033",
+      "label": "KLMBG4GE2A-A001_90010000.bin",
+      "bytes": 130064,
+      "tail_bytes": 16,
+      "format_marker": "VH20",
+      "installed_name": "KLMBG4GE2A-A001_90010000.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4GE2A-A001_90010000.bin"
+      ],
+      "head16": "00200a00010404004dd204004fd20400",
+      "tail32": "ffffffff9001000090010000900100001501004d4247344741040b1bd16d30d3"
+    },
+    {
+      "id": "034",
+      "label": "KLMBG4GEAC-B001.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KLMBG4GEAC-B001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4GEAC-B001.bin"
+      ],
+      "head16": "0040070081010400b53d0400b73d0400",
+      "tail32": "1501024d42473447430076014cf0515d7b540bbca28da8d05a8d849a8dea2b6e"
+    },
+    {
+      "id": "035",
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "bytes": 143376,
+      "tail_bytes": 16,
+      "format_marker": "VMX0",
+      "installed_name": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin"
+      ],
+      "head16": "0040070081010400c53c0400c73c0400",
+      "tail32": "000000000000000000000000421f42591501004d42473447430b61ceb00f913d"
+    },
+    {
+      "id": "036",
+      "label": "KLMBG4WE4A-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KLMBG4WE4A-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4WE4A-A001.bin"
+      ],
+      "head16": "0000080001010400199704001b970400",
+      "tail32": "1501004d424734574107a779533b90ca0ed81085124290d3a87d891bd07286a1"
+    },
+    {
+      "id": "037",
+      "label": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "bytes": 202768,
+      "tail_bytes": 16,
+      "format_marker": "VNX1",
+      "installed_name": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin"
+      ],
+      "head16": "0050070081010400352b0400372b0400",
+      "tail32": "0000000000000000000000000689a54f15010042574243335202ea1c5ecc8131"
+    },
+    {
+      "id": "038",
+      "label": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "bytes": 202768,
+      "tail_bytes": 16,
+      "format_marker": "VNX1",
+      "installed_name": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG4WEBD_BWBD3R_VNX1.bin"
+      ],
+      "head16": "0068070081010400a9180400ab180400",
+      "tail32": "ffb3adb900000000000000005854a05b150100425742443352029099b646b23f"
+    },
+    {
+      "id": "039",
+      "label": "KLMBG8FE4B-B001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KLMBG8FE4B-B001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG8FE4B-B001.bin"
+      ],
+      "head16": "000008000102040015d6040017d60400",
+      "tail32": "1501004d4247384642f66909a7dc3088c689065974c9041b9d179823c33bac26"
+    },
+    {
+      "id": "040",
+      "label": "KLMBG8FE4B-B001_847F2A25.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "VHX0",
+      "installed_name": "KLMBG8FE4B-B001_847F2A25.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMBG8FE4B-B001_847F2A25.bin"
+      ],
+      "head16": "00000800010204002dd604002fd60400",
+      "tail32": "000000000000000000000000847f2a251501004d4247384642f68e110586304f"
+    },
+    {
+      "id": "041",
+      "label": "KLMCG8GE4A-A001.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KLMCG8GE4A-A001.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMCG8GE4A-A001.bin"
+      ],
+      "head16": "000008000104040095af040097af0400",
+      "tail32": "1501004d434738474103d91ec849bf65c781f48c0cc3951897bf5d1bff3093fa"
+    },
+    {
+      "id": "042",
+      "label": "KLMCG8GE4A-A001_00000000.bin",
+      "bytes": 131088,
+      "tail_bytes": 16,
+      "format_marker": "unresolved",
+      "installed_name": "KLMCG8GE4A-A001_00000000.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMCG8GE4A-A001_00000000.bin"
+      ],
+      "head16": "000008000104040019ad04001bad0400",
+      "tail32": "000000000000000000000000000000001501004d43473847410320111117bb67"
+    },
+    {
+      "id": "043",
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KLMCG8GEND-B031_7697F6B1.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KLMCG8GEND-B031_7697F6B1.bin"
+      ],
+      "head16": "bebabeba564e43300e00000001007100",
+      "tail32": "0000000000000000000000007697f6b115010043474e44335201446eee0b829d"
+    },
+    {
+      "id": "044",
+      "label": "KMDD60018M-B320_REV0.bin",
+      "bytes": 260112,
+      "tail_bytes": 16,
+      "format_marker": "unresolved",
+      "installed_name": "KMDD60018M-B320_REV0.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMDD60018M-B320_REV0.bin",
+        "KMDH6001DA-B422_REV0.bin"
+      ],
+      "head16": "bebabeba000000000000000002000000",
+      "tail32": "667770bd984908717047974991f85d20150100444836444142001956dc1aa7a7"
+    },
+    {
+      "id": "045",
+      "label": "KMDX60018M-B425_DX68MB",
+      "bytes": 1048592,
+      "tail_bytes": 16,
+      "format_marker": "unresolved",
+      "installed_name": "KMDX60018M-B425_DX68MB",
+      "same_name": false,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMDX60018M-B425_DX68MB.bin"
+      ],
+      "head16": "00400220952d00604319006047190060",
+      "tail32": "00000000000000000000000000000000150100445836384d42008219ca3b3755"
+    },
+    {
+      "id": "046",
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "bytes": 262160,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KMF310012M-B305_F312MB_Rev06.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMF310012M-B305_F312MB_Rev06.bin"
+      ],
+      "head16": "00500700810104007d0204007f020400",
+      "tail32": "00000000000000000000000000000000150100463331324d4206150f905c530f"
+    },
+    {
+      "id": "047",
+      "label": "KMF5X0005A-A210_038C1651.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMF5X0005A-A210_038C1651.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMF5X0005A-A210_038C1651.bin"
+      ],
+      "head16": "00dc0700410104009d1a04009f1a0400",
+      "tail32": "000000000000000000000000038c165115010046355835414106338c59fd1119"
+    },
+    {
+      "id": "048",
+      "label": "KMF720012M-F722MB_B214_VPX0.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMF720012M-F722MB_B214_VPX0.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMF720012M-F722MB_B214_VPX0.bin"
+      ],
+      "head16": "bebabeba565058300700000000007100",
+      "tail32": "333c750b886142878753d4eb37bb2ecb150100463732324d4200ac71d468a2bb"
+    },
+    {
+      "id": "049",
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "bytes": 270336,
+      "tail_bytes": 0,
+      "format_marker": "VNC0",
+      "installed_name": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMFN10012M-B2148GB@BGA221_0x6.bin"
+      ],
+      "head16": "00500700810104007d0204007f020400",
+      "tail32": "00000000000000000000000000000000150100464e31324d4206f7b79cd26307"
+    },
+    {
+      "id": "050",
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin"
+      ],
+      "head16": "bebabeba564e43300e0000000600c100",
+      "tail32": "00000000000000000000000053b9b37c150100464e31324d4206e285d83553c3"
+    },
+    {
+      "id": "051",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMFNX0012M-B214_FNX2MB_Rev1.bin"
+      ],
+      "head16": "bebabeba565058300700000001009200",
+      "tail32": "333c750b886142878753d4ebf271c03a150100464e58324d420105cad0c454cf"
+    },
+    {
+      "id": "052",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMFNX0012M-B214_FNX2MB_Rev6.bin"
+      ],
+      "head16": "bebabeba565058300700000006009200",
+      "tail32": "333c750b886142878753d4eb9dd0a2c0150100464e58324d420647dee43d34f3"
+    },
+    {
+      "id": "053",
+      "label": "KMI2U000MA-B800.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KMI2U000MA-B800.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMI2U000MA-B800.bin"
+      ],
+      "head16": "0000080001040400d5b00400d7b00400",
+      "tail32": "15010049325530304117cf0d6635805086d118d6f92857bb1f2f0c8bee0d04d4"
+    },
+    {
+      "id": "054",
+      "label": "KMI8U000MA-B605.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KMI8U000MA-B605.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMI8U000MA-B605.bin"
+      ],
+      "head16": "00000800010104009196040093960400",
+      "tail32": "1501004938553030410493698840415282bcb05a95ab884d9d9d3b2f66d8d157"
+    },
+    {
+      "id": "055",
+      "label": "KMJ5U000WA-B409.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX1",
+      "installed_name": "KMJ5U000WA-B409.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMJ5U000WA-B409.bin"
+      ],
+      "head16": "000008000101040091a3040093a30400",
+      "tail32": "1501004a35553030420802511ad0b0900c04003154ad9f1add74ed908c14d161"
+    },
+    {
+      "id": "056",
+      "label": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin"
+      ],
+      "head16": "00dc0700410104009d1a04009f1a0400",
+      "tail32": "00000000000000000000000033fc73171501004a3558574d42012ffcc226a1f3"
+    },
+    {
+      "id": "057",
+      "label": "KMK2U000VM-B604.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMK2U000VM-B604.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK2U000VM-B604.bin"
+      ],
+      "head16": "00000800010404007dae04007fae0400",
+      "tail32": "1501004b325530304d00f9d476e53f25da97c195695436d1f7c2d87f82e97fd4"
+    },
+    {
+      "id": "058",
+      "label": "KMK5W000VM-B312.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KMK5W000VM-B312.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK5W000VM-B312.bin"
+      ],
+      "head16": "00400700810104009d3c04009f3c0400",
+      "tail32": "1501024b3557564d420110a34239907de0d42f61b92b9159aa51a173fe7e3c9c"
+    },
+    {
+      "id": "059",
+      "label": "KMK5X000VM-B314.bin",
+      "bytes": 157728,
+      "tail_bytes": 32,
+      "format_marker": "VPX0",
+      "installed_name": "KMK5X000VM-B314.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK5X000VM-B314.bin"
+      ],
+      "head16": "00dc0700410104009d1a04009f1a0400",
+      "tail32": "1501024b3558564d42016856c2bd41c9d365a43c1147b15a53a1a725fb39d822"
+    },
+    {
+      "id": "060",
+      "label": "KMK5X000YM-B314.bin",
+      "bytes": 157728,
+      "tail_bytes": 32,
+      "format_marker": "VPX0",
+      "installed_name": "KMK5X000YM-B314.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK5X000YM-B314.bin"
+      ],
+      "head16": "00dc070041010400651a0400671a0400",
+      "tail32": "1501024b3558594d42038027dec5818781179431ef6a55fb4f866f175b662cf2"
+    },
+    {
+      "id": "061",
+      "label": "KMK8U000VM-B410.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KMK8U000VM-B410.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK8U000VM-B410.bin"
+      ],
+      "head16": "0000080001010400f5950400f7950400",
+      "tail32": "1501004b385530304d08126bc221c003186195f645f95314f376bbea47b1d5f3"
+    },
+    {
+      "id": "062",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin"
+      ],
+      "head16": "00dc070041010400e5160400e7160400",
+      "tail32": "0000000000000000000000007fabe2771501004b3858564d4201c205e056711b"
+    },
+    {
+      "id": "063",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin"
+      ],
+      "head16": "00dc070041010400e5160400e7160400",
+      "tail32": "000000000000000000000000282ec1a61501004b3858564d42011058d0a79113"
+    },
+    {
+      "id": "064",
+      "label": "KMKTS000VM-B604.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMKTS000VM-B604.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMKTS000VM-B604.bin"
+      ],
+      "head16": "0004050049010200dd270200df270200",
+      "tail32": "1501004b545330304d1236b31445505dbc611c08159ec618db64ef9a4c35f2b4"
+    },
+    {
+      "id": "065",
+      "label": "KMKUS000VM-B410.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMKUS000VM-B410.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMKUS000VM-B410.bin"
+      ],
+      "head16": "0004050049010200a9280200ab280200",
+      "tail32": "1501004b555330304d1232a72f4350c93c4903ea9ecee1db9f2ad68b4888e7b9"
+    },
+    {
+      "id": "066",
+      "label": "KMKZS000VM-BA04.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMKZS000VM-BA04.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMKZS000VM-BA04.bin"
+      ],
+      "head16": "c15762569e3182c41ff9f1b1ca9722e9",
+      "tail32": "1501004b5a5330304d08ed217c9c4f84e875c79e3d0c033e4223b726e834a435"
+    },
+    {
+      "id": "067",
+      "label": "KML5U000HM-B505.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX1",
+      "installed_name": "KML5U000HM-B505.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KML5U000HM-B505.bin"
+      ],
+      "head16": "0000080001010400199504001b950400",
+      "tail32": "1501004c355530304d0284365fb6cff5574f03d2d603ab2b27d7e0e66a1d48a6"
+    },
+    {
+      "id": "068",
+      "label": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin"
+      ],
+      "head16": "00dc070041010400a11a0400a31a0400",
+      "tail32": "00000000000000000000000029b5bdd41501004c3758484d420360e1b6e731dd"
+    },
+    {
+      "id": "069",
+      "label": "KMN5W000ZM-B207.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KMN5W000ZM-B207.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMN5W000ZM-B207.bin"
+      ],
+      "head16": "00400700810104009d3c04009f3c0400",
+      "tail32": "1501024e35575a4d42014618d0f1b021f62a6ec4a64f2b89900f168253606bfb"
+    },
+    {
+      "id": "070",
+      "label": "KMN9W000RM-B203.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KMN9W000RM-B203.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMN9W000RM-B203.bin"
+      ],
+      "head16": "00400700810104002136040023360400",
+      "tail32": "1501024e3957524d42013824d3f2b0131b85323de81f468300fc8c147876ad0b"
+    },
+    {
+      "id": "071",
+      "label": "KMNJS000ZM-B205.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMNJS000ZM-B205.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMNJS000ZM-B205.bin"
+      ],
+      "head16": "0004050049010200252a0200272a0200",
+      "tail32": "1501004e4a5330304d00b24d79ff70d9637bd78d7f9a12e5a353ecb97d9738a1"
+    },
+    {
+      "id": "072",
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin"
+      ],
+      "head16": "bebabeba564e43300e00000000009100",
+      "tail32": "000000000000000000000000f2e15a33150100513331364142001516e057923f"
+    },
+    {
+      "id": "073",
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin"
+      ],
+      "head16": "bebabeba564e43300e0000000000b200",
+      "tail32": "000000000000000000000000cf3534bd150100513331334d42003cb3e6b87377"
+    },
+    {
+      "id": "074",
+      "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin"
+      ],
+      "head16": "bebabeba565058300700000000007100",
+      "tail32": "333c750b886142878753d4eb8201caef150100513732534d42001abf6a53130d"
+    },
+    {
+      "id": "075",
+      "label": "KMQ820013M-B419_16GB@BGA221.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMQ820013M-B419_16GB@BGA221.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQ820013M-B419_16GB@BGA221.bin"
+      ],
+      "head16": "bebabeba565058300700000000007100",
+      "tail32": "333c750b886142878753d4ebb1009dae150100513832334d4200e223dce6a24d"
+    },
+    {
+      "id": "076",
+      "label": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin"
+      ],
+      "head16": "00dc070041010400e5160400e7160400",
+      "tail32": "000000000000000000000000ae036be515010051385853414205bfd6e4fc42a1"
+    },
+    {
+      "id": "077",
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin"
+      ],
+      "head16": "bebabeba564e43300e00000000009100",
+      "tail32": "000000000000000000000000ded6c84b150100514e31364d420089c1fa5813f3"
+    },
+    {
+      "id": "078",
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "bytes": 258064,
+      "tail_bytes": 16,
+      "format_marker": "VNC0",
+      "installed_name": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin"
+      ],
+      "head16": "bebabeba564e43300e00000001008100",
+      "tail32": "000000000000000000000000ae9c4eb0150100514e31534d42014f63f2fa63ed"
+    },
+    {
+      "id": "079",
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "bytes": 143376,
+      "tail_bytes": 16,
+      "format_marker": "VMX0",
+      "installed_name": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin"
+      ],
+      "head16": "00400700810104001d4004001f400400",
+      "tail32": "000000000000000000000000c30470f3150100514e5730304d00c6e7f2b02205"
+    },
+    {
+      "id": "080",
+      "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "bytes": 270336,
+      "tail_bytes": 0,
+      "format_marker": "VNX1",
+      "installed_name": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMR4Z0001A-B803_32GB@BGA221.bin"
+      ],
+      "head16": "0050070081010400352b0400372b0400",
+      "tail32": "f9d00621f9d00621f9d00621f9d0062115010052345a3141420267e141c5a1bb"
+    },
+    {
+      "id": "081",
+      "label": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "bytes": 202768,
+      "tail_bytes": 16,
+      "format_marker": "VNX1",
+      "installed_name": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMR4Z0001A-B803_D6B2CCCE.bin"
+      ],
+      "head16": "0050070081010400352b0400372b0400",
+      "tail32": "000000000000000000000000d6b2ccce150100514536334d4200c34de4f264a9"
+    },
+    {
+      "id": "082",
+      "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "bytes": 262160,
+      "tail_bytes": 16,
+      "format_marker": "VNX1",
+      "installed_name": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMR4Z0001A-B803_R4Z1AB_VNX1.bin"
+      ],
+      "head16": "0050070081010400352b0400372b0400",
+      "tail32": "f9d00621f9d00621f9d00621f9d0062115010052345a314142029935c261525b"
+    },
+    {
+      "id": "083",
+      "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "bytes": 157712,
+      "tail_bytes": 16,
+      "format_marker": "VPX0",
+      "installed_name": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin"
+      ],
+      "head16": "00dc070041010400e5160400e7160400",
+      "tail32": "0000000000000000000000009c36fc08150100523858314d4206d2dfe820a161"
+    },
+    {
+      "id": "084",
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "bytes": 143376,
+      "tail_bytes": 16,
+      "format_marker": "VMX0",
+      "installed_name": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMRNW0001M-B503_RNW00M_VMX0.bin"
+      ],
+      "head16": "0040070081010400c53c0400c73c0400",
+      "tail32": "000000000000000000000000f35bef88150100524e5730304d0b276ece673233"
+    },
+    {
+      "id": "085",
+      "label": "KMV3U000LM-B304.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMV3U000LM-B304.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMV3U000LM-B304.bin"
+      ],
+      "head16": "0000080001040400e1af0400e3af0400",
+      "tail32": "15010056335530304d0eef356bbd9f6d7bd1401d53ee2be60e1f58ca8babda3d"
+    },
+    {
+      "id": "086",
+      "label": "KMV3W000LM-B310.bin",
+      "bytes": 143392,
+      "tail_bytes": 32,
+      "format_marker": "VMX0",
+      "installed_name": "KMV3W000LM-B310.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMV3W000LM-B310.bin"
+      ],
+      "head16": "0040070081010400113b0400133b0400",
+      "tail32": "15010256335730304d0034a34c455125cd7ba88e843a30ab6ffe704cd90de780"
+    },
+    {
+      "id": "087",
+      "label": "KMVTU000LM-B503.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "VHX0",
+      "installed_name": "KMVTU000LM-B503.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMVTU000LM-B503.bin"
+      ],
+      "head16": "00000800010204002dd604002fd60400",
+      "tail32": "15010056545530304dfc3d39868641fb0cede8264ae818d71e928ed73ba0474d"
+    },
+    {
+      "id": "088",
+      "label": "KMVYL000LM-B503.bin",
+      "bytes": 131104,
+      "tail_bytes": 32,
+      "format_marker": "unresolved",
+      "installed_name": "KMVYL000LM-B503.bin",
+      "same_name": true,
+      "hash_match": true,
+      "installed_files_by_hash": [
+        "KMVYL000LM-B503.bin"
+      ],
+      "head16": "a0ff0400096a02002dc302002fc30200",
+      "tail32": "15010156594c30304d194dee017a11d37099f1b793abd4525ed90b690e85abaa"
+    },
+    {
+      "id": "089",
+      "label": "KLM4G1FEAC-B031.bin",
+      "bytes": 143408,
+      "tail_bytes": 48,
+      "format_marker": "VMX0",
+      "installed_name": "KLM4G1FEAC-B031.bin",
+      "same_name": false,
+      "hash_match": false,
+      "installed_files_by_hash": [],
+      "head16": "0040070081010400813c0400833c0400",
+      "tail32": "d02701320f5903fff6dbffef8e40400d4b4c4d344731464541432d4230333100"
+    },
+    {
+      "id": "090",
+      "label": "KLM4G1FEPD-B031.bin",
+      "bytes": 258096,
+      "tail_bytes": 48,
+      "format_marker": "VPX0",
+      "installed_name": "KLM4G1FEPD-B031.bin",
+      "same_name": false,
+      "hash_match": false,
+      "installed_files_by_hash": [],
+      "head16": "bebabeba56505830070000000200c100",
+      "tail32": "d02701320f5903fff6dbffef8e40400d4b4c4d344731464550442d4230333100"
+    },
+    {
+      "id": "091",
+      "label": "KLM8G1WE4A-A001_rev0A.bin",
+      "bytes": 131120,
+      "tail_bytes": 48,
+      "format_marker": "VHX1",
+      "installed_name": "KLM8G1WE4A-A001_rev0A.bin",
+      "same_name": false,
+      "hash_match": false,
+      "installed_files_by_hash": [],
+      "head16": "000008000101040021a5040023a50400",
+      "tail32": "d02701320f5903fff6dbffe18e4040294b4c4d384731574534412d4130303100"
+    },
+    {
+      "id": "092",
+      "label": "KMFJ20005A-B213.bin",
+      "bytes": 258096,
+      "tail_bytes": 48,
+      "format_marker": "VPX0",
+      "installed_name": "KMFJ20005A-B213.bin",
+      "same_name": false,
+      "hash_match": false,
+      "installed_files_by_hash": [],
+      "head16": "bebabeba56505830070000000200c100",
+      "tail32": "d02701320f5903fff6dbffef8e40400d4b4d464a3230303035412d4232313300"
+    },
+    {
+      "id": "093",
+      "label": "KMR310001M-B611_1EAAD24F.bin",
+      "bytes": 258096,
+      "tail_bytes": 48,
+      "format_marker": "VNC0",
+      "installed_name": "KMR310001M-B611_1EAAD24F.bin",
+      "same_name": false,
+      "hash_match": false,
+      "installed_files_by_hash": [],
+      "head16": "bebabeba564e43300e00000000009100",
+      "tail32": "d02701320f5903fff6dbffef8e40400d4b4d523331303030314d2d4236313100"
+    },
+    {
+      "id": "094",
+      "label": "KMR820001M-B609_9750711F.bin",
+      "bytes": 258096,
+      "tail_bytes": 48,
+      "format_marker": "VPX0",
+      "installed_name": "KMR820001M-B609_9750711F.bin",
+      "same_name": false,
+      "hash_match": false,
+      "installed_files_by_hash": [],
+      "head16": "bebabeba565058300700000000007100",
+      "tail32": "d02701320f5903fff6dbffef924040094b4d523832303030314d2d4236303900"
+    }
+  ]
+}

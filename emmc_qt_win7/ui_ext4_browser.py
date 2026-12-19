@@ -80,7 +80,7 @@ class Ext4Browser(W.QDialog):
             try:
                 result = ext4_reader.inspect(self.image, self.offset, self.size,
                     internal, destination, cancel=self.window.engine.stop_event.is_set,
-                    progress=self.window.bridge.progress.emit)
+                    progress=self.window.bridge.progress.emit, include_directory_sizes=True)
             except Exception as error:
                 message = "Операция отменена" if isinstance(error, dump_tools.Cancelled) else str(error)
                 self.window.defer(lambda msg=message: self.finish(None, msg))
@@ -99,14 +99,20 @@ class Ext4Browser(W.QDialog):
             self.address.setText(self.current)
             self.table.clear()
             self.preview.clear()
-            icons = {"directory": W.QStyle.SP_DirIcon, "file": W.QStyle.SP_FileIcon,
-                     "other": W.QStyle.SP_FileLinkIcon}
+            types = {
+                "directory": ("Папка", W.QStyle.SP_DirIcon),
+                "file": ("Файл", W.QStyle.SP_FileIcon),
+                "symlink": ("Символическая ссылка", W.QStyle.SP_FileLinkIcon),
+                "other": ("Специальный файл", W.QStyle.SP_FileIcon),
+            }
             for row in sorted(result["entries"], key=lambda r: (r["kind"] != "directory", r["name"])):
-                item = W.QTreeWidgetItem([row["name"],
-                    {"directory": "Папка", "file": "Файл", "other": "Ссылка / специальный файл"}[row["kind"]],
-                    str(row["size"])])
+                label, icon = types[row["kind"]]
+                size = row["size"] if row["kind"] == "file" else row.get("directory_size")
+                item = W.QTreeWidgetItem([row["name"], label, str(size) if size is not None else "—"])
+                if "directory_size_error" in row:
+                    item.setToolTip(2, row["directory_size_error"])
                 item.setData(0, C.Qt.UserRole, row)
-                item.setIcon(0, self.style().standardIcon(icons[row["kind"]]))
+                item.setIcon(0, self.style().standardIcon(icon))
                 self.table.addTopLevelItem(item)
             self.status.setText("%d элементов • только чтение" % self.table.topLevelItemCount())
         elif "output" in result:

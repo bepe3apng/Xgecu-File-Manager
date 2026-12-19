@@ -1,0 +1,1575 @@
+{
+  "images": [
+    {
+      "id": "001",
+      "label": "KLM4G1FE3B-B001.bin",
+      "sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "002",
+      "label": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "003",
+      "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "004",
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "005",
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb2",
+          "compare": "0xacc0",
+          "instructions": [
+            "0xacb2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacb6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacba 7840 eors r0, r7",
+            "0xacbc 0862 str r0, [r1, #0x20]",
+            "0xacbe 5b1c adds r3, r3, #1",
+            "0xacc0 082b cmp r3, #8",
+            "0xacc2 f6d3 blo #0xacb2"
+          ]
+        },
+        {
+          "loop": "0xc630",
+          "compare": "0xc63c",
+          "instructions": [
+            "0xc630 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc634 7840 eors r0, r7",
+            "0xc636 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc63a 491c adds r1, r1, #1",
+            "0xc63c 0829 cmp r1, #8",
+            "0xc63e f7d3 blo #0xc630"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "label": "KLM8G1WE4A-A001.bin",
+      "sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "007",
+      "label": "KLM8G1WE4A-A001_00000000.bin",
+      "sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "008",
+      "label": "KLM8G1WEMB-B011.bin",
+      "sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "label": "KLM8G1WEMB-B031.bin",
+      "sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "label": "KLM8G2FE3B-B001.bin",
+      "sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "011",
+      "label": "KLM8G2YE4C-C001.bin",
+      "sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "012",
+      "label": "KLMAG2GE2A-A001.bin",
+      "sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "013",
+      "label": "KLMAG2GE2A-A001_90010000.bin",
+      "sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "014",
+      "label": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "015",
+      "label": "KLMAG2GE4A-A001.bin",
+      "sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "016",
+      "label": "KLMAG2GE4A-A002.bin",
+      "sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "017",
+      "label": "KLMAG2GEAC-B001.bin",
+      "sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "018",
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "019",
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x3334",
+          "compare": "0x3340",
+          "instructions": [
+            "0x3334 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x3338 6e40 eors r6, r5",
+            "0x333a 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x333e 401c adds r0, r0, #1",
+            "0x3340 0828 cmp r0, #8",
+            "0x3342 f7d3 blo #0x3334"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb2",
+          "compare": "0xacc0",
+          "instructions": [
+            "0xacb2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacb6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacba 7840 eors r0, r7",
+            "0xacbc 0862 str r0, [r1, #0x20]",
+            "0xacbe 5b1c adds r3, r3, #1",
+            "0xacc0 082b cmp r3, #8",
+            "0xacc2 f6d3 blo #0xacb2"
+          ]
+        },
+        {
+          "loop": "0xc630",
+          "compare": "0xc63c",
+          "instructions": [
+            "0xc630 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc634 7840 eors r0, r7",
+            "0xc636 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc63a 491c adds r1, r1, #1",
+            "0xc63c 0829 cmp r1, #8",
+            "0xc63e f7d3 blo #0xc630"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "label": "KLMAG2WE4A-A002.bin",
+      "sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "022",
+      "label": "KLMAG2WEMB-B031.bin",
+      "sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x214b8",
+          "compare": "0x214c4",
+          "instructions": [
+            "0x214b8 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x214bc 6e40 eors r6, r5",
+            "0x214be 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x214c2 401c adds r0, r0, #1",
+            "0x214c4 0828 cmp r0, #8",
+            "0x214c6 f7d3 blo #0x214b8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "label": "KLMAG2WEPD_Rev00.bin",
+      "sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "024",
+      "label": "KLMAG4FE4B-B002.bin",
+      "sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "025",
+      "label": "KLMAG4FE4B-B002_B12F2825.bin",
+      "sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "026",
+      "label": "KLMAG4FEAB-B002.bin",
+      "sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "027",
+      "label": "KLMAG4FEJA-A001.bin",
+      "sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "028",
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "029",
+      "label": "KLMAG4FEJA-A001_V2.bin",
+      "sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "030",
+      "label": "KLMAG4FEJA-A002.bin",
+      "sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "031",
+      "label": "KLMAG4FEJA-A003.bin",
+      "sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "032",
+      "label": "KLMBG4GE2A-A001.bin",
+      "sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "033",
+      "label": "KLMBG4GE2A-A001_90010000.bin",
+      "sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "034",
+      "label": "KLMBG4GEAC-B001.bin",
+      "sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "035",
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x2ffc",
+          "compare": "0x3008",
+          "instructions": [
+            "0x2ffc 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x3000 6e40 eors r6, r5",
+            "0x3002 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x3006 401c adds r0, r0, #1",
+            "0x3008 0828 cmp r0, #8",
+            "0x300a f7d3 blo #0x2ffc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "label": "KLMBG4WE4A-A001.bin",
+      "sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "037",
+      "label": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2ae",
+          "compare": "0x2bc",
+          "instructions": [
+            "0x2ae 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2b2 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2b6 7840 eors r0, r7",
+            "0x2b8 0862 str r0, [r1, #0x20]",
+            "0x2ba 5b1c adds r3, r3, #1",
+            "0x2bc 082b cmp r3, #8",
+            "0x2be f6d3 blo #0x2ae"
+          ]
+        },
+        {
+          "loop": "0x1c78",
+          "compare": "0x1c84",
+          "instructions": [
+            "0x1c78 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x1c7c 6e40 eors r6, r5",
+            "0x1c7e 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x1c82 401c adds r0, r0, #1",
+            "0x1c84 0828 cmp r0, #8",
+            "0x1c86 f7d3 blo #0x1c78"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "038",
+      "label": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2ae",
+          "compare": "0x2bc",
+          "instructions": [
+            "0x2ae 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2b2 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2b6 7840 eors r0, r7",
+            "0x2b8 0862 str r0, [r1, #0x20]",
+            "0x2ba 5b1c adds r3, r3, #1",
+            "0x2bc 082b cmp r3, #8",
+            "0x2be f6d3 blo #0x2ae"
+          ]
+        },
+        {
+          "loop": "0x29074",
+          "compare": "0x29080",
+          "instructions": [
+            "0x29074 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x29078 6e40 eors r6, r5",
+            "0x2907a 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x2907e 401c adds r0, r0, #1",
+            "0x29080 0828 cmp r0, #8",
+            "0x29082 f7d3 blo #0x29074"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "039",
+      "label": "KLMBG8FE4B-B001.bin",
+      "sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "040",
+      "label": "KLMBG8FE4B-B001_847F2A25.bin",
+      "sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "041",
+      "label": "KLMCG8GE4A-A001.bin",
+      "sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "042",
+      "label": "KLMCG8GE4A-A001_00000000.bin",
+      "sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "043",
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb6",
+          "compare": "0xacc4",
+          "instructions": [
+            "0xacb6 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacba 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacbe 7840 eors r0, r7",
+            "0xacc0 0862 str r0, [r1, #0x20]",
+            "0xacc2 5b1c adds r3, r3, #1",
+            "0xacc4 082b cmp r3, #8",
+            "0xacc6 f6d3 blo #0xacb6"
+          ]
+        },
+        {
+          "loop": "0xc63c",
+          "compare": "0xc648",
+          "instructions": [
+            "0xc63c 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc640 7840 eors r0, r7",
+            "0xc642 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc646 491c adds r1, r1, #1",
+            "0xc648 0829 cmp r1, #8",
+            "0xc64a f7d3 blo #0xc63c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "044",
+      "label": "KMDD60018M-B320_REV0.bin",
+      "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0x169ae",
+          "compare": "0x169bc",
+          "instructions": [
+            "0x169ae 01eb8307 add.w r7, r1, r3, lsl #2",
+            "0x169b2 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x169b6 5040 eors r0, r2",
+            "0x169b8 3862 str r0, [r7, #0x20]",
+            "0x169ba 5b1c adds r3, r3, #1",
+            "0x169bc 082b cmp r3, #8",
+            "0x169be f6d3 blo #0x169ae"
+          ]
+        },
+        {
+          "loop": "0x35a82",
+          "compare": "0x35a8e",
+          "instructions": [
+            "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]",
+            "0x35a86 7240 eors r2, r6",
+            "0x35a88 41f82020 str.w r2, [r1, r0, lsl #2]",
+            "0x35a8c 401c adds r0, r0, #1",
+            "0x35a8e 0828 cmp r0, #8",
+            "0x35a90 f7d3 blo #0x35a82"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "045",
+      "label": "KMDX60018M-B425_DX68MB",
+      "sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "046",
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0x197e",
+          "compare": "0x198c",
+          "instructions": [
+            "0x197e 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x1982 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x1986 7840 eors r0, r7",
+            "0x1988 0862 str r0, [r1, #0x20]",
+            "0x198a 5b1c adds r3, r3, #1",
+            "0x198c 082b cmp r3, #8",
+            "0x198e f6d3 blo #0x197e"
+          ]
+        },
+        {
+          "loop": "0x3308",
+          "compare": "0x3314",
+          "instructions": [
+            "0x3308 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0x330c 7840 eors r0, r7",
+            "0x330e 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0x3312 491c adds r1, r1, #1",
+            "0x3314 0829 cmp r1, #8",
+            "0x3316 f7d3 blo #0x3308"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "047",
+      "label": "KMF5X0005A-A210_038C1651.bin",
+      "sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "048",
+      "label": "KMF720012M-F722MB_B214_VPX0.bin",
+      "sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "049",
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x1a3e",
+          "compare": "0x1a4c",
+          "instructions": [
+            "0x1a3e 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x1a42 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x1a46 7840 eors r0, r7",
+            "0x1a48 0862 str r0, [r1, #0x20]",
+            "0x1a4a 5b1c adds r3, r3, #1",
+            "0x1a4c 082b cmp r3, #8",
+            "0x1a4e f6d3 blo #0x1a3e"
+          ]
+        },
+        {
+          "loop": "0x3498",
+          "compare": "0x34a4",
+          "instructions": [
+            "0x3498 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0x349c 7840 eors r0, r7",
+            "0x349e 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0x34a2 491c adds r1, r1, #1",
+            "0x34a4 0829 cmp r1, #8",
+            "0x34a6 f7d3 blo #0x3498"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "050",
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb6",
+          "compare": "0xacc4",
+          "instructions": [
+            "0xacb6 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacba 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacbe 7840 eors r0, r7",
+            "0xacc0 0862 str r0, [r1, #0x20]",
+            "0xacc2 5b1c adds r3, r3, #1",
+            "0xacc4 082b cmp r3, #8",
+            "0xacc6 f6d3 blo #0xacb6"
+          ]
+        },
+        {
+          "loop": "0xc640",
+          "compare": "0xc64c",
+          "instructions": [
+            "0xc640 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc644 7840 eors r0, r7",
+            "0xc646 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc64a 491c adds r1, r1, #1",
+            "0xc64c 0829 cmp r1, #8",
+            "0xc64e f7d3 blo #0xc640"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "051",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "052",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "053",
+      "label": "KMI2U000MA-B800.bin",
+      "sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "054",
+      "label": "KMI8U000MA-B605.bin",
+      "sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "055",
+      "label": "KMJ5U000WA-B409.bin",
+      "sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "056",
+      "label": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "057",
+      "label": "KMK2U000VM-B604.bin",
+      "sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "058",
+      "label": "KMK5W000VM-B312.bin",
+      "sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x305e",
+          "compare": "0x306a",
+          "instructions": [
+            "0x305e 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x3062 6e40 eors r6, r5",
+            "0x3064 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x3068 401c adds r0, r0, #1",
+            "0x306a 0828 cmp r0, #8",
+            "0x306c f7d3 blo #0x305e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "059",
+      "label": "KMK5X000VM-B314.bin",
+      "sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "060",
+      "label": "KMK5X000YM-B314.bin",
+      "sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "061",
+      "label": "KMK8U000VM-B410.bin",
+      "sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "062",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x214b8",
+          "compare": "0x214c4",
+          "instructions": [
+            "0x214b8 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x214bc 6e40 eors r6, r5",
+            "0x214be 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x214c2 401c adds r0, r0, #1",
+            "0x214c4 0828 cmp r0, #8",
+            "0x214c6 f7d3 blo #0x214b8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "063",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x214b4",
+          "compare": "0x214c0",
+          "instructions": [
+            "0x214b4 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x214b8 6e40 eors r6, r5",
+            "0x214ba 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x214be 401c adds r0, r0, #1",
+            "0x214c0 0828 cmp r0, #8",
+            "0x214c2 f7d3 blo #0x214b4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "064",
+      "label": "KMKTS000VM-B604.bin",
+      "sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "065",
+      "label": "KMKUS000VM-B410.bin",
+      "sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "066",
+      "label": "KMKZS000VM-BA04.bin",
+      "sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "067",
+      "label": "KML5U000HM-B505.bin",
+      "sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "068",
+      "label": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x2152c",
+          "compare": "0x21538",
+          "instructions": [
+            "0x2152c 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x21530 6e40 eors r6, r5",
+            "0x21532 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x21536 401c adds r0, r0, #1",
+            "0x21538 0828 cmp r0, #8",
+            "0x2153a f7d3 blo #0x2152c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "069",
+      "label": "KMN5W000ZM-B207.bin",
+      "sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x305e",
+          "compare": "0x306a",
+          "instructions": [
+            "0x305e 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x3062 6e40 eors r6, r5",
+            "0x3064 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x3068 401c adds r0, r0, #1",
+            "0x306a 0828 cmp r0, #8",
+            "0x306c f7d3 blo #0x305e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "070",
+      "label": "KMN9W000RM-B203.bin",
+      "sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x29e2",
+          "compare": "0x29ee",
+          "instructions": [
+            "0x29e2 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x29e6 6e40 eors r6, r5",
+            "0x29e8 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x29ec 401c adds r0, r0, #1",
+            "0x29ee 0828 cmp r0, #8",
+            "0x29f0 f7d3 blo #0x29e2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "071",
+      "label": "KMNJS000ZM-B205.bin",
+      "sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "072",
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb2",
+          "compare": "0xacc0",
+          "instructions": [
+            "0xacb2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacb6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacba 7840 eors r0, r7",
+            "0xacbc 0862 str r0, [r1, #0x20]",
+            "0xacbe 5b1c adds r3, r3, #1",
+            "0xacc0 082b cmp r3, #8",
+            "0xacc2 f6d3 blo #0xacb2"
+          ]
+        },
+        {
+          "loop": "0xc6b8",
+          "compare": "0xc6c4",
+          "instructions": [
+            "0xc6b8 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc6bc 7840 eors r0, r7",
+            "0xc6be 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc6c2 491c adds r1, r1, #1",
+            "0xc6c4 0829 cmp r1, #8",
+            "0xc6c6 f7d3 blo #0xc6b8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "073",
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacc2",
+          "compare": "0xacd0",
+          "instructions": [
+            "0xacc2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacc6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacca 7840 eors r0, r7",
+            "0xaccc 0862 str r0, [r1, #0x20]",
+            "0xacce 5b1c adds r3, r3, #1",
+            "0xacd0 082b cmp r3, #8",
+            "0xacd2 f6d3 blo #0xacc2"
+          ]
+        },
+        {
+          "loop": "0xc6e8",
+          "compare": "0xc6f4",
+          "instructions": [
+            "0xc6e8 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc6ec 7840 eors r0, r7",
+            "0xc6ee 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc6f2 491c adds r1, r1, #1",
+            "0xc6f4 0829 cmp r1, #8",
+            "0xc6f6 f7d3 blo #0xc6e8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "074",
+      "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "075",
+      "label": "KMQ820013M-B419_16GB@BGA221.bin",
+      "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "076",
+      "label": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x214b4",
+          "compare": "0x214c0",
+          "instructions": [
+            "0x214b4 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x214b8 6e40 eors r6, r5",
+            "0x214ba 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x214be 401c adds r0, r0, #1",
+            "0x214c0 0828 cmp r0, #8",
+            "0x214c2 f7d3 blo #0x214b4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "077",
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb2",
+          "compare": "0xacc0",
+          "instructions": [
+            "0xacb2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacb6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacba 7840 eors r0, r7",
+            "0xacbc 0862 str r0, [r1, #0x20]",
+            "0xacbe 5b1c adds r3, r3, #1",
+            "0xacc0 082b cmp r3, #8",
+            "0xacc2 f6d3 blo #0xacb2"
+          ]
+        },
+        {
+          "loop": "0xc6bc",
+          "compare": "0xc6c8",
+          "instructions": [
+            "0xc6bc 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc6c0 7840 eors r0, r7",
+            "0xc6c2 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc6c6 491c adds r1, r1, #1",
+            "0xc6c8 0829 cmp r1, #8",
+            "0xc6ca f7d3 blo #0xc6bc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "078",
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "known_handler": true,
+      "candidates": [
+        {
+          "loop": "0xacb6",
+          "compare": "0xacc4",
+          "instructions": [
+            "0xacb6 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0xacba 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0xacbe 7840 eors r0, r7",
+            "0xacc0 0862 str r0, [r1, #0x20]",
+            "0xacc2 5b1c adds r3, r3, #1",
+            "0xacc4 082b cmp r3, #8",
+            "0xacc6 f6d3 blo #0xacb6"
+          ]
+        },
+        {
+          "loop": "0xc63c",
+          "compare": "0xc648",
+          "instructions": [
+            "0xc63c 53f82100 ldr.w r0, [r3, r1, lsl #2]",
+            "0xc640 7840 eors r0, r7",
+            "0xc642 45f82100 str.w r0, [r5, r1, lsl #2]",
+            "0xc646 491c adds r1, r1, #1",
+            "0xc648 0829 cmp r1, #8",
+            "0xc64a f7d3 blo #0xc63c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "079",
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "080",
+      "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2be",
+          "compare": "0x2cc",
+          "instructions": [
+            "0x2be 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2c2 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2c6 7840 eors r0, r7",
+            "0x2c8 0862 str r0, [r1, #0x20]",
+            "0x2ca 5b1c adds r3, r3, #1",
+            "0x2cc 082b cmp r3, #8",
+            "0x2ce f6d3 blo #0x2be"
+          ]
+        },
+        {
+          "loop": "0x1d58",
+          "compare": "0x1d64",
+          "instructions": [
+            "0x1d58 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x1d5c 6e40 eors r6, r5",
+            "0x1d5e 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x1d62 401c adds r0, r0, #1",
+            "0x1d64 0828 cmp r0, #8",
+            "0x1d66 f7d3 blo #0x1d58"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "081",
+      "label": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2ae",
+          "compare": "0x2bc",
+          "instructions": [
+            "0x2ae 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2b2 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2b6 7840 eors r0, r7",
+            "0x2b8 0862 str r0, [r1, #0x20]",
+            "0x2ba 5b1c adds r3, r3, #1",
+            "0x2bc 082b cmp r3, #8",
+            "0x2be f6d3 blo #0x2ae"
+          ]
+        },
+        {
+          "loop": "0x1c78",
+          "compare": "0x1c84",
+          "instructions": [
+            "0x1c78 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x1c7c 6e40 eors r6, r5",
+            "0x1c7e 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x1c82 401c adds r0, r0, #1",
+            "0x1c84 0828 cmp r0, #8",
+            "0x1c86 f7d3 blo #0x1c78"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "082",
+      "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2ae",
+          "compare": "0x2bc",
+          "instructions": [
+            "0x2ae 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2b2 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2b6 7840 eors r0, r7",
+            "0x2b8 0862 str r0, [r1, #0x20]",
+            "0x2ba 5b1c adds r3, r3, #1",
+            "0x2bc 082b cmp r3, #8",
+            "0x2be f6d3 blo #0x2ae"
+          ]
+        },
+        {
+          "loop": "0x1c78",
+          "compare": "0x1c84",
+          "instructions": [
+            "0x1c78 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x1c7c 6e40 eors r6, r5",
+            "0x1c7e 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x1c82 401c adds r0, r0, #1",
+            "0x1c84 0828 cmp r0, #8",
+            "0x1c86 f7d3 blo #0x1c78"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "083",
+      "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x25a",
+          "compare": "0x268",
+          "instructions": [
+            "0x25a 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x25e 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x262 7840 eors r0, r7",
+            "0x264 0862 str r0, [r1, #0x20]",
+            "0x266 5b1c adds r3, r3, #1",
+            "0x268 082b cmp r3, #8",
+            "0x26a f6d3 blo #0x25a"
+          ]
+        },
+        {
+          "loop": "0x214b4",
+          "compare": "0x214c0",
+          "instructions": [
+            "0x214b4 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x214b8 6e40 eors r6, r5",
+            "0x214ba 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x214be 401c adds r0, r0, #1",
+            "0x214c0 0828 cmp r0, #8",
+            "0x214c2 f7d3 blo #0x214b4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "084",
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x2ffc",
+          "compare": "0x3008",
+          "instructions": [
+            "0x2ffc 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x3000 6e40 eors r6, r5",
+            "0x3002 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x3006 401c adds r0, r0, #1",
+            "0x3008 0828 cmp r0, #8",
+            "0x300a f7d3 blo #0x2ffc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "085",
+      "label": "KMV3U000LM-B304.bin",
+      "sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "086",
+      "label": "KMV3W000LM-B310.bin",
+      "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "087",
+      "label": "KMVTU000LM-B503.bin",
+      "sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "088",
+      "label": "KMVYL000LM-B503.bin",
+      "sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "089",
+      "label": "KLM4G1FEAC-B031.bin",
+      "sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90",
+      "known_handler": false,
+      "candidates": [
+        {
+          "loop": "0x2a2",
+          "compare": "0x2b0",
+          "instructions": [
+            "0x2a2 02eb8301 add.w r1, r2, r3, lsl #2",
+            "0x2a6 54f82300 ldr.w r0, [r4, r3, lsl #2]",
+            "0x2aa 7840 eors r0, r7",
+            "0x2ac 0862 str r0, [r1, #0x20]",
+            "0x2ae 5b1c adds r3, r3, #1",
+            "0x2b0 082b cmp r3, #8",
+            "0x2b2 f6d3 blo #0x2a2"
+          ]
+        },
+        {
+          "loop": "0x2fb8",
+          "compare": "0x2fc4",
+          "instructions": [
+            "0x2fb8 53f82060 ldr.w r6, [r3, r0, lsl #2]",
+            "0x2fbc 6e40 eors r6, r5",
+            "0x2fbe 42f82060 str.w r6, [r2, r0, lsl #2]",
+            "0x2fc2 401c adds r0, r0, #1",
+            "0x2fc4 0828 cmp r0, #8",
+            "0x2fc6 f7d3 blo #0x2fb8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "090",
+      "label": "KLM4G1FEPD-B031.bin",
+      "sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "091",
+      "label": "KLM8G1WE4A-A001_rev0A.bin",
+      "sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "092",
+      "label": "KMFJ20005A-B213.bin",
+      "sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "093",
+      "label": "KMR310001M-B611_1EAAD24F.bin",
+      "sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b",
+      "known_handler": false,
+      "candidates": []
+    },
+    {
+      "id": "094",
+      "label": "KMR820001M-B609_9750711F.bin",
+      "sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b",
+      "known_handler": false,
+      "candidates": []
+    }
+  ],
+  "limitations": [
+    "Eight-word XOR/store shape is a candidate only; callers, request type, key context and save target must be established."
+  ]
+}

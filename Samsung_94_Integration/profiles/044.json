@@ -1,0 +1,225 @@
+{
+  "id": "044",
+  "label": "KMDD60018M-B320_REV0.bin",
+  "file": "originals/044_KMDD60018M-B320_REV0.bin",
+  "bytes": 260112,
+  "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "payload_sha256": "6be893382de706b5e11068ce0f1ded022c7cc118298bc070dae6ade0d8414c48",
+  "comparison_payload_bytes": 260096,
+  "tail_bytes": 16,
+  "format_marker": "unresolved",
+  "group": "plan_only",
+  "priority": "P1",
+  "aliases": [
+    {
+      "name": "KMDD60018M-B320_REV0.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMDD60018M-B320_REV0.bin",
+      "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f"
+    },
+    {
+      "name": "KMDH6001DA-B422_REV0.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMDD60018M-B320_REV0.bin",
+      "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f"
+    }
+  ],
+  "historical_status": "plan_only",
+  "rpmb_family": "C",
+  "rpmb_ram_evidence": {
+    "label": "KMDD60018M-B320_REV0.bin",
+    "family": "C",
+    "key_loop": "0x35a86",
+    "key_reject_branch": "0x35de8",
+    "counter_check": "0x35e22",
+    "handler_start": "0x35a5c",
+    "save_call": "0x35a96",
+    "context_pointer": "0x20013bc0",
+    "request_offset": "0xc0",
+    "original_loop": "PASS: 8 words XOR copied; key-present=1; counter unchanged; stopped BEFORE save",
+    "reset_loop": "PASS: key-present=0, all 32 key bytes=0, RAM counter=0; stopped BEFORE original save; validation bypassed for loop test",
+    "original_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 1
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "reset_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 0
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "full_handler": [
+      {
+        "bank": 0,
+        "result": "PASS",
+        "entry": "0x35a5c",
+        "stopped_before_save": "0x35a96",
+        "neighbor_and_request_bytes_preserved": true
+      },
+      {
+        "bank": 1,
+        "result": "PASS",
+        "entry": "0x35a5c",
+        "stopped_before_save": "0x35a96",
+        "neighbor_and_request_bytes_preserved": true
+      },
+      {
+        "bank": 2,
+        "result": "PASS",
+        "entry": "0x35a5c",
+        "stopped_before_save": "0x35a96",
+        "neighbor_and_request_bytes_preserved": true
+      },
+      {
+        "bank": 3,
+        "result": "PASS",
+        "entry": "0x35a5c",
+        "stopped_before_save": "0x35a96",
+        "neighbor_and_request_bytes_preserved": true
+      }
+    ],
+    "patches": [
+      {
+        "offset": "0x35de8",
+        "old": "eab9",
+        "new": "00bf",
+        "before": [
+          "0x35de8 eab9 cbnz r2, #0x35e26"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0x35a80",
+        "old": "7f4e",
+        "new": "0026",
+        "before": [
+          "0x35a80 7f4e ldr r6, [pc, #0x1fc]"
+        ],
+        "after": [
+          "0x0 0026 movs r6, #0"
+        ]
+      },
+      {
+        "offset": "0x35a82",
+        "old": "55f82020",
+        "new": "00225a62",
+        "before": [
+          "0x35a82 55f82020 ldr.w r2, [r5, r0, lsl #2]"
+        ],
+        "after": [
+          "0x0 0022 movs r2, #0",
+          "0x2 5a62 str r2, [r3, #0x24]"
+        ]
+      },
+      {
+        "offset": "0x35a92",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0x35a92 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "backend_executed": false
+  },
+  "cid_evidence": {
+    "label": "KMDD60018M-B320_REV0.bin",
+    "payload_sha256": "6be893382de706b5e11068ce0f1ded022c7cc118298bc070dae6ade0d8414c48",
+    "constants": {
+      "vendor62": [],
+      "cid_unlock": []
+    },
+    "literal_references": [],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [
+    {
+      "kind": "plan",
+      "file": "candidates/044_KMDD60018M-B320_REV0.nonzero.plan.json",
+      "sha256": "ed0c1ead1a1e903e92d45d7837e43617611419d7252876b77c6877575338178c"
+    }
+  ],
+  "blockers": [
+    "Container/checksum/load profile unresolved; byte patch plan only",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": true,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "PASS"
+  }
+}

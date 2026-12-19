@@ -1,0 +1,41 @@
+{
+  "status": "OFFLINE VERIFIED; NOT INSTALLED; HARDWARE BEHAVIOR UNKNOWN",
+  "original": {
+    "version": "0xf0480127",
+    "blocks": 942,
+    "base": "0x8005000",
+    "end": "0x803fe00",
+    "all_block_crcs_valid": true,
+    "source_sha256": "8e18ea5d769bb7375620a84f8c2a8269cd7ef485550cee0325819832e45ff437"
+  },
+  "candidate": {
+    "version": "0xf0480127",
+    "blocks": 942,
+    "base": "0x8005000",
+    "end": "0x803fe00",
+    "all_block_crcs_valid": true,
+    "source_sha256": "6851906abda3acc6fffbc16d28652e65452133e0a9a42b855c72f9645afa0041"
+  },
+  "patch_address": "0x801ee8e",
+  "file_offset": "0x19e8e",
+  "before_hex": "83c71185",
+  "after_hex": "93071000",
+  "before_instruction": "lbu a5,-0x7af(gp)",
+  "after_instruction": "addi a5,zero,1",
+  "changed_image_bytes": 4,
+  "changed_update_records": [
+    414
+  ],
+  "unmodified_encode_byte_exact": true,
+  "candidate_decode_roundtrip": true,
+  "all_record_crcs_valid": true,
+  "candidate_image_sha256": "d5e549559a6a791a588dfbbe477fe6e431d281966e49448544d482e23826f821",
+  "candidate_update_sha256": "6851906abda3acc6fffbc16d28652e65452133e0a9a42b855c72f9645afa0041",
+  "behavior": "eMMC init ignores the adapter authorization byte at 0x200000e9. E0 authentication and its status remain unchanged.",
+  "limitations": [
+    "Does not make Xgpro accept a failed E0 adapter check.",
+    "Does not demonstrate operation without the crypto chip or remove any other checks.",
+    "Bootloader acceptance, compatibility with installed firmware, and recovery are unverified.",
+    "Only the init-gate instruction is patched; no clock patch is included."
+  ]
+}

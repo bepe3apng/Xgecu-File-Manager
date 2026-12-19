@@ -1,0 +1,192 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PASS_STAGED_OVL2_SCALAR_GATE",
+  "entry": "0x70876",
+  "state_address": "0x60050",
+  "candidate_tokens": [
+    "0xef50",
+    "0xcced82"
+  ],
+  "case_count": 12,
+  "cases": [
+    {
+      "token": "0xef50",
+      "initial_state": "0x0",
+      "final_state": "0x1",
+      "gate_set_branch": true,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x708fe",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef50",
+      "initial_state": "0x2",
+      "final_state": "0x3",
+      "gate_set_branch": true,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x708fe",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef50",
+      "initial_state": "0x8",
+      "final_state": "0x8",
+      "gate_set_branch": false,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef50",
+      "initial_state": "0x40",
+      "final_state": "0x41",
+      "gate_set_branch": true,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x708fe",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xcced82",
+      "initial_state": "0x0",
+      "final_state": "0x1",
+      "gate_set_branch": true,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x708fe",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xcced82",
+      "initial_state": "0x2",
+      "final_state": "0x3",
+      "gate_set_branch": true,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x708fe",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xcced82",
+      "initial_state": "0x8",
+      "final_state": "0x8",
+      "gate_set_branch": false,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xcced82",
+      "initial_state": "0x40",
+      "final_state": "0x41",
+      "gate_set_branch": true,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x708fe",
+        "0x70afc",
+        "0x4b07c",
+        "0x4b084",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef51",
+      "initial_state": "0x0",
+      "final_state": "0x0",
+      "gate_set_branch": false,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef51",
+      "initial_state": "0x2",
+      "final_state": "0x2",
+      "gate_set_branch": false,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef51",
+      "initial_state": "0x8",
+      "final_state": "0x8",
+      "gate_set_branch": false,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "token": "0xef51",
+      "initial_state": "0x40",
+      "final_state": "0x40",
+      "gate_set_branch": false,
+      "trace": [
+        "0x70876",
+        "0x4b07c",
+        "0x70bee"
+      ],
+      "command_table_unchanged": true
+    }
+  ],
+  "hardware_operations": false,
+  "helper_stubs": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "full_dispatch_verified": false,
+  "limits": [
+    "Original boot scatter executes before main/part2/OVL2 bytes are manually staged. No continuous storage loading is verified.",
+    "Scalar decoder is invoked directly with synthetic state and RAM; its caller and request transport are not verified.",
+    "Gate branch calls actual getter/setter and sets bit 0. CID dispatch, controller completion and persistence remain unresolved."
+  ]
+}

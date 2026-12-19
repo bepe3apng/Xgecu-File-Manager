@@ -1,0 +1,83 @@
+{
+  "id": "079",
+  "model": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+  "source": "work\\originals\\079_KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+  "source_sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+  "patched_sha256": "203c27e4d0a2b78b4df619c484f976c58f3fc83b8b84a4c5ad3f2ada099eaee4",
+  "container_bytes": 143376,
+  "payload_bytes": 143360,
+  "tail_bytes": 16,
+  "status": "experimental_offline_only",
+  "hardware_ready": false,
+  "persistence_verified": false,
+  "edits": [
+    {
+      "offset": "0x20bb4",
+      "old": "09d0",
+      "new": "00bf"
+    },
+    {
+      "offset": "0x22ffc",
+      "old": "c30470f3",
+      "new": "daf50ff3"
+    }
+  ],
+  "checks": {
+    "source_sha256": true,
+    "original_checksum": true,
+    "patched_checksum": true,
+    "tail_preserved": true,
+    "bounded_gate_cases": [
+      {
+        "state": "0x0",
+        "original_next": "0x20bca",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x1",
+        "original_next": "0x20bca",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x2",
+        "original_next": "0x20bca",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x8",
+        "original_next": "0x20bca",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x80",
+        "original_next": "0x20bb6",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x100",
+        "original_next": "0x20bb6",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x180",
+        "original_next": "0x20bb6",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0x200",
+        "original_next": "0x20bca",
+        "patched_next": "0x20bb6"
+      },
+      {
+        "state": "0xffffffff",
+        "original_next": "0x20bb6",
+        "patched_next": "0x20bb6"
+      }
+    ]
+  },
+  "limitations": [
+    "Executed only TST/BEQ or TST/NOP in file coordinates.",
+    "No full dispatcher, validator, backend or transport execution for this adaptation.",
+    "No proof of CID write, RPMB reset, key preservation or persistence."
+  ]
+}

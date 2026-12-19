@@ -1,0 +1,34 @@
+{
+  "status": "INSTALLED; STOCK XGPRO ANALYSIS PASSED WITH PIN DETECT ENABLED",
+  "hook": "0x2e936",
+  "stub": "0x2bc60",
+  "checks": 112,
+  "update_sha256": "5d4b8af8e8907a4d6ae44b727f48944fe09f6a7028d208d0ba657869c48333fd",
+  "image_sha256": "a7e2ca8d6046bdec99defa9130722c246ced50489de0204436a1800d00292a05",
+  "candidate": {
+    "version": "0xf0480127",
+    "blocks": 942,
+    "base": "0x8005000",
+    "end": "0x803fe00",
+    "all_block_crcs_valid": true,
+    "source_sha256": "5d4b8af8e8907a4d6ae44b727f48944fe09f6a7028d208d0ba657869c48333fd"
+  },
+  "scope": "Only index 40 (ISP1/SCL) returns 1 in eMMC 3E01 scan; other indices use original GPIO reader. V3 E0 behavior retained.",
+  "installed_file": "F:\\XGecu_prog\\emmc_continue\\firmware_candidates\\UpdateT48_t48_bga153_ISP1_V4.dat",
+  "crypto_disconnected_per_user": true,
+  "stock_xgpro_version": "13.16",
+  "stock_process_pid": 13684,
+  "stock_exe_unmodified": true,
+  "stock_process_memory_patched": false,
+  "pin_detect": true,
+  "hardware_result": "Adapter OK; Pin Detected Passed; init/CID/CSD/ECSD success; analysis section 6 reached",
+  "evidence": [
+    "reverse/t48_install_20261031_135307.jsonl",
+    "reverse/stock_xgpro_v4_pindetect_20261031_135338.json"
+  ],
+  "not_tested": [
+    "Bulk User Area read with V4",
+    "eMMC writes and erases",
+    "Physical fault injection on remaining contacts"
+  ]
+}

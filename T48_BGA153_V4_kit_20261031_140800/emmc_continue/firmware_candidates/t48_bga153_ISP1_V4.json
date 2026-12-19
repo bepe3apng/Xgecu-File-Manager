@@ -1,0 +1,17 @@
+{
+  "status": "OFFLINE VERIFIED; NOT INSTALLED",
+  "hook": "0x2e936",
+  "stub": "0x2bc60",
+  "checks": 112,
+  "update_sha256": "5d4b8af8e8907a4d6ae44b727f48944fe09f6a7028d208d0ba657869c48333fd",
+  "image_sha256": "a7e2ca8d6046bdec99defa9130722c246ced50489de0204436a1800d00292a05",
+  "candidate": {
+    "version": "0xf0480127",
+    "blocks": 942,
+    "base": "0x8005000",
+    "end": "0x803fe00",
+    "all_block_crcs_valid": true,
+    "source_sha256": "5d4b8af8e8907a4d6ae44b727f48944fe09f6a7028d208d0ba657869c48333fd"
+  },
+  "scope": "Only index 40 (ISP1/SCL) returns 1 in eMMC 3E01 scan; other indices use original GPIO reader. V3 E0 behavior retained."
+}

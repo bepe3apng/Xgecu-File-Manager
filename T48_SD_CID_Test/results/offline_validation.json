@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-16T17:10:01.248466+00:00",
+  "python": "3.11.6",
+  "command": "python -B test_offline.py",
+  "result": "PASS",
+  "tests": 7,
+  "hardware_tested": false,
+  "scope": "CRC7 SD vectors, CID validation/serial, packet fields, status limitations, preparation gate, offline CLI/capture",
+  "hardware_cid_writer_included": false
+}

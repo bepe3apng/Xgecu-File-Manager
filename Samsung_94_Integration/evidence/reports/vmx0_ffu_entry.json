@@ -1,0 +1,128 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "mode_handler": "0x41ab2",
+  "mode_caller": "0x425b8",
+  "cases": [
+    {
+      "supported": 1,
+      "initial_mode": 0,
+      "requested_mode": 1,
+      "accepted": true,
+      "final_mode": 1,
+      "callbacks": {
+        "0x44": "0x410c3",
+        "0x48": "0x410c3",
+        "0x60": "0x410a1",
+        "0x64": "0x410a1"
+      },
+      "routes": [
+        {
+          "argument": "0xc7810000",
+          "target": "0x44a6e"
+        },
+        {
+          "argument": "0x10000",
+          "target": "0x44a6e"
+        },
+        {
+          "argument": "0xffff",
+          "target": "0x40c00"
+        }
+      ],
+      "substitutions": [
+        "0x5b1ec",
+        "0x5adfc",
+        "0x5b1ec",
+        "0x5adfc",
+        "0x5b1ec",
+        "0x5adfc"
+      ]
+    },
+    {
+      "supported": 0,
+      "initial_mode": 0,
+      "requested_mode": 1,
+      "accepted": false,
+      "final_mode": 0,
+      "callbacks": {
+        "0x44": "0x0",
+        "0x48": "0x0",
+        "0x60": "0x0",
+        "0x64": "0x0"
+      },
+      "routes": [],
+      "substitutions": []
+    },
+    {
+      "supported": 1,
+      "initial_mode": 1,
+      "requested_mode": 1,
+      "accepted": false,
+      "final_mode": 1,
+      "callbacks": {
+        "0x44": "0x0",
+        "0x48": "0x0",
+        "0x60": "0x0",
+        "0x64": "0x0"
+      },
+      "routes": [],
+      "substitutions": []
+    },
+    {
+      "supported": 1,
+      "initial_mode": 0,
+      "requested_mode": 2,
+      "accepted": true,
+      "final_mode": 2,
+      "callbacks": {
+        "0x44": "0x4114b",
+        "0x48": "0x4114b",
+        "0x60": "0x41115",
+        "0x64": "0x41115"
+      },
+      "routes": [],
+      "substitutions": []
+    },
+    {
+      "supported": 1,
+      "initial_mode": 0,
+      "requested_mode": 3,
+      "accepted": false,
+      "final_mode": 0,
+      "callbacks": {
+        "0x44": "0x0",
+        "0x48": "0x0",
+        "0x60": "0x0",
+        "0x64": "0x0"
+      },
+      "routes": [],
+      "substitutions": []
+    },
+    {
+      "supported": 1,
+      "initial_mode": 1,
+      "requested_mode": 0,
+      "accepted": true,
+      "final_mode": 0,
+      "callbacks": {
+        "0x44": "0x40e29",
+        "0x48": "0x40e29",
+        "0x60": "0x40c01",
+        "0x64": "0x40c01"
+      },
+      "routes": [],
+      "substitutions": [
+        "0x5b1ec",
+        "0x5adfc"
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "EXT_CSD pointer, support/mode bytes and MMIO are synthetic.",
+    "Capacity helpers 0x5b1ec and 0x5adfc are substituted for mode exit/write routing.",
+    "Stops at validator entry or normal write entry; does not execute USB, installation or NAND completion.",
+    "Command argument 0xc7810000 satisfies the validator mask; complete host transport remains unverified."
+  ]
+}

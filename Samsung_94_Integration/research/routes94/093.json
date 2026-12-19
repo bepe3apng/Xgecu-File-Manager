@@ -1,0 +1,18 @@
+{
+  "id": "093",
+  "label": "KMR310001M-B611_1EAAD24F.bin",
+  "sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b",
+  "format_marker": "VNC0",
+  "bytes": 258096,
+  "header": "bebabeba564e43300e0000000000910019093405000000000500000001000000",
+  "entropy_first64k": 6.985,
+  "entropy_payload": 7.8481,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "id": "077",
+  "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+  "file": "originals/077_KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+  "bytes": 258064,
+  "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+  "payload_sha256": "8812a1c6b2964cb83fabf0b0e0f854b4d0168228716b7b30f39dda49018b5e0f",
+  "comparison_payload_bytes": 258048,
+  "tail_bytes": 16,
+  "format_marker": "VNC0",
+  "group": "native_bin",
+  "priority": "P1",
+  "aliases": [
+    {
+      "name": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086"
+    },
+    {
+      "name": "KMQN10006M-B318.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "source_sha256": "60fca7a2c2911738d623912b66c82194a5fe78686545d306acc75a2dd518afd1"
+    }
+  ],
+  "historical_status": "experimental_bin",
+  "rpmb_family": "D",
+  "rpmb_ram_evidence": {
+    "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+    "family": "D",
+    "key_loop": "0xc6c0",
+    "key_reject_branch": "0xc72e",
+    "counter_check": "0xc762",
+    "handler_start": "0xc6a4",
+    "save_call": "0xc6d0",
+    "context_pointer": "0x672d8",
+    "request_offset": "0x28",
+    "original_loop": "PASS: 8 words XOR copied; key-present=1; counter unchanged; stopped BEFORE save",
+    "reset_loop": "PASS: key-present=0, all 32 key bytes=0, RAM counter=0; stopped BEFORE original save; validation bypassed for loop test",
+    "original_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 1
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "reset_validation": [
+      {
+        "case": "clean",
+        "result": 0
+      },
+      {
+        "case": "key_set",
+        "result": 0
+      },
+      {
+        "case": "counter_nonzero",
+        "result": 1
+      },
+      {
+        "case": "field_1f4",
+        "result": 1
+      },
+      {
+        "case": "field_1f8",
+        "result": 1
+      },
+      {
+        "case": "field_1fa",
+        "result": 1
+      },
+      {
+        "case": "field_1fc",
+        "result": 1
+      }
+    ],
+    "validation_variant": "legacy CMP/BEQ, r6 context, r7 result",
+    "full_handler": [
+      {
+        "bank": 0,
+        "result": "PASS",
+        "entry": "0xc6a4",
+        "stopped_before_save": "0xc6d0",
+        "neighbor_and_request_bytes_preserved": true
+      }
+    ],
+    "patches": [
+      {
+        "offset": "0xc72e",
+        "old": "1ad0",
+        "new": "00bf",
+        "before": [
+          "0xc72e 1ad0 beq #0xc766"
+        ],
+        "after": [
+          "0x0 00bf nop "
+        ]
+      },
+      {
+        "offset": "0xc6b8",
+        "old": "df4f",
+        "new": "0027",
+        "before": [
+          "0xc6b8 df4f ldr r7, [pc, #0x37c]"
+        ],
+        "after": [
+          "0x0 0027 movs r7, #0"
+        ]
+      },
+      {
+        "offset": "0xc6bc",
+        "old": "53f82100",
+        "new": "00205062",
+        "before": [
+          "0xc6bc 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0",
+          "0x2 5062 str r0, [r2, #0x24]"
+        ]
+      },
+      {
+        "offset": "0xc6cc",
+        "old": "0120",
+        "new": "0020",
+        "before": [
+          "0xc6cc 0120 movs r0, #1"
+        ],
+        "after": [
+          "0x0 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "backend_executed": false
+  },
+  "cid_evidence": {
+    "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+    "payload_sha256": "8812a1c6b2964cb83fabf0b0e0f854b4d0168228716b7b30f39dda49018b5e0f",
+    "constants": {
+      "vendor62": [
+        "0x3c120"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x3c120",
+        "xref": "0x3bf8e",
+        "listing": [
+          "0x3bf7e 664c ldr r4, [pc, #0x198]",
+          "0x3bf80 d0f7d2f9 bl #0xc328",
+          "0x3bf84 6549 ldr r1, [pc, #0x194]",
+          "0x3bf86 ca6d ldr r2, [r1, #0x5c]",
+          "0x3bf88 12f4c07f tst.w r2, #0x180",
+          "0x3bf8c 0ad0 beq #0x3bfa4",
+          "0x3bf8e 644a ldr r2, [pc, #0x190]",
+          "0x3bf90 6868 ldr r0, [r5, #4]",
+          "0x3bf92 a4f50975 sub.w r5, r4, #0x224",
+          "0x3bf96 4ff6ff76 movw r6, #0xffff",
+          "0x3bf9a 9042 cmp r0, r2",
+          "0x3bf9c 24d1 bne #0x3bfe8",
+          "0x3bf9e 2869 ldr r0, [r5, #0x10]",
+          "0x3bfa0 28b1 cbz r0, #0x3bfae",
+          "0x3bfa2 1de0 b #0x3bfe0",
+          "0x3bfa4 bde8f041 pop.w {r4, r5, r6, r7, r8, lr}",
+          "0x3bfa8 0c20 movs r0, #0xc",
+          "0x3bfaa d0f7f6ba b.w #0xc59a",
+          "0x3bfae 0868 ldr r0, [r1]",
+          "0x3bfb0 4868 ldr r0, [r1, #4]",
+          "0x3bfb2 8a68 ldr r2, [r1, #8]",
+          "0x3bfb4 ca68 ldr r2, [r1, #0xc]",
+          "0x3bfb6 2060 str r0, [r4]",
+          "0x3bfb8 486a ldr r0, [r1, #0x24]",
+          "0x3bfba 5a4f ldr r7, [pc, #0x168]",
+          "0x3bfbc a060 str r0, [r4, #8]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x3bfa4"
+          },
+          {
+            "state": "0x80",
+            "next": "0x3bf8e"
+          },
+          {
+            "state": "0x100",
+            "next": "0x3bf8e"
+          },
+          {
+            "state": "0x180",
+            "next": "0x3bf8e"
+          },
+          {
+            "state": "0x400",
+            "next": "0x3bfa4"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [
+    {
+      "kind": "plan",
+      "file": "candidates/077_KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.nonzero.plan.json",
+      "sha256": "9e9e304d21042f31ef4ba5b3967214ad66bb81de839336416a1a51fa71b4f416"
+    },
+    {
+      "kind": "file",
+      "file": "candidates/077_KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.rpmb_nonzero.experimental.native.bin",
+      "sha256": "4d072a6d53f38e73880dc1f05e7120aac5ffc3798a964393a300e895376dac6d"
+    },
+    {
+      "kind": "stock_file",
+      "file": "candidates/077_KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.stock.native.bin",
+      "sha256": "8812a1c6b2964cb83fabf0b0e0f854b4d0168228716b7b30f39dda49018b5e0f"
+    }
+  ],
+  "blockers": [
+    "Постоянное сохранение и транспорт загрузки не подтверждены.",
+    "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": true,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "PASS"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "051",
+  "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+  "sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+  "format_marker": "VPX0",
+  "bytes": 258064,
+  "header": "bebabeba56505830070000000100920008090819000001000100000001000000",
+  "entropy_first64k": 7.6013,
+  "entropy_payload": 7.9461,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "summary": {
+    "images": 94,
+    "with_literal_load_candidates": 77,
+    "with_known_rpmb_handler": 10,
+    "hardware_operations": false
+  },
+  "images": [
+    {
+      "id": "001",
+      "label": "KLM4G1FE3B-B001.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.8639,
+      "rpmb_handler": null
+    },
+    {
+      "id": "002",
+      "label": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.8751,
+      "rpmb_handler": null
+    },
+    {
+      "id": "003",
+      "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "format_marker": "VHX1",
+      "entropy_payload": 5.1387,
+      "rpmb_handler": null
+    },
+    {
+      "id": "004",
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.9274,
+      "rpmb_handler": null
+    },
+    {
+      "id": "005",
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.4787,
+      "rpmb_handler": "0xc618"
+    },
+    {
+      "id": "006",
+      "label": "KLM8G1WE4A-A001.bin",
+      "format_marker": "VHX1",
+      "entropy_payload": 6.9821,
+      "rpmb_handler": null
+    },
+    {
+      "id": "007",
+      "label": "KLM8G1WE4A-A001_00000000.bin",
+      "format_marker": "VHX1",
+      "entropy_payload": 6.9127,
+      "rpmb_handler": null
+    },
+    {
+      "id": "008",
+      "label": "KLM8G1WEMB-B011.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8186,
+      "rpmb_handler": null
+    },
+    {
+      "id": "009",
+      "label": "KLM8G1WEMB-B031.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8205,
+      "rpmb_handler": null
+    },
+    {
+      "id": "010",
+      "label": "KLM8G2FE3B-B001.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.8873,
+      "rpmb_handler": null
+    },
+    {
+      "id": "011",
+      "label": "KLM8G2YE4C-C001.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9138,
+      "rpmb_handler": null
+    },
+    {
+      "id": "012",
+      "label": "KLMAG2GE2A-A001.bin",
+      "format_marker": "VH20",
+      "entropy_payload": 6.8712,
+      "rpmb_handler": null
+    },
+    {
+      "id": "013",
+      "label": "KLMAG2GE2A-A001_90010000.bin",
+      "format_marker": "VH20",
+      "entropy_payload": 6.8712,
+      "rpmb_handler": null
+    },
+    {
+      "id": "014",
+      "label": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "format_marker": "VH20",
+      "entropy_payload": 6.8801,
+      "rpmb_handler": null
+    },
+    {
+      "id": "015",
+      "label": "KLMAG2GE4A-A001.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.7482,
+      "rpmb_handler": null
+    },
+    {
+      "id": "016",
+      "label": "KLMAG2GE4A-A002.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.4441,
+      "rpmb_handler": null
+    },
+    {
+      "id": "017",
+      "label": "KLMAG2GEAC-B001.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.86,
+      "rpmb_handler": null
+    },
+    {
+      "id": "018",
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.8572,
+      "rpmb_handler": null
+    },
+    {
+      "id": "019",
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.9422,
+      "rpmb_handler": null
+    },
+    {
+      "id": "020",
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.4787,
+      "rpmb_handler": "0xc618"
+    },
+    {
+      "id": "021",
+      "label": "KLMAG2WE4A-A002.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9036,
+      "rpmb_handler": null
+    },
+    {
+      "id": "022",
+      "label": "KLMAG2WEMB-B031.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8062,
+      "rpmb_handler": null
+    },
+    {
+      "id": "023",
+      "label": "KLMAG2WEPD_Rev00.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9468,
+      "rpmb_handler": null
+    },
+    {
+      "id": "024",
+      "label": "KLMAG4FE4B-B002.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.8885,
+      "rpmb_handler": null
+    },
+    {
+      "id": "025",
+      "label": "KLMAG4FE4B-B002_B12F2825.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9008,
+      "rpmb_handler": null
+    },
+    {
+      "id": "026",
+      "label": "KLMAG4FEAB-B002.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.7157,
+      "rpmb_handler": null
+    },
+    {
+      "id": "027",
+      "label": "KLMAG4FEJA-A001.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 7.0127,
+      "rpmb_handler": null
+    },
+    {
+      "id": "028",
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 7.0115,
+      "rpmb_handler": null
+    },
+    {
+      "id": "029",
+      "label": "KLMAG4FEJA-A001_V2.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.1905,
+      "rpmb_handler": null
+    },
+    {
+      "id": "030",
+      "label": "KLMAG4FEJA-A002.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 7.01,
+      "rpmb_handler": null
+    },
+    {
+      "id": "031",
+      "label": "KLMAG4FEJA-A003.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.2695,
+      "rpmb_handler": null
+    },
+    {
+      "id": "032",
+      "label": "KLMBG4GE2A-A001.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.7357,
+      "rpmb_handler": null
+    },
+    {
+      "id": "033",
+      "label": "KLMBG4GE2A-A001_90010000.bin",
+      "format_marker": "VH20",
+      "entropy_payload": 6.8743,
+      "rpmb_handler": null
+    },
+    {
+      "id": "034",
+      "label": "KLMBG4GEAC-B001.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.9046,
+      "rpmb_handler": null
+    },
+    {
+      "id": "035",
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.9694,
+      "rpmb_handler": null
+    },
+    {
+      "id": "036",
+      "label": "KLMBG4WE4A-A001.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9141,
+      "rpmb_handler": null
+    },
+    {
+      "id": "037",
+      "label": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "format_marker": "VNX1",
+      "entropy_payload": 6.437,
+      "rpmb_handler": null
+    },
+    {
+      "id": "038",
+      "label": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "format_marker": "VNX1",
+      "entropy_payload": 6.806,
+      "rpmb_handler": null
+    },
+    {
+      "id": "039",
+      "label": "KLMBG8FE4B-B001.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9024,
+      "rpmb_handler": null
+    },
+    {
+      "id": "040",
+      "label": "KLMBG8FE4B-B001_847F2A25.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9008,
+      "rpmb_handler": null
+    },
+    {
+      "id": "041",
+      "label": "KLMCG8GE4A-A001.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.7522,
+      "rpmb_handler": null
+    },
+    {
+      "id": "042",
+      "label": "KLMCG8GE4A-A001_00000000.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.7066,
+      "rpmb_handler": null
+    },
+    {
+      "id": "043",
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.4952,
+      "rpmb_handler": "0xc624"
+    },
+    {
+      "id": "044",
+      "label": "KMDD60018M-B320_REV0.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 5.9933,
+      "rpmb_handler": "0x35a5c"
+    },
+    {
+      "id": "045",
+      "label": "KMDX60018M-B425_DX68MB",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.8407,
+      "rpmb_handler": null
+    },
+    {
+      "id": "046",
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.6714,
+      "rpmb_handler": "0x32f0"
+    },
+    {
+      "id": "047",
+      "label": "KMF5X0005A-A210_038C1651.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.82,
+      "rpmb_handler": null
+    },
+    {
+      "id": "048",
+      "label": "KMF720012M-F722MB_B214_VPX0.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9464,
+      "rpmb_handler": null
+    },
+    {
+      "id": "049",
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.6459,
+      "rpmb_handler": null
+    },
+    {
+      "id": "050",
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.4956,
+      "rpmb_handler": "0xc628"
+    },
+    {
+      "id": "051",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9461,
+      "rpmb_handler": null
+    },
+    {
+      "id": "052",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9465,
+      "rpmb_handler": null
+    },
+    {
+      "id": "053",
+      "label": "KMI2U000MA-B800.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.7565,
+      "rpmb_handler": null
+    },
+    {
+      "id": "054",
+      "label": "KMI8U000MA-B605.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9128,
+      "rpmb_handler": null
+    },
+    {
+      "id": "055",
+      "label": "KMJ5U000WA-B409.bin",
+      "format_marker": "VHX1",
+      "entropy_payload": 6.9763,
+      "rpmb_handler": null
+    },
+    {
+      "id": "056",
+      "label": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8209,
+      "rpmb_handler": null
+    },
+    {
+      "id": "057",
+      "label": "KMK2U000VM-B604.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.7246,
+      "rpmb_handler": null
+    },
+    {
+      "id": "058",
+      "label": "KMK5W000VM-B312.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.7863,
+      "rpmb_handler": null
+    },
+    {
+      "id": "059",
+      "label": "KMK5X000VM-B314.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8204,
+      "rpmb_handler": null
+    },
+    {
+      "id": "060",
+      "label": "KMK5X000YM-B314.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8133,
+      "rpmb_handler": null
+    },
+    {
+      "id": "061",
+      "label": "KMK8U000VM-B410.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9037,
+      "rpmb_handler": null
+    },
+    {
+      "id": "062",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8072,
+      "rpmb_handler": null
+    },
+    {
+      "id": "063",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8073,
+      "rpmb_handler": null
+    },
+    {
+      "id": "064",
+      "label": "KMKTS000VM-B604.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.9707,
+      "rpmb_handler": null
+    },
+    {
+      "id": "065",
+      "label": "KMKUS000VM-B410.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.8615,
+      "rpmb_handler": null
+    },
+    {
+      "id": "066",
+      "label": "KMKZS000VM-BA04.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.3641,
+      "rpmb_handler": null
+    },
+    {
+      "id": "067",
+      "label": "KML5U000HM-B505.bin",
+      "format_marker": "VHX1",
+      "entropy_payload": 6.9133,
+      "rpmb_handler": null
+    },
+    {
+      "id": "068",
+      "label": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8207,
+      "rpmb_handler": null
+    },
+    {
+      "id": "069",
+      "label": "KMN5W000ZM-B207.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.7864,
+      "rpmb_handler": null
+    },
+    {
+      "id": "070",
+      "label": "KMN9W000RM-B203.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.642,
+      "rpmb_handler": null
+    },
+    {
+      "id": "071",
+      "label": "KMNJS000ZM-B205.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.9787,
+      "rpmb_handler": null
+    },
+    {
+      "id": "072",
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.4873,
+      "rpmb_handler": "0xc6a0"
+    },
+    {
+      "id": "073",
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.5351,
+      "rpmb_handler": "0xc6d0"
+    },
+    {
+      "id": "074",
+      "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9466,
+      "rpmb_handler": null
+    },
+    {
+      "id": "075",
+      "label": "KMQ820013M-B419_16GB@BGA221.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9464,
+      "rpmb_handler": null
+    },
+    {
+      "id": "076",
+      "label": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8061,
+      "rpmb_handler": null
+    },
+    {
+      "id": "077",
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.5062,
+      "rpmb_handler": "0xc6a4"
+    },
+    {
+      "id": "078",
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 5.4952,
+      "rpmb_handler": "0xc624"
+    },
+    {
+      "id": "079",
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.8555,
+      "rpmb_handler": null
+    },
+    {
+      "id": "080",
+      "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "format_marker": "VNX1",
+      "entropy_payload": 5.7896,
+      "rpmb_handler": null
+    },
+    {
+      "id": "081",
+      "label": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "format_marker": "VNX1",
+      "entropy_payload": 6.4381,
+      "rpmb_handler": null
+    },
+    {
+      "id": "082",
+      "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "format_marker": "VNX1",
+      "entropy_payload": 5.7314,
+      "rpmb_handler": null
+    },
+    {
+      "id": "083",
+      "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 6.8076,
+      "rpmb_handler": null
+    },
+    {
+      "id": "084",
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.966,
+      "rpmb_handler": null
+    },
+    {
+      "id": "085",
+      "label": "KMV3U000LM-B304.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 6.7319,
+      "rpmb_handler": null
+    },
+    {
+      "id": "086",
+      "label": "KMV3W000LM-B310.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.9711,
+      "rpmb_handler": null
+    },
+    {
+      "id": "087",
+      "label": "KMVTU000LM-B503.bin",
+      "format_marker": "VHX0",
+      "entropy_payload": 6.9012,
+      "rpmb_handler": null
+    },
+    {
+      "id": "088",
+      "label": "KMVYL000LM-B503.bin",
+      "format_marker": "unresolved",
+      "entropy_payload": 7.0084,
+      "rpmb_handler": null
+    },
+    {
+      "id": "089",
+      "label": "KLM4G1FEAC-B031.bin",
+      "format_marker": "VMX0",
+      "entropy_payload": 6.9645,
+      "rpmb_handler": null
+    },
+    {
+      "id": "090",
+      "label": "KLM4G1FEPD-B031.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9466,
+      "rpmb_handler": null
+    },
+    {
+      "id": "091",
+      "label": "KLM8G1WE4A-A001_rev0A.bin",
+      "format_marker": "VHX1",
+      "entropy_payload": 6.7722,
+      "rpmb_handler": null
+    },
+    {
+      "id": "092",
+      "label": "KMFJ20005A-B213.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9462,
+      "rpmb_handler": null
+    },
+    {
+      "id": "093",
+      "label": "KMR310001M-B611_1EAAD24F.bin",
+      "format_marker": "VNC0",
+      "entropy_payload": 7.8481,
+      "rpmb_handler": null
+    },
+    {
+      "id": "094",
+      "label": "KMR820001M-B609_9750711F.bin",
+      "format_marker": "VPX0",
+      "entropy_payload": 7.9467,
+      "rpmb_handler": null
+    }
+  ]
+}

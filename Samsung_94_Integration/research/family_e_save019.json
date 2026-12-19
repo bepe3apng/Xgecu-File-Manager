@@ -1,0 +1,75 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PASS_TO_CONTROLLER_BOUNDARY",
+  "milestones": [
+    {
+      "pc": "0xb66c",
+      "function": "save_wrapper"
+    },
+    {
+      "pc": "0x5a30",
+      "function": "backend"
+    },
+    {
+      "pc": "0xc0e2",
+      "function": "allocate_wrapper"
+    },
+    {
+      "pc": "0x15718",
+      "function": "allocator"
+    },
+    {
+      "pc": "0xbea0",
+      "function": "descriptor_builder"
+    },
+    {
+      "pc": "0xc138",
+      "function": "queue_wrapper"
+    },
+    {
+      "pc": "0x15508",
+      "function": "submit_wrapper"
+    },
+    {
+      "pc": "0x15392",
+      "function": "submission"
+    },
+    {
+      "pc": "0x153a8",
+      "function": "controller_pointer_boundary"
+    }
+  ],
+  "submission": {
+    "descriptor": "0x20070000",
+    "words": [
+      "0x0",
+      "0x4",
+      "0x0",
+      "0x394",
+      "0x3",
+      "0x0",
+      "0x60000",
+      "0x62000",
+      "0x0",
+      "0x0",
+      "0x8",
+      "0x8",
+      "0x0",
+      "0x0",
+      "0x4c4d5",
+      "0x0"
+    ]
+  },
+  "cleared_context": "0x60f5c",
+  "allocator_free_mask": "0x7f",
+  "helper_stubs": false,
+  "controller_pointer_literal": "0x6a984",
+  "controller_pointer_value": "0x0",
+  "persistence_verified": false,
+  "limits": [
+    "File-coordinate execution; runtime loading remains separate.",
+    "Synthetic page state and allocator bitmap; NVIC register page is passive memory.",
+    "Execution stops before reading uninitialized controller pointer. No completion or cold reload is simulated."
+  ]
+}

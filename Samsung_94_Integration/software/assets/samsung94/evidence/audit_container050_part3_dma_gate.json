@@ -1,0 +1,54 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "e49f5e0c51fd10a0fe6262093a21a8df81307438f4d7c55ccb88163e41c75da8",
+  "setup_sha256": "dc0e23faa0c632bd39814a5cd7ded4b374447f5c6856ebcd05bd98f99a628c99",
+  "cases": [
+    {
+      "diagnostic_r7": 0,
+      "trace": [
+        "0x51994",
+        "0x519d0"
+      ],
+      "stop_pc": "0x519d0",
+      "dma_branch_selected": false
+    },
+    {
+      "diagnostic_r7": 1,
+      "trace": [
+        "0x51994",
+        "0x51996"
+      ],
+      "stop_pc": "0x51996",
+      "dma_branch_selected": true
+    }
+  ],
+  "validated_direct_call_windows": [
+    {
+      "call_pc": "0x52480",
+      "preceding_movs_r0": 0,
+      "dma_branch_selected": false
+    },
+    {
+      "call_pc": "0x528d8",
+      "preceding_movs_r0": 0,
+      "dma_branch_selected": false
+    },
+    {
+      "call_pc": "0x52916",
+      "preceding_movs_r0": 0,
+      "dma_branch_selected": false
+    }
+  ],
+  "findings": [
+    "All three discovered direct call windows set r0=0 immediately before calling 0x51968. Entry copies r0 into r7; cbz r7 at 0x51994 skips the DMA block.",
+    "The prior DMA suffix demonstrates setup bytes and matching payload size only; it does not demonstrate startup selecting that block."
+  ],
+  "limitations": [
+    "Branch diagnostic enters at 0x51994 with supplied r7; helpers and enclosing execution remain unresolved.",
+    "Direct call instructions validated; whole enclosing functions and indirect callers not proved.",
+    "No MMIO values or completion supplied; no persistent write or cold-read."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

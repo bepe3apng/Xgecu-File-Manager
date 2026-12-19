@@ -1,0 +1,18 @@
+{
+  "id": "048",
+  "label": "KMF720012M-F722MB_B214_VPX0.bin",
+  "sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+  "format_marker": "VPX0",
+  "bytes": 258064,
+  "header": "bebabeba56505830070000000000710028071212000001000000000001000000",
+  "entropy_first64k": 7.6038,
+  "entropy_payload": 7.9464,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

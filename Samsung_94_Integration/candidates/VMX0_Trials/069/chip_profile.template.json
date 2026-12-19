@@ -1,0 +1,13 @@
+{
+  "id": "069",
+  "model": "KMN5W000ZM-B207.bin",
+  "source_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+  "reviewed": false,
+  "compatibility_evidence": "",
+  "firmware": null,
+  "csd": null,
+  "sec_count": null,
+  "boot_size_mult": null,
+  "rpmb_size_mult": null,
+  "ext_csd_rev": null
+}

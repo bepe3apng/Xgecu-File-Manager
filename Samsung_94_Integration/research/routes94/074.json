@@ -1,0 +1,18 @@
+{
+  "id": "074",
+  "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+  "sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+  "format_marker": "VPX0",
+  "bytes": 258064,
+  "header": "bebabeba56505830070000000000710028071212000001000000000001000000",
+  "entropy_first64k": 7.6039,
+  "entropy_payload": 7.9466,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PARTIAL_RESET_PASSIVE_MMIO_NVIC",
+  "case_count": 1,
+  "cases": [
+    {
+      "staged": [
+        {
+          "index": 3,
+          "destination": "0x20010000",
+          "bytes": 24732,
+          "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44"
+        }
+      ],
+      "seen": [
+        "0x40180",
+        "0x40188",
+        "0x4025c",
+        "0x4128a",
+        "0x410ca"
+      ],
+      "tail": [
+        "0x40b76",
+        "0x40b78",
+        "0x40b6c",
+        "0x40b6e",
+        "0x40b72",
+        "0x40b74",
+        "0x40b76",
+        "0x40b78",
+        "0x40b6c",
+        "0x40b6e",
+        "0x40b72",
+        "0x40b74",
+        "0x40b76",
+        "0x40b78",
+        "0x40b6c",
+        "0x40b6e",
+        "0x40b72",
+        "0x40b74",
+        "0x40b76",
+        "0x40b78",
+        "0x40b6c",
+        "0x40b6e",
+        "0x40b72",
+        "0x40b74"
+      ],
+      "invalid": [],
+      "error": null,
+      "final_pc": "0x40b76",
+      "steps": 250000,
+      "status": "OBSERVED_BOUNDARY"
+    }
+  ],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "helper_stubs": false,
+  "full_runtime_map_verified": false,
+  "persistence_verified": false,
+  "limits": [
+    "Only original reset and boot code execute; main and part2 are absent.",
+    "Part3/part4 bytes are manually staged at selector destinations; this does not establish how or when actual storage loading occurs.",
+    "Mapped prerequisite RAM outside supplied parts is zero-filled by Unicorn, not measured device state.",
+    "MMIO 0x40000000..0x40020000 and NVIC 0xe000e000..0xe0010000 are passive zero-filled memory; no completion or ROM helper is substituted. Invalid accesses and instruction limits are boundaries, not successful startup."
+  ]
+}

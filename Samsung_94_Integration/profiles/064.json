@@ -1,0 +1,116 @@
+{
+  "id": "064",
+  "label": "KMKTS000VM-B604.bin",
+  "file": "originals/064_KMKTS000VM-B604.bin",
+  "bytes": 131104,
+  "sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+  "payload_sha256": "a1eb94c4bb750b8311297663d7eaad2ab2750dc2e3a4acfc5eb45241121ee700",
+  "comparison_payload_bytes": 131072,
+  "tail_bytes": 32,
+  "format_marker": "unresolved",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KMKTS000VM-B604.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMKTS000VM-B604.bin",
+      "source_sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06"
+    },
+    {
+      "name": "KMVIS000LM-B503.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMVIS000LM-B503.bin",
+      "source_sha256": "3f7ae2d5795d43b3111a5fa758efae4a8adccd261bfd606bcc0a1f7787842cac"
+    },
+    {
+      "name": "KMKTS000VM-B604.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/emmc_fw/KMKTS000VM-B604.bin",
+      "source_sha256": "4485bcb3813acf40600ed73566a7fdb6f7fe0b4a45c13439d12595c3ff59012f"
+    },
+    {
+      "name": "KMVIS000LM-B503.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/emmc_fw/KMKTS000VM-B604.bin",
+      "source_sha256": "fb3a5af860aabd01c83684b6632217d01e1aecf146551b12909222e7cb9222aa"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KMKTS000VM-B604.bin",
+    "payload_sha256": "a1eb94c4bb750b8311297663d7eaad2ab2750dc2e3a4acfc5eb45241121ee700",
+    "constants": {
+      "vendor62": [
+        "0x18a4"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x18a4",
+        "xref": "0x185e",
+        "listing": [
+          "0x184e b0bd pop {r4, r5, r7, pc}",
+          "0x1850 2de9f05f push.w {r4, r5, r6, r7, r8, sb, sl, fp, ip, lr}",
+          "0x1854 1249 ldr r1, [pc, #0x48]",
+          "0x1856 0968 ldr r1, [r1]",
+          "0x1858 01f1780c add.w ip, r1, #0x78",
+          "0x185c 0c4c ldr r4, [pc, #0x30]",
+          "0x185e 114a ldr r2, [pc, #0x44]",
+          "0x1860 0123 movs r3, #1",
+          "0x1862 114f ldr r7, [pc, #0x44]",
+          "0x1864 2c3c subs r4, #0x2c",
+          "0x1866 4ff08048 mov.w r8, #0x40000000",
+          "0x186a 9042 cmp r0, r2",
+          "0x186c 1ed1 bne #0x18ac",
+          "0x186e 2360 str r3, [r4]",
+          "0x1870 e068 ldr r0, [r4, #0xc]",
+          "0x1872 48b9 cbnz r0, #0x1888",
+          "0x1874 d8f80410 ldr.w r1, [r8, #4]",
+          "0x1878 04f13800 add.w r0, r4, #0x38",
+          "0x187c 0160 str r1, [r0]",
+          "0x187e d8f82410 ldr.w r1, [r8, #0x24]",
+          "0x1882 8160 str r1, [r0, #8]",
+          "0x1884 3969 ldr r1, [r7, #0x10]",
+          "0x1886 4160 str r1, [r0, #4]",
+          "0x1888 4ff40070 mov.w r0, #0x200",
+          "0x188c e060 str r0, [r4, #0xc]"
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

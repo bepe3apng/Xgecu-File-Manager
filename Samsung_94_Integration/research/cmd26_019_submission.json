@@ -1,0 +1,442 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "script_sha256": "48d87ef1634c4ada3d966be46bbbbd05915d8ecc7659e427d004e9b6fbed2a11",
+  "status": "PARTIAL_CMD26_TO_STORAGE_HANDSHAKE",
+  "cases": [
+    {
+      "initial_synthetic_gate": 0,
+      "unlock_argument": "0xcced82",
+      "steps": [
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 62,
+          "argument": "0xefac62ec",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            },
+            {
+              "pc": "0x5c6ae",
+              "function": "unlock_selector"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x1",
+          "command": 62,
+          "argument": "0xcced82",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0x553ae",
+          "returned": false,
+          "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+          "invalid": [
+            {
+              "pc": "0x553ae",
+              "address": "0x400021b0",
+              "size": 4,
+              "access": 19
+            }
+          ],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x41208",
+              "function": "cmd26_wrapper"
+            },
+            {
+              "pc": "0x41d88",
+              "function": "cid_handler"
+            },
+            {
+              "pc": "0x4b66c",
+              "function": "save"
+            },
+            {
+              "pc": "0x45a30",
+              "function": "backend"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 26,
+          "argument": "0x0",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "c90e0d0c0b0a09080706050403020100"
+        }
+      ],
+      "passive_storage_probe": {
+        "descriptor_address": "0x20070000",
+        "descriptor_words": [
+          "0x6",
+          "0x4",
+          "0x0",
+          "0x394",
+          "0x3",
+          "0x0",
+          "0x60000",
+          "0x62000",
+          "0x0",
+          "0x0",
+          "0x8",
+          "0x8",
+          "0x0",
+          "0x0",
+          "0x4c4d5",
+          "0x0"
+        ],
+        "cid_in_first_source": true,
+        "resume_pc": "0x553ae",
+        "end_pc": "0x55382",
+        "handshake": 0,
+        "error": null,
+        "invalid": [],
+        "assumption": "Two passive zero MMIO pages retaining writes; no completion semantics",
+        "persistence_verified": false
+      }
+    },
+    {
+      "initial_synthetic_gate": 8,
+      "unlock_argument": "0xcced82",
+      "steps": [
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x8",
+          "command": 62,
+          "argument": "0xefac62ec",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            },
+            {
+              "pc": "0x5c6ae",
+              "function": "unlock_selector"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x8",
+          "command": 62,
+          "argument": "0xcced82",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0x4c7cc",
+          "returned": false,
+          "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+          "invalid": [
+            {
+              "pc": "0x4c7cc",
+              "address": "0x4000a01c",
+              "size": 4,
+              "access": 20
+            }
+          ],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x41208",
+              "function": "cmd26_wrapper"
+            },
+            {
+              "pc": "0x41d88",
+              "function": "cid_handler"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x8",
+          "command": 26,
+          "argument": "0x0",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        }
+      ],
+      "passive_storage_probe": null
+    },
+    {
+      "initial_synthetic_gate": 0,
+      "unlock_argument": "0xef50",
+      "steps": [
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 62,
+          "argument": "0xefac62ec",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            },
+            {
+              "pc": "0x5c6ae",
+              "function": "unlock_selector"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x1",
+          "command": 62,
+          "argument": "0xef50",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0x553ae",
+          "returned": false,
+          "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+          "invalid": [
+            {
+              "pc": "0x553ae",
+              "address": "0x400021b0",
+              "size": 4,
+              "access": 19
+            }
+          ],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x41208",
+              "function": "cmd26_wrapper"
+            },
+            {
+              "pc": "0x41d88",
+              "function": "cid_handler"
+            },
+            {
+              "pc": "0x4b66c",
+              "function": "save"
+            },
+            {
+              "pc": "0x45a30",
+              "function": "backend"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 26,
+          "argument": "0x0",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "c90e0d0c0b0a09080706050403020100"
+        }
+      ],
+      "passive_storage_probe": {
+        "descriptor_address": "0x20070000",
+        "descriptor_words": [
+          "0x6",
+          "0x4",
+          "0x0",
+          "0x394",
+          "0x3",
+          "0x0",
+          "0x60000",
+          "0x62000",
+          "0x0",
+          "0x0",
+          "0x8",
+          "0x8",
+          "0x0",
+          "0x0",
+          "0x4c4d5",
+          "0x0"
+        ],
+        "cid_in_first_source": true,
+        "resume_pc": "0x553ae",
+        "end_pc": "0x55382",
+        "handshake": 0,
+        "error": null,
+        "invalid": [],
+        "assumption": "Two passive zero MMIO pages retaining writes; no completion semantics",
+        "persistence_verified": false
+      }
+    },
+    {
+      "initial_synthetic_gate": 0,
+      "unlock_argument": "0x1234",
+      "steps": [
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 62,
+          "argument": "0xefac62ec",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0xf0000",
+          "returned": true,
+          "error": null,
+          "invalid": [],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x5ca94",
+              "function": "cmd62"
+            },
+            {
+              "pc": "0x5c6ae",
+              "function": "unlock_selector"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 62,
+          "argument": "0x1234",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        },
+        {
+          "end_pc": "0x4c7cc",
+          "returned": false,
+          "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+          "invalid": [
+            {
+              "pc": "0x4c7cc",
+              "address": "0x4000a01c",
+              "size": 4,
+              "access": 20
+            }
+          ],
+          "milestones": [
+            {
+              "pc": "0x4131a",
+              "function": "dispatcher"
+            },
+            {
+              "pc": "0x41208",
+              "function": "cmd26_wrapper"
+            },
+            {
+              "pc": "0x41d88",
+              "function": "cid_handler"
+            }
+          ],
+          "cid_pointer": "0x60d3c",
+          "gate": "0x0",
+          "command": 26,
+          "argument": "0x0",
+          "cid_before": "9d00000000000030564d583030000115",
+          "cid_after": "9d00000000000030564d583030000115"
+        }
+      ],
+      "passive_storage_probe": null
+    }
+  ],
+  "table_unchanged": true,
+  "firmware_patched": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "Independent partial-reset snapshots; actual CID initializer and OVLY copy invoked explicitly.",
+    "Only metadata gate word at 0x60068 is set to a synthetic control value; other metadata remains from partial snapshot and is not validated.",
+    "Request payload and ready/status MMIO are synthetic. No completion or handshake is injected.",
+    "A path reaching storage submission is not proof of persistence or continuous startup."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "086",
+  "model": "KMV3W000LM-B310.bin",
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "reviewed": false,
+  "compatibility_evidence": "",
+  "firmware": null,
+  "csd": null,
+  "sec_count": null,
+  "boot_size_mult": null,
+  "rpmb_size_mult": null,
+  "ext_csd_rev": null
+}

@@ -1,0 +1,1385 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PARTIAL_STATIC_RELATIVE_OPERAND_COMPARISON",
+  "scenario_script_sha256": "7d92e7a0934552316a43bffde0bf50f7853fb93aab6bb3849ad0abbee7bb5462",
+  "layout_sha256": "b27643250baeca7610d6eff5abb4f27d98537a3c5061e0167e2d656f5dafbd7f",
+  "reference_id": "018",
+  "reference_identical_to_019": true,
+  "pairs": [
+    {
+      "other_id": "004",
+      "aligned_words": 4056,
+      "models": [
+        {
+          "width": 4,
+          "pc_bias": 0,
+          "score": {
+            "agree": 212
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 4,
+          "pc_bias": 1,
+          "score": {
+            "agree": 211,
+            "unmapped": 1
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 0,
+          "score": {
+            "agree": 212
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 1,
+          "score": {
+            "agree": 211,
+            "unmapped": 1
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 6,
+          "pc_bias": 0,
+          "score": {
+            "agree": 212
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": [
+            {
+              "reference_pc": "0x4",
+              "other_pc": "0x4",
+              "reference_word": "0xf4fe",
+              "other_word": "0xf4fe",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0x8",
+              "other_pc": "0x8",
+              "reference_word": "0xf4fa",
+              "other_word": "0xf4fa",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0xb",
+              "other_pc": "0xb",
+              "reference_word": "0xf4c0",
+              "other_word": "0xf4c0",
+              "reference_target": "0xb",
+              "other_target": "0xb",
+              "mapped_reference_target": "0xb"
+            },
+            {
+              "reference_pc": "0x18",
+              "other_pc": "0x18",
+              "reference_word": "0xe07e",
+              "other_word": "0xe07e",
+              "reference_target": "0x16",
+              "other_target": "0x16",
+              "mapped_reference_target": "0x16"
+            },
+            {
+              "reference_pc": "0x24",
+              "other_pc": "0x24",
+              "reference_word": "0xe08c",
+              "other_word": "0xe08c",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x30",
+              "other_pc": "0x30",
+              "reference_word": "0xf140",
+              "other_word": "0xf140",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x82",
+              "other_pc": "0x82",
+              "reference_word": "0xf004",
+              "other_word": "0xf004",
+              "reference_target": "0x86",
+              "other_target": "0x86",
+              "mapped_reference_target": "0x86"
+            },
+            {
+              "reference_pc": "0x93",
+              "other_pc": "0x93",
+              "reference_word": "0xe038",
+              "other_word": "0xe038",
+              "reference_target": "0x8b",
+              "other_target": "0x8b",
+              "mapped_reference_target": "0x8b"
+            }
+          ]
+        },
+        {
+          "width": 6,
+          "pc_bias": 1,
+          "score": {
+            "agree": 211,
+            "unmapped": 1
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 0,
+          "score": {
+            "agree": 208,
+            "unmapped": 2,
+            "disagree": 2
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 1,
+          "score": {
+            "agree": 207,
+            "unmapped": 3,
+            "disagree": 2
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 0,
+          "score": {
+            "agree": 208,
+            "unmapped": 2,
+            "disagree": 2
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 1,
+          "score": {
+            "agree": 208,
+            "unmapped": 2,
+            "disagree": 2
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 0,
+          "score": {
+            "agree": 196,
+            "unmapped": 8,
+            "disagree": 8
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 1,
+          "score": {
+            "agree": 197,
+            "unmapped": 7,
+            "disagree": 8
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 0,
+          "score": {
+            "agree": 196,
+            "disagree": 10,
+            "unmapped": 6
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 1,
+          "score": {
+            "agree": 196,
+            "disagree": 10,
+            "unmapped": 6
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 0,
+          "score": {
+            "unmapped": 32,
+            "agree": 170,
+            "disagree": 10
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 1,
+          "score": {
+            "unmapped": 32,
+            "agree": 170,
+            "disagree": 10
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 0,
+          "score": {
+            "disagree": 15,
+            "agree": 162,
+            "unmapped": 35
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 1,
+          "score": {
+            "disagree": 15,
+            "agree": 162,
+            "unmapped": 35
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        }
+      ]
+    },
+    {
+      "other_id": "017",
+      "aligned_words": 4008,
+      "models": [
+        {
+          "width": 4,
+          "pc_bias": 0,
+          "score": {
+            "agree": 208,
+            "unmapped": 2
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 4,
+          "pc_bias": 1,
+          "score": {
+            "agree": 206,
+            "unmapped": 4
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 0,
+          "score": {
+            "agree": 208,
+            "unmapped": 2
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 1,
+          "score": {
+            "agree": 207,
+            "unmapped": 3
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 6,
+          "pc_bias": 0,
+          "score": {
+            "agree": 208,
+            "unmapped": 2
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [
+            {
+              "reference_pc": "0xc6e",
+              "other_pc": "0xc54",
+              "reference_word": "0xe204",
+              "other_word": "0xe202",
+              "reference_target": "0xc72",
+              "other_target": "0xc56",
+              "mapped_reference_target": null
+            },
+            {
+              "reference_pc": "0xd92",
+              "other_pc": "0xd79",
+              "reference_word": "0xf347",
+              "other_word": "0xf34e",
+              "reference_target": "0xd99",
+              "other_target": "0xd87",
+              "mapped_reference_target": null
+            }
+          ],
+          "examples": [
+            {
+              "reference_pc": "0x4",
+              "other_pc": "0x4",
+              "reference_word": "0xf4fe",
+              "other_word": "0xf4fe",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0x8",
+              "other_pc": "0x8",
+              "reference_word": "0xf4fa",
+              "other_word": "0xf4fa",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0xb",
+              "other_pc": "0xb",
+              "reference_word": "0xf4c0",
+              "other_word": "0xf4c0",
+              "reference_target": "0xb",
+              "other_target": "0xb",
+              "mapped_reference_target": "0xb"
+            },
+            {
+              "reference_pc": "0x18",
+              "other_pc": "0x18",
+              "reference_word": "0xe07e",
+              "other_word": "0xe07e",
+              "reference_target": "0x16",
+              "other_target": "0x16",
+              "mapped_reference_target": "0x16"
+            },
+            {
+              "reference_pc": "0x24",
+              "other_pc": "0x24",
+              "reference_word": "0xe08c",
+              "other_word": "0xe08c",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x30",
+              "other_pc": "0x30",
+              "reference_word": "0xf140",
+              "other_word": "0xf140",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x82",
+              "other_pc": "0x82",
+              "reference_word": "0xf004",
+              "other_word": "0xf004",
+              "reference_target": "0x86",
+              "other_target": "0x86",
+              "mapped_reference_target": "0x86"
+            },
+            {
+              "reference_pc": "0x93",
+              "other_pc": "0x93",
+              "reference_word": "0xe038",
+              "other_word": "0xe038",
+              "reference_target": "0x8b",
+              "other_target": "0x8b",
+              "mapped_reference_target": "0x8b"
+            }
+          ]
+        },
+        {
+          "width": 6,
+          "pc_bias": 1,
+          "score": {
+            "agree": 207,
+            "unmapped": 3
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 0,
+          "score": {
+            "agree": 195,
+            "unmapped": 5,
+            "disagree": 10
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 1,
+          "score": {
+            "agree": 194,
+            "unmapped": 6,
+            "disagree": 10
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 0,
+          "score": {
+            "agree": 173,
+            "unmapped": 5,
+            "disagree": 32
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "agree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 1,
+          "score": {
+            "agree": 173,
+            "unmapped": 4,
+            "disagree": 33
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "agree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 0,
+          "score": {
+            "agree": 146,
+            "unmapped": 10,
+            "disagree": 54
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 1,
+          "score": {
+            "agree": 146,
+            "unmapped": 9,
+            "disagree": 55
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 0,
+          "score": {
+            "agree": 112,
+            "disagree": 89,
+            "unmapped": 9
+          },
+          "changed_displacement_score": {
+            "agree": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 1,
+          "score": {
+            "agree": 112,
+            "disagree": 89,
+            "unmapped": 9
+          },
+          "changed_displacement_score": {
+            "agree": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 0,
+          "score": {
+            "unmapped": 35,
+            "agree": 83,
+            "disagree": 92
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 1,
+          "score": {
+            "unmapped": 35,
+            "agree": 83,
+            "disagree": 92
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 0,
+          "score": {
+            "disagree": 90,
+            "agree": 82,
+            "unmapped": 38
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 1,
+          "score": {
+            "disagree": 90,
+            "agree": 82,
+            "unmapped": 38
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        }
+      ]
+    },
+    {
+      "other_id": "026",
+      "aligned_words": 3860,
+      "models": [
+        {
+          "width": 4,
+          "pc_bias": 0,
+          "score": {
+            "agree": 199,
+            "unmapped": 3
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 4,
+          "pc_bias": 1,
+          "score": {
+            "agree": 196,
+            "unmapped": 6
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 0,
+          "score": {
+            "agree": 199,
+            "unmapped": 3
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 1,
+          "score": {
+            "agree": 197,
+            "unmapped": 5
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 6,
+          "pc_bias": 0,
+          "score": {
+            "agree": 200,
+            "unmapped": 2
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [
+            {
+              "reference_pc": "0xc6e",
+              "other_pc": "0xc3d",
+              "reference_word": "0xe204",
+              "other_word": "0xe202",
+              "reference_target": "0xc72",
+              "other_target": "0xc3f",
+              "mapped_reference_target": null
+            },
+            {
+              "reference_pc": "0xd92",
+              "other_pc": "0xd62",
+              "reference_word": "0xf347",
+              "other_word": "0xf34e",
+              "reference_target": "0xd99",
+              "other_target": "0xd70",
+              "mapped_reference_target": null
+            }
+          ],
+          "examples": [
+            {
+              "reference_pc": "0x4",
+              "other_pc": "0x4",
+              "reference_word": "0xf4fe",
+              "other_word": "0xf4fe",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0x8",
+              "other_pc": "0x8",
+              "reference_word": "0xf4fa",
+              "other_word": "0xf4fa",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0xb",
+              "other_pc": "0xb",
+              "reference_word": "0xf4c0",
+              "other_word": "0xf4c0",
+              "reference_target": "0xb",
+              "other_target": "0xb",
+              "mapped_reference_target": "0xb"
+            },
+            {
+              "reference_pc": "0x18",
+              "other_pc": "0x18",
+              "reference_word": "0xe07e",
+              "other_word": "0xe07e",
+              "reference_target": "0x16",
+              "other_target": "0x16",
+              "mapped_reference_target": "0x16"
+            },
+            {
+              "reference_pc": "0x24",
+              "other_pc": "0x24",
+              "reference_word": "0xe08c",
+              "other_word": "0xe08c",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x30",
+              "other_pc": "0x30",
+              "reference_word": "0xf140",
+              "other_word": "0xf140",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x82",
+              "other_pc": "0x82",
+              "reference_word": "0xf004",
+              "other_word": "0xf004",
+              "reference_target": "0x86",
+              "other_target": "0x86",
+              "mapped_reference_target": "0x86"
+            },
+            {
+              "reference_pc": "0x93",
+              "other_pc": "0x93",
+              "reference_word": "0xe038",
+              "other_word": "0xe038",
+              "reference_target": "0x8b",
+              "other_target": "0x8b",
+              "mapped_reference_target": "0x8b"
+            }
+          ]
+        },
+        {
+          "width": 6,
+          "pc_bias": 1,
+          "score": {
+            "agree": 199,
+            "unmapped": 3
+          },
+          "changed_displacement_score": {
+            "unmapped": 2
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 0,
+          "score": {
+            "agree": 175,
+            "unmapped": 10,
+            "disagree": 17
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 1,
+          "score": {
+            "agree": 174,
+            "unmapped": 13,
+            "disagree": 15
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 0,
+          "score": {
+            "agree": 148,
+            "unmapped": 8,
+            "disagree": 46
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "agree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 1,
+          "score": {
+            "agree": 148,
+            "unmapped": 9,
+            "disagree": 45
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "agree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 0,
+          "score": {
+            "disagree": 86,
+            "agree": 108,
+            "unmapped": 8
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 1,
+          "score": {
+            "disagree": 87,
+            "agree": 108,
+            "unmapped": 7
+          },
+          "changed_displacement_score": {
+            "unmapped": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 0,
+          "score": {
+            "disagree": 105,
+            "agree": 84,
+            "unmapped": 13
+          },
+          "changed_displacement_score": {
+            "agree": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 1,
+          "score": {
+            "disagree": 105,
+            "agree": 84,
+            "unmapped": 13
+          },
+          "changed_displacement_score": {
+            "agree": 1,
+            "disagree": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 0,
+          "score": {
+            "unmapped": 39,
+            "agree": 67,
+            "disagree": 96
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 1,
+          "score": {
+            "unmapped": 39,
+            "agree": 67,
+            "disagree": 96
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 0,
+          "score": {
+            "disagree": 95,
+            "agree": 65,
+            "unmapped": 42
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 1,
+          "score": {
+            "disagree": 95,
+            "agree": 65,
+            "unmapped": 42
+          },
+          "changed_displacement_score": {
+            "disagree": 1,
+            "unmapped": 1
+          },
+          "exceptions": [],
+          "examples": []
+        }
+      ]
+    },
+    {
+      "other_id": "086",
+      "aligned_words": 4028,
+      "models": [
+        {
+          "width": 4,
+          "pc_bias": 0,
+          "score": {
+            "agree": 210
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 4,
+          "pc_bias": 1,
+          "score": {
+            "agree": 209,
+            "unmapped": 1
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 0,
+          "score": {
+            "agree": 210
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 5,
+          "pc_bias": 1,
+          "score": {
+            "agree": 209,
+            "unmapped": 1
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 6,
+          "pc_bias": 0,
+          "score": {
+            "agree": 210
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": [
+            {
+              "reference_pc": "0x4",
+              "other_pc": "0x4",
+              "reference_word": "0xf4fe",
+              "other_word": "0xf4fe",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0x8",
+              "other_pc": "0x8",
+              "reference_word": "0xf4fa",
+              "other_word": "0xf4fa",
+              "reference_target": "0x2",
+              "other_target": "0x2",
+              "mapped_reference_target": "0x2"
+            },
+            {
+              "reference_pc": "0xb",
+              "other_pc": "0xb",
+              "reference_word": "0xf4c0",
+              "other_word": "0xf4c0",
+              "reference_target": "0xb",
+              "other_target": "0xb",
+              "mapped_reference_target": "0xb"
+            },
+            {
+              "reference_pc": "0x18",
+              "other_pc": "0x18",
+              "reference_word": "0xe07e",
+              "other_word": "0xe07e",
+              "reference_target": "0x16",
+              "other_target": "0x16",
+              "mapped_reference_target": "0x16"
+            },
+            {
+              "reference_pc": "0x24",
+              "other_pc": "0x24",
+              "reference_word": "0xe08c",
+              "other_word": "0xe08c",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x30",
+              "other_pc": "0x30",
+              "reference_word": "0xf140",
+              "other_word": "0xf140",
+              "reference_target": "0x30",
+              "other_target": "0x30",
+              "mapped_reference_target": "0x30"
+            },
+            {
+              "reference_pc": "0x82",
+              "other_pc": "0x82",
+              "reference_word": "0xf004",
+              "other_word": "0xf004",
+              "reference_target": "0x86",
+              "other_target": "0x86",
+              "mapped_reference_target": "0x86"
+            },
+            {
+              "reference_pc": "0x93",
+              "other_pc": "0x93",
+              "reference_word": "0xe038",
+              "other_word": "0xe038",
+              "reference_target": "0x8b",
+              "other_target": "0x8b",
+              "mapped_reference_target": "0x8b"
+            }
+          ]
+        },
+        {
+          "width": 6,
+          "pc_bias": 1,
+          "score": {
+            "agree": 209,
+            "unmapped": 1
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 0,
+          "score": {
+            "agree": 203,
+            "unmapped": 3,
+            "disagree": 4
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 7,
+          "pc_bias": 1,
+          "score": {
+            "agree": 202,
+            "unmapped": 4,
+            "disagree": 4
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 0,
+          "score": {
+            "agree": 194,
+            "unmapped": 3,
+            "disagree": 13
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 8,
+          "pc_bias": 1,
+          "score": {
+            "agree": 194,
+            "unmapped": 3,
+            "disagree": 13
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 0,
+          "score": {
+            "agree": 165,
+            "unmapped": 8,
+            "disagree": 37
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 9,
+          "pc_bias": 1,
+          "score": {
+            "agree": 165,
+            "unmapped": 7,
+            "disagree": 38
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 0,
+          "score": {
+            "agree": 156,
+            "disagree": 46,
+            "unmapped": 8
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 10,
+          "pc_bias": 1,
+          "score": {
+            "agree": 156,
+            "disagree": 46,
+            "unmapped": 8
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 0,
+          "score": {
+            "unmapped": 34,
+            "agree": 136,
+            "disagree": 40
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 11,
+          "pc_bias": 1,
+          "score": {
+            "unmapped": 34,
+            "agree": 136,
+            "disagree": 40
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 0,
+          "score": {
+            "disagree": 45,
+            "agree": 128,
+            "unmapped": 37
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        },
+        {
+          "width": 12,
+          "pc_bias": 1,
+          "score": {
+            "disagree": 45,
+            "agree": 128,
+            "unmapped": 37
+          },
+          "changed_displacement_score": {},
+          "exceptions": [],
+          "examples": []
+        }
+      ]
+    }
+  ],
+  "prefix_candidate_edges": [
+    {
+      "pc": "0x4",
+      "word": "0xf4fe",
+      "candidate_signed6": -2,
+      "candidate_target": "0x2",
+      "target_context": [
+        "0x178e",
+        "0x84d5",
+        "0xf4fe",
+        "0xd009"
+      ]
+    },
+    {
+      "pc": "0x8",
+      "word": "0xf4fa",
+      "candidate_signed6": -6,
+      "candidate_target": "0x2",
+      "target_context": [
+        "0x178e",
+        "0x84d5",
+        "0xf4fe",
+        "0xd009"
+      ]
+    },
+    {
+      "pc": "0xb",
+      "word": "0xf4c0",
+      "candidate_signed6": 0,
+      "candidate_target": "0xb",
+      "target_context": [
+        "0xf4c0",
+        "0x1e001",
+        "0x11401",
+        "0xd002"
+      ]
+    },
+    {
+      "pc": "0x18",
+      "word": "0xe07e",
+      "candidate_signed6": -2,
+      "candidate_target": "0x16",
+      "target_context": [
+        "0xa001",
+        "0x1804f",
+        "0xe07e",
+        "0xd031"
+      ]
+    },
+    {
+      "pc": "0x24",
+      "word": "0xe08c",
+      "candidate_signed6": 12,
+      "candidate_target": "0x30",
+      "target_context": [
+        "0xf140",
+        "0xa01e",
+        "0x1e3c0",
+        "0x11000"
+      ]
+    },
+    {
+      "pc": "0x30",
+      "word": "0xf140",
+      "candidate_signed6": 0,
+      "candidate_target": "0x30",
+      "target_context": [
+        "0xf140",
+        "0xa01e",
+        "0x1e3c0",
+        "0x11000"
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "method": [
+    "One SequenceMatcher alignment per variant; low12 of every D/E/F-class word removed before alignment.",
+    "All widths 4..12 and PC biases 0/1 scored against that same mapping.",
+    "All aligned E/F-class words are measured; changed displacement counts reported separately."
+  ],
+  "limits": [
+    "Heuristic static alignment, not instruction execution.",
+    "Most compared displacements are unchanged; agreement can follow local sequence alignment and is not independent proof.",
+    "Removing low12 also removes possible condition/register bits; class identity alone remains an alignment anchor.",
+    "Width or PC bias cannot be declared unique from these measurements.",
+    "No branch predicate, fallthrough, delay slot, memory access or controller state is established.",
+    "Prefix edges are conditional hypotheses; no execution path to handshake is claimed.",
+    "No native loading, positive handshake, persistent reset or cold reload established."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "026",
+  "model": "KLMAG4FEAB-B002.bin",
+  "source": "work\\originals\\026_KLMAG4FEAB-B002.bin",
+  "source_sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+  "payload_bytes": 143360,
+  "tail_bytes": 32,
+  "stock_payload_sha256": "9c48cfa947d16c6e97873f325596a3689e413ebc6c356105865e399b6e272312",
+  "stored_checksum": "0x4af3c078",
+  "calculated_checksum": "0x4af3c078",
+  "original_checksum_valid": true,
+  "patch_exported": true,
+  "patched_payload_sha256": "ab5b2e63707cb03070f70c44c54ad03c8812b2a269a9a37bee210a494e0a8b80",
+  "patched_container_sha256": "42337c240076c23daa3b5fc717032266420881b05b38c40f5794c5ea7bef8e8e",
+  "gate_offset": "0x20bb4",
+  "gate_cases": [
+    {
+      "state": 0,
+      "stock_pc": 134090,
+      "patched_pc": 134070
+    },
+    {
+      "state": 1,
+      "stock_pc": 134090,
+      "patched_pc": 134070
+    },
+    {
+      "state": 2,
+      "stock_pc": 134090,
+      "patched_pc": 134070
+    },
+    {
+      "state": 8,
+      "stock_pc": 134090,
+      "patched_pc": 134070
+    },
+    {
+      "state": 128,
+      "stock_pc": 134070,
+      "patched_pc": 134070
+    },
+    {
+      "state": 256,
+      "stock_pc": 134070,
+      "patched_pc": 134070
+    },
+    {
+      "state": 384,
+      "stock_pc": 134070,
+      "patched_pc": 134070
+    },
+    {
+      "state": 512,
+      "stock_pc": 134090,
+      "patched_pc": 134070
+    },
+    {
+      "state": 4294967295,
+      "stock_pc": 134070,
+      "patched_pc": 134070
+    }
+  ],
+  "validator_layout": {
+    "entry": "0x44f62",
+    "anchor": "0x45006",
+    "receiver": "0x44c28",
+    "skipped": [
+      "0x4d47e",
+      "0x5ad7c",
+      "0x5ac28",
+      "0x4ce6e"
+    ],
+    "save": "0x44bd2",
+    "stop": "0x45048",
+    "magic": "0x6aea8",
+    "error": "0x41f94"
+  },
+  "validator_cases": [
+    {
+      "name": "stock",
+      "accepted": true,
+      "receives": 5,
+      "synthetic_saves": 5,
+      "pc": "0x45048"
+    },
+    {
+      "name": "patched",
+      "accepted": true,
+      "receives": 5,
+      "synthetic_saves": 5,
+      "pc": "0x45048"
+    },
+    {
+      "name": "corrupt_data",
+      "accepted": false,
+      "receives": 5,
+      "synthetic_saves": 4,
+      "pc": "0x41f94"
+    },
+    {
+      "name": "corrupt_checksum",
+      "accepted": false,
+      "receives": 5,
+      "synthetic_saves": 4,
+      "pc": "0x41f94"
+    },
+    {
+      "name": "wrong_magic",
+      "accepted": false,
+      "receives": 1,
+      "synthetic_saves": 0,
+      "pc": "0x41f94"
+    }
+  ],
+  "hardware_ready": false,
+  "chip_profile_reviewed": false,
+  "full_backend_verified": false,
+  "installed_code_identity_verified": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "blocked_reasons": [
+    "Independent chip compatibility profile and actual register snapshot required before hardware trial.",
+    "Full backend and physical transport/completion/restart are not verified."
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "summary": {
+    "images": 7,
+    "passed": 7,
+    "hardware_operations": false,
+    "full_runtime_map_verified": false
+  },
+  "images": [
+    {
+      "id": "005",
+      "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x412e0",
+        "0x41320"
+      ],
+      "entries": [
+        {
+          "source": "0x43a44",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43e44",
+          "destination": "0x66c00",
+          "bytes": 812,
+          "helper": "0x401bc",
+          "result_sha256": "6248867246b36efb312c962c06d0bd73ee33886fc01f5847d18cca9cc9d52e25",
+          "nonzero_bytes": 267
+        },
+        {
+          "source": "0x43a44",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x43fa0",
+          "destination": "0x66f2c",
+          "bytes": 33012,
+          "helper": "0x40234",
+          "result_sha256": "61e0970fde07350d72ba854486350e3759b56876ed94040b7ac03f46de2a6ffd",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14586,
+      "changed_bytes": 18476,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    },
+    {
+      "id": "020",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x412e0",
+        "0x41320"
+      ],
+      "entries": [
+        {
+          "source": "0x43a44",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43e44",
+          "destination": "0x66c00",
+          "bytes": 812,
+          "helper": "0x401bc",
+          "result_sha256": "6248867246b36efb312c962c06d0bd73ee33886fc01f5847d18cca9cc9d52e25",
+          "nonzero_bytes": 267
+        },
+        {
+          "source": "0x43a44",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x43fa0",
+          "destination": "0x66f2c",
+          "bytes": 33012,
+          "helper": "0x40234",
+          "result_sha256": "61e0970fde07350d72ba854486350e3759b56876ed94040b7ac03f46de2a6ffd",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14586,
+      "changed_bytes": 18476,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    },
+    {
+      "id": "043",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x41488",
+        "0x414c8"
+      ],
+      "entries": [
+        {
+          "source": "0x43bec",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43fec",
+          "destination": "0x66c00",
+          "bytes": 868,
+          "helper": "0x401bc",
+          "result_sha256": "7002388499069cab91fde17018fff9339ea379f9ea29912ec2bd657039f80812",
+          "nonzero_bytes": 307
+        },
+        {
+          "source": "0x43bec",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x4415c",
+          "destination": "0x66f64",
+          "bytes": 33036,
+          "helper": "0x40234",
+          "result_sha256": "bbb2708b8dbe4fc26233eec76a673e24bbd10bbfbd99a90bd1c400e01f2fb2a5",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14932,
+      "changed_bytes": 18585,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    },
+    {
+      "id": "050",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x41488",
+        "0x414c8"
+      ],
+      "entries": [
+        {
+          "source": "0x43bec",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43fec",
+          "destination": "0x66c00",
+          "bytes": 868,
+          "helper": "0x401bc",
+          "result_sha256": "abcb07be0f2ed7c6aec333ab3a2e86d6dc509955151f3d996a5b4e7b6ed8936d",
+          "nonzero_bytes": 307
+        },
+        {
+          "source": "0x43bec",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x4415c",
+          "destination": "0x66f64",
+          "bytes": 33036,
+          "helper": "0x40234",
+          "result_sha256": "bbb2708b8dbe4fc26233eec76a673e24bbd10bbfbd99a90bd1c400e01f2fb2a5",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14932,
+      "changed_bytes": 18586,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    },
+    {
+      "id": "072",
+      "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x41300",
+        "0x41340"
+      ],
+      "entries": [
+        {
+          "source": "0x43a64",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43e64",
+          "destination": "0x66c00",
+          "bytes": 812,
+          "helper": "0x401bc",
+          "result_sha256": "5483d9cc3202754c884f50c7c594d53f1b7309e7bbe662d4ce73669e1c750140",
+          "nonzero_bytes": 267
+        },
+        {
+          "source": "0x43a64",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x43fbc",
+          "destination": "0x66f2c",
+          "bytes": 32884,
+          "helper": "0x40234",
+          "result_sha256": "b998aacd78b2a7a4bad469e7a0eaa1da9adb94dac0d794858a09fdeed294e911",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14570,
+      "changed_bytes": 18391,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    },
+    {
+      "id": "077",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x41310",
+        "0x41350"
+      ],
+      "entries": [
+        {
+          "source": "0x43a74",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43e74",
+          "destination": "0x66c00",
+          "bytes": 812,
+          "helper": "0x401bc",
+          "result_sha256": "2473b81f8164ec77b0622e8f98868b6a95ab13a26fb859da3fc2a3c18c25eb54",
+          "nonzero_bytes": 267
+        },
+        {
+          "source": "0x43a74",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x43fcc",
+          "destination": "0x66f2c",
+          "bytes": 33036,
+          "helper": "0x40234",
+          "result_sha256": "bbb2708b8dbe4fc26233eec76a673e24bbd10bbfbd99a90bd1c400e01f2fb2a5",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14607,
+      "changed_bytes": 18489,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    },
+    {
+      "id": "078",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "inner_file_offset": "0x3800",
+      "candidate_load_base": "0x40000",
+      "scatter_table": [
+        "0x41488",
+        "0x414c8"
+      ],
+      "entries": [
+        {
+          "source": "0x43bec",
+          "destination": "0x66800",
+          "bytes": 1024,
+          "helper": "0x40218",
+          "result_sha256": "526dfbdcb4f8f9facfa857767b404205aa06638ef0dd116a545abe81165290ab",
+          "nonzero_bytes": 1020
+        },
+        {
+          "source": "0x43fec",
+          "destination": "0x66c00",
+          "bytes": 868,
+          "helper": "0x401bc",
+          "result_sha256": "7002388499069cab91fde17018fff9339ea379f9ea29912ec2bd657039f80812",
+          "nonzero_bytes": 307
+        },
+        {
+          "source": "0x43bec",
+          "destination": "0x65800",
+          "bytes": 4096,
+          "helper": "0x40234",
+          "result_sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "nonzero_bytes": 0
+        },
+        {
+          "source": "0x4415c",
+          "destination": "0x66f64",
+          "bytes": 33036,
+          "helper": "0x40234",
+          "result_sha256": "bbb2708b8dbe4fc26233eec76a673e24bbd10bbfbd99a90bd1c400e01f2fb2a5",
+          "nonzero_bytes": 0
+        }
+      ],
+      "status": "PASS",
+      "steps": 14932,
+      "changed_bytes": 18585,
+      "memory_write_hook_enabled": false,
+      "final_changes_confined_to_destinations": true,
+      "helper_entries": [
+        "0x40218",
+        "0x401bc",
+        "0x40234"
+      ],
+      "error": null,
+      "invalid": [],
+      "final_pc": "0x4025c"
+    }
+  ],
+  "limits": [
+    "Only the inner startup scatter loader executes; application startup, overlays and command dispatch remain unverified.",
+    "The contiguous inner image mapping is a candidate; this does not resolve missing CID copy code or prove persistent storage."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "related_sources": {
+    "049": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+    "050": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf"
+  },
+  "normalized049": {
+    "bytes": 262144,
+    "sha256": "814e26937c37dd4b42794de5d6975683b2cace85f283484050c3f365d74611ba",
+    "reversible": true,
+    "scatter_equal": true,
+    "table_differences": [
+      {
+        "offset": "0x154",
+        "raw046": 212,
+        "normalized049": 186
+      },
+      {
+        "offset": "0x155",
+        "raw046": 18,
+        "normalized049": 1
+      },
+      {
+        "offset": "0x1b4",
+        "raw046": 212,
+        "normalized049": 186
+      },
+      {
+        "offset": "0x1b5",
+        "raw046": 18,
+        "normalized049": 1
+      },
+      {
+        "offset": "0x34c",
+        "raw046": 1,
+        "normalized049": 107
+      },
+      {
+        "offset": "0x34d",
+        "raw046": 0,
+        "normalized049": 152
+      },
+      {
+        "offset": "0x34e",
+        "raw046": 0,
+        "normalized049": 99
+      },
+      {
+        "offset": "0x34f",
+        "raw046": 0,
+        "normalized049": 144
+      }
+    ]
+  },
+  "container050": {
+    "boot_sha256": "fc0ec129c60e90a79012c977d486fb528e18485a7deb3932f0c79d2c1fa52f2f",
+    "boot_bytes": 16732,
+    "native_stop": "0x4025c",
+    "native_instructions": 14933,
+    "independent_decode": {
+      "consumed_bytes": 365,
+      "output_bytes": 868,
+      "sha256": "abcb07be0f2ed7c6aec333ab3a2e86d6dc509955151f3d996a5b4e7b6ed8936d",
+      "self_contained": true,
+      "matches_native": true,
+      "matches_raw046_table": false,
+      "table_differences": [
+        {
+          "offset": "0x1",
+          "boot050": 0,
+          "raw046": 2
+        },
+        {
+          "offset": "0x48",
+          "boot050": 67,
+          "raw046": 47
+        },
+        {
+          "offset": "0x49",
+          "boot050": 34,
+          "raw046": 36
+        },
+        {
+          "offset": "0x4a",
+          "boot050": 4,
+          "raw046": 7
+        },
+        {
+          "offset": "0x4c",
+          "boot050": 67,
+          "raw046": 47
+        },
+        {
+          "offset": "0x4d",
+          "boot050": 34,
+          "raw046": 36
+        },
+        {
+          "offset": "0x4e",
+          "boot050": 4,
+          "raw046": 7
+        },
+        {
+          "offset": "0x9c",
+          "boot050": 133,
+          "raw046": 229
+        },
+        {
+          "offset": "0x9d",
+          "boot050": 164,
+          "raw046": 33
+        },
+        {
+          "offset": "0x9e",
+          "boot050": 5,
+          "raw046": 7
+        },
+        {
+          "offset": "0x154",
+          "boot050": 1,
+          "raw046": 212
+        },
+        {
+          "offset": "0x155",
+          "boot050": 0,
+          "raw046": 18
+        },
+        {
+          "offset": "0x158",
+          "boot050": 15,
+          "raw046": 180
+        },
+        {
+          "offset": "0x1b4",
+          "boot050": 1,
+          "raw046": 212
+        },
+        {
+          "offset": "0x1b5",
+          "boot050": 0,
+          "raw046": 18
+        },
+        {
+          "offset": "0x1bc",
+          "boot050": 1,
+          "raw046": 0
+        }
+      ],
+      "slot62": "0x70c1d"
+    },
+    "copy_matches_raw046": true,
+    "main_matches_raw046": true,
+    "part_comparisons": [
+      {
+        "part": 1,
+        "candidate_destination": "0x414c8",
+        "bytes": 101436,
+        "exact_equal": true,
+        "part_sha256": "8f559f65593de8fe983c9b4ccd4ecb4124eba605629dd9487f59effee0f80463",
+        "candidate_sha256": "8f559f65593de8fe983c9b4ccd4ecb4124eba605629dd9487f59effee0f80463"
+      },
+      {
+        "part": 2,
+        "candidate_destination": "0x5a480",
+        "bytes": 15232,
+        "exact_equal": false,
+        "part_sha256": "5488a0d96bc69d4c87313ba377e2d966e31134c8394dad84f16a73ad6c0674dc",
+        "candidate_sha256": "8869363aa38f92358d059fa50542b8159de145b74d3068148e66336f4d6942fb"
+      },
+      {
+        "part": 4,
+        "candidate_destination": "0x5a480",
+        "bytes": 15044,
+        "exact_equal": true,
+        "part_sha256": "15dc6fc9a225e9909d32257a3524276630cf2d3bf6926f002b21d0df293cc0db",
+        "candidate_sha256": "15dc6fc9a225e9909d32257a3524276630cf2d3bf6926f002b21d0df293cc0db"
+      },
+      {
+        "part": 5,
+        "candidate_destination": "0x704c0",
+        "bytes": 11732,
+        "exact_equal": true,
+        "part_sha256": "5b7eafb9689b046d078cd8ebbee2f52799d40c4f413d39430224812ff99f2abd",
+        "candidate_sha256": "5b7eafb9689b046d078cd8ebbee2f52799d40c4f413d39430224812ff99f2abd"
+      }
+    ]
+  },
+  "interpretation": "Container050 boot scatter is independently decoded and compared byte by byte with raw046. Equality and differences are recorded explicitly; related-image equality does not establish the physical loading sequence or source identity.",
+  "limitations": [
+    "Only container050 boot reset/scatter executed; no actual part loader, storage operation, MMIO completion or cold read executed.",
+    "Related firmware bytes must not be substituted into raw046 execution without proving applicability.",
+    "External RAM startup data, dispatch readiness and persistence remain unresolved."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

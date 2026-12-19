@@ -1,0 +1,61 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "9a923f217f8a74f77de5ebcb6bcb0c8b281e90eeacaecd1625589c81ec545e23",
+  "staged_parts": [
+    {
+      "part": 0,
+      "base": "0x40000",
+      "sha256": "fc0ec129c60e90a79012c977d486fb528e18485a7deb3932f0c79d2c1fa52f2f"
+    },
+    {
+      "part": 1,
+      "base": "0x414c8",
+      "sha256": "8f559f65593de8fe983c9b4ccd4ecb4124eba605629dd9487f59effee0f80463"
+    },
+    {
+      "part": 2,
+      "base": "0x5a480",
+      "sha256": "5488a0d96bc69d4c87313ba377e2d966e31134c8394dad84f16a73ad6c0674dc"
+    }
+  ],
+  "cases": [
+    {
+      "supplied_r0": "0x0",
+      "trace": [
+        "0x5a6c8",
+        "0x5a6ca",
+        "0x4b0fa",
+        "0x4b0fc",
+        "0x4b0fe"
+      ],
+      "result_pointer": "0x60f50",
+      "context_unchanged": true
+    },
+    {
+      "supplied_r0": "0xdeadbeef",
+      "trace": [
+        "0x5a6c8",
+        "0x5a6ca",
+        "0x4b0fa",
+        "0x4b0fc",
+        "0x4b0fe"
+      ],
+      "result_pointer": "0x60f50",
+      "context_unchanged": true
+    }
+  ],
+  "literal_references": [],
+  "findings": [
+    "Part2 wrapper supplies the RPMB slot address itself, then tail-calls original helper. Initial r0 does not affect the binding.",
+    "Wrapper initializes only a pointer; context contents are unchanged."
+  ],
+  "limitations": [
+    "Parts are explicitly staged at candidate/native-layout addresses; physical loader and enclosing startup are not executed.",
+    "Literal references are discovery candidates, not proof of dispatch reachability.",
+    "Container050 overlay must not be substituted into raw046 without proving source applicability.",
+    "No persistent write, controller completion or independent cold-read established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

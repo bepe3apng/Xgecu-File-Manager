@@ -1,0 +1,183 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PARTIAL_RESET_PREREQUISITES",
+  "case_count": 3,
+  "cases": [
+    {
+      "staged": [],
+      "seen": [
+        "0x40180",
+        "0x40188",
+        "0x4025c",
+        "0x4128a",
+        "0x410ca"
+      ],
+      "tail": [
+        "0x4024a",
+        "0x4024c",
+        "0x4024e",
+        "0x40196",
+        "0x40198",
+        "0x4019a",
+        "0x4025c",
+        "0x40260",
+        "0x40250",
+        "0x40252",
+        "0x40256",
+        "0x40264",
+        "0x4128a",
+        "0x4128c",
+        "0x4128e",
+        "0x41290",
+        "0x41292",
+        "0x410ca",
+        "0x410ce",
+        "0x410d0",
+        "0x410d2",
+        "0x410d4",
+        "0x410d6",
+        "0x410d8"
+      ],
+      "invalid": [
+        {
+          "access": 19,
+          "address": "0x20010048",
+          "size": 2,
+          "pc": "0x410d8"
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "final_pc": "0x410d8",
+      "steps": 14605,
+      "status": "OBSERVED_BOUNDARY"
+    },
+    {
+      "staged": [
+        {
+          "index": 3,
+          "destination": "0x20010000",
+          "bytes": 24732,
+          "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44"
+        }
+      ],
+      "seen": [
+        "0x40180",
+        "0x40188",
+        "0x4025c",
+        "0x4128a",
+        "0x410ca"
+      ],
+      "tail": [
+        "0x409ba",
+        "0x409be",
+        "0x409c2",
+        "0x409c6",
+        "0x409b4",
+        "0x409b8",
+        "0x409ba",
+        "0x409be",
+        "0x409c2",
+        "0x409c6",
+        "0x409ca",
+        "0x409ce",
+        "0x409d0",
+        "0x409d4",
+        "0x409d8",
+        "0x409da",
+        "0x409dc",
+        "0x409de",
+        "0x409e2",
+        "0x409e6",
+        "0x409f0",
+        "0x409f2",
+        "0x410fc",
+        "0x410fe"
+      ],
+      "invalid": [
+        {
+          "access": 20,
+          "address": "0x4000a018",
+          "size": 4,
+          "pc": "0x410fe"
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "final_pc": "0x410fe",
+      "steps": 14716,
+      "status": "OBSERVED_BOUNDARY"
+    },
+    {
+      "staged": [
+        {
+          "index": 3,
+          "destination": "0x20010000",
+          "bytes": 24732,
+          "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44"
+        },
+        {
+          "index": 4,
+          "destination": "0x20038000",
+          "bytes": 14280,
+          "sha256": "8e88f57b294e364a190f4775daed88dd753401eb39343244db72b44250bb3cb3"
+        }
+      ],
+      "seen": [
+        "0x40180",
+        "0x40188",
+        "0x4025c",
+        "0x4128a",
+        "0x410ca"
+      ],
+      "tail": [
+        "0x409ba",
+        "0x409be",
+        "0x409c2",
+        "0x409c6",
+        "0x409b4",
+        "0x409b8",
+        "0x409ba",
+        "0x409be",
+        "0x409c2",
+        "0x409c6",
+        "0x409ca",
+        "0x409ce",
+        "0x409d0",
+        "0x409d4",
+        "0x409d8",
+        "0x409da",
+        "0x409dc",
+        "0x409de",
+        "0x409e2",
+        "0x409e6",
+        "0x409f0",
+        "0x409f2",
+        "0x410fc",
+        "0x410fe"
+      ],
+      "invalid": [
+        {
+          "access": 20,
+          "address": "0x4000a018",
+          "size": 4,
+          "pc": "0x410fe"
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "final_pc": "0x410fe",
+      "steps": 14716,
+      "status": "OBSERVED_BOUNDARY"
+    }
+  ],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "helper_stubs": false,
+  "full_runtime_map_verified": false,
+  "persistence_verified": false,
+  "limits": [
+    "Only original reset and boot code execute; main and part2 are absent.",
+    "Part3/part4 bytes are manually staged at selector destinations; this does not establish how or when actual storage loading occurs.",
+    "Mapped prerequisite RAM outside supplied parts is zero-filled by Unicorn, not measured device state.",
+    "No peripheral MMIO completion or ROM helper is substituted. Invalid accesses and instruction limits are boundaries, not successful startup."
+  ]
+}

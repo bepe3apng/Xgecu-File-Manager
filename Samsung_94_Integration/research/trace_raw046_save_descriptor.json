@@ -1,0 +1,54 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "0x44f72",
+  "pc": "0x51a5a",
+  "code_hook_hits": 1142,
+  "events": [
+    {
+      "kind": "unmodeled_access",
+      "pc": "0x51a5a",
+      "access": 19,
+      "address": "0xe000e184",
+      "size": 4
+    }
+  ],
+  "tail": [
+    "0x4a04e",
+    "0x49c84",
+    "0x49c86",
+    "0x4996a",
+    "0x449a6",
+    "0x449aa",
+    "0x449ac",
+    "0x449ae",
+    "0x4b712",
+    "0x4b714",
+    "0x4b716",
+    "0x4b718",
+    "0x4b71a",
+    "0x4b71c",
+    "0x4b71e",
+    "0x4b720",
+    "0x52a70",
+    "0x52a74",
+    "0x52a76",
+    "0x52a78",
+    "0x52a7a",
+    "0x51a54",
+    "0x51a58",
+    "0x51a5a"
+  ],
+  "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+  "payload_matches_current_glob": true,
+  "limitations": [
+    "Native original reset/scatter ran to application initializer boundary; firmware was explicitly staged.",
+    "Reset suffix and save are separate diagnostic entries; prerequisite read and full application initialization were not completed.",
+    "Original BOOT/GLOB bytes used; geometry/runtime state comes only from native scatter, not a proven initialized controller.",
+    "Prepared destination buffer0x20010000 is an explicit diagnostic save input.",
+    "No NVIC model, fabricated peripheral reads, successful callback, controller completion or persistent backing store.",
+    "No full CID route, permanent RPMB reset or independent cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

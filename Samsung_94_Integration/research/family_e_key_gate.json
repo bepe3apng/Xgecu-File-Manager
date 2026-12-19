@@ -1,0 +1,3928 @@
+{
+  "summary": {
+    "images": 24,
+    "cases": 480,
+    "hardware_operations": false,
+    "full_command_route_verified": false
+  },
+  "images": [
+    {
+      "id": "008",
+      "source_sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "executed_image_sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2b84",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "009",
+      "source_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "executed_image_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2bb4",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "019",
+      "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "executed_image_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "coordinate_space": "original_file",
+      "entry": "0x3740",
+      "context_pointer": "0x6a930",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x375a",
+      "transport_target": "#0x1b77c",
+      "proposed_key_gate_patch": {
+        "offset": "0x3754",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "022",
+      "source_sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "executed_image_sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "coordinate_space": "original_file",
+      "entry": "0x218b4",
+      "context_pointer": "0x77510",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x218ce",
+      "transport_target": "#0x2c98",
+      "proposed_key_gate_patch": {
+        "offset": "0x218c8",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "035",
+      "source_sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "executed_image_sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "coordinate_space": "original_file",
+      "entry": "0x3408",
+      "context_pointer": "0x6a93c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x3422",
+      "transport_target": "#0x1b19c",
+      "proposed_key_gate_patch": {
+        "offset": "0x341c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "037",
+      "source_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "executed_image_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "coordinate_space": "original_file",
+      "entry": "0x2074",
+      "context_pointer": "0x67a0c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x208e",
+      "transport_target": "#0x1b7d4",
+      "proposed_key_gate_patch": {
+        "offset": "0x2088",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "038",
+      "source_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "executed_image_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "coordinate_space": "original_file",
+      "entry": "0x293d8",
+      "context_pointer": "0x6715c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x293f0",
+      "transport_target": "#0x26038",
+      "proposed_key_gate_patch": {
+        "offset": "0x293ea",
+        "old": "d1b9",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "047",
+      "source_sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "executed_image_sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2b80",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "056",
+      "source_sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "executed_image_sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2bc8",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "058",
+      "source_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "executed_image_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "coordinate_space": "original_file",
+      "entry": "0x344c",
+      "context_pointer": "0x6a934",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x3466",
+      "transport_target": "#0x1a1c0",
+      "proposed_key_gate_patch": {
+        "offset": "0x3460",
+        "old": "2bd0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "059",
+      "source_sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "executed_image_sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2bb4",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "060",
+      "source_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "executed_image_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2c20",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "062",
+      "source_sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "executed_image_sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "coordinate_space": "original_file",
+      "entry": "0x218b4",
+      "context_pointer": "0x77510",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x218ce",
+      "transport_target": "#0x2ca0",
+      "proposed_key_gate_patch": {
+        "offset": "0x218c8",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "063",
+      "source_sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "executed_image_sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "coordinate_space": "original_file",
+      "entry": "0x218b0",
+      "context_pointer": "0x77510",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x218ca",
+      "transport_target": "#0x2c84",
+      "proposed_key_gate_patch": {
+        "offset": "0x218c4",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "068",
+      "source_sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "executed_image_sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "coordinate_space": "original_file",
+      "entry": "0x21928",
+      "context_pointer": "0x77508",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x21942",
+      "transport_target": "#0x2b84",
+      "proposed_key_gate_patch": {
+        "offset": "0x2193c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "069",
+      "source_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "executed_image_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "coordinate_space": "original_file",
+      "entry": "0x344c",
+      "context_pointer": "0x6a934",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x3466",
+      "transport_target": "#0x1a1c0",
+      "proposed_key_gate_patch": {
+        "offset": "0x3460",
+        "old": "2bd0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "070",
+      "source_sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "executed_image_sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "coordinate_space": "original_file",
+      "entry": "0x2dd0",
+      "context_pointer": "0x6a930",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x2dea",
+      "transport_target": "#0x194e0",
+      "proposed_key_gate_patch": {
+        "offset": "0x2de4",
+        "old": "2bd0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "076",
+      "source_sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "executed_image_sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "coordinate_space": "original_file",
+      "entry": "0x218b0",
+      "context_pointer": "0x77510",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x218ca",
+      "transport_target": "#0x2c20",
+      "proposed_key_gate_patch": {
+        "offset": "0x218c4",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "080",
+      "source_sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "executed_image_sha256": "a687cd929a84e95a76ef5b7a161e40f734274f80a722892b98d35d7c34741121",
+      "coordinate_space": "normalized_data512",
+      "entry": "0x2074",
+      "context_pointer": "0x67a0c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x208e",
+      "transport_target": "#0x1b7d4",
+      "proposed_key_gate_patch": {
+        "offset": "0x2088",
+        "old": "1ed0",
+        "new": "00bf",
+        "original_file_offset": "0x2188"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "081",
+      "source_sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "executed_image_sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "coordinate_space": "original_file",
+      "entry": "0x2074",
+      "context_pointer": "0x67a0c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x208e",
+      "transport_target": "#0x1b808",
+      "proposed_key_gate_patch": {
+        "offset": "0x2088",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "082",
+      "source_sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "executed_image_sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "coordinate_space": "original_file",
+      "entry": "0x2074",
+      "context_pointer": "0x67a0c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x208e",
+      "transport_target": "#0x1b808",
+      "proposed_key_gate_patch": {
+        "offset": "0x2088",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "083",
+      "source_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "executed_image_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "coordinate_space": "original_file",
+      "entry": "0x218b0",
+      "context_pointer": "0x77510",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x218ca",
+      "transport_target": "#0x2ca0",
+      "proposed_key_gate_patch": {
+        "offset": "0x218c4",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "084",
+      "source_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "executed_image_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "coordinate_space": "original_file",
+      "entry": "0x3408",
+      "context_pointer": "0x6a93c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x3422",
+      "transport_target": "#0x1b144",
+      "proposed_key_gate_patch": {
+        "offset": "0x341c",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    },
+    {
+      "id": "089",
+      "source_sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90",
+      "executed_image_sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90",
+      "coordinate_space": "original_file",
+      "entry": "0x33c4",
+      "context_pointer": "0x6a93c",
+      "mode_state_base": "0x40000000",
+      "transport_call": "0x33de",
+      "transport_target": "#0x1b18c",
+      "proposed_key_gate_patch": {
+        "offset": "0x33d8",
+        "old": "1ed0",
+        "new": "00bf"
+      },
+      "cases": 20,
+      "tests": [
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": false,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 0,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x0",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x1",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x2",
+          "reached_transport": false,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0x10001",
+          "reached_transport": true,
+          "result": "PASS"
+        },
+        {
+          "patched": true,
+          "key_present": 1,
+          "mode": "0xffffffff",
+          "reached_transport": false,
+          "result": "PASS"
+        }
+      ],
+      "status": "PASS",
+      "transport_executed": false,
+      "persistence_verified": false,
+      "export_loadable_image": false
+    }
+  ],
+  "limits": [
+    "Actual key/status prefix only; execution stops before calling transport and before error reporting.",
+    "NOP removes the existing-key rejection while preserving the 16-bit mode check. Only valid key flags 0 and 1 are tested.",
+    "Transport, dispatcher, save backend, runtime placement and container checksum are not verified. These are research edits, not loadable images."
+  ]
+}

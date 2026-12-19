@@ -1,0 +1,1614 @@
+{
+  "schema_version": 1,
+  "images": 94,
+  "hardware_operations": false,
+  "cid_change_ready": false,
+  "rpmb_reset_ready": false,
+  "status_counts": {
+    "blocked/blocked": 84,
+    "blocked/offline_experimental": 10
+  },
+  "images_detail": [
+    {
+      "id": "001",
+      "label": "KLM4G1FE3B-B001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "002",
+      "label": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "003",
+      "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "004",
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "005",
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "006",
+      "label": "KLM8G1WE4A-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "007",
+      "label": "KLM8G1WE4A-A001_00000000.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "008",
+      "label": "KLM8G1WEMB-B011.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "009",
+      "label": "KLM8G1WEMB-B031.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "010",
+      "label": "KLM8G2FE3B-B001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "011",
+      "label": "KLM8G2YE4C-C001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "012",
+      "label": "KLMAG2GE2A-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "013",
+      "label": "KLMAG2GE2A-A001_90010000.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "014",
+      "label": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "015",
+      "label": "KLMAG2GE4A-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "016",
+      "label": "KLMAG2GE4A-A002.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "017",
+      "label": "KLMAG2GEAC-B001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "018",
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "019",
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "020",
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "021",
+      "label": "KLMAG2WE4A-A002.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "022",
+      "label": "KLMAG2WEMB-B031.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "023",
+      "label": "KLMAG2WEPD_Rev00.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "024",
+      "label": "KLMAG4FE4B-B002.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "025",
+      "label": "KLMAG4FE4B-B002_B12F2825.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "026",
+      "label": "KLMAG4FEAB-B002.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "027",
+      "label": "KLMAG4FEJA-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "028",
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "029",
+      "label": "KLMAG4FEJA-A001_V2.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "030",
+      "label": "KLMAG4FEJA-A002.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "031",
+      "label": "KLMAG4FEJA-A003.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "032",
+      "label": "KLMBG4GE2A-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "033",
+      "label": "KLMBG4GE2A-A001_90010000.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "034",
+      "label": "KLMBG4GEAC-B001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "035",
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "036",
+      "label": "KLMBG4WE4A-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "037",
+      "label": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "038",
+      "label": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "039",
+      "label": "KLMBG8FE4B-B001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "040",
+      "label": "KLMBG8FE4B-B001_847F2A25.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "041",
+      "label": "KLMCG8GE4A-A001.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "042",
+      "label": "KLMCG8GE4A-A001_00000000.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "043",
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "044",
+      "label": "KMDD60018M-B320_REV0.bin",
+      "group": "plan_only",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Container/checksum/load profile unresolved; byte patch plan only",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "045",
+      "label": "KMDX60018M-B425_DX68MB",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "046",
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "group": "plan_only",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Container/checksum/load profile unresolved; byte patch plan only",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "047",
+      "label": "KMF5X0005A-A210_038C1651.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "048",
+      "label": "KMF720012M-F722MB_B214_VPX0.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "049",
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "Ранее UC_ERR_WRITE_UNMAPPED; указатель 0x2902d014 не подтверждён картой секций. Не маскировать дополнительным mem_map.",
+        "UcError: Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "050",
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "051",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "052",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "053",
+      "label": "KMI2U000MA-B800.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "054",
+      "label": "KMI8U000MA-B605.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "055",
+      "label": "KMJ5U000WA-B409.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "056",
+      "label": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "057",
+      "label": "KMK2U000VM-B604.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "058",
+      "label": "KMK5W000VM-B312.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "059",
+      "label": "KMK5X000VM-B314.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "060",
+      "label": "KMK5X000YM-B314.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "061",
+      "label": "KMK8U000VM-B410.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "062",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "063",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "064",
+      "label": "KMKTS000VM-B604.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "065",
+      "label": "KMKUS000VM-B410.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "066",
+      "label": "KMKZS000VM-BA04.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "067",
+      "label": "KML5U000HM-B505.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "068",
+      "label": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "069",
+      "label": "KMN5W000ZM-B207.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "070",
+      "label": "KMN9W000RM-B203.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "071",
+      "label": "KMNJS000ZM-B205.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "072",
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "073",
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "074",
+      "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "075",
+      "label": "KMQ820013M-B419_16GB@BGA221.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "076",
+      "label": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "077",
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "078",
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "group": "native_bin",
+      "cid_status": "blocked",
+      "rpmb_status": "offline_experimental",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": true,
+      "blockers": [
+        "Постоянное сохранение и транспорт загрузки не подтверждены.",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "079",
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "080",
+      "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "081",
+      "label": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "082",
+      "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "083",
+      "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "084",
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "085",
+      "label": "KMV3U000LM-B304.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "086",
+      "label": "KMV3W000LM-B310.bin",
+      "group": "vmx0_offline",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "VMX0: не применять native-загрузчик; правило checksum наблюдаемое, транспорт/версия требуют отдельного адаптера.",
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "087",
+      "label": "KMVTU000LM-B503.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "088",
+      "label": "KMVYL000LM-B503.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "089",
+      "label": "KLM4G1FEAC-B031.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "090",
+      "label": "KLM4G1FEPD-B031.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "091",
+      "label": "KLM8G1WE4A-A001_rev0A.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "092",
+      "label": "KMFJ20005A-B213.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "093",
+      "label": "KMR310001M-B611_1EAAD24F.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Legacy VNC0 has packed header field at +0x0c; current numeric anti-rollback and FFU profile not established.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    },
+    {
+      "id": "094",
+      "label": "KMR820001M-B609_9750711F.bin",
+      "group": "research",
+      "cid_status": "blocked",
+      "rpmb_status": "blocked",
+      "hardware_enabled": false,
+      "cid_route_verified": false,
+      "persistence_verified": false,
+      "hardware_verified": false,
+      "has_offline_plan": false,
+      "blockers": [
+        "RPMB handler not recovered",
+        "Container/load profile, checksums and CMD26 route require reconstruction.",
+        "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+      ]
+    }
+  ],
+  "policy": "Готовность требует отдельно доказанных CID/RPMB маршрутов, transport status, persistence и hardware verification."
+}

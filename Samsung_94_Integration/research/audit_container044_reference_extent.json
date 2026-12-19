@@ -1,0 +1,240 @@
+{
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "reference_path": "C:\\Program Files\\Z3X\\EASYJTAG\\eMMC Firmware\\KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+  "reference_sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+  "checksums": [
+    {
+      "source": "original",
+      "native_bytes": 260096,
+      "calculated": "0xde910175",
+      "stored": "0x205df891",
+      "matches": false
+    },
+    {
+      "source": "reference",
+      "native_bytes": 520192,
+      "calculated": "0xe03a9cb5",
+      "stored": "0xe03a9cb5",
+      "matches": true
+    }
+  ],
+  "overlay_extents": [
+    {
+      "index": 3,
+      "source_block": 22,
+      "block_count": 2,
+      "file_start": "0x26000",
+      "decoded_bytes": 23524,
+      "file_end_exclusive": "0x2bbe4",
+      "available_original_bytes": 23524,
+      "complete_in_original": true,
+      "complete_in_reference": true
+    },
+    {
+      "index": 4,
+      "source_block": 24,
+      "block_count": 2,
+      "file_start": "0x2c000",
+      "decoded_bytes": 23412,
+      "file_end_exclusive": "0x31b74",
+      "available_original_bytes": 23412,
+      "complete_in_original": true,
+      "complete_in_reference": true
+    },
+    {
+      "index": 5,
+      "source_block": 26,
+      "block_count": 1,
+      "file_start": "0x32000",
+      "decoded_bytes": 5044,
+      "file_end_exclusive": "0x333b4",
+      "available_original_bytes": 5044,
+      "complete_in_original": true,
+      "complete_in_reference": true
+    },
+    {
+      "index": 6,
+      "source_block": 27,
+      "block_count": 1,
+      "file_start": "0x35000",
+      "decoded_bytes": 4972,
+      "file_end_exclusive": "0x3636c",
+      "available_original_bytes": 4972,
+      "complete_in_original": true,
+      "complete_in_reference": true
+    },
+    {
+      "index": 7,
+      "source_block": 28,
+      "block_count": 1,
+      "file_start": "0x38000",
+      "decoded_bytes": 9352,
+      "file_end_exclusive": "0x3a488",
+      "available_original_bytes": 9352,
+      "complete_in_original": true,
+      "complete_in_reference": true
+    },
+    {
+      "index": 8,
+      "source_block": 29,
+      "block_count": 1,
+      "file_start": "0x3b000",
+      "decoded_bytes": 10140,
+      "file_end_exclusive": "0x3d79c",
+      "available_original_bytes": 10140,
+      "complete_in_original": true,
+      "complete_in_reference": true
+    },
+    {
+      "index": 9,
+      "source_block": 30,
+      "block_count": 3,
+      "file_start": "0x3e000",
+      "decoded_bytes": 31692,
+      "file_end_exclusive": "0x45bcc",
+      "available_original_bytes": 6144,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 10,
+      "source_block": 33,
+      "block_count": 1,
+      "file_start": "0x47000",
+      "decoded_bytes": 4,
+      "file_end_exclusive": "0x47004",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 11,
+      "source_block": 34,
+      "block_count": 1,
+      "file_start": "0x4a000",
+      "decoded_bytes": 3320,
+      "file_end_exclusive": "0x4acf8",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 12,
+      "source_block": 35,
+      "block_count": 1,
+      "file_start": "0x4d000",
+      "decoded_bytes": 3996,
+      "file_end_exclusive": "0x4df9c",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 13,
+      "source_block": 36,
+      "block_count": 1,
+      "file_start": "0x50000",
+      "decoded_bytes": 3956,
+      "file_end_exclusive": "0x50f74",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 14,
+      "source_block": 37,
+      "block_count": 1,
+      "file_start": "0x53000",
+      "decoded_bytes": 3764,
+      "file_end_exclusive": "0x53eb4",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 15,
+      "source_block": 38,
+      "block_count": 1,
+      "file_start": "0x56000",
+      "decoded_bytes": 3584,
+      "file_end_exclusive": "0x56e00",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 16,
+      "source_block": 39,
+      "block_count": 1,
+      "file_start": "0x59000",
+      "decoded_bytes": 5508,
+      "file_end_exclusive": "0x5a584",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 17,
+      "source_block": 40,
+      "block_count": 1,
+      "file_start": "0x5c000",
+      "decoded_bytes": 3756,
+      "file_end_exclusive": "0x5ceac",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 18,
+      "source_block": 41,
+      "block_count": 1,
+      "file_start": "0x5f000",
+      "decoded_bytes": 5536,
+      "file_end_exclusive": "0x605a0",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 19,
+      "source_block": 42,
+      "block_count": 1,
+      "file_start": "0x62000",
+      "decoded_bytes": 4,
+      "file_end_exclusive": "0x62004",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 20,
+      "source_block": 43,
+      "block_count": 1,
+      "file_start": "0x65000",
+      "decoded_bytes": 1228,
+      "file_end_exclusive": "0x654cc",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    },
+    {
+      "index": 21,
+      "source_block": 44,
+      "block_count": 1,
+      "file_start": "0x68000",
+      "decoded_bytes": 4,
+      "file_end_exclusive": "0x68004",
+      "available_original_bytes": 0,
+      "complete_in_original": false,
+      "complete_in_reference": true
+    }
+  ],
+  "limitations": [
+    "Extent file mapping is anchored to observed OV03 and independently checks every OV03..OV21 signature; boot mapping is excluded.",
+    "Decoded byte lengths follow loader pages/last-byte arithmetic; this is not execution of storage reads.",
+    "Reference checksum is additive/XOR, not a cryptographic binding to the truncated original. A matching prefix and reference checksum do not prove exact missing-tail identity.",
+    "Original lacks complete OV09 and all OV10..OV21. No bytes were appended to original or enabled for hardware use."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

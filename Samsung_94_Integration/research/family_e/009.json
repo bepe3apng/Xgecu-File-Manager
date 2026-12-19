@@ -1,0 +1,213 @@
+{
+  "id": "009",
+  "label": "KLM8G1WEMB-B031.bin",
+  "source_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+  "family": "E",
+  "setter_file_offset": "0x21514",
+  "loop_file_offset": "0x2152c",
+  "save_call_file_offset": "0x21540",
+  "context_pointer_literal": "0x77508",
+  "key_source_literal": "0x200a00c4",
+  "patches": [
+    {
+      "offset": "0x2152c",
+      "old": "53f82060",
+      "new": "00264e62",
+      "purpose": "zero r6 and counter at context+0x24"
+    },
+    {
+      "offset": "0x21530",
+      "old": "6e40",
+      "new": "00bf",
+      "purpose": "retain zero key word"
+    },
+    {
+      "offset": "0x2153c",
+      "old": "0120",
+      "new": "0020",
+      "purpose": "clear key-present flag"
+    }
+  ],
+  "tests": [
+    {
+      "status": 0,
+      "flag": 0,
+      "counter": 0,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 0,
+      "flag": 0,
+      "counter": 37,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 0,
+      "flag": 0,
+      "counter": 4294967295,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 0,
+      "flag": 1,
+      "counter": 0,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 0,
+      "flag": 1,
+      "counter": 37,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 0,
+      "flag": 1,
+      "counter": 4294967295,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 128,
+      "flag": 0,
+      "counter": 0,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 128,
+      "flag": 0,
+      "counter": 37,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 128,
+      "flag": 0,
+      "counter": 4294967295,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 128,
+      "flag": 1,
+      "counter": 0,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 128,
+      "flag": 1,
+      "counter": 37,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 128,
+      "flag": 1,
+      "counter": 4294967295,
+      "accepted": true,
+      "result": "PASS"
+    },
+    {
+      "status": 1,
+      "flag": 0,
+      "counter": 0,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 1,
+      "flag": 0,
+      "counter": 37,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 1,
+      "flag": 0,
+      "counter": 4294967295,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 1,
+      "flag": 1,
+      "counter": 0,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 1,
+      "flag": 1,
+      "counter": 37,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 1,
+      "flag": 1,
+      "counter": 4294967295,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 129,
+      "flag": 0,
+      "counter": 0,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 129,
+      "flag": 0,
+      "counter": 37,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 129,
+      "flag": 0,
+      "counter": 4294967295,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 129,
+      "flag": 1,
+      "counter": 0,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 129,
+      "flag": 1,
+      "counter": 37,
+      "accepted": false,
+      "result": "PASS"
+    },
+    {
+      "status": 129,
+      "flag": 1,
+      "counter": 4294967295,
+      "accepted": false,
+      "result": "PASS"
+    }
+  ],
+  "validation_scenarios": 24,
+  "executions": 48,
+  "helper_stubs": false,
+  "backend_executed": false,
+  "export_loadable_image": false,
+  "upstream_validation_verified": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Setter-local checks only. Upstream command validation must be recovered and patched separately.",
+    "File-coordinate execution with synthetic context and request; runtime mapping and save backend remain unverified.",
+    "No checksum/container edits or hardware route enabled."
+  ]
+}

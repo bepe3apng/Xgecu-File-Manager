@@ -1,0 +1,205 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "returned_pc": "0x4bc7c",
+  "counter_after": 0,
+  "calls": [
+    {
+      "pc": "0x5c1e2",
+      "insn": "bl",
+      "op": "#0x4afe8",
+      "r0": "0x7efe0",
+      "r1": "0xf4984e7",
+      "r2": "0x620b73",
+      "r3": "0x0",
+      "lr": "0x7e001"
+    },
+    {
+      "pc": "0x4afee",
+      "insn": "bx",
+      "op": "lr",
+      "r0": "0x7efe0",
+      "r1": "0xf82529e7",
+      "r2": "0x620b73",
+      "r3": "0x0",
+      "lr": "0x5c1e7"
+    },
+    {
+      "pc": "0x5c428",
+      "insn": "bl",
+      "op": "#0x42bf2",
+      "r0": "0xfffd97ce",
+      "r1": "0x10",
+      "r2": "0x99999999",
+      "r3": "0x26842",
+      "lr": "0x5c1e7"
+    },
+    {
+      "pc": "0x4aff6",
+      "r0": "0x60f5c",
+      "r1": "0x0",
+      "r2": "0x99999999",
+      "r3": "0x26842",
+      "sp": "0x7efe0",
+      "lr": "0x5c42d"
+    },
+    {
+      "pc": "0x454d8",
+      "r0": "0x2",
+      "r1": "0x0",
+      "r2": "0x99999999",
+      "r3": "0x26842",
+      "sp": "0x7efe0",
+      "lr": "0x5c42d"
+    },
+    {
+      "pc": "0x454ec",
+      "insn": "bl",
+      "op": "#0x5ad2e",
+      "r0": "0x7ef8c",
+      "r1": "0x20",
+      "r2": "0x99999999",
+      "r3": "0x26842",
+      "lr": "0x5c42d"
+    },
+    {
+      "pc": "0x5ad68",
+      "insn": "bx",
+      "op": "lr",
+      "r0": "0x7efac",
+      "r1": "0x0",
+      "r2": "0x0",
+      "r3": "0x0",
+      "lr": "0x454f1"
+    },
+    {
+      "pc": "0x45646",
+      "insn": "bl",
+      "op": "#0x4ba5e",
+      "r0": "0x7efac",
+      "r1": "0x2202acd",
+      "r2": "0x402e202",
+      "r3": "0x1",
+      "lr": "0x454f1"
+    },
+    {
+      "pc": "0x4ba5e",
+      "r0": "0x7efac",
+      "r1": "0x2202acd",
+      "r2": "0x402e202",
+      "r3": "0x1",
+      "sp": "0x7ef80",
+      "lr": "0x4564b"
+    },
+    {
+      "pc": "0x4569a",
+      "insn": "bl",
+      "op": "#0x4b7d0",
+      "r0": "0x72000",
+      "r1": "0x0",
+      "r2": "0x4",
+      "r3": "0x394",
+      "lr": "0x4564b"
+    },
+    {
+      "pc": "0x4b83e",
+      "insn": "bl",
+      "op": "#0x53464",
+      "r0": "0x72050",
+      "r1": "0x0",
+      "r2": "0x170",
+      "r3": "0x1",
+      "lr": "0x4569f"
+    },
+    {
+      "pc": "0x53464",
+      "r0": "0x72050",
+      "r1": "0x0",
+      "r2": "0x170",
+      "r3": "0x1",
+      "sp": "0x7ef48",
+      "lr": "0x4b843"
+    },
+    {
+      "pc": "0x4b83e",
+      "insn": "bl",
+      "op": "#0x53464",
+      "r0": "0x7208c",
+      "r1": "0x0",
+      "r2": "0x171",
+      "r3": "0x1",
+      "lr": "0x4b843"
+    },
+    {
+      "pc": "0x53464",
+      "r0": "0x7208c",
+      "r1": "0x0",
+      "r2": "0x171",
+      "r3": "0x1",
+      "sp": "0x7ef48",
+      "lr": "0x4b843"
+    },
+    {
+      "pc": "0x456a4",
+      "insn": "bl",
+      "op": "#0x4bac0",
+      "r0": "0x72000",
+      "r1": "0x0",
+      "r2": "0x0",
+      "r3": "0x394",
+      "lr": "0x4b843"
+    },
+    {
+      "pc": "0x4bac0",
+      "r0": "0x72000",
+      "r1": "0x0",
+      "r2": "0x0",
+      "r3": "0x394",
+      "sp": "0x7ef80",
+      "lr": "0x456a9"
+    },
+    {
+      "pc": "0x456aa",
+      "insn": "bl",
+      "op": "#0x4bc66",
+      "r0": "0x0",
+      "r1": "0x0",
+      "r2": "0x0",
+      "r3": "0x394",
+      "lr": "0x456a9"
+    },
+    {
+      "pc": "0x4bc66",
+      "r0": "0x0",
+      "r1": "0x0",
+      "r2": "0x0",
+      "r3": "0x394",
+      "sp": "0x7ef80",
+      "lr": "0x456af"
+    }
+  ],
+  "events": [
+    {
+      "operation": 4,
+      "slot": 0,
+      "descriptor": "0x72000",
+      "chunks": [
+        [
+          "0x60000",
+          8
+        ],
+        [
+          "0x62000",
+          8
+        ]
+      ]
+    }
+  ],
+  "faults": [],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "storage submit and completion are synthetic",
+    "RAM mapping and context pointer are synthetic",
+    "trace does not prove physical RPMB/NAND persistence"
+  ]
+}

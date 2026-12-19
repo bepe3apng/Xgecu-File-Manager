@@ -1,0 +1,111 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "9a6e66ddeb5c4aaaae39f94cf6108e75829cdcb0c3aa8295dce6c211edf6453f",
+  "status": "PARTIAL_CONTINUOUS_RESET_PASSIVE_MMIO",
+  "case_count": 1,
+  "entry": "0x40181",
+  "final_pc": "0x5dce8",
+  "instructions": 150000,
+  "instruction_limit": 150000,
+  "milestones": [
+    {
+      "pc": "0x4025c",
+      "name": "post_scatter"
+    },
+    {
+      "pc": "0x4db84",
+      "name": "main_initializer"
+    }
+  ],
+  "changes": [],
+  "ready": 0,
+  "handshake": 0,
+  "tail": [
+    "0x5dce8",
+    "0x5dcec",
+    "0x5dcee",
+    "0x5dcf0",
+    "0x5dcf2",
+    "0x5dce6",
+    "0x5dce8",
+    "0x5dcec",
+    "0x5dcee",
+    "0x5dcf0",
+    "0x5dcf2",
+    "0x5dce6",
+    "0x5dce8",
+    "0x5dcec",
+    "0x5dcee",
+    "0x5dcf0",
+    "0x5dcf2",
+    "0x5dce6",
+    "0x5dce8",
+    "0x5dcec",
+    "0x5dcee",
+    "0x5dcf0",
+    "0x5dcf2",
+    "0x5dce6"
+  ],
+  "hotspots": [
+    {
+      "pc": "0x5dce6",
+      "count": 21136
+    },
+    {
+      "pc": "0x5dce8",
+      "count": 21135
+    },
+    {
+      "pc": "0x5dcec",
+      "count": 21135
+    },
+    {
+      "pc": "0x5dcee",
+      "count": 21135
+    },
+    {
+      "pc": "0x5dcf0",
+      "count": 21135
+    },
+    {
+      "pc": "0x5dcf2",
+      "count": 21135
+    },
+    {
+      "pc": "0x4023c",
+      "count": 4629
+    },
+    {
+      "pc": "0x4023e",
+      "count": 4629
+    },
+    {
+      "pc": "0x40242",
+      "count": 4629
+    },
+    {
+      "pc": "0x40240",
+      "count": 4628
+    },
+    {
+      "pc": "0x401f8",
+      "count": 416
+    },
+    {
+      "pc": "0x401fa",
+      "count": 416
+    }
+  ],
+  "invalid": [],
+  "error": null,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "storage_read_executed": false,
+  "limits": [
+    "Original firmware is unmodified and reset executes continuously; no helpers, setters or queue initialization are invoked manually.",
+    "MMIO 0x40000000..0x4001ffff and NVIC 0xe000e000..0xe000efff are passive zero-initialized RAM. Writes are retained; device responses, write-clear semantics, clocks, interrupts and DMA are not modeled.",
+    "150000 instruction limit. A loop or missing mapping is a boundary, not a hardware fault or proof of absence of a later path.",
+    "Queue ready and handshake changes are observed between instructions without a memory-write hook."
+  ]
+}

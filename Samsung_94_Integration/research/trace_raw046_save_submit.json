@@ -1,0 +1,88 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "0x44f72",
+  "setup": [
+    {
+      "entry": "0x52a44",
+      "code_hook_hits": 39
+    },
+    {
+      "entry": "0x5133c",
+      "code_hook_hits": 62
+    }
+  ],
+  "descriptor_pointers": [
+    "0x20000000",
+    "0x20000140",
+    "0x20000280",
+    "0x200003c0",
+    "0x20000500",
+    "0x20000640",
+    "0x20000780",
+    "0x200008c0"
+  ],
+  "nvic_model": {
+    "initial_enabled": "zero; diagnostic assumption",
+    "semantics": "ISER set/ICER clear; no IRQ delivery",
+    "events": [
+      {
+        "pc": "0x51a5a",
+        "instruction": "ldr.w",
+        "address": "0xe000e184",
+        "value": "0x0"
+      },
+      {
+        "pc": "0x51a68",
+        "instruction": "str.w",
+        "address": "0xe000e184",
+        "value": "0xff"
+      }
+    ]
+  },
+  "pc": "0x4c0f0",
+  "code_hook_hits": 50000,
+  "events": [],
+  "tail": [
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4",
+    "0x4c0f0",
+    "0x4c0f2",
+    "0x4c0f4"
+  ],
+  "error": null,
+  "submit_register_prefix": "3000000001240000000000000000000000000000010000000000000000000000",
+  "descriptor_bitmap": "0xfffffffe",
+  "descriptor_prefix": "010000000400000000000000180f00000100000010000000d3b3040000000120a5a5a5a5a5a5a5a5a5a5a5a500000000a5a5a5a5000000000fb30400a5a5a5a52f0000000c00000010000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5000000000020ffff474c06007ebcfcff0020ffff474c06007ebcfcff0020ffff474c06007ebcfcff0020ffff474c06007ebcfcffa5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a500000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+  "payload_matches_current_glob": true,
+  "limitations": [
+    "Continuous original reset/scatter followed by separate diagnostic reset suffix, native queue/pointer initializers and separate save entry. Full caller route is not continuous.",
+    "Initializers0x52a44/0x5133c are executed, not replaced by prepared pointer/bitmap values.",
+    "RAM initially poisoned and native scatter executed; descriptor backing RAM has no controller side effects. Geometry/full runtime initialization not completed.",
+    "Buffer pointer0x20010000 and nonzero reset markers are explicit diagnostic inputs.",
+    "Only architectural NVIC enable semantics modeled with assumed initial disabled state. No IRQ, fabricated storage data or successful completion.",
+    "Submit-register page0x4001a000 accepts CPU writes only; CPU reads forbidden, side effects unmodeled. Host-side inspection is not peripheral readback.",
+    "No persistent write, full CID route, authenticated RPMB reset or independent cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

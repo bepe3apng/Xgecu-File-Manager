@@ -1,0 +1,163 @@
+{
+  "id": "079",
+  "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+  "file": "originals/079_KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+  "bytes": 143376,
+  "sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+  "payload_sha256": "df74260c115fc833c8c9761c6aa83cfdf942e4f3127d23e047665e891cfe6820",
+  "comparison_payload_bytes": 143360,
+  "tail_bytes": 16,
+  "format_marker": "VMX0",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source_sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc"
+    },
+    {
+      "name": "KMQNW000SM-B316.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source_sha256": "6dd9356848223bb5e037c7de6e4dbe723e85380223fabd3fb5a77620d2626281"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+    "payload_sha256": "df74260c115fc833c8c9761c6aa83cfdf942e4f3127d23e047665e891cfe6820",
+    "constants": {
+      "vendor62": [
+        "0x20f68"
+      ],
+      "cid_unlock": [
+        "0x20a94"
+      ]
+    },
+    "literal_references": [
+      {
+        "kind": "cid_unlock",
+        "literal": "0x20a94",
+        "xref": "0x207f6",
+        "listing": [
+          "0x207e6 0007 lsls r0, r0, #0x1c",
+          "0x207e8 38d4 bmi #0x2085c",
+          "0x207ea a948 ldr r0, [pc, #0x2a4]",
+          "0x207ec 964a ldr r2, [pc, #0x258]",
+          "0x207ee 291a subs r1, r5, r0",
+          "0x207f0 8542 cmp r5, r0",
+          "0x207f2 73d0 beq #0x208dc",
+          "0x207f4 75dc bgt #0x208e2",
+          "0x207f6 a748 ldr r0, [pc, #0x29c]",
+          "0x207f8 a5eb0001 sub.w r1, r5, r0",
+          "0x207fc 8542 cmp r5, r0",
+          "0x207fe 6fd0 beq #0x208e0",
+          "0x20800 4fdc bgt #0x208a2",
+          "0x20802 a549 ldr r1, [pc, #0x294]",
+          "0x20804 a5eb0100 sub.w r0, r5, r1",
+          "0x20808 8d42 cmp r5, r1",
+          "0x2080a 0ad0 beq #0x20822",
+          "0x2080c 3cdc bgt #0x20888",
+          "0x2080e 10f5e06f cmn.w r0, #0x700",
+          "0x20812 06d0 beq #0x20822",
+          "0x20814 31dc bgt #0x2087a",
+          "0x20816 10f5f86f cmn.w r0, #0x7c0",
+          "0x2081a 02d0 beq #0x20822",
+          "0x2081c 10f5f06f cmn.w r0, #0x780",
+          "0x20820 77d1 bne #0x20912",
+          "0x20822 8ee1 b #0x20b42"
+        ]
+      },
+      {
+        "kind": "vendor62",
+        "literal": "0x20f68",
+        "xref": "0x20bb6",
+        "listing": [
+          "0x20ba6 94fe6846 cdp2 p6, #9, c4, c4, c8, #3",
+          "0x20baa fef78dfd bl #0x1f6c8",
+          "0x20bae 0099 ldr r1, [sp]",
+          "0x20bb0 11f4c07f tst.w r1, #0x180",
+          "0x20bb4 09d0 beq #0x20bca",
+          "0x20bb6 ec49 ldr r1, [pc, #0x3b0]",
+          "0x20bb8 6868 ldr r0, [r5, #4]",
+          "0x20bba ec4d ldr r5, [pc, #0x3b0]",
+          "0x20bbc 4ff6ff76 movw r6, #0xffff",
+          "0x20bc0 8842 cmp r0, r1",
+          "0x20bc2 22d1 bne #0x20c0a",
+          "0x20bc4 a868 ldr r0, [r5, #8]",
+          "0x20bc6 20b1 cbz r0, #0x20bd2",
+          "0x20bc8 1be0 b #0x20c02",
+          "0x20bca 0c20 movs r0, #0xc",
+          "0x20bcc eff77afb bl #0x102c4",
+          "0x20bd0 f8bd pop {r3, r4, r5, r6, r7, pc}",
+          "0x20bd2 e748 ldr r0, [pc, #0x39c]",
+          "0x20bd4 0168 ldr r1, [r0]",
+          "0x20bd6 4168 ldr r1, [r0, #4]",
+          "0x20bd8 8268 ldr r2, [r0, #8]",
+          "0x20bda c268 ldr r2, [r0, #0xc]",
+          "0x20bdc 2160 str r1, [r4]",
+          "0x20bde 406a ldr r0, [r0, #0x24]",
+          "0x20be0 e44f ldr r7, [pc, #0x390]",
+          "0x20be2 a060 str r0, [r4, #8]",
+          "0x20be4 3869 ldr r0, [r7, #0x10]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x20bca"
+          },
+          {
+            "state": "0x80",
+            "next": "0x20bb6"
+          },
+          {
+            "state": "0x100",
+            "next": "0x20bb6"
+          },
+          {
+            "state": "0x180",
+            "next": "0x20bb6"
+          },
+          {
+            "state": "0x400",
+            "next": "0x20bca"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

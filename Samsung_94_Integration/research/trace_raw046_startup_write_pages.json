@@ -1,0 +1,127 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "0x40181",
+  "phase": "application_initializer",
+  "write_only_pages": [
+    {
+      "page": "0x4000a000",
+      "first_write_pc": "0x412a6",
+      "address": "0x4000a018",
+      "size": 4
+    },
+    {
+      "page": "0xe000e000",
+      "first_write_pc": "0x412b4",
+      "address": "0xe000e400",
+      "size": 4
+    }
+  ],
+  "instructions": 13860,
+  "pc": "0x40cee",
+  "records": [
+    {
+      "source": "0x43bec",
+      "destination": "0x66800",
+      "bytes": 1024,
+      "dispatch": "0x40218"
+    },
+    {
+      "source": "0x43fec",
+      "destination": "0x66c00",
+      "bytes": 868,
+      "dispatch": "0x401bc"
+    },
+    {
+      "source": "0x43bec",
+      "destination": "0x65800",
+      "bytes": 4096,
+      "dispatch": "0x40234"
+    },
+    {
+      "source": "0x4415c",
+      "destination": "0x66f64",
+      "bytes": 33036,
+      "dispatch": "0x40234"
+    }
+  ],
+  "scatter_destinations": [
+    {
+      "destination": "0x66800",
+      "bytes": 1024,
+      "sha256": "46a5686a0639331c03cfe0d44de93cf0ab53ab5bfe9bbe94ddc54d654ef4f544",
+      "all_zero": false,
+      "prefix": "00208a6f8868821a4244caf800200c668a6f52b1486f2844031b01f164040244"
+    },
+    {
+      "destination": "0x66c00",
+      "bytes": 868,
+      "sha256": "7f274914da8ceb358f57a4c9834ea13e61ba846be2d8275782f3f075966a0b13",
+      "all_zero": false,
+      "prefix": "e900230e2d05d10cb1012c02d1a54200d016463a000000204608f0dc00000000"
+    },
+    {
+      "destination": "0x65800",
+      "bytes": 4096,
+      "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+      "all_zero": true,
+      "prefix": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "destination": "0x66f64",
+      "bytes": 33036,
+      "sha256": "d02d70736055e5920afe1a6bcaa9e16997f99b7883ff583bf18232a691fb63a4",
+      "all_zero": false,
+      "prefix": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "events": [
+    {
+      "kind": "native_application_initializer_entered",
+      "pc": "0x41432"
+    },
+    {
+      "kind": "unmodeled_access",
+      "pc": "0x40cee",
+      "access": 23,
+      "address": "0x4000a010",
+      "size": 4
+    }
+  ],
+  "tail": [
+    "0x412b4",
+    "0x412b8",
+    "0x412ba",
+    "0x412bc",
+    "0x412b0",
+    "0x412b4",
+    "0x412b8",
+    "0x412ba",
+    "0x412bc",
+    "0x412be",
+    "0x412c2",
+    "0x412c4",
+    "0x412c6",
+    "0x412ca",
+    "0x412cc",
+    "0x412ce",
+    "0x412d2",
+    "0x412d4",
+    "0x412d6",
+    "0x40cf8",
+    "0x40cfa",
+    "0x40cfc",
+    "0x40cec",
+    "0x40cee"
+  ],
+  "error": "Read from non-readable memory (UC_ERR_READ_PROT)",
+  "limitations": [
+    "Original image explicitly staged at vector-derived0x40000; physical loading is not executed.",
+    "Mapped RAM initially poisoned; no ready metadata, geometry or controller state supplied.",
+    "Every executed instruction must match original file bytes; no substituted helpers and no MEM_WRITE hook.",
+    "Continuous reset/scatter/application execution. Peripheral pages are allocated WRITE-only on first write; side effects unmodeled, all CPU reads forbidden. First missing read stops execution.",
+    "No CID command, persistent RPMB reset or cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

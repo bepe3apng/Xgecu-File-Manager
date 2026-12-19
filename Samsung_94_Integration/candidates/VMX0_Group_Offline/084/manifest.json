@@ -1,0 +1,83 @@
+{
+  "id": "084",
+  "model": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+  "source": "work\\originals\\084_KMRNW0001M-B503_RNW00M_VMX0.bin",
+  "source_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+  "patched_sha256": "65d4d428d99407ae63c14792a0cb2849df3d7716d1f64faf2fc6865e1d5c2e05",
+  "container_bytes": 143376,
+  "payload_bytes": 143360,
+  "tail_bytes": 16,
+  "status": "experimental_offline_only",
+  "hardware_ready": false,
+  "persistence_verified": false,
+  "edits": [
+    {
+      "offset": "0x20dec",
+      "old": "0ad0",
+      "new": "00bf"
+    },
+    {
+      "offset": "0x22ffc",
+      "old": "f35bef88",
+      "new": "c948ef88"
+    }
+  ],
+  "checks": {
+    "source_sha256": true,
+    "original_checksum": true,
+    "patched_checksum": true,
+    "tail_preserved": true,
+    "bounded_gate_cases": [
+      {
+        "state": "0x0",
+        "original_next": "0x20e04",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x1",
+        "original_next": "0x20e04",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x2",
+        "original_next": "0x20e04",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x8",
+        "original_next": "0x20e04",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x80",
+        "original_next": "0x20dee",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x100",
+        "original_next": "0x20dee",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x180",
+        "original_next": "0x20dee",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0x200",
+        "original_next": "0x20e04",
+        "patched_next": "0x20dee"
+      },
+      {
+        "state": "0xffffffff",
+        "original_next": "0x20dee",
+        "patched_next": "0x20dee"
+      }
+    ]
+  },
+  "limitations": [
+    "Executed only TST/BEQ or TST/NOP in file coordinates.",
+    "No full dispatcher, validator, backend or transport execution for this adaptation.",
+    "No proof of CID write, RPMB reset, key preservation or persistence."
+  ]
+}

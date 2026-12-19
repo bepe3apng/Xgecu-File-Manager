@@ -1,0 +1,121 @@
+{
+  "main_sha256": "7f5753fe57e3204aa85aa9590d6238e91db1e3c86006ffad8ef7ff5b2f803413",
+  "strings": [
+    {
+      "term": "FFU file...",
+      "va": "0x22ec362",
+      "raw_pointer_hits": [
+        "0x154aab"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "You must select a valid FFU file first!",
+      "va": "0x22ec370",
+      "raw_pointer_hits": [
+        "0x154b98"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Checking eMMC FFU options",
+      "va": "0x26c88e3",
+      "raw_pointer_hits": [
+        "0x494e75"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Downloading FFU",
+      "va": "0x22edccf",
+      "raw_pointer_hits": [
+        "0x16fb61"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Sending eMMC firmware",
+      "va": "0x26c7fc5",
+      "raw_pointer_hits": [
+        "0x4890c1"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Verifying eMMC firmware",
+      "va": "0x26c7fde",
+      "raw_pointer_hits": [
+        "0x4895d1"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Flashing eMMC firmware",
+      "va": "0x26c803a",
+      "raw_pointer_hits": [
+        "0x489da2",
+        "0x495130"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Firmware ID Hash:",
+      "va": "0x26c6f66",
+      "raw_pointer_hits": [
+        "0x474520",
+        "0x474f55"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Setup firmware update mode",
+      "va": "0x26c7eec",
+      "raw_pointer_hits": [
+        "0x487837"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Can't send eMMC firmware",
+      "va": "0x26c7f4c",
+      "raw_pointer_hits": [
+        "0x487ff2",
+        "0x4891f2"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "eMMC firmware is updated now!",
+      "va": "0x26c8194",
+      "raw_pointer_hits": [
+        "0x48bbbd",
+        "0x495718"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Header 1 found",
+      "va": "0x26c7d9c",
+      "raw_pointer_hits": [
+        "0x485849"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "Header 2 found",
+      "va": "0x26c7dab",
+      "raw_pointer_hits": [
+        "0x48596a"
+      ],
+      "instruction_refs": []
+    },
+    {
+      "term": "File header magic error",
+      "va": "0x2296af4",
+      "raw_pointer_hits": [
+        "0x12f07b"
+      ],
+      "instruction_refs": []
+    }
+  ]
+}

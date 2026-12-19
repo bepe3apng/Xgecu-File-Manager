@@ -1,0 +1,1230 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "images": 94,
+    "counts": {
+      "strong_legacy_z3x_candidate": 35,
+      "exact_easyjtag_vmx0_family": 13,
+      "exact_easyjtag_other_signed_family": 33,
+      "exact_easyjtag_unresolved_branch": 7,
+      "not_exactly_in_installed_database": 6
+    },
+    "runtime_trace_confirmed": false,
+    "hardware_operations": false,
+    "policy": "Точный SHA256 подтверждает наличие файла в EasyJTAG; принадлежность к runtime-ветке требует распакованного обработчика или трассы исполнения."
+  },
+  "rows": [
+    {
+      "id": "001",
+      "label": "KLM4G1FE3B-B001.bin",
+      "bytes": 131104,
+      "sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+      "easyjtag_files_by_hash": [
+        "KLM4G1FE3B-B001.bin"
+      ],
+      "header_prefix_16": "0004050049010200a5280200a7280200",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "002",
+      "label": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "bytes": 131088,
+      "sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60",
+      "easyjtag_files_by_hash": [
+        "KLM4G1FE3B-B001_FFFFFFFF.bin"
+      ],
+      "header_prefix_16": "0004050049010200c5280200c7280200",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "003",
+      "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "bytes": 270336,
+      "sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "easyjtag_files_by_hash": [
+        "KLM4G1YE4C-B001_M4G1YC_VHX1.bin"
+      ],
+      "header_prefix_16": "0000080001010400199504001b950400",
+      "format_marker": "VHX1",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "004",
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "bytes": 143376,
+      "sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "easyjtag_files_by_hash": [
+        "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin"
+      ],
+      "header_prefix_16": "00400700810104000d3a04000f3a0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "005",
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "bytes": 258064,
+      "sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "easyjtag_files_by_hash": [
+        "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e00000001008100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "006",
+      "label": "KLM8G1WE4A-A001.bin",
+      "bytes": 131104,
+      "sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28",
+      "easyjtag_files_by_hash": [
+        "KLM8G1WE4A-A001.bin"
+      ],
+      "header_prefix_16": "000008000101040021a5040023a50400",
+      "format_marker": "VHX1",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "007",
+      "label": "KLM8G1WE4A-A001_00000000.bin",
+      "bytes": 131088,
+      "sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54",
+      "easyjtag_files_by_hash": [
+        "KLM8G1WE4A-A001_00000000.bin"
+      ],
+      "header_prefix_16": "0000080001010400199504001b950400",
+      "format_marker": "VHX1",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "008",
+      "label": "KLM8G1WEMB-B011.bin",
+      "bytes": 157728,
+      "sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "easyjtag_files_by_hash": [
+        "KLM8G1WEMB-B011.bin"
+      ],
+      "header_prefix_16": "00dc070041010400a11a0400a31a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "009",
+      "label": "KLM8G1WEMB-B031.bin",
+      "bytes": 157728,
+      "sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "easyjtag_files_by_hash": [
+        "KLM8G1WEMB-B031.bin"
+      ],
+      "header_prefix_16": "00dc0700410104009d1a04009f1a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "010",
+      "label": "KLM8G2FE3B-B001.bin",
+      "bytes": 131104,
+      "sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde",
+      "easyjtag_files_by_hash": [
+        "KLM8G2FE3B-B001.bin"
+      ],
+      "header_prefix_16": "0004050049010200c5280200c7280200",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "011",
+      "label": "KLM8G2YE4C-C001.bin",
+      "bytes": 131104,
+      "sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+      "easyjtag_files_by_hash": [
+        "KLM8G2YE4C-C001.bin"
+      ],
+      "header_prefix_16": "0000080001010400619e0400639e0400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "012",
+      "label": "KLMAG2GE2A-A001.bin",
+      "bytes": 131104,
+      "sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GE2A-A001.bin"
+      ],
+      "header_prefix_16": "00200a00010404004dd204004fd20400",
+      "format_marker": "VH20",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "013",
+      "label": "KLMAG2GE2A-A001_90010000.bin",
+      "bytes": 131088,
+      "sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GE2A-A001_90010000.bin"
+      ],
+      "header_prefix_16": "00200a00010404004dd204004fd20400",
+      "format_marker": "VH20",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "014",
+      "label": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "bytes": 131088,
+      "sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin"
+      ],
+      "header_prefix_16": "00200a0001040400b5d20400b7d20400",
+      "format_marker": "VH20",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "015",
+      "label": "KLMAG2GE4A-A001.bin",
+      "bytes": 131104,
+      "sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GE4A-A001.bin"
+      ],
+      "header_prefix_16": "000008000104040045b0040047b00400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "016",
+      "label": "KLMAG2GE4A-A002.bin",
+      "bytes": 131104,
+      "sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GE4A-A002.bin"
+      ],
+      "header_prefix_16": "000008000104040045b3040047b30400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "017",
+      "label": "KLMAG2GEAC-B001.bin",
+      "bytes": 143392,
+      "sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GEAC-B001.bin"
+      ],
+      "header_prefix_16": "00400700810104001d4004001f400400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "018",
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "bytes": 143376,
+      "sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GEAC-B001_3102A8B2.bin"
+      ],
+      "header_prefix_16": "0040070081010400d13e0400d33e0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "019",
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "bytes": 143376,
+      "sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin"
+      ],
+      "header_prefix_16": "0040070081010400fd3f0400ff3f0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "020",
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "bytes": 258064,
+      "sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "easyjtag_files_by_hash": [
+        "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e00000001007100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "021",
+      "label": "KLMAG2WE4A-A002.bin",
+      "bytes": 131104,
+      "sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e",
+      "easyjtag_files_by_hash": [
+        "KLMAG2WE4A-A002.bin"
+      ],
+      "header_prefix_16": "0000080001010400f9950400fb950400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "022",
+      "label": "KLMAG2WEMB-B031.bin",
+      "bytes": 157728,
+      "sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "easyjtag_files_by_hash": [
+        "KLMAG2WEMB-B031.bin"
+      ],
+      "header_prefix_16": "00dc070041010400e5160400e7160400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "023",
+      "label": "KLMAG2WEPD_Rev00.bin",
+      "bytes": 258064,
+      "sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+      "easyjtag_files_by_hash": [
+        "KLMAG2WEPD_Rev00.bin"
+      ],
+      "header_prefix_16": "bebabeba565058300700000000007100",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "024",
+      "label": "KLMAG4FE4B-B002.bin",
+      "bytes": 131104,
+      "sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FE4B-B002.bin"
+      ],
+      "header_prefix_16": "00000800010404001dd404001fd40400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "025",
+      "label": "KLMAG4FE4B-B002_B12F2825.bin",
+      "bytes": 131088,
+      "sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FE4B-B002_B12F2825.bin"
+      ],
+      "header_prefix_16": "00000800010204002dd604002fd60400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "026",
+      "label": "KLMAG4FEAB-B002.bin",
+      "bytes": 143392,
+      "sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FEAB-B002.bin"
+      ],
+      "header_prefix_16": "00400700810104001d4004001f400400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "027",
+      "label": "KLMAG4FEJA-A001.bin",
+      "bytes": 131104,
+      "sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FEJA-A001.bin"
+      ],
+      "header_prefix_16": "a0ff0400856d020021c6020023c60200",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "028",
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "bytes": 131088,
+      "sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FEJA-A001_4968834C.bin"
+      ],
+      "header_prefix_16": "a0ff0400c56d020069c602006bc60200",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "029",
+      "label": "KLMAG4FEJA-A001_V2.bin",
+      "bytes": 131584,
+      "sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FEJA-A001_V2.bin"
+      ],
+      "header_prefix_16": "08000000030000000000000000000000",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "030",
+      "label": "KLMAG4FEJA-A002.bin",
+      "bytes": 131104,
+      "sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FEJA-A002.bin"
+      ],
+      "header_prefix_16": "a0ff0400096a0200c5c20200c7c20200",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "031",
+      "label": "KLMAG4FEJA-A003.bin",
+      "bytes": 131584,
+      "sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+      "easyjtag_files_by_hash": [
+        "KLMAG4FEJA-A003.bin"
+      ],
+      "header_prefix_16": "08000000020000000100000000000000",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "032",
+      "label": "KLMBG4GE2A-A001.bin",
+      "bytes": 131104,
+      "sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "easyjtag_files_by_hash": [
+        "KLMBG4GE2A-A001.bin",
+        "KLMBG4GE4A-A001.bin"
+      ],
+      "header_prefix_16": "000008000104040095af040097af0400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "033",
+      "label": "KLMBG4GE2A-A001_90010000.bin",
+      "bytes": 130064,
+      "sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb",
+      "easyjtag_files_by_hash": [
+        "KLMBG4GE2A-A001_90010000.bin"
+      ],
+      "header_prefix_16": "00200a00010404004dd204004fd20400",
+      "format_marker": "VH20",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "034",
+      "label": "KLMBG4GEAC-B001.bin",
+      "bytes": 143392,
+      "sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "easyjtag_files_by_hash": [
+        "KLMBG4GEAC-B001.bin"
+      ],
+      "header_prefix_16": "0040070081010400b53d0400b73d0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "035",
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "bytes": 143376,
+      "sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "easyjtag_files_by_hash": [
+        "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin"
+      ],
+      "header_prefix_16": "0040070081010400c53c0400c73c0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "036",
+      "label": "KLMBG4WE4A-A001.bin",
+      "bytes": 131104,
+      "sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c",
+      "easyjtag_files_by_hash": [
+        "KLMBG4WE4A-A001.bin"
+      ],
+      "header_prefix_16": "0000080001010400199704001b970400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "037",
+      "label": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "bytes": 202768,
+      "sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "easyjtag_files_by_hash": [
+        "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin"
+      ],
+      "header_prefix_16": "0050070081010400352b0400372b0400",
+      "format_marker": "VNX1",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "038",
+      "label": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "bytes": 202768,
+      "sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "easyjtag_files_by_hash": [
+        "KLMBG4WEBD_BWBD3R_VNX1.bin"
+      ],
+      "header_prefix_16": "0068070081010400a9180400ab180400",
+      "format_marker": "VNX1",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "039",
+      "label": "KLMBG8FE4B-B001.bin",
+      "bytes": 131104,
+      "sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a",
+      "easyjtag_files_by_hash": [
+        "KLMBG8FE4B-B001.bin"
+      ],
+      "header_prefix_16": "000008000102040015d6040017d60400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "040",
+      "label": "KLMBG8FE4B-B001_847F2A25.bin",
+      "bytes": 131088,
+      "sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c",
+      "easyjtag_files_by_hash": [
+        "KLMBG8FE4B-B001_847F2A25.bin"
+      ],
+      "header_prefix_16": "00000800010204002dd604002fd60400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "041",
+      "label": "KLMCG8GE4A-A001.bin",
+      "bytes": 131104,
+      "sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+      "easyjtag_files_by_hash": [
+        "KLMCG8GE4A-A001.bin"
+      ],
+      "header_prefix_16": "000008000104040095af040097af0400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "042",
+      "label": "KLMCG8GE4A-A001_00000000.bin",
+      "bytes": 131088,
+      "sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3",
+      "easyjtag_files_by_hash": [
+        "KLMCG8GE4A-A001_00000000.bin"
+      ],
+      "header_prefix_16": "000008000104040019ad04001bad0400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "043",
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "bytes": 258064,
+      "sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "easyjtag_files_by_hash": [
+        "KLMCG8GEND-B031_7697F6B1.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e00000001007100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "044",
+      "label": "KMDD60018M-B320_REV0.bin",
+      "bytes": 260112,
+      "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "easyjtag_files_by_hash": [
+        "KMDD60018M-B320_REV0.bin",
+        "KMDH6001DA-B422_REV0.bin"
+      ],
+      "header_prefix_16": "bebabeba000000000000000002000000",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "045",
+      "label": "KMDX60018M-B425_DX68MB",
+      "bytes": 1048592,
+      "sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "easyjtag_files_by_hash": [
+        "KMDX60018M-B425_DX68MB.bin"
+      ],
+      "header_prefix_16": "00400220952d00604319006047190060",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "046",
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "bytes": 262160,
+      "sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "easyjtag_files_by_hash": [
+        "KMF310012M-B305_F312MB_Rev06.bin"
+      ],
+      "header_prefix_16": "00500700810104007d0204007f020400",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "047",
+      "label": "KMF5X0005A-A210_038C1651.bin",
+      "bytes": 157712,
+      "sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "easyjtag_files_by_hash": [
+        "KMF5X0005A-A210_038C1651.bin"
+      ],
+      "header_prefix_16": "00dc0700410104009d1a04009f1a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "048",
+      "label": "KMF720012M-F722MB_B214_VPX0.bin",
+      "bytes": 258064,
+      "sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+      "easyjtag_files_by_hash": [
+        "KMF720012M-F722MB_B214_VPX0.bin"
+      ],
+      "header_prefix_16": "bebabeba565058300700000000007100",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "049",
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "bytes": 270336,
+      "sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "easyjtag_files_by_hash": [
+        "KMFN10012M-B2148GB@BGA221_0x6.bin"
+      ],
+      "header_prefix_16": "00500700810104007d0204007f020400",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "050",
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "bytes": 258064,
+      "sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "easyjtag_files_by_hash": [
+        "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e0000000600c100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "051",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "bytes": 258064,
+      "sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+      "easyjtag_files_by_hash": [
+        "KMFNX0012M-B214_FNX2MB_Rev1.bin"
+      ],
+      "header_prefix_16": "bebabeba565058300700000001009200",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "052",
+      "label": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "bytes": 258064,
+      "sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6",
+      "easyjtag_files_by_hash": [
+        "KMFNX0012M-B214_FNX2MB_Rev6.bin"
+      ],
+      "header_prefix_16": "bebabeba565058300700000006009200",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "053",
+      "label": "KMI2U000MA-B800.bin",
+      "bytes": 131104,
+      "sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237",
+      "easyjtag_files_by_hash": [
+        "KMI2U000MA-B800.bin"
+      ],
+      "header_prefix_16": "0000080001040400d5b00400d7b00400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "054",
+      "label": "KMI8U000MA-B605.bin",
+      "bytes": 131104,
+      "sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991",
+      "easyjtag_files_by_hash": [
+        "KMI8U000MA-B605.bin"
+      ],
+      "header_prefix_16": "00000800010104009196040093960400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "055",
+      "label": "KMJ5U000WA-B409.bin",
+      "bytes": 131104,
+      "sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e",
+      "easyjtag_files_by_hash": [
+        "KMJ5U000WA-B409.bin"
+      ],
+      "header_prefix_16": "000008000101040091a3040093a30400",
+      "format_marker": "VHX1",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "056",
+      "label": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "bytes": 157712,
+      "sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "easyjtag_files_by_hash": [
+        "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin"
+      ],
+      "header_prefix_16": "00dc0700410104009d1a04009f1a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "057",
+      "label": "KMK2U000VM-B604.bin",
+      "bytes": 131104,
+      "sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33",
+      "easyjtag_files_by_hash": [
+        "KMK2U000VM-B604.bin"
+      ],
+      "header_prefix_16": "00000800010404007dae04007fae0400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "058",
+      "label": "KMK5W000VM-B312.bin",
+      "bytes": 143392,
+      "sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "easyjtag_files_by_hash": [
+        "KMK5W000VM-B312.bin"
+      ],
+      "header_prefix_16": "00400700810104009d3c04009f3c0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "059",
+      "label": "KMK5X000VM-B314.bin",
+      "bytes": 157728,
+      "sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "easyjtag_files_by_hash": [
+        "KMK5X000VM-B314.bin"
+      ],
+      "header_prefix_16": "00dc0700410104009d1a04009f1a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "060",
+      "label": "KMK5X000YM-B314.bin",
+      "bytes": 157728,
+      "sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "easyjtag_files_by_hash": [
+        "KMK5X000YM-B314.bin"
+      ],
+      "header_prefix_16": "00dc070041010400651a0400671a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "061",
+      "label": "KMK8U000VM-B410.bin",
+      "bytes": 131104,
+      "sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a",
+      "easyjtag_files_by_hash": [
+        "KMK8U000VM-B410.bin"
+      ],
+      "header_prefix_16": "0000080001010400f5950400f7950400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "062",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "bytes": 157712,
+      "sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "easyjtag_files_by_hash": [
+        "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin"
+      ],
+      "header_prefix_16": "00dc070041010400e5160400e7160400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "063",
+      "label": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "bytes": 157712,
+      "sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "easyjtag_files_by_hash": [
+        "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin"
+      ],
+      "header_prefix_16": "00dc070041010400e5160400e7160400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "064",
+      "label": "KMKTS000VM-B604.bin",
+      "bytes": 131104,
+      "sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+      "easyjtag_files_by_hash": [
+        "KMKTS000VM-B604.bin"
+      ],
+      "header_prefix_16": "0004050049010200dd270200df270200",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "065",
+      "label": "KMKUS000VM-B410.bin",
+      "bytes": 131104,
+      "sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1",
+      "easyjtag_files_by_hash": [
+        "KMKUS000VM-B410.bin"
+      ],
+      "header_prefix_16": "0004050049010200a9280200ab280200",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "066",
+      "label": "KMKZS000VM-BA04.bin",
+      "bytes": 131104,
+      "sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+      "easyjtag_files_by_hash": [
+        "KMKZS000VM-BA04.bin"
+      ],
+      "header_prefix_16": "c15762569e3182c41ff9f1b1ca9722e9",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "067",
+      "label": "KML5U000HM-B505.bin",
+      "bytes": 131104,
+      "sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d",
+      "easyjtag_files_by_hash": [
+        "KML5U000HM-B505.bin"
+      ],
+      "header_prefix_16": "0000080001010400199504001b950400",
+      "format_marker": "VHX1",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "068",
+      "label": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "bytes": 157712,
+      "sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "easyjtag_files_by_hash": [
+        "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin"
+      ],
+      "header_prefix_16": "00dc070041010400a11a0400a31a0400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "069",
+      "label": "KMN5W000ZM-B207.bin",
+      "bytes": 143392,
+      "sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "easyjtag_files_by_hash": [
+        "KMN5W000ZM-B207.bin"
+      ],
+      "header_prefix_16": "00400700810104009d3c04009f3c0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "070",
+      "label": "KMN9W000RM-B203.bin",
+      "bytes": 143392,
+      "sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "easyjtag_files_by_hash": [
+        "KMN9W000RM-B203.bin"
+      ],
+      "header_prefix_16": "00400700810104002136040023360400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "071",
+      "label": "KMNJS000ZM-B205.bin",
+      "bytes": 131104,
+      "sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8",
+      "easyjtag_files_by_hash": [
+        "KMNJS000ZM-B205.bin"
+      ],
+      "header_prefix_16": "0004050049010200252a0200272a0200",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "072",
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "bytes": 258064,
+      "sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "easyjtag_files_by_hash": [
+        "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e00000000009100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "073",
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "bytes": 258064,
+      "sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "easyjtag_files_by_hash": [
+        "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e0000000000b200",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "074",
+      "label": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "bytes": 258064,
+      "sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+      "easyjtag_files_by_hash": [
+        "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin"
+      ],
+      "header_prefix_16": "bebabeba565058300700000000007100",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "075",
+      "label": "KMQ820013M-B419_16GB@BGA221.bin",
+      "bytes": 258064,
+      "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+      "easyjtag_files_by_hash": [
+        "KMQ820013M-B419_16GB@BGA221.bin"
+      ],
+      "header_prefix_16": "bebabeba565058300700000000007100",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "076",
+      "label": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "bytes": 157712,
+      "sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "easyjtag_files_by_hash": [
+        "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin"
+      ],
+      "header_prefix_16": "00dc070041010400e5160400e7160400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "077",
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "bytes": 258064,
+      "sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "easyjtag_files_by_hash": [
+        "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e00000000009100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "078",
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "bytes": 258064,
+      "sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "easyjtag_files_by_hash": [
+        "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin"
+      ],
+      "header_prefix_16": "bebabeba564e43300e00000001008100",
+      "format_marker": "VNC0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "079",
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "bytes": 143376,
+      "sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "easyjtag_files_by_hash": [
+        "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin"
+      ],
+      "header_prefix_16": "00400700810104001d4004001f400400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "080",
+      "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "bytes": 270336,
+      "sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "easyjtag_files_by_hash": [
+        "KMR4Z0001A-B803_32GB@BGA221.bin"
+      ],
+      "header_prefix_16": "0050070081010400352b0400372b0400",
+      "format_marker": "VNX1",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "081",
+      "label": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "bytes": 202768,
+      "sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "easyjtag_files_by_hash": [
+        "KMR4Z0001A-B803_D6B2CCCE.bin"
+      ],
+      "header_prefix_16": "0050070081010400352b0400372b0400",
+      "format_marker": "VNX1",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "082",
+      "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "bytes": 262160,
+      "sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "easyjtag_files_by_hash": [
+        "KMR4Z0001A-B803_R4Z1AB_VNX1.bin"
+      ],
+      "header_prefix_16": "0050070081010400352b0400372b0400",
+      "format_marker": "VNX1",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "083",
+      "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "bytes": 157712,
+      "sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "easyjtag_files_by_hash": [
+        "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin"
+      ],
+      "header_prefix_16": "00dc070041010400e5160400e7160400",
+      "format_marker": "VPX0",
+      "classification": "exact_easyjtag_other_signed_family",
+      "reason": "Файл есть в EasyJTAG, но маркер относится к отдельному VNC/VNX/VPX семейству."
+    },
+    {
+      "id": "084",
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "bytes": 143376,
+      "sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "easyjtag_files_by_hash": [
+        "KMRNW0001M-B503_RNW00M_VMX0.bin"
+      ],
+      "header_prefix_16": "0040070081010400c53c0400c73c0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "085",
+      "label": "KMV3U000LM-B304.bin",
+      "bytes": 131104,
+      "sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686",
+      "easyjtag_files_by_hash": [
+        "KMV3U000LM-B304.bin"
+      ],
+      "header_prefix_16": "0000080001040400e1af0400e3af0400",
+      "format_marker": "unresolved",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "086",
+      "label": "KMV3W000LM-B310.bin",
+      "bytes": 143392,
+      "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "easyjtag_files_by_hash": [
+        "KMV3W000LM-B310.bin"
+      ],
+      "header_prefix_16": "0040070081010400113b0400133b0400",
+      "format_marker": "VMX0",
+      "classification": "exact_easyjtag_vmx0_family",
+      "reason": "Файл есть в EasyJTAG, но VMX0 имеет отдельные обработчики/режимы."
+    },
+    {
+      "id": "087",
+      "label": "KMVTU000LM-B503.bin",
+      "bytes": 131104,
+      "sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05",
+      "easyjtag_files_by_hash": [
+        "KMVTU000LM-B503.bin"
+      ],
+      "header_prefix_16": "00000800010204002dd604002fd60400",
+      "format_marker": "VHX0",
+      "classification": "strong_legacy_z3x_candidate",
+      "reason": "Точное совпадение с EasyJTAG и заголовок старого семейства; runtime-ветка по packed EXE не подтверждена."
+    },
+    {
+      "id": "088",
+      "label": "KMVYL000LM-B503.bin",
+      "bytes": 131104,
+      "sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078",
+      "easyjtag_files_by_hash": [
+        "KMVYL000LM-B503.bin"
+      ],
+      "header_prefix_16": "a0ff0400096a02002dc302002fc30200",
+      "format_marker": "unresolved",
+      "classification": "exact_easyjtag_unresolved_branch",
+      "reason": "Файл есть в EasyJTAG, но ветка по доступным признакам не установлена."
+    },
+    {
+      "id": "089",
+      "label": "KLM4G1FEAC-B031.bin",
+      "bytes": 143408,
+      "sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90",
+      "easyjtag_files_by_hash": [],
+      "header_prefix_16": "0040070081010400813c0400833c0400",
+      "format_marker": "VMX0",
+      "classification": "not_exactly_in_installed_database",
+      "reason": "SHA256 файла не найден среди установленного EasyJTAG."
+    },
+    {
+      "id": "090",
+      "label": "KLM4G1FEPD-B031.bin",
+      "bytes": 258096,
+      "sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b",
+      "easyjtag_files_by_hash": [],
+      "header_prefix_16": "bebabeba56505830070000000200c100",
+      "format_marker": "VPX0",
+      "classification": "not_exactly_in_installed_database",
+      "reason": "SHA256 файла не найден среди установленного EasyJTAG."
+    },
+    {
+      "id": "091",
+      "label": "KLM8G1WE4A-A001_rev0A.bin",
+      "bytes": 131120,
+      "sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca",
+      "easyjtag_files_by_hash": [],
+      "header_prefix_16": "000008000101040021a5040023a50400",
+      "format_marker": "VHX1",
+      "classification": "not_exactly_in_installed_database",
+      "reason": "SHA256 файла не найден среди установленного EasyJTAG."
+    },
+    {
+      "id": "092",
+      "label": "KMFJ20005A-B213.bin",
+      "bytes": 258096,
+      "sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44",
+      "easyjtag_files_by_hash": [],
+      "header_prefix_16": "bebabeba56505830070000000200c100",
+      "format_marker": "VPX0",
+      "classification": "not_exactly_in_installed_database",
+      "reason": "SHA256 файла не найден среди установленного EasyJTAG."
+    },
+    {
+      "id": "093",
+      "label": "KMR310001M-B611_1EAAD24F.bin",
+      "bytes": 258096,
+      "sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b",
+      "easyjtag_files_by_hash": [],
+      "header_prefix_16": "bebabeba564e43300e00000000009100",
+      "format_marker": "VNC0",
+      "classification": "not_exactly_in_installed_database",
+      "reason": "SHA256 файла не найден среди установленного EasyJTAG."
+    },
+    {
+      "id": "094",
+      "label": "KMR820001M-B609_9750711F.bin",
+      "bytes": 258096,
+      "sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b",
+      "easyjtag_files_by_hash": [],
+      "header_prefix_16": "bebabeba565058300700000000007100",
+      "format_marker": "VPX0",
+      "classification": "not_exactly_in_installed_database",
+      "reason": "SHA256 файла не найден среди установленного EasyJTAG."
+    }
+  ]
+}

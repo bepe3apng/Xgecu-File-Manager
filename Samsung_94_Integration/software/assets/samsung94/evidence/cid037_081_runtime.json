@@ -1,0 +1,468 @@
+{
+  "images": [
+    {
+      "id": "037",
+      "source_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "status": "PASS_STAGED_RUNTIME_CID",
+      "entry": "0x751ce",
+      "context_pointer": "0x679e8",
+      "state_base": "0x60000",
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x56384",
+            "0x5aeb2",
+            "0x5b844"
+          ]
+        }
+      ],
+      "overlay": {
+        "file_offset": "0x2b800",
+        "runtime_address": "0x75000",
+        "length": 12288,
+        "record_field": "0x21d",
+        "sha256": "bfb5d689a1cc6e29cfeea2fbea70cdecff685c88db586d6dffe2be6a2d3890c2"
+      },
+      "helper_stubs": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "081",
+      "source_sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "status": "PASS_STAGED_RUNTIME_CID",
+      "entry": "0x751ce",
+      "context_pointer": "0x679e8",
+      "state_base": "0x60000",
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x438ba"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x438ba",
+            "0x438c2",
+            "0x563b0",
+            "0x5aee6",
+            "0x5b878"
+          ]
+        }
+      ],
+      "overlay": {
+        "file_offset": "0x2b800",
+        "runtime_address": "0x75000",
+        "length": 12288,
+        "record_field": "0x21d",
+        "sha256": "64ff8143b9777f305277d2b1c79ad45b169e7b38bc1c4656dcc80c0b9fd29544"
+      },
+      "helper_stubs": false,
+      "persistence_verified": false
+    }
+  ],
+  "shared_cases_sha256": "1c66805c451277935e357cc953c4484a5bc8f80e01c4b25a54e4375e9274bfe3",
+  "crc_reference_sha256": "1e2789733dc2abd62891f8a0d7811a5413d821fba5f32de288063f59eb890413",
+  "hardware_operations": false,
+  "limits": [
+    "Storage reader skipped; original OVL1 bytes staged before real magic check and memcpy.",
+    "Scatter and descriptor initialization execute; MMIO and request/state inputs are synthetic.",
+    "No full dispatcher, unlock command, controller completion or persistent write is established."
+  ]
+}

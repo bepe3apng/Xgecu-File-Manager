@@ -1,0 +1,428 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PARTIAL_BOUNDED_INDEXED_CFG_ALIAS_AUDIT",
+  "case_count": 0,
+  "scenario_source_sha256": "b81551790e6bb158dd2cef4b0050ae522335b24607da4bc79bf91461aadcd0a6",
+  "engine_sha256": "cfdad29d0525669c7b6945bca096c8e8718ca908c7a626046ac214eb9380d21a",
+  "seed_count": 1975,
+  "state_limited_seeds": 57,
+  "positive_control": {
+    "pc": "0x55384",
+    "value": 0,
+    "found": true
+  },
+  "target": "0x20070f14",
+  "candidates": [
+    {
+      "pc": "0x55354",
+      "address": "0x20070e7c",
+      "value": null,
+      "instruction": "str.w r1, [r0, #0x47c]",
+      "seed": "0x55346",
+      "path": [
+        {
+          "pc": "0x55346",
+          "instruction": "ldr r0, [pc, #0x3fc]"
+        },
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        }
+      ],
+      "exact_handshake": false
+    },
+    {
+      "pc": "0x55358",
+      "address": "0x20070e80",
+      "value": null,
+      "instruction": "str.w r2, [r0, #0x480]",
+      "seed": "0x55346",
+      "path": [
+        {
+          "pc": "0x55346",
+          "instruction": "ldr r0, [pc, #0x3fc]"
+        },
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        },
+        {
+          "pc": "0x55358",
+          "instruction": "str.w r2, [r0, #0x480]"
+        }
+      ],
+      "exact_handshake": false
+    },
+    {
+      "pc": "0x55384",
+      "address": "0x20070f14",
+      "value": "0x0",
+      "instruction": "str.w r3, [r0, #0x514]",
+      "seed": "0x55346",
+      "path": [
+        {
+          "pc": "0x55346",
+          "instruction": "ldr r0, [pc, #0x3fc]"
+        },
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        },
+        {
+          "pc": "0x55358",
+          "instruction": "str.w r2, [r0, #0x480]"
+        },
+        {
+          "pc": "0x5535c",
+          "instruction": "movs r3, #0"
+        },
+        {
+          "pc": "0x5535e",
+          "instruction": "str.w r3, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55362",
+          "instruction": "ldr r1, [pc, #0x3e4]"
+        },
+        {
+          "pc": "0x55364",
+          "instruction": "movs r5, #0x59"
+        },
+        {
+          "pc": "0x55366",
+          "instruction": "ldr r1, [r1]"
+        },
+        {
+          "pc": "0x55368",
+          "instruction": "add.w r1, r5, r1, lsl #1"
+        },
+        {
+          "pc": "0x5536c",
+          "instruction": "str.w r1, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55370",
+          "instruction": "ldr r1, [pc, #0x3d8]"
+        },
+        {
+          "pc": "0x55372",
+          "instruction": "ldr.w r5, [r1, r2, lsl #2]"
+        },
+        {
+          "pc": "0x55376",
+          "instruction": "adds r5, r5, #1"
+        },
+        {
+          "pc": "0x55378",
+          "instruction": "str.w r5, [r1, r2, lsl #2]"
+        },
+        {
+          "pc": "0x5537c",
+          "instruction": "ldr.w r1, [r0, #0x514]"
+        },
+        {
+          "pc": "0x55380",
+          "instruction": "cmp r1, #0"
+        },
+        {
+          "pc": "0x55382",
+          "instruction": "beq #0x5537c"
+        },
+        {
+          "pc": "0x55384",
+          "instruction": "str.w r3, [r0, #0x514]"
+        }
+      ],
+      "exact_handshake": true
+    },
+    {
+      "pc": "0x5538c",
+      "address": "0x20070f18",
+      "value": "0x1",
+      "instruction": "str.w r1, [r0, #0x518]",
+      "seed": "0x55346",
+      "path": [
+        {
+          "pc": "0x55346",
+          "instruction": "ldr r0, [pc, #0x3fc]"
+        },
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        },
+        {
+          "pc": "0x55358",
+          "instruction": "str.w r2, [r0, #0x480]"
+        },
+        {
+          "pc": "0x5535c",
+          "instruction": "movs r3, #0"
+        },
+        {
+          "pc": "0x5535e",
+          "instruction": "str.w r3, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55362",
+          "instruction": "ldr r1, [pc, #0x3e4]"
+        },
+        {
+          "pc": "0x55364",
+          "instruction": "movs r5, #0x59"
+        },
+        {
+          "pc": "0x55366",
+          "instruction": "ldr r1, [r1]"
+        },
+        {
+          "pc": "0x55368",
+          "instruction": "add.w r1, r5, r1, lsl #1"
+        },
+        {
+          "pc": "0x5536c",
+          "instruction": "str.w r1, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55370",
+          "instruction": "ldr r1, [pc, #0x3d8]"
+        },
+        {
+          "pc": "0x55372",
+          "instruction": "ldr.w r5, [r1, r2, lsl #2]"
+        },
+        {
+          "pc": "0x55376",
+          "instruction": "adds r5, r5, #1"
+        },
+        {
+          "pc": "0x55378",
+          "instruction": "str.w r5, [r1, r2, lsl #2]"
+        },
+        {
+          "pc": "0x5537c",
+          "instruction": "ldr.w r1, [r0, #0x514]"
+        },
+        {
+          "pc": "0x55380",
+          "instruction": "cmp r1, #0"
+        },
+        {
+          "pc": "0x55382",
+          "instruction": "beq #0x5537c"
+        },
+        {
+          "pc": "0x55384",
+          "instruction": "str.w r3, [r0, #0x514]"
+        },
+        {
+          "pc": "0x55388",
+          "instruction": "movs r1, #1"
+        },
+        {
+          "pc": "0x5538a",
+          "instruction": "str r1, [r4, #0x14]"
+        },
+        {
+          "pc": "0x5538c",
+          "instruction": "str.w r1, [r0, #0x518]"
+        }
+      ],
+      "exact_handshake": false
+    }
+  ],
+  "exact_candidates": [
+    {
+      "pc": "0x55384",
+      "address": "0x20070f14",
+      "value": "0x0",
+      "instruction": "str.w r3, [r0, #0x514]",
+      "seed": "0x55346",
+      "path": [
+        {
+          "pc": "0x55346",
+          "instruction": "ldr r0, [pc, #0x3fc]"
+        },
+        {
+          "pc": "0x55348",
+          "instruction": "ldr r4, [pc, #0x3f4]"
+        },
+        {
+          "pc": "0x5534a",
+          "instruction": "ldr r0, [r0]"
+        },
+        {
+          "pc": "0x5534c",
+          "instruction": "ldr.w r3, [r0, #0x478]"
+        },
+        {
+          "pc": "0x55350",
+          "instruction": "cmp r3, #0"
+        },
+        {
+          "pc": "0x55352",
+          "instruction": "beq #0x5534c"
+        },
+        {
+          "pc": "0x55354",
+          "instruction": "str.w r1, [r0, #0x47c]"
+        },
+        {
+          "pc": "0x55358",
+          "instruction": "str.w r2, [r0, #0x480]"
+        },
+        {
+          "pc": "0x5535c",
+          "instruction": "movs r3, #0"
+        },
+        {
+          "pc": "0x5535e",
+          "instruction": "str.w r3, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55362",
+          "instruction": "ldr r1, [pc, #0x3e4]"
+        },
+        {
+          "pc": "0x55364",
+          "instruction": "movs r5, #0x59"
+        },
+        {
+          "pc": "0x55366",
+          "instruction": "ldr r1, [r1]"
+        },
+        {
+          "pc": "0x55368",
+          "instruction": "add.w r1, r5, r1, lsl #1"
+        },
+        {
+          "pc": "0x5536c",
+          "instruction": "str.w r1, [r4, #0x148]"
+        },
+        {
+          "pc": "0x55370",
+          "instruction": "ldr r1, [pc, #0x3d8]"
+        },
+        {
+          "pc": "0x55372",
+          "instruction": "ldr.w r5, [r1, r2, lsl #2]"
+        },
+        {
+          "pc": "0x55376",
+          "instruction": "adds r5, r5, #1"
+        },
+        {
+          "pc": "0x55378",
+          "instruction": "str.w r5, [r1, r2, lsl #2]"
+        },
+        {
+          "pc": "0x5537c",
+          "instruction": "ldr.w r1, [r0, #0x514]"
+        },
+        {
+          "pc": "0x55380",
+          "instruction": "cmp r1, #0"
+        },
+        {
+          "pc": "0x55382",
+          "instruction": "beq #0x5537c"
+        },
+        {
+          "pc": "0x55384",
+          "instruction": "str.w r3, [r0, #0x514]"
+        }
+      ],
+      "exact_handshake": true
+    }
+  ],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Real partial reset and queue-init snapshot reused; no earlier report is overwritten.",
+    "Each halfword literal-load seed is explored at most 128 states, 48 instructions per path, within seed-32..seed+256. Both conditional outcomes are followed without proving predicates.",
+    "Stops at calls/returns and unknown indirect jumps. Constant register indexes and LSL/LSR/ASR are resolved; unknown indexes, writeback addressing, external code and DMA remain unresolved.",
+    "Snapshot dereferences are assumed constants for this search; actual device values can differ. Decoding can include data or instruction interiors.",
+    "Candidates are static possibilities, not executed writes. Positive control verifies detection of the known handshake clear only."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "083",
+  "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+  "file": "originals/083_KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+  "bytes": 157712,
+  "sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+  "payload_sha256": "c35559d8f82270d3284b33a6de278ae574a53da4b83ff87988c3f5887e760eda",
+  "comparison_payload_bytes": 157696,
+  "tail_bytes": 16,
+  "format_marker": "VPX0",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "source_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655"
+    },
+    {
+      "name": "KMR8X0001M-B608.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "source_sha256": "37ea6761094e89933928d6f1eb3926be3c748263783aaed30bb6ee7ca092f8eb"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+    "payload_sha256": "c35559d8f82270d3284b33a6de278ae574a53da4b83ff87988c3f5887e760eda",
+    "constants": {
+      "vendor62": [
+        "0x23ef8"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x23ef8",
+        "xref": "0x23e1a",
+        "listing": [
+          "0x23e0a 394c ldr r4, [pc, #0xe4]",
+          "0x23e0c fff74afb bl #0x234a4",
+          "0x23e10 3849 ldr r1, [pc, #0xe0]",
+          "0x23e12 ca6d ldr r2, [r1, #0x5c]",
+          "0x23e14 12f4c07f tst.w r2, #0x180",
+          "0x23e18 09d0 beq #0x23e2e",
+          "0x23e1a 374a ldr r2, [pc, #0xdc]",
+          "0x23e1c 6868 ldr r0, [r5, #4]",
+          "0x23e1e 374d ldr r5, [pc, #0xdc]",
+          "0x23e20 4ff6ff76 movw r6, #0xffff",
+          "0x23e24 9042 cmp r0, r2",
+          "0x23e26 25d1 bne #0x23e74",
+          "0x23e28 a868 ldr r0, [r5, #8]",
+          "0x23e2a 28b1 cbz r0, #0x23e38",
+          "0x23e2c 1ee0 b #0x23e6c",
+          "0x23e2e bde8f041 pop.w {r4, r5, r6, r7, r8, lr}",
+          "0x23e32 0c20 movs r0, #0xc",
+          "0x23e34 fff745bb b.w #0x234c2",
+          "0x23e38 0868 ldr r0, [r1]",
+          "0x23e3a 4868 ldr r0, [r1, #4]",
+          "0x23e3c 8a68 ldr r2, [r1, #8]",
+          "0x23e3e ca68 ldr r2, [r1, #0xc]",
+          "0x23e40 2060 str r0, [r4]",
+          "0x23e42 486a ldr r0, [r1, #0x24]",
+          "0x23e44 2e4f ldr r7, [pc, #0xb8]",
+          "0x23e46 a060 str r0, [r4, #8]",
+          "0x23e48 3869 ldr r0, [r7, #0x10]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x23e2e"
+          },
+          {
+            "state": "0x80",
+            "next": "0x23e1a"
+          },
+          {
+            "state": "0x100",
+            "next": "0x23e1a"
+          },
+          {
+            "state": "0x180",
+            "next": "0x23e1a"
+          },
+          {
+            "state": "0x400",
+            "next": "0x23e2e"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "092",
+  "label": "KMFJ20005A-B213.bin",
+  "sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44",
+  "format_marker": "VPX0",
+  "bytes": 258096,
+  "header": "bebabeba56505830070000000200c10013120711000001000200000001000000",
+  "entropy_first64k": 7.6015,
+  "entropy_payload": 7.9462,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

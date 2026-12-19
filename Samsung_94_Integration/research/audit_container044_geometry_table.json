@@ -1,0 +1,64 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "table": {
+    "runtime": "0x30b0",
+    "file": "0x50b0",
+    "record_bytes": 52,
+    "parameter_bytes": 46,
+    "sha256": "797f32dcc36587975535245135f19ab77196761d61d51573120f74ba4e19cc40"
+  },
+  "scenarios": [
+    {
+      "entry": "0x1e834",
+      "pc": "0x30000",
+      "r0": "0x0",
+      "boundaries": [],
+      "tail": [
+        "0x1e8b2",
+        "0x1e87a",
+        "0x1e87c",
+        "0x1e87e",
+        "0x1e880",
+        "0x1e882",
+        "0x1e884",
+        "0x1e888",
+        "0x1e88a",
+        "0x1e88c",
+        "0x1e890",
+        "0x1e892"
+      ],
+      "error": null
+    },
+    {
+      "entry": "0x194aa",
+      "pc": "0x20021798",
+      "r0": "0x0",
+      "boundaries": [],
+      "tail": [
+        "0x20021780",
+        "0x20021782",
+        "0x20021784",
+        "0x20021786",
+        "0x20021788",
+        "0x2002178a",
+        "0x2002178c",
+        "0x2002178e",
+        "0x20021790",
+        "0x20021792",
+        "0x20021794",
+        "0x20021796"
+      ],
+      "error": null
+    }
+  ],
+  "selected_context": "00000000000000000001000002000000010000006810000000020000000100000040000000060000160000000a000000090000000207000000000000040000000010000000000000000000000000000000000000000000000000000000000000",
+  "geometry": "00000100681000000000020000e0a30308000000000000000000000000000000",
+  "limitations": [
+    "Diagnostic suffix execution only: NAND ID taken from firmware table and staged in the post-read stack frame; 0x8fa hardware ID read was not executed.",
+    "Second suffix starts after hardware setup with r5=0 diagnostic assumption; native 0x26e copies selected context. No full initializer or startup established.",
+    "No synthetic MMIO, completion or IRQ; no persistent write, cold reload, CID route or RPMB reset established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

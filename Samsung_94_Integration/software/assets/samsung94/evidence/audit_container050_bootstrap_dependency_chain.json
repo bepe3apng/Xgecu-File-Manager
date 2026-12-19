@@ -1,0 +1,305 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "26e7a233988c7708320ad59e2cd385eb6f18a72f8697d911cc783f15ce72dee5",
+  "setup_sha256": "ffa4ea480bb0424f03e485c50ae18119f13bf8a23245e2ee25ef2339a6c612d8",
+  "checked_instructions": [
+    {
+      "pc": "0x41328",
+      "bytes": "19f091fb",
+      "mnemonic": "bl",
+      "operands": "#0x5aa4e"
+    },
+    {
+      "pc": "0x41332",
+      "bytes": "1bf016fa",
+      "mnemonic": "bl",
+      "operands": "#0x5c762"
+    },
+    {
+      "pc": "0x41350",
+      "bytes": "19f06dfa",
+      "mnemonic": "bl",
+      "operands": "#0x5a82e"
+    },
+    {
+      "pc": "0x4135c",
+      "bytes": "1bf083f9",
+      "mnemonic": "bl",
+      "operands": "#0x5c666"
+    },
+    {
+      "pc": "0x41368",
+      "bytes": "0cf03bfe",
+      "mnemonic": "bl",
+      "operands": "#0x4dfe2"
+    },
+    {
+      "pc": "0x41398",
+      "bytes": "19f0cef9",
+      "mnemonic": "bl",
+      "operands": "#0x5a738"
+    },
+    {
+      "pc": "0x4134e",
+      "bytes": "6846",
+      "mnemonic": "mov",
+      "operands": "r0, sp"
+    },
+    {
+      "pc": "0x41366",
+      "bytes": "01a8",
+      "mnemonic": "add",
+      "operands": "r0, sp, #4"
+    },
+    {
+      "pc": "0x41354",
+      "bytes": "0700",
+      "mnemonic": "movs",
+      "operands": "r7, r0"
+    },
+    {
+      "pc": "0x41356",
+      "bytes": "1dd0",
+      "mnemonic": "beq",
+      "operands": "#0x41394"
+    },
+    {
+      "pc": "0x4dfec",
+      "bytes": "0df0c0f8",
+      "mnemonic": "bl",
+      "operands": "#0x5b170"
+    },
+    {
+      "pc": "0x4e014",
+      "bytes": "0cf058fb",
+      "mnemonic": "bl",
+      "operands": "#0x5a6c8"
+    },
+    {
+      "pc": "0x4dff6",
+      "bytes": "0128",
+      "mnemonic": "cmp",
+      "operands": "r0, #1"
+    },
+    {
+      "pc": "0x4dff8",
+      "bytes": "04d0",
+      "mnemonic": "beq",
+      "operands": "#0x4e004"
+    },
+    {
+      "pc": "0x5a850",
+      "bytes": "416b",
+      "mnemonic": "ldr",
+      "operands": "r1, [r0, #0x34]"
+    },
+    {
+      "pc": "0x5a856",
+      "bytes": "491c",
+      "mnemonic": "adds",
+      "operands": "r1, r1, #1"
+    },
+    {
+      "pc": "0x5a85c",
+      "bytes": "0020",
+      "mnemonic": "movs",
+      "operands": "r0, #0"
+    },
+    {
+      "pc": "0x5a85e",
+      "bytes": "f1f7a9fd",
+      "mnemonic": "bl",
+      "operands": "#0x4c3b4"
+    },
+    {
+      "pc": "0x5a866",
+      "bytes": "2168",
+      "mnemonic": "ldr",
+      "operands": "r1, [r4]"
+    },
+    {
+      "pc": "0x5a868",
+      "bytes": "4145",
+      "mnemonic": "cmp",
+      "operands": "r1, r8"
+    },
+    {
+      "pc": "0x5a888",
+      "bytes": "2346",
+      "mnemonic": "mov",
+      "operands": "r3, r4"
+    },
+    {
+      "pc": "0x5a88a",
+      "bytes": "1046",
+      "mnemonic": "mov",
+      "operands": "r0, r2"
+    },
+    {
+      "pc": "0x5a88c",
+      "bytes": "f1f792fd",
+      "mnemonic": "bl",
+      "operands": "#0x4c3b4"
+    },
+    {
+      "pc": "0x5a8b6",
+      "bytes": "0c22",
+      "mnemonic": "movs",
+      "operands": "r2, #0xc"
+    },
+    {
+      "pc": "0x5a8bc",
+      "bytes": "e6f705f9",
+      "mnemonic": "bl",
+      "operands": "#0x40aca"
+    },
+    {
+      "pc": "0x5a748",
+      "bytes": "00f0d5fc",
+      "mnemonic": "bl",
+      "operands": "#0x5b0f6"
+    },
+    {
+      "pc": "0x5b13a",
+      "bytes": "e9f71aff",
+      "mnemonic": "bl",
+      "operands": "#0x44f72"
+    },
+    {
+      "pc": "0x5b164",
+      "bytes": "e9f705ff",
+      "mnemonic": "bl",
+      "operands": "#0x44f72"
+    },
+    {
+      "pc": "0x5b384",
+      "bytes": "d9f80000",
+      "mnemonic": "ldr.w",
+      "operands": "r0, [sb]"
+    },
+    {
+      "pc": "0x5b388",
+      "bytes": "8842",
+      "mnemonic": "cmp",
+      "operands": "r0, r1"
+    },
+    {
+      "pc": "0x5b38a",
+      "bytes": "02d0",
+      "mnemonic": "beq",
+      "operands": "#0x5b392"
+    }
+  ],
+  "static_dataflow": {
+    "startup_order": [
+      "save metadata initializer",
+      "geometry producer/converter",
+      "record scanner",
+      "BOOT reader",
+      "RPMB context binding after BOOT reader returns1"
+    ],
+    "record_marker": "0x20091205",
+    "record_destination": "0x20030000",
+    "record_copy_bytes": 12,
+    "scanner_output": "startup stack+0",
+    "boot_table_argument": "startup stack+4; two halfwords in copied record",
+    "descriptor_field": "0x673b0+0x34, then +1",
+    "file_header_candidate_field34": "0x14",
+    "boot_signature": "0x544f4f42",
+    "fallback": "0x5a738 calls 0x5b0f6, which calls save0x44f72; fallback is not independent cold-read"
+  },
+  "cases": [
+    {
+      "entry": "0x5a82e",
+      "instructions": 19,
+      "stop_pc": "0x59b0e",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x59b0e",
+          "address": "0x4001a00c",
+          "instruction": "ldr",
+          "operands": "r0, [r0, #0xc]"
+        }
+      ],
+      "reached": [],
+      "error": null,
+      "tail": [
+        "0x5a82e",
+        "0x5a832",
+        "0x5a834",
+        "0x5a836",
+        "0x5a838",
+        "0x5a83a",
+        "0x5a83c",
+        "0x5a83e",
+        "0x5a840",
+        "0x52886",
+        "0x52888",
+        "0x5288a",
+        "0x521f8",
+        "0x521fa",
+        "0x521fc",
+        "0x521fe",
+        "0x59b08",
+        "0x59b0a",
+        "0x59b0e"
+      ]
+    },
+    {
+      "entry": "0x5a738",
+      "instructions": 60456,
+      "stop_pc": "0x5c3ca",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x5c3ca",
+          "address": "0x20010000",
+          "instruction": "ldr.w",
+          "operands": "r0, [r4, r1, lsl #2]"
+        }
+      ],
+      "reached": [
+        "0x5b0f6"
+      ],
+      "error": null,
+      "tail": [
+        "0x4dec4",
+        "0x4dec6",
+        "0x4dec8",
+        "0x4deca",
+        "0x4decc",
+        "0x4dece",
+        "0x4dec0",
+        "0x4dec4",
+        "0x4dec6",
+        "0x4dec8",
+        "0x4deca",
+        "0x4decc",
+        "0x4dece",
+        "0x4ded0",
+        "0x4ded2",
+        "0x4ded6",
+        "0x4ded8",
+        "0x4ac4a",
+        "0x4ac4c",
+        "0x4ac4e",
+        "0x5c3c2",
+        "0x5c3c4",
+        "0x5c3c6",
+        "0x5c3ca"
+      ]
+    }
+  ],
+  "limitations": [
+    "Static callsites/dataflow do not prove successful execution of the whole startup.",
+    "File header field0x34 is20; it is not asserted to be a cold RAM descriptor or a physical sector address.",
+    "Diagnostic entries after scatter and explicit staging; native bindings/allocator metadata/save initializer run separately.",
+    "No production geometry, record, BOOT content, MMIO response, IRQ, callback or completion supplied.",
+    "Fallback contains save callsites; their actual completion and durable effects remain unverified.",
+    "Persistent reset and independent cold-read remain unverified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

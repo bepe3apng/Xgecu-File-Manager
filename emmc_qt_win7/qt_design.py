@@ -83,7 +83,7 @@ def apply(window):
     title = W.QLabel("Xgecu Prog")
     title.setObjectName("brand")
     header.addWidget(title)
-    W.QApplication.instance().setApplicationVersion("2.1.53")
+    W.QApplication.instance().setApplicationVersion("2.2.0")
     subtitle = W.QLabel("eMMC • T48 • v" + W.QApplication.applicationVersion())
     subtitle.setObjectName("muted")
     header.addWidget(subtitle)

@@ -1,0 +1,75 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PARTIAL_RESET_PASSIVE_MMIO",
+  "scenario_source_sha256": "d62e7bff72fabab9bf61c57faf700dba0884d829370ecbf0330b8b5a60d19538",
+  "case_count": 1,
+  "cases": [
+    {
+      "staged": [
+        {
+          "index": 3,
+          "destination": "0x20010000",
+          "bytes": 24732,
+          "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44"
+        }
+      ],
+      "seen": [
+        "0x40180",
+        "0x40188",
+        "0x4025c",
+        "0x4128a",
+        "0x410ca"
+      ],
+      "tail": [
+        "0x409b8",
+        "0x409ba",
+        "0x409be",
+        "0x409c2",
+        "0x409c6",
+        "0x409ca",
+        "0x409ce",
+        "0x409d0",
+        "0x409d4",
+        "0x409d8",
+        "0x409da",
+        "0x409dc",
+        "0x409de",
+        "0x409e2",
+        "0x409e6",
+        "0x409f0",
+        "0x409f2",
+        "0x410fc",
+        "0x410fe",
+        "0x41100",
+        "0x41102",
+        "0x41104",
+        "0x41108",
+        "0x4110c"
+      ],
+      "invalid": [
+        {
+          "access": 20,
+          "address": "0xe000e400",
+          "size": 4,
+          "pc": "0x4110c"
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "final_pc": "0x4110c",
+      "steps": 14721,
+      "status": "OBSERVED_BOUNDARY"
+    }
+  ],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "helper_stubs": false,
+  "full_runtime_map_verified": false,
+  "persistence_verified": false,
+  "limits": [
+    "Only original reset and boot code execute; main and part2 are absent.",
+    "Part3/part4 bytes are manually staged at selector destinations; this does not establish how or when actual storage loading occurs.",
+    "Mapped prerequisite RAM outside supplied parts is zero-filled by Unicorn, not measured device state.",
+    "MMIO 0x40000000..0x40020000 is passive zero-filled memory; no peripheral completion or ROM helper is substituted. Invalid accesses and instruction limits are boundaries, not successful startup."
+  ]
+}

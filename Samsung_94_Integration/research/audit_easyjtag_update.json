@@ -1,0 +1,4852 @@
+{
+  "installation": "C:\\Program Files\\Z3X\\EASYJTAG",
+  "sources": [
+    {
+      "id": "001",
+      "name": "KLM4G1FE3B-B001.bin",
+      "source_sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+      "same_name_present": true,
+      "same_name_sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+      "hash_matches": [
+        "KLM4G1FE3B-B001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "002",
+      "name": "KLM4G1FE3B-B001_FFFFFFFF.bin",
+      "source_sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60",
+      "same_name_present": true,
+      "same_name_sha256": "1d8dd54f16b9620fee6e90468ea6cfbd30415a344453f1a58821f7af8b2d9b60",
+      "hash_matches": [
+        "KLM4G1FE3B-B001_FFFFFFFF.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "003",
+      "name": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+      "source_sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "same_name_present": true,
+      "same_name_sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+      "hash_matches": [
+        "KLM4G1YE4C-B001_M4G1YC_VHX1.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "004",
+      "name": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "source_sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "same_name_present": true,
+      "same_name_sha256": "b5421c2ae0e4be31d1797cb5c9113d0c902729caeb08a6116f5449642c866a1c",
+      "hash_matches": [
+        "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "005",
+      "name": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "same_name_present": true,
+      "same_name_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "hash_matches": [
+        "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "006",
+      "name": "KLM8G1WE4A-A001.bin",
+      "source_sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28",
+      "same_name_present": true,
+      "same_name_sha256": "ee7f5bf9afdecd7504662f50a8923c1ca67760bf1966047d2c8f0b15bb4b2f28",
+      "hash_matches": [
+        "KLM8G1WE4A-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "007",
+      "name": "KLM8G1WE4A-A001_00000000.bin",
+      "source_sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54",
+      "same_name_present": true,
+      "same_name_sha256": "f4280728362606db4bc28680617a24491b7f946944751c0803dd2371b83c4a54",
+      "hash_matches": [
+        "KLM8G1WE4A-A001_00000000.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "008",
+      "name": "KLM8G1WEMB-B011.bin",
+      "source_sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "same_name_present": true,
+      "same_name_sha256": "491b9805fae00cfca2b4e94c3dd4d762cbecc83ec621636dffd9ef5174eccb35",
+      "hash_matches": [
+        "KLM8G1WEMB-B011.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "009",
+      "name": "KLM8G1WEMB-B031.bin",
+      "source_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "same_name_present": true,
+      "same_name_sha256": "5ef914b27349eafc579f1e4757d225f33af2fe130291446bfad98d9b237ceafb",
+      "hash_matches": [
+        "KLM8G1WEMB-B031.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "010",
+      "name": "KLM8G2FE3B-B001.bin",
+      "source_sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde",
+      "same_name_present": true,
+      "same_name_sha256": "eda0d13ddc42a397c6afe27c4a2f8413be30427f7ea33acefeb92c80d60a0fde",
+      "hash_matches": [
+        "KLM8G2FE3B-B001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "011",
+      "name": "KLM8G2YE4C-C001.bin",
+      "source_sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+      "same_name_present": true,
+      "same_name_sha256": "d88831da1a42a7fa273b7e51bcfec4ae6526a55c0f03097f5890c63f630d1e3b",
+      "hash_matches": [
+        "KLM8G2YE4C-C001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "012",
+      "name": "KLMAG2GE2A-A001.bin",
+      "source_sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe",
+      "same_name_present": true,
+      "same_name_sha256": "82af8aeaa4e86890ee672d2938792245a8571f909b7748ea53ba034973be2ffe",
+      "hash_matches": [
+        "KLMAG2GE2A-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "013",
+      "name": "KLMAG2GE2A-A001_90010000.bin",
+      "source_sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+      "same_name_present": true,
+      "same_name_sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+      "hash_matches": [
+        "KLMAG2GE2A-A001_90010000.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "014",
+      "name": "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin",
+      "source_sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9",
+      "same_name_present": true,
+      "same_name_sha256": "8a0876e0a5a104c39909d24357e869d7b8c34b474c88b6238dc9c071458c31f9",
+      "hash_matches": [
+        "KLMAG2GE2A-A002_MAG2GA_VH20_BABAK_NURI_20770800.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "015",
+      "name": "KLMAG2GE4A-A001.bin",
+      "source_sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded",
+      "same_name_present": true,
+      "same_name_sha256": "8bd9b0207d5ec1db15162dbea611fbed8550477d3c0dfd16e7353a1361949ded",
+      "hash_matches": [
+        "KLMAG2GE4A-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "016",
+      "name": "KLMAG2GE4A-A002.bin",
+      "source_sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6",
+      "same_name_present": true,
+      "same_name_sha256": "c217d80b1916081c27f87f3f53cc5f255d07d153e1d8508bdc5286d19d0a82d6",
+      "hash_matches": [
+        "KLMAG2GE4A-A002.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "017",
+      "name": "KLMAG2GEAC-B001.bin",
+      "source_sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "same_name_present": true,
+      "same_name_sha256": "2f525109d11014b4295bd6b9c3623a8eaca0cc970aefa889e4d79285fe73d92a",
+      "hash_matches": [
+        "KLMAG2GEAC-B001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "018",
+      "name": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "source_sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "same_name_present": true,
+      "same_name_sha256": "e78429545484732a57f1af2af09288ef1443860db7c76bc6e8a27d4eecb0fdaa",
+      "hash_matches": [
+        "KLMAG2GEAC-B001_3102A8B2.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "019",
+      "name": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "same_name_present": true,
+      "same_name_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "hash_matches": [
+        "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "020",
+      "name": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "same_name_present": true,
+      "same_name_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "hash_matches": [
+        "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "021",
+      "name": "KLMAG2WE4A-A002.bin",
+      "source_sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e",
+      "same_name_present": true,
+      "same_name_sha256": "5d05959cbf129f0ae30eace24113d410c0d0952beaa50d7d8ba9184f9ad0673e",
+      "hash_matches": [
+        "KLMAG2WE4A-A002.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "022",
+      "name": "KLMAG2WEMB-B031.bin",
+      "source_sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "same_name_present": true,
+      "same_name_sha256": "2f6084e049451d5f5e8b9abcfa3e25a8655ca2dd336fff441a769a10f321c6f2",
+      "hash_matches": [
+        "KLMAG2WEMB-B031.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "023",
+      "name": "KLMAG2WEPD_Rev00.bin",
+      "source_sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+      "same_name_present": true,
+      "same_name_sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+      "hash_matches": [
+        "KLMAG2WEPD_Rev00.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "024",
+      "name": "KLMAG4FE4B-B002.bin",
+      "source_sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+      "same_name_present": true,
+      "same_name_sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+      "hash_matches": [
+        "KLMAG4FE4B-B002.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "025",
+      "name": "KLMAG4FE4B-B002_B12F2825.bin",
+      "source_sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683",
+      "same_name_present": true,
+      "same_name_sha256": "c9d6d2570debbfbf65a664c3550160d6a984cf4f94cb824718e7557573bea683",
+      "hash_matches": [
+        "KLMAG4FE4B-B002_B12F2825.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "026",
+      "name": "KLMAG4FEAB-B002.bin",
+      "source_sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "same_name_present": true,
+      "same_name_sha256": "0bf142b83fe72712585393032f3e2c86334d5e1715954be89a882657fbbe5a85",
+      "hash_matches": [
+        "KLMAG4FEAB-B002.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "027",
+      "name": "KLMAG4FEJA-A001.bin",
+      "source_sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2",
+      "same_name_present": true,
+      "same_name_sha256": "ebc6a63b20789457364dfe8c93f893f1a84e8970de41bf29f21f16d83bdb6de2",
+      "hash_matches": [
+        "KLMAG4FEJA-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "028",
+      "name": "KLMAG4FEJA-A001_4968834C.bin",
+      "source_sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746",
+      "same_name_present": true,
+      "same_name_sha256": "65d001b745009db9787352670e104bf57585d2f106b94cf30914a3f903cc0746",
+      "hash_matches": [
+        "KLMAG4FEJA-A001_4968834C.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "029",
+      "name": "KLMAG4FEJA-A001_V2.bin",
+      "source_sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c",
+      "same_name_present": true,
+      "same_name_sha256": "bccaacd871929b4d0c5670a87fbab08972393ad9ac1b8918a2f7a00e1286e33c",
+      "hash_matches": [
+        "KLMAG4FEJA-A001_V2.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "030",
+      "name": "KLMAG4FEJA-A002.bin",
+      "source_sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303",
+      "same_name_present": true,
+      "same_name_sha256": "f07fcfd110f5b045df7d6d5dea9e36e7732132bc7e302f3ca37c1c124acad303",
+      "hash_matches": [
+        "KLMAG4FEJA-A002.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "031",
+      "name": "KLMAG4FEJA-A003.bin",
+      "source_sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+      "same_name_present": true,
+      "same_name_sha256": "fd9bc5c8aa7e50d27812d2bb11489ad5f517a30a4ed2b44e132d57f1f7fcdedb",
+      "hash_matches": [
+        "KLMAG4FEJA-A003.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "032",
+      "name": "KLMBG4GE2A-A001.bin",
+      "source_sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "same_name_present": true,
+      "same_name_sha256": "901ff1b9a115b9b98c6a1384722125bb3b2642156f1b67418a9b5d989db0438b",
+      "hash_matches": [
+        "KLMBG4GE2A-A001.bin",
+        "KLMBG4GE4A-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "033",
+      "name": "KLMBG4GE2A-A001_90010000.bin",
+      "source_sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb",
+      "same_name_present": true,
+      "same_name_sha256": "b8d65b2aceff1924bee99003fb4b3ded37f6128f20b386201b9c30057939c2eb",
+      "hash_matches": [
+        "KLMBG4GE2A-A001_90010000.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "034",
+      "name": "KLMBG4GEAC-B001.bin",
+      "source_sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "same_name_present": true,
+      "same_name_sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+      "hash_matches": [
+        "KLMBG4GEAC-B001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "035",
+      "name": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "source_sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "same_name_present": true,
+      "same_name_sha256": "42451d633fc7fdd1a282dded8cc8eab7154ab39e02a0c8ba5fa8352c5a376094",
+      "hash_matches": [
+        "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "036",
+      "name": "KLMBG4WE4A-A001.bin",
+      "source_sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c",
+      "same_name_present": true,
+      "same_name_sha256": "056b061677a9c5af82e581cc7161c78618ecb81b4fa5b9bb75b080418587ff3c",
+      "hash_matches": [
+        "KLMBG4WE4A-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "037",
+      "name": "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin",
+      "source_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "same_name_present": true,
+      "same_name_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "hash_matches": [
+        "KLMBG4WEBC-B031_BWBC3R_VNX1_BABAK_NURI_0689A54F.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "038",
+      "name": "KLMBG4WEBD_BWBD3R_VNX1.bin",
+      "source_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "same_name_present": true,
+      "same_name_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "hash_matches": [
+        "KLMBG4WEBD_BWBD3R_VNX1.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "039",
+      "name": "KLMBG8FE4B-B001.bin",
+      "source_sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a",
+      "same_name_present": true,
+      "same_name_sha256": "ef966cf00fb7294682d49092576dc23085cef552a34cef1c6378de5e88d98a6a",
+      "hash_matches": [
+        "KLMBG8FE4B-B001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "040",
+      "name": "KLMBG8FE4B-B001_847F2A25.bin",
+      "source_sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c",
+      "same_name_present": true,
+      "same_name_sha256": "5f185a5c7aaa46d5840aee9ab01c6d5005ab040f410cbc159e1fae91a0932f0c",
+      "hash_matches": [
+        "KLMBG8FE4B-B001_847F2A25.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "041",
+      "name": "KLMCG8GE4A-A001.bin",
+      "source_sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+      "same_name_present": true,
+      "same_name_sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+      "hash_matches": [
+        "KLMCG8GE4A-A001.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "042",
+      "name": "KLMCG8GE4A-A001_00000000.bin",
+      "source_sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3",
+      "same_name_present": true,
+      "same_name_sha256": "53b556a17804161c03861d3d65f7a6e6f7738983261e54f6da2648cdfdbb33c3",
+      "hash_matches": [
+        "KLMCG8GE4A-A001_00000000.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "043",
+      "name": "KLMCG8GEND-B031_7697F6B1.bin",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "same_name_present": true,
+      "same_name_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "hash_matches": [
+        "KLMCG8GEND-B031_7697F6B1.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "044",
+      "name": "KMDD60018M-B320_REV0.bin",
+      "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "same_name_present": true,
+      "same_name_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "hash_matches": [
+        "KMDD60018M-B320_REV0.bin",
+        "KMDH6001DA-B422_REV0.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "045",
+      "name": "KMDX60018M-B425_DX68MB",
+      "source_sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "same_name_present": true,
+      "same_name_sha256": "96f54c4195d352439b4d00d1c509989fcb954ecffbcde9e9befd23fb4864db31",
+      "hash_matches": [
+        "KMDX60018M-B425_DX68MB.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "046",
+      "name": "KMF310012M-B305_F312MB_Rev06.bin",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "same_name_present": true,
+      "same_name_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "hash_matches": [
+        "KMF310012M-B305_F312MB_Rev06.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "047",
+      "name": "KMF5X0005A-A210_038C1651.bin",
+      "source_sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "same_name_present": true,
+      "same_name_sha256": "61e2be072fb63fb3386f66897c59be8e425fe1714f09de4c091cb268f0bf8d88",
+      "hash_matches": [
+        "KMF5X0005A-A210_038C1651.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "048",
+      "name": "KMF720012M-F722MB_B214_VPX0.bin",
+      "source_sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+      "same_name_present": true,
+      "same_name_sha256": "4fcf19a82ed32d40091437c5ac9735ddc11d48fb49afa8b13687ffc3757dfef9",
+      "hash_matches": [
+        "KMF720012M-F722MB_B214_VPX0.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "049",
+      "name": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "same_name_present": true,
+      "same_name_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "hash_matches": [
+        "KMFN10012M-B2148GB@BGA221_0x6.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "050",
+      "name": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "same_name_present": true,
+      "same_name_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "hash_matches": [
+        "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "051",
+      "name": "KMFNX0012M-B214_FNX2MB_Rev1.bin",
+      "source_sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+      "same_name_present": true,
+      "same_name_sha256": "7f4949d8ea50547175e66660e86b1fbcdffc4524eb0cbdf5f142c95c0ce55bbb",
+      "hash_matches": [
+        "KMFNX0012M-B214_FNX2MB_Rev1.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "052",
+      "name": "KMFNX0012M-B214_FNX2MB_Rev6.bin",
+      "source_sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6",
+      "same_name_present": true,
+      "same_name_sha256": "8ca71ab5fc8173b42fe3b7e5680c7ecd111bf69ee5d4f7e3bcd63a33ca3aa9c6",
+      "hash_matches": [
+        "KMFNX0012M-B214_FNX2MB_Rev6.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "053",
+      "name": "KMI2U000MA-B800.bin",
+      "source_sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237",
+      "same_name_present": true,
+      "same_name_sha256": "45b2068b2709cd5dd04a115d9c8ee79b8d359604ac8555db7137fab66af08237",
+      "hash_matches": [
+        "KMI2U000MA-B800.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "054",
+      "name": "KMI8U000MA-B605.bin",
+      "source_sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991",
+      "same_name_present": true,
+      "same_name_sha256": "314ea21a729940256f055238958c65ba5d5108b0a0a8e58cfea3ec2390888991",
+      "hash_matches": [
+        "KMI8U000MA-B605.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "055",
+      "name": "KMJ5U000WA-B409.bin",
+      "source_sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e",
+      "same_name_present": true,
+      "same_name_sha256": "e8762d9268fd6b5614651d6d1ff25e8b44700c9b66467b227764c0df2f501d0e",
+      "hash_matches": [
+        "KMJ5U000WA-B409.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "056",
+      "name": "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin",
+      "source_sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "same_name_present": true,
+      "same_name_sha256": "c4939be55f28c54ecc3a067519bfc9b1ce27523ddc21a882ac6a44bb3ee96323",
+      "hash_matches": [
+        "KMJ5X000WM-B413_J5XWMB_VPX0_33FC7317.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "057",
+      "name": "KMK2U000VM-B604.bin",
+      "source_sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33",
+      "same_name_present": true,
+      "same_name_sha256": "8b879417fdbbfc18f3f35f698f0c94be1da8817787473acb88f1cf0420f80c33",
+      "hash_matches": [
+        "KMK2U000VM-B604.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "058",
+      "name": "KMK5W000VM-B312.bin",
+      "source_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "same_name_present": true,
+      "same_name_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "hash_matches": [
+        "KMK5W000VM-B312.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "059",
+      "name": "KMK5X000VM-B314.bin",
+      "source_sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "same_name_present": true,
+      "same_name_sha256": "7c390ad1e6e4750abd100c46cda32caf2e3780cb04e40d86caf48faa475672c7",
+      "hash_matches": [
+        "KMK5X000VM-B314.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "060",
+      "name": "KMK5X000YM-B314.bin",
+      "source_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "same_name_present": true,
+      "same_name_sha256": "892f3693ad0b2d7198f161757f273ee9265f0d3946b2058b3b1ce9e4fd4f87cd",
+      "hash_matches": [
+        "KMK5X000YM-B314.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "061",
+      "name": "KMK8U000VM-B410.bin",
+      "source_sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a",
+      "same_name_present": true,
+      "same_name_sha256": "16214ef8abf486313373c2288ae792bebc51cad87a3685015b075e27258cca2a",
+      "hash_matches": [
+        "KMK8U000VM-B410.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "062",
+      "name": "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin",
+      "source_sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "same_name_present": true,
+      "same_name_sha256": "bb85d71fbccf27eb8163f024e19ee6625e8744d225185d2dc107245945b32a02",
+      "hash_matches": [
+        "KMK8X000VM-B412_K8XVMB_VPX0_7FABE277.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "063",
+      "name": "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin",
+      "source_sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "same_name_present": true,
+      "same_name_sha256": "3e835a2db0faff1c6cca6e715afa3863b2b062bab736ce6cc4d7978b1fda0056",
+      "hash_matches": [
+        "KMK8X000VM-B412_K8XVMB_VPX0_R1_00_BABAK_NURI_282EC1A6_.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "064",
+      "name": "KMKTS000VM-B604.bin",
+      "source_sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+      "same_name_present": true,
+      "same_name_sha256": "713bd5bb53f3f1285d982c777b9e49525818670a4446d3b2825a67f8695b3a06",
+      "hash_matches": [
+        "KMKTS000VM-B604.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "065",
+      "name": "KMKUS000VM-B410.bin",
+      "source_sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1",
+      "same_name_present": true,
+      "same_name_sha256": "8762ea3d5d9ab1394964e0bc2edb5277e553df222aed13a14408e2eccd3450f1",
+      "hash_matches": [
+        "KMKUS000VM-B410.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "066",
+      "name": "KMKZS000VM-BA04.bin",
+      "source_sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+      "same_name_present": true,
+      "same_name_sha256": "fd617736ece600f4ac8da7f3259cd72552fceb3258a759329d7c9c1338e319ab",
+      "hash_matches": [
+        "KMKZS000VM-BA04.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "067",
+      "name": "KML5U000HM-B505.bin",
+      "source_sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d",
+      "same_name_present": true,
+      "same_name_sha256": "3a0eef2f4eaeef9a9e87dc56a919572dd568877cc11191084668c2a997b2836d",
+      "hash_matches": [
+        "KML5U000HM-B505.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "068",
+      "name": "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin",
+      "source_sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "same_name_present": true,
+      "same_name_sha256": "30179b8d7bbfd68c18a4b9b75dba444000c8aca9420f67c5ab144e32447362d8",
+      "hash_matches": [
+        "KML7X000HM-B505_L7XHMB_VPX0_BABAK_NURI_29B5BDD4.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "069",
+      "name": "KMN5W000ZM-B207.bin",
+      "source_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "same_name_present": true,
+      "same_name_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+      "hash_matches": [
+        "KMN5W000ZM-B207.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "070",
+      "name": "KMN9W000RM-B203.bin",
+      "source_sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "same_name_present": true,
+      "same_name_sha256": "4aa33faa9aa489de72333cbcd66f67adededbbbda9e2c28bf24b1b4b53aacdca",
+      "hash_matches": [
+        "KMN9W000RM-B203.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "071",
+      "name": "KMNJS000ZM-B205.bin",
+      "source_sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8",
+      "same_name_present": true,
+      "same_name_sha256": "b29744ed4465d9c858345004338b38e0f8dc3b949d84c443b489b6bf04b6b3b8",
+      "hash_matches": [
+        "KMNJS000ZM-B205.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "072",
+      "name": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "same_name_present": true,
+      "same_name_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "hash_matches": [
+        "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "073",
+      "name": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "source_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "same_name_present": true,
+      "same_name_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "hash_matches": [
+        "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "074",
+      "name": "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin",
+      "source_sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+      "same_name_present": true,
+      "same_name_sha256": "87c0e07adc6c2c98c10ddb17a09dd11b6107038ac865b9cd2b9a60a7782d01b9",
+      "hash_matches": [
+        "KMQ72000SM-B316_8GB@BGA221+LPDDR38Gb.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "075",
+      "name": "KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+      "same_name_present": true,
+      "same_name_sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+      "hash_matches": [
+        "KMQ820013M-B419_16GB@BGA221.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "076",
+      "name": "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin",
+      "source_sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "same_name_present": true,
+      "same_name_sha256": "38dcd7ba96e89add69aeab467ae3293026efa902f29d0bba5561d4167b489a4c",
+      "hash_matches": [
+        "KMQ8X000SA-B414-Q8XSAB_VPX0_BABAK_NURI_AE036BE5.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "077",
+      "name": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "same_name_present": true,
+      "same_name_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "hash_matches": [
+        "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "078",
+      "name": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "same_name_present": true,
+      "same_name_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "hash_matches": [
+        "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "079",
+      "name": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "source_sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "same_name_present": true,
+      "same_name_sha256": "c120430bfd655efa45688037134139814ebe7e98efe97aebf02c3a21781c46cc",
+      "hash_matches": [
+        "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "080",
+      "name": "KMR4Z0001A-B803_32GB@BGA221.bin",
+      "source_sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "same_name_present": true,
+      "same_name_sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+      "hash_matches": [
+        "KMR4Z0001A-B803_32GB@BGA221.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "081",
+      "name": "KMR4Z0001A-B803_D6B2CCCE.bin",
+      "source_sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "same_name_present": true,
+      "same_name_sha256": "fbcfa18ee623193979f35e6760f16673e77db829a2a59f3f874099ec82661c2f",
+      "hash_matches": [
+        "KMR4Z0001A-B803_D6B2CCCE.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "082",
+      "name": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+      "source_sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "same_name_present": true,
+      "same_name_sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+      "hash_matches": [
+        "KMR4Z0001A-B803_R4Z1AB_VNX1.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "083",
+      "name": "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin",
+      "source_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "same_name_present": true,
+      "same_name_sha256": "8013ca44ca14a2d8258e53d4daf4c584c6b06d36593e1148613862c2982f8655",
+      "hash_matches": [
+        "KMR8X0001M-B608_R8X1MB_VPX0_BABAK_NURI_9C36FC08.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "084",
+      "name": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "source_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "same_name_present": true,
+      "same_name_sha256": "736a188f6022995c8da2fe7309d1e9b9a33ea51d1da7969340983a636788ac88",
+      "hash_matches": [
+        "KMRNW0001M-B503_RNW00M_VMX0.bin"
+      ],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "085",
+      "name": "KMV3U000LM-B304.bin",
+      "source_sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686",
+      "same_name_present": true,
+      "same_name_sha256": "256c22098381018c098a33abb3fe0e899bc9425fe12b8d561ef4d4a3971e9686",
+      "hash_matches": [
+        "KMV3U000LM-B304.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "086",
+      "name": "KMV3W000LM-B310.bin",
+      "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "same_name_present": true,
+      "same_name_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+      "hash_matches": [
+        "KMV3W000LM-B310.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "087",
+      "name": "KMVTU000LM-B503.bin",
+      "source_sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05",
+      "same_name_present": true,
+      "same_name_sha256": "f28032d530f91622a55b5b83375c14caa57eea2cdab0362e4e25c3201bda0e05",
+      "hash_matches": [
+        "KMVTU000LM-B503.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "088",
+      "name": "KMVYL000LM-B503.bin",
+      "source_sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078",
+      "same_name_present": true,
+      "same_name_sha256": "ef2e15ca1a256769eabc0310b3b1a6ea2f25400b0e86fde6765940e4e897e078",
+      "hash_matches": [
+        "KMVYL000LM-B503.bin"
+      ],
+      "listed_in_ffu_txt": true
+    },
+    {
+      "id": "089",
+      "name": "KLM4G1FEAC-B031.bin",
+      "source_sha256": "976185395f52fc8f94d3b1a35fef4caad82563637695358d4655d54c585e3e90",
+      "same_name_present": false,
+      "same_name_sha256": null,
+      "hash_matches": [],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "090",
+      "name": "KLM4G1FEPD-B031.bin",
+      "source_sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b",
+      "same_name_present": false,
+      "same_name_sha256": null,
+      "hash_matches": [],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "091",
+      "name": "KLM8G1WE4A-A001_rev0A.bin",
+      "source_sha256": "035a0ade8c18e3e104acd92ee3f5a1b82aebfb8cbd4b2095fdae50aebf0a65ca",
+      "same_name_present": false,
+      "same_name_sha256": null,
+      "hash_matches": [],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "092",
+      "name": "KMFJ20005A-B213.bin",
+      "source_sha256": "e6101c11955c6caf305c5a340ef3472313555188c8f2ca7cd3a4b5bda435dd44",
+      "same_name_present": false,
+      "same_name_sha256": null,
+      "hash_matches": [],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "093",
+      "name": "KMR310001M-B611_1EAAD24F.bin",
+      "source_sha256": "4756fbf180ff176ed9ee017185905bd5afa2af90f58a8fa216d41dd0b648275b",
+      "same_name_present": false,
+      "same_name_sha256": null,
+      "hash_matches": [],
+      "listed_in_ffu_txt": false
+    },
+    {
+      "id": "094",
+      "name": "KMR820001M-B609_9750711F.bin",
+      "source_sha256": "3b435f76995416798d37d8fa9f2c6180cb3b4eea09e86795f88acf6edb584a0b",
+      "same_name_present": false,
+      "same_name_sha256": null,
+      "hash_matches": [],
+      "listed_in_ffu_txt": false
+    }
+  ],
+  "summary": {
+    "images": 94,
+    "same_name_exact": 88,
+    "any_name_exact": 88,
+    "listed_in_ffu_txt": 73
+  },
+  "metadata": {
+    "ffu_txt_sha256": "d9bd34644a490dcb0a348468d429e599392954051000ee13fdd36dac54ac992c",
+    "fw_cfg_sha256": "9c6373294f38efc202acded17fd498f337ab69078cd0f6356a764a3584eedb15",
+    "fw_cfg_models": [
+      "KLM4G1FE3B-B001",
+      "KLM8G1WE4A-A001",
+      "KLM8G1WEMB-B011",
+      "KLM8G1WEMB-B031",
+      "KLM8G2FB3B-D001",
+      "KLM8G2FE3B-B001",
+      "KLM8G2YE4C-C001",
+      "KLMAG2GE2A-A001",
+      "KLMAG2GE4A-A001",
+      "KLMAG2GE4A-A002",
+      "KLMAG2GEAC-B001",
+      "KLMAG2GEAC-B002",
+      "KLMAG2WE4A-A002",
+      "KLMAG2WEMB-B031",
+      "KLMAG4FE4B-B002",
+      "KLMAG4FEAB-B002",
+      "KLMAG4FEJA-A001",
+      "KLMAG4FEJA-A002",
+      "KLMBG4GE4A-A001",
+      "KLMBG4GEAC-B001",
+      "KLMBG4WE4A-A001",
+      "KLMBG8FE4B-B001",
+      "KLMCG8GE4A-A001",
+      "KMI2U000MA-B800",
+      "KMI8U000MA-B605",
+      "KMJ5U000WA-B409",
+      "KMJ5U000WM-B409",
+      "KMJJS000WA-B409",
+      "KMJJS000WM-B409",
+      "KMK2U000VM-B604",
+      "KMK3U000VM-B410",
+      "KMK5U000VM-B309",
+      "KMK5W000VM-B312",
+      "KMK5X000VM-B314",
+      "KMK5X000YM-B314",
+      "KMK7U000VM-B309",
+      "KMK7X000VM-B314",
+      "KMK8U000VM-B410",
+      "KMKJS000VM-B309",
+      "KMKTS000VM-B604",
+      "KMKUS000VM-B410",
+      "KMKZS000VM-BA04",
+      "KML5U000HM-B505",
+      "KML7U000HM-B505",
+      "KMN5U000ZM-B203",
+      "KMN5W000ZM-B207",
+      "KMN5X000ZM-B209",
+      "KMN9W000RM-B203",
+      "KMNJS000ZM-B205",
+      "KMS5U000KM-B308",
+      "KMS5X000KM-B313",
+      "KMSJS000KA-B308",
+      "KMSJS000KM-B308",
+      "KMV2W000LM-B506",
+      "KMV3U000LM-B304",
+      "KMV3W000LM-B310",
+      "KMVIS000LM-B503",
+      "KMVTU000LM-B503",
+      "KMVUS000LA-B304",
+      "KMVUS000LM-B304",
+      "KMVWU000LM-B900",
+      "KMVYL000LM-B503",
+      "KLMBG4GE2A-A001"
+    ],
+    "messages_pot_sha256": "aff02aaf83d3f654f304e13c6e26192909e7977f075206f0b5d7c57bb8a634a7"
+  },
+  "binaries": [
+    {
+      "name": "EasyJtag.exe",
+      "bytes": 38283320,
+      "sha256": "7715584069c37c864f5f859990667dfa5c3c4315154ae88ef9745c829e56d092",
+      "machine": "0x14c",
+      "entry_rva": "0x6c5ef2d",
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "virtual_bytes": 29416432,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".init.te",
+          "rva": "0x1c0f000",
+          "virtual_bytes": 98752,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".softirq",
+          "rva": "0x1c28000",
+          "virtual_bytes": 544,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".data",
+          "rva": "0x1c29000",
+          "virtual_bytes": 1654672,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".init.da",
+          "rva": "0x1dbd000",
+          "virtual_bytes": 18272,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".data..r",
+          "rva": "0x1dc2000",
+          "virtual_bytes": 1504,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x1dc3000",
+          "virtual_bytes": 15438084,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".rodata",
+          "rva": "0x2c7d000",
+          "virtual_bytes": 256,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".pci_fix",
+          "rva": "0x2c7e000",
+          "virtual_bytes": 7920,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": "__param",
+          "rva": "0x2c80000",
+          "virtual_bytes": 1660,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": "__modver",
+          "rva": "0x2c81000",
+          "virtual_bytes": 16,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".notes",
+          "rva": "0x2c82000",
+          "virtual_bytes": 24,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".buildid",
+          "rva": "0x2c83000",
+          "virtual_bytes": 56,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".eh_fram",
+          "rva": "0x2c84000",
+          "virtual_bytes": 27732,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".bss",
+          "rva": "0x2c8b000",
+          "virtual_bytes": 868736,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".edata",
+          "rva": "0x2d60000",
+          "virtual_bytes": 1904,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".idata",
+          "rva": "0x2d61000",
+          "virtual_bytes": 30708,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".CRT",
+          "rva": "0x2d69000",
+          "virtual_bytes": 28,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".tls",
+          "rva": "0x2d6a000",
+          "virtual_bytes": 32,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".TR0",
+          "rva": "0x2d6b000",
+          "virtual_bytes": 13287216,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".C[j",
+          "rva": "0x3a17000",
+          "virtual_bytes": 17308237,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".h=M",
+          "rva": "0x4a99000",
+          "virtual_bytes": 276,
+          "file_bytes": 512,
+          "entropy": 2.413
+        },
+        {
+          "name": ".VH:",
+          "rva": "0x4a9a000",
+          "virtual_bytes": 38069328,
+          "file_bytes": 38069760,
+          "entropy": 7.991
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x6ee9000",
+          "virtual_bytes": 209690,
+          "file_bytes": 209920,
+          "entropy": 6.779
+        }
+      ],
+      "exports": [
+        {
+          "name": "pcre2_code_copy_16",
+          "rva": "0x10a6820"
+        },
+        {
+          "name": "pcre2_code_copy_with_tables_16",
+          "rva": "0x10a6890"
+        },
+        {
+          "name": "pcre2_code_free_16",
+          "rva": "0x10a6960"
+        },
+        {
+          "name": "pcre2_compile_16",
+          "rva": "0x10a7510"
+        },
+        {
+          "name": "pcre2_compile_context_copy_16",
+          "rva": "0x10ac560"
+        },
+        {
+          "name": "pcre2_compile_context_create_16",
+          "rva": "0x10ac3b0"
+        },
+        {
+          "name": "pcre2_compile_context_free_16",
+          "rva": "0x10ac690"
+        },
+        {
+          "name": "pcre2_config_16",
+          "rva": "0x10ac190"
+        },
+        {
+          "name": "pcre2_convert_context_copy_16",
+          "rva": "0x10ac630"
+        },
+        {
+          "name": "pcre2_convert_context_create_16",
+          "rva": "0x10ac4c0"
+        },
+        {
+          "name": "pcre2_convert_context_free_16",
+          "rva": "0x10ac6d0"
+        },
+        {
+          "name": "pcre2_general_context_copy_16",
+          "rva": "0x10ac520"
+        },
+        {
+          "name": "pcre2_general_context_create_16",
+          "rva": "0x10ac360"
+        },
+        {
+          "name": "pcre2_general_context_free_16",
+          "rva": "0x10ac670"
+        },
+        {
+          "name": "pcre2_get_error_message_16",
+          "rva": "0x10ac8e0"
+        },
+        {
+          "name": "pcre2_get_mark_16",
+          "rva": "0x10b9d10"
+        },
+        {
+          "name": "pcre2_get_match_data_size_16",
+          "rva": "0x10b9d50"
+        },
+        {
+          "name": "pcre2_get_ovector_count_16",
+          "rva": "0x10b9d30"
+        },
+        {
+          "name": "pcre2_get_ovector_pointer_16",
+          "rva": "0x10b9d20"
+        },
+        {
+          "name": "pcre2_get_startchar_16",
+          "rva": "0x10b9d40"
+        },
+        {
+          "name": "pcre2_jit_compile_16",
+          "rva": "0x10acb60"
+        },
+        {
+          "name": "pcre2_jit_free_unused_memory_16",
+          "rva": "0x10acbd0"
+        },
+        {
+          "name": "pcre2_jit_match_16",
+          "rva": "0x10acba0"
+        },
+        {
+          "name": "pcre2_jit_stack_assign_16",
+          "rva": "0x10acbf0"
+        },
+        {
+          "name": "pcre2_jit_stack_create_16",
+          "rva": "0x10acbe0"
+        },
+        {
+          "name": "pcre2_jit_stack_free_16",
+          "rva": "0x10acc00"
+        },
+        {
+          "name": "pcre2_match_16",
+          "rva": "0x10ad050"
+        },
+        {
+          "name": "pcre2_match_context_copy_16",
+          "rva": "0x10ac5c0"
+        },
+        {
+          "name": "pcre2_match_context_create_16",
+          "rva": "0x10ac430"
+        },
+        {
+          "name": "pcre2_match_context_free_16",
+          "rva": "0x10ac6b0"
+        },
+        {
+          "name": "pcre2_match_data_create_16",
+          "rva": "0x10b9c50"
+        },
+        {
+          "name": "pcre2_match_data_create_from_pattern_16",
+          "rva": "0x10b9c90"
+        },
+        {
+          "name": "pcre2_match_data_free_16",
+          "rva": "0x10b9cd0"
+        },
+        {
+          "name": "pcre2_set_bsr_16",
+          "rva": "0x10ac700"
+        },
+        {
+          "name": "pcre2_set_callout_16",
+          "rva": "0x10ac7b0"
+        },
+        {
+          "name": "pcre2_set_character_tables_16",
+          "rva": "0x10ac6f0"
+        },
+        {
+          "name": "pcre2_set_compile_extra_options_16",
+          "rva": "0x10ac780"
+        },
+        {
+          "name": "pcre2_set_compile_recursion_guard_16",
+          "rva": "0x10ac790"
+        },
+        {
+          "name": "pcre2_set_depth_limit_16",
+          "rva": "0x10ac810"
+        },
+        {
+          "name": "pcre2_set_glob_escape_16",
+          "rva": "0x10ac880"
+        },
+        {
+          "name": "pcre2_set_glob_separator_16",
+          "rva": "0x10ac850"
+        },
+        {
+          "name": "pcre2_set_heap_limit_16",
+          "rva": "0x10ac7f0"
+        },
+        {
+          "name": "pcre2_set_match_limit_16",
+          "rva": "0x10ac800"
+        },
+        {
+          "name": "pcre2_set_max_pattern_length_16",
+          "rva": "0x10ac730"
+        },
+        {
+          "name": "pcre2_set_newline_16",
+          "rva": "0x10ac740"
+        },
+        {
+          "name": "pcre2_set_offset_limit_16",
+          "rva": "0x10ac820"
+        },
+        {
+          "name": "pcre2_set_parens_nest_limit_16",
+          "rva": "0x10ac770"
+        },
+        {
+          "name": "pcre2_set_recursion_limit_16",
+          "rva": "0x10ac830"
+        },
+        {
+          "name": "pcre2_set_recursion_memory_management_16",
+          "rva": "0x10ac840"
+        },
+        {
+          "name": "pcre2_set_substitute_callout_16",
+          "rva": "0x10ac7d0"
+        }
+      ]
+    },
+    {
+      "name": "EasyAPI.dll",
+      "bytes": 10989624,
+      "sha256": "e1bc6f5082315f37e08f8ac338bbd4c0867fb511d6c7486080927fd9d2eb1e21",
+      "machine": "0x14c",
+      "entry_rva": "0xe04daa",
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "virtual_bytes": 58992,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".data",
+          "rva": "0x10000",
+          "virtual_bytes": 32,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x11000",
+          "virtual_bytes": 3296,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".bss",
+          "rva": "0x12000",
+          "virtual_bytes": 21680,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".edata",
+          "rva": "0x18000",
+          "virtual_bytes": 542,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".idata",
+          "rva": "0x19000",
+          "virtual_bytes": 2480,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".ICj",
+          "rva": "0x1a000",
+          "virtual_bytes": 972,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".&k\\",
+          "rva": "0x1b000",
+          "virtual_bytes": 5997033,
+          "file_bytes": 0,
+          "entropy": 0.0
+        },
+        {
+          "name": ".VqJ",
+          "rva": "0x5d4000",
+          "virtual_bytes": 76,
+          "file_bytes": 512,
+          "entropy": 0.418
+        },
+        {
+          "name": ".+ {",
+          "rva": "0x5d5000",
+          "virtual_bytes": 10982896,
+          "file_bytes": 10982912,
+          "entropy": 7.936
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x104f000",
+          "virtual_bytes": 972,
+          "file_bytes": 1024,
+          "entropy": 3.353
+        },
+        {
+          "name": ".reloc",
+          "rva": "0x1050000",
+          "virtual_bytes": 1868,
+          "file_bytes": 2048,
+          "entropy": 3.994
+        }
+      ],
+      "exports": [
+        {
+          "name": "CloseUSB@0",
+          "rva": "0x6513"
+        },
+        {
+          "name": "DllMain@12",
+          "rva": "0x65fa"
+        },
+        {
+          "name": "GetBoxFirmwareChar@4",
+          "rva": "0x65a7"
+        },
+        {
+          "name": "GetBoxSerial@4",
+          "rva": "0x6528"
+        },
+        {
+          "name": "GetPluginVersion@4",
+          "rva": "0x64ac"
+        },
+        {
+          "name": "Get_eMMCNAMEChar@4",
+          "rva": "0x65cf"
+        },
+        {
+          "name": "OpenUSB@12",
+          "rva": "0x64e0"
+        },
+        {
+          "name": "emmc_fread@16",
+          "rva": "0x61ee"
+        },
+        {
+          "name": "get_emmc_block_count@4",
+          "rva": "0x5fe0"
+        },
+        {
+          "name": "get_emmc_name@4",
+          "rva": "0x6087"
+        },
+        {
+          "name": "mmc_erase_blocks@8",
+          "rva": "0x60b7"
+        },
+        {
+          "name": "mmc_init@4",
+          "rva": "0x6480"
+        },
+        {
+          "name": "mmc_optimised_write_blocks@12",
+          "rva": "0x6173"
+        },
+        {
+          "name": "mmc_read_blocks@12",
+          "rva": "0x60f1"
+        },
+        {
+          "name": "mmc_set_clock@4",
+          "rva": "0x64b8"
+        },
+        {
+          "name": "mmc_switch_part@4",
+          "rva": "0x644d"
+        },
+        {
+          "name": "mmc_write_blocks@12",
+          "rva": "0x6132"
+        },
+        {
+          "name": "parse_mbr_type@4",
+          "rva": "0x62f9"
+        }
+      ]
+    }
+  ],
+  "movi_messages": [
+    {
+      "source_lines": [
+        80
+      ],
+      "message": "Card already have requested config !"
+    },
+    {
+      "source_lines": [
+        81
+      ],
+      "message": "Old and new EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        82
+      ],
+      "message": "Old and new EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        86
+      ],
+      "message": "Old EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        87
+      ],
+      "message": "Old EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        88,
+        2325
+      ],
+      "message": "Sending Internal Reconfiguration Request..."
+    },
+    {
+      "source_lines": [
+        91,
+        2328
+      ],
+      "message": "Waiting configuration Apply!"
+    },
+    {
+      "source_lines": [
+        93,
+        2330
+      ],
+      "message": "Restoring configuration..."
+    },
+    {
+      "source_lines": [
+        94
+      ],
+      "message": "New EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        95
+      ],
+      "message": "New EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        97,
+        1313,
+        2334
+      ],
+      "message": "Wiping Card... Please do not touch it!"
+    },
+    {
+      "source_lines": [
+        122,
+        137,
+        162,
+        173,
+        182,
+        201,
+        231,
+        241,
+        303,
+        318,
+        344,
+        354,
+        400,
+        417,
+        575,
+        590,
+        616,
+        626,
+        672,
+        698,
+        706,
+        776,
+        783,
+        840,
+        892,
+        993,
+        1054,
+        1069,
+        1094,
+        1116,
+        1129,
+        1137,
+        1152,
+        1167,
+        1192,
+        1214,
+        1227,
+        1235,
+        1249,
+        1264,
+        1289,
+        1299,
+        1318,
+        1332,
+        1347,
+        1369,
+        1381,
+        1400,
+        1416,
+        1435,
+        1453,
+        1466,
+        1485,
+        1503,
+        1522,
+        1540,
+        1553,
+        1573,
+        1752,
+        1780,
+        1850,
+        1866,
+        1878,
+        1890,
+        1903,
+        1915,
+        1931,
+        1948,
+        1966,
+        1979,
+        1997,
+        2034,
+        2046,
+        2082,
+        2094,
+        2117,
+        2178,
+        2193,
+        2214,
+        2223,
+        2233,
+        2243,
+        2248,
+        2265,
+        2280,
+        2305,
+        2315,
+        2338,
+        2350,
+        2357,
+        2380,
+        2391,
+        2415,
+        2427,
+        2447
+      ],
+      "message": ""
+    },
+    {
+      "source_lines": [
+        123,
+        202,
+        304,
+        576,
+        1055,
+        1153,
+        1250,
+        1333,
+        2179,
+        2266
+      ],
+      "message": "Loading eMMC Addon Firmware..."
+    },
+    {
+      "source_lines": [
+        128,
+        206,
+        309,
+        581,
+        1060,
+        1158,
+        1255,
+        1338,
+        1724,
+        2184,
+        2271,
+        2351
+      ],
+      "message": "Skip loading eMMC Addon Firmware"
+    },
+    {
+      "source_lines": [
+        135,
+        211,
+        316,
+        588,
+        1067,
+        1165,
+        1262,
+        1345,
+        1750,
+        2191,
+        2278,
+        2355
+      ],
+      "message": "USB Open Failed, Reason: %s "
+    },
+    {
+      "source_lines": [
+        136,
+        161,
+        172,
+        181,
+        230,
+        240,
+        317,
+        343,
+        353,
+        399,
+        416,
+        589,
+        615,
+        625,
+        671,
+        697,
+        775,
+        891,
+        914,
+        926,
+        992,
+        1068,
+        1093,
+        1115,
+        1128,
+        1166,
+        1191,
+        1213,
+        1226,
+        1263,
+        1288,
+        1298,
+        1317,
+        1346,
+        1368,
+        1380,
+        1399,
+        1415,
+        1434,
+        1452,
+        1465,
+        1484,
+        1502,
+        1521,
+        1539,
+        1552,
+        1751,
+        1779,
+        1849,
+        1865,
+        1877,
+        1889,
+        1902,
+        1914,
+        1930,
+        1947,
+        1965,
+        1978,
+        1996,
+        2033,
+        2045,
+        2081,
+        2093,
+        2116,
+        2192,
+        2213,
+        2222,
+        2232,
+        2242,
+        2247,
+        2279,
+        2304,
+        2314,
+        2337,
+        2356,
+        2379,
+        2390,
+        2426,
+        2446
+      ],
+      "message": "Done."
+    },
+    {
+      "source_lines": [
+        147,
+        219,
+        328,
+        600,
+        1079,
+        1177,
+        1274,
+        1355,
+        1765,
+        2200,
+        2290,
+        2367
+      ],
+      "message": "CMD Pullup Level:%d mV"
+    },
+    {
+      "source_lines": [
+        149,
+        221,
+        330,
+        602,
+        1081,
+        1179,
+        1276,
+        1357,
+        1767,
+        2202,
+        2292,
+        2369
+      ],
+      "message": "CMD Active Level:%d mV"
+    },
+    {
+      "source_lines": [
+        150,
+        222,
+        331,
+        603,
+        1082,
+        1180,
+        1277,
+        1358,
+        1768,
+        2203,
+        2293,
+        2370
+      ],
+      "message": "Box IO Level:%d mV"
+    },
+    {
+      "source_lines": [
+        151,
+        223,
+        332,
+        604,
+        1083,
+        1181,
+        1278,
+        1359,
+        1769,
+        2204,
+        2294,
+        2371
+      ],
+      "message": "CLK Rate:%d kHz"
+    },
+    {
+      "source_lines": [
+        160,
+        256,
+        1092,
+        1114,
+        1190,
+        1212,
+        1287,
+        1367,
+        1778,
+        2032,
+        2080,
+        2212,
+        2303,
+        2378
+      ],
+      "message": "Can't init device, Reason: %s "
+    },
+    {
+      "source_lines": [
+        171,
+        239,
+        352,
+        624,
+        1297,
+        1378,
+        2221,
+        2313
+      ],
+      "message": "This eMMC is not Samsung! Hold Shift during operation to skip this check"
+    },
+    {
+      "source_lines": [
+        180,
+        1316,
+        1571,
+        2114,
+        2336,
+        2444
+      ],
+      "message": "Please don't forget to repair extCSD from backup!"
+    },
+    {
+      "source_lines": [
+        229,
+        342,
+        397,
+        614,
+        669
+      ],
+      "message": "Can't init EMMC, Reason: %s "
+    },
+    {
+      "source_lines": [
+        250
+      ],
+      "message": "Checking eMMC BootROM mode"
+    },
+    {
+      "source_lines": [
+        291,
+        563
+      ],
+      "message": "Warning Dumping firmware in advance mode..."
+    },
+    {
+      "source_lines": [
+        366,
+        638
+      ],
+      "message": "--- EasyJTAG Samsung eMMC Backup Tool ---"
+    },
+    {
+      "source_lines": [
+        367,
+        639
+      ],
+      "message": "EMMC CID : %08X%08X%08X%08X\n"
+    },
+    {
+      "source_lines": [
+        368,
+        640
+      ],
+      "message": "EMMC CSD : %08X%08X%08X%08X\n"
+    },
+    {
+      "source_lines": [
+        369,
+        641
+      ],
+      "message": "EMMC Manufacturer ID: %04X , OEM ID: %04X"
+    },
+    {
+      "source_lines": [
+        370,
+        642
+      ],
+      "message": "EMMC Date: %02d/%04d  Rev.0x%X"
+    },
+    {
+      "source_lines": [
+        371,
+        643
+      ],
+      "message": "EMMC NAME: %s , S/N: %10u"
+    },
+    {
+      "source_lines": [
+        372,
+        644
+      ],
+      "message": "EMMC Part Number: %s"
+    },
+    {
+      "source_lines": [
+        379,
+        651
+      ],
+      "message": "IC Name: %S , %S , %s"
+    },
+    {
+      "source_lines": [
+        384,
+        656
+      ],
+      "message": "Possible eMMC NAME Mismatch"
+    },
+    {
+      "source_lines": [
+        389,
+        661
+      ],
+      "message": "Possible IC Name[%i]: %S , %S ,%s"
+    },
+    {
+      "source_lines": [
+        398,
+        670
+      ],
+      "message": "Check Data Line!"
+    },
+    {
+      "source_lines": [
+        404,
+        676
+      ],
+      "message": "EMMC ROM1 (Main User Data)   Capacity: %lld MB"
+    },
+    {
+      "source_lines": [
+        405,
+        677
+      ],
+      "message": "EMMC ROM2 (Boot Partition 1/2) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        406,
+        678,
+        2324,
+        2332
+      ],
+      "message": "EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        408
+      ],
+      "message": "Setup firmware read mode, wait 2..30 sec... "
+    },
+    {
+      "source_lines": [
+        415,
+        1848,
+        1913,
+        1929
+      ],
+      "message": "Can't setup firmware normal update mode, Reason: %s "
+    },
+    {
+      "source_lines": [
+        426
+      ],
+      "message": "Reading eMMC NAND..."
+    },
+    {
+      "source_lines": [
+        444
+      ],
+      "message": "Trying Block %x"
+    },
+    {
+      "source_lines": [
+        471
+      ],
+      "message": "Read Block %x"
+    },
+    {
+      "source_lines": [
+        475
+      ],
+      "message": "Coarse eMMC Firmware end reached, length %x"
+    },
+    {
+      "source_lines": [
+        482
+      ],
+      "message": "Fine eMMC Firmware end reached, length %x"
+    },
+    {
+      "source_lines": [
+        484
+      ],
+      "message": "Done result= %x"
+    },
+    {
+      "source_lines": [
+        489
+      ],
+      "message": "Firmware Dump Success at %x"
+    },
+    {
+      "source_lines": [
+        510,
+        965
+      ],
+      "message": "Firmware Hash:"
+    },
+    {
+      "source_lines": [
+        513,
+        968
+      ],
+      "message": "Firmware already exist in base as:"
+    },
+    {
+      "source_lines": [
+        521,
+        972
+      ],
+      "message": "Saving eMMC CID Data..."
+    },
+    {
+      "source_lines": [
+        533
+      ],
+      "message": "You are lucky and found unique FFU file, please contact support ;-)"
+    },
+    {
+      "source_lines": [
+        538
+      ],
+      "message": "Reading eMMC NAND Done."
+    },
+    {
+      "source_lines": [
+        679
+      ],
+      "message": "Reading eMMC Boot Identification Data..."
+    },
+    {
+      "source_lines": [
+        696,
+        774,
+        833,
+        913
+      ],
+      "message": "EMMC FW Read Failed, Reason: %s "
+    },
+    {
+      "source_lines": [
+        705,
+        782,
+        839
+      ],
+      "message": "Done with error(s)"
+    },
+    {
+      "source_lines": [
+        735
+      ],
+      "message": "BootLoader ID Hash:"
+    },
+    {
+      "source_lines": [
+        765,
+        825
+      ],
+      "message": "Reading eMMC Firmware Identification Data..."
+    },
+    {
+      "source_lines": [
+        805,
+        860,
+        1825
+      ],
+      "message": "Firmware EP Offset:%8.8X"
+    },
+    {
+      "source_lines": [
+        818,
+        872
+      ],
+      "message": "Firmware ID Hash:"
+    },
+    {
+      "source_lines": [
+        821
+      ],
+      "message": "Firmware ID is wrong , changing mode..."
+    },
+    {
+      "source_lines": [
+        875
+      ],
+      "message": "Firmware alternate ID is wrong , contact support"
+    },
+    {
+      "source_lines": [
+        882
+      ],
+      "message": "Reading eMMC Firmware Data..."
+    },
+    {
+      "source_lines": [
+        925
+      ],
+      "message": "Success read EMMC FW , Size: %d blocks "
+    },
+    {
+      "source_lines": [
+        985
+      ],
+      "message": "Firmware processing done... Scanning regions..."
+    },
+    {
+      "source_lines": [
+        987
+      ],
+      "message": "Firmware processing done..."
+    },
+    {
+      "source_lines": [
+        1020
+      ],
+      "message": "Processing firmware data..."
+    },
+    {
+      "source_lines": [
+        1100,
+        1198
+      ],
+      "message": "Warinig eMMC is not Samsung! CID Patch may not work on it!"
+    },
+    {
+      "source_lines": [
+        1109,
+        1207,
+        2016
+      ],
+      "message": "Repairing eMMC CID..."
+    },
+    {
+      "source_lines": [
+        1127,
+        1225,
+        2044
+      ],
+      "message": "Can't write eMMC CID, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1134,
+        1232,
+        1424,
+        1444,
+        1474,
+        1511,
+        1531,
+        1939,
+        1955,
+        1989,
+        2004,
+        2106
+      ],
+      "message": "Success!"
+    },
+    {
+      "source_lines": [
+        1136,
+        1234
+      ],
+      "message": "Now Reconnect all eMMC Lines [POWER, CMD, CLK, DAT0] to finalize CID Patch !"
+    },
+    {
+      "source_lines": [
+        1308
+      ],
+      "message": "Sending Smart Wipe Request..."
+    },
+    {
+      "source_lines": [
+        1379,
+        1398
+      ],
+      "message": "Warning! eMMC can be totaly damaged after this operation!"
+    },
+    {
+      "source_lines": [
+        1393
+      ],
+      "message": "Repair VTU00M eMMC:"
+    },
+    {
+      "source_lines": [
+        1397
+      ],
+      "message": "This eMMC is not 'VTU00M'/'000000' !"
+    },
+    {
+      "source_lines": [
+        1407
+      ],
+      "message": "Entering repair mode 1..."
+    },
+    {
+      "source_lines": [
+        1413
+      ],
+      "message": "Can't enter repair mode 1, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1414,
+        1433,
+        1451,
+        1464,
+        1483,
+        1501,
+        1520,
+        1538
+      ],
+      "message": "Please, Reconnect eMMC power lines and press 'VTU00M Repair' again"
+    },
+    {
+      "source_lines": [
+        1428,
+        1515
+      ],
+      "message": "Erasing repair area..."
+    },
+    {
+      "source_lines": [
+        1432
+      ],
+      "message": "Warning Erasing repair area fail, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1446,
+        1533
+      ],
+      "message": "Writing repair area..."
+    },
+    {
+      "source_lines": [
+        1450
+      ],
+      "message": "Can't write repair area, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1463
+      ],
+      "message": "Warning Writing repair area fail"
+    },
+    {
+      "source_lines": [
+        1475
+      ],
+      "message": "Exit repair mode 1..."
+    },
+    {
+      "source_lines": [
+        1479,
+        1561,
+        1569
+      ],
+      "message": "Success"
+    },
+    {
+      "source_lines": [
+        1481
+      ],
+      "message": "NOTE: This stage was reapir only eMMC NAME , not wear leveling data!"
+    },
+    {
+      "source_lines": [
+        1482
+      ],
+      "message": "NOTE: Repair Stage 2 must be done to make eMMC repair completely!"
+    },
+    {
+      "source_lines": [
+        1494
+      ],
+      "message": "Entering repair mode 2..."
+    },
+    {
+      "source_lines": [
+        1500
+      ],
+      "message": "Warning Can't enter repair mode 2, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1519
+      ],
+      "message": "Erasing repair area fail, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1537
+      ],
+      "message": "Can't write repair area: %s "
+    },
+    {
+      "source_lines": [
+        1550
+      ],
+      "message": "Writing repair area fail"
+    },
+    {
+      "source_lines": [
+        1551
+      ],
+      "message": "Please, Reconnect EMMC power lines and press 'VTU00M Repair' again"
+    },
+    {
+      "source_lines": [
+        1562
+      ],
+      "message": "Exit repair mode 2..."
+    },
+    {
+      "source_lines": [
+        1570
+      ],
+      "message": "EMMC repair Done , Reconect eMMC and check S.M.A.R.T Report."
+    },
+    {
+      "source_lines": [
+        1572,
+        2115,
+        2445
+      ],
+      "message": "Please don't forget to configure BOOT sizes!"
+    },
+    {
+      "source_lines": [
+        1636
+      ],
+      "message": "Header 1 found"
+    },
+    {
+      "source_lines": [
+        1648
+      ],
+      "message": "Header 2 found"
+    },
+    {
+      "source_lines": [
+        1657
+      ],
+      "message": "Header 2 found , older file mode"
+    },
+    {
+      "source_lines": [
+        1760,
+        2362
+      ],
+      "message": "Box S/N: %8.8X%8.8X, ,FW Ver.: %2.2d.%2.2d"
+    },
+    {
+      "source_lines": [
+        1788,
+        1790
+      ],
+      "message": "Current eMMC CID is not belong to Samsung Family.\n Continue with FFU Update?"
+    },
+    {
+      "source_lines": [
+        1788,
+        2152
+      ],
+      "message": "Continue"
+    },
+    {
+      "source_lines": [
+        1789
+      ],
+      "message": "&Force Write FFU"
+    },
+    {
+      "source_lines": [
+        1789,
+        2153
+      ],
+      "message": "&Quit"
+    },
+    {
+      "source_lines": [
+        1792,
+        2156
+      ],
+      "message": "Do you really want to quit?"
+    },
+    {
+      "source_lines": [
+        1797,
+        2161
+      ],
+      "message": "OK;"
+    },
+    {
+      "source_lines": [
+        1800,
+        2165
+      ],
+      "message": "Break;"
+    },
+    {
+      "source_lines": [
+        1839
+      ],
+      "message": "Update Firmware ID Hash:"
+    },
+    {
+      "source_lines": [
+        1841
+      ],
+      "message": "Setup firmware update mode, wait 2..30 sec... "
+    },
+    {
+      "source_lines": [
+        1864
+      ],
+      "message": "Can't setup firmware update mode, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1876,
+        1946
+      ],
+      "message": "Can't send eMMC firmware, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1888
+      ],
+      "message": "Can't apply firmware update mode, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1901
+      ],
+      "message": "Can't reinit device, Reason: %s "
+    },
+    {
+      "source_lines": [
+        1942
+      ],
+      "message": "Sending eMMC firmware..."
+    },
+    {
+      "source_lines": [
+        1960
+      ],
+      "message": "Verifying eMMC firmware..."
+    },
+    {
+      "source_lines": [
+        1964
+      ],
+      "message": "Can't read firmware buffer: %s "
+    },
+    {
+      "source_lines": [
+        1977
+      ],
+      "message": "Verifying eMMC firmware fail!"
+    },
+    {
+      "source_lines": [
+        1991,
+        2421
+      ],
+      "message": "Flashing eMMC firmware..."
+    },
+    {
+      "source_lines": [
+        1995,
+        2425
+      ],
+      "message": "Can't flash eMMC firmware, Reason: %s "
+    },
+    {
+      "source_lines": [
+        2009
+      ],
+      "message": "eMMC CID : %08X%08X%08X%08X\n"
+    },
+    {
+      "source_lines": [
+        2013
+      ],
+      "message": "New CID : %08X%08X%08X%08X\n"
+    },
+    {
+      "source_lines": [
+        2021,
+        2069
+      ],
+      "message": "Now Reconnect all eMMC Lines [POWER, CMD, CLK, DAT0]!"
+    },
+    {
+      "source_lines": [
+        2022,
+        2070
+      ],
+      "message": "Do it until progress bar is moving (20 sec timeout)!"
+    },
+    {
+      "source_lines": [
+        2057
+      ],
+      "message": "eMMC CSD : %08X%08X%08X%08X\n"
+    },
+    {
+      "source_lines": [
+        2061
+      ],
+      "message": "New CSD : %08X%08X%08X%08X\n"
+    },
+    {
+      "source_lines": [
+        2064
+      ],
+      "message": "Repairing eMMC CSD..."
+    },
+    {
+      "source_lines": [
+        2092
+      ],
+      "message": "Can't write eMMC CSD, Reason: %s "
+    },
+    {
+      "source_lines": [
+        2109,
+        2439
+      ],
+      "message": "eMMC firmware is updated now! "
+    },
+    {
+      "source_lines": [
+        2112,
+        2442
+      ],
+      "message": "Please reconnect all eMMC lines before next operation!"
+    },
+    {
+      "source_lines": [
+        2137
+      ],
+      "message": "Checking firmware type..."
+    },
+    {
+      "source_lines": [
+        2140
+      ],
+      "message": "Detected emmc 4.x Z3X Signed Firmware..."
+    },
+    {
+      "source_lines": [
+        2145
+      ],
+      "message": "Detected eMMC FFU5 Signed Firmware..."
+    },
+    {
+      "source_lines": [
+        2152
+      ],
+      "message": "Its unable to get firmware file information!\n Chip may die after update.\n Continue with FFU Update?"
+    },
+    {
+      "source_lines": [
+        2153
+      ],
+      "message": "&Write FFU"
+    },
+    {
+      "source_lines": [
+        2154
+      ],
+      "message": "Unable to get info from FFU file!\n Chip may die after update.\n What do you want to do?"
+    },
+    {
+      "source_lines": [
+        2231
+      ],
+      "message": "This eMMC is not Write Protected!"
+    },
+    {
+      "source_lines": [
+        2237
+      ],
+      "message": "Removing write protection..."
+    },
+    {
+      "source_lines": [
+        2241
+      ],
+      "message": "Can't remove write protection, Reason: %s "
+    },
+    {
+      "source_lines": [
+        2323,
+        2331
+      ],
+      "message": "EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "source_lines": [
+        2389
+      ],
+      "message": "Can't open eMMC firmware file!"
+    },
+    {
+      "source_lines": [
+        2401
+      ],
+      "message": "Using firmware file : %s "
+    },
+    {
+      "source_lines": [
+        2410
+      ],
+      "message": "Checking eMMC FFU options..."
+    },
+    {
+      "source_lines": [
+        2414
+      ],
+      "message": "FFU Update is not available for this chip."
+    },
+    {
+      "source_lines": [
+        2433
+      ],
+      "message": "Checking Status..."
+    },
+    {
+      "source_lines": [
+        2436
+      ],
+      "message": "Success! Version %x.%x"
+    }
+  ],
+  "update_messages": [
+    {
+      "references": [
+        "EasyJtagMain.cpp:11882",
+        "EasyJtagMainGUIHelpers.cpp:1145",
+        "EasyJtagMainSDMMC.cpp:714",
+        "EasyJtagMainSDMMC.cpp:793",
+        "EasyJtagMainSDMMC.cpp:3847",
+        "src\\BaseWorkThread.cpp:99",
+        "src\\BaseWorkThread.cpp:3419",
+        "src\\BaseWorkThread.cpp:3544",
+        "src\\BaseWorkThread.cpp:4040",
+        "src\\BaseWorkThread.cpp:4053",
+        "src\\BaseWorkThread.cpp:4225",
+        "src\\BaseWorkThread.cpp:4472",
+        "src\\BaseWorkThread.cpp:4542",
+        "src\\EMMCWorkThread2.cpp:901",
+        "src\\EMMCWorkThread2.cpp:924",
+        "src\\EMMCWorkThread2.cpp:932",
+        "src\\EMMCWorkThread2.cpp:1014",
+        "src\\EMMCWorkThread2.cpp:1045",
+        "src\\EMMCWorkThread2.cpp:1095",
+        "src\\EMMCWorkThread2.cpp:1121",
+        "src\\EMMCWorkThread2.cpp:1148",
+        "src\\EMMCWorkThread2.cpp:1200",
+        "src\\EMMCWorkThread2.cpp:1228",
+        "src\\EMMCWorkThread2.cpp:1258",
+        "src\\EMMCWorkThread2.cpp:1272",
+        "src\\EMMCWorkThread2.cpp:1295",
+        "src\\EMMCWorkThread2.cpp:1303",
+        "src\\EMMCWorkThread2.cpp:1372",
+        "src\\EMMCWorkThread2.cpp:1386",
+        "src\\EMMCWorkThread2.cpp:1409",
+        "src\\EMMCWorkThread2.cpp:1417",
+        "src\\EMMCWorkThread2.cpp:1461",
+        "src\\EMMCWorkThread2.cpp:1469",
+        "src\\EMMCWorkThread2.cpp:1477",
+        "src\\EMMCWorkThread2.cpp:1488",
+        "src\\EMMCWorkThread2.cpp:1526",
+        "src\\EMMCWorkThread2.cpp:1584",
+        "src\\EMMCWorkThread2.cpp:1608",
+        "src\\EMMCWorkThread2.cpp:1628",
+        "src\\EMMCWorkThread2.cpp:1678",
+        "src\\EMMCWorkThread2.cpp:1699",
+        "src\\EMMCWorkThread2.cpp:1721",
+        "src\\EMMCWorkThread2.cpp:1735",
+        "src\\EMMCWorkThread2.cpp:1770",
+        "src\\EMMCWorkThread2.cpp:1777",
+        "src\\EMMCWorkThread2.cpp:1839",
+        "src\\EMMCWorkThread2.cpp:1846",
+        "src\\EMMCWorkThread2.cpp:1853",
+        "src\\EMMCWorkThread2.cpp:1860",
+        "src\\EMMCWorkThread2.cpp:1870",
+        "src\\EMMCWorkThread2.cpp:1891",
+        "src\\EMMCWorkThread2.cpp:1920",
+        "src\\EMMCWorkThread2.cpp:1929",
+        "src\\EMMCWorkThread2.cpp:1950",
+        "src\\EMMCWorkThread2.cpp:1999",
+        "src\\EMMCWorkThread2.cpp:2023",
+        "src\\EMMCWorkThread2.cpp:2048",
+        "src\\EMMCWorkThread2.cpp:2098",
+        "src\\EMMCWorkThread2.cpp:2128",
+        "src\\EMMCWorkThread2.cpp:2284",
+        "src\\EMMCWorkThread2.cpp:2302",
+        "src\\EMMCWorkThread2.cpp:2338",
+        "src\\EMMCWorkThread2.cpp:2368",
+        "src\\EMMCWorkThread2.cpp:2397",
+        "src\\EMMCWorkThread2.cpp:2411",
+        "src\\EMMCWorkThread2.cpp:2449",
+        "src\\EMMCWorkThread2.cpp:2456",
+        "src\\EMMCWorkThread2.cpp:2571",
+        "src\\EMMCWorkThread2.cpp:2587",
+        "src\\EMMCWorkThread2.cpp:2622",
+        "src\\EMMCWorkThread2.cpp:2649",
+        "src\\EMMCWorkThread2.cpp:2671",
+        "src\\EMMCWorkThread2.cpp:2812",
+        "src\\EMMCWorkThread2.cpp:3840",
+        "src\\EMMCWorkThread2.cpp:3864",
+        "src\\EMMCWorkThread2.cpp:3930",
+        "src\\EMMCWorkThread2.cpp:4054",
+        "src\\EMMCWorkThreadAndroidTools.cpp:287",
+        "src\\EMMCWorkThreadAndroidTools.cpp:320",
+        "src\\EMMCWorkThreadAndroidTools.cpp:345",
+        "src\\EMMCWorkThreadAndroidTools.cpp:382",
+        "src\\EMMCWorkThreadAndroidTools.cpp:411",
+        "src\\EMMCWorkThreadextCSD.cpp:58",
+        "src\\EMMCWorkThreadextCSD.cpp:73",
+        "src\\EMMCWorkThreadextCSD.cpp:98",
+        "src\\EMMCWorkThreadextCSD.cpp:113",
+        "src\\EMMCWorkThreadextCSD.cpp:178",
+        "src\\EMMCWorkThreadextCSD.cpp:206",
+        "src\\EMMCWorkThreadextCSD.cpp:221",
+        "src\\EMMCWorkThreadextCSD.cpp:246",
+        "src\\EMMCWorkThreadextCSD.cpp:259",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:97",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:173",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:199",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:239",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:324",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:377",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:407",
+        "src\\EMMCWorkThreadGPP.cpp:109",
+        "src\\EMMCWorkThreadGPP.cpp:125",
+        "src\\EMMCWorkThreadGPP.cpp:152",
+        "src\\EMMCWorkThreadGPP.cpp:282",
+        "src\\EMMCWorkThreadGPP.cpp:291",
+        "src\\EMMCWorkThreadGPP.cpp:311",
+        "src\\EMMCWorkThreadGPP.cpp:327",
+        "src\\EMMCWorkThreadGPP.cpp:353",
+        "src\\EMMCWorkThreadGPP.cpp:427",
+        "src\\EMMCWorkThreadGPP.cpp:437",
+        "src\\EMMCWorkThreadGPP.cpp:457",
+        "src\\EMMCWorkThreadGPP.cpp:473",
+        "src\\EMMCWorkThreadGPP.cpp:499",
+        "src\\EMMCWorkThreadGPP.cpp:524",
+        "src\\EMMCWorkThreadGPP.cpp:534",
+        "src\\EMMCWorkThreadGPP.cpp:555",
+        "src\\EMMCWorkThreadGPP.cpp:571",
+        "src\\EMMCWorkThreadGPP.cpp:597",
+        "src\\EMMCWorkThreadGPP.cpp:652",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:22",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:26",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:40",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:62",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:68",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:87",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:94",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:109",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:123",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:145",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:154",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:162",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:169",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:177",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:191",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:203",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:208",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:226",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:240",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:262",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:289",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:294",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:302",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:307",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:333",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:347",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:369",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:388",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:393",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:416",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:430",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:452",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:479",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:484",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:493",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:498",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:122",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:137",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:162",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:173",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:182",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:201",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:231",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:241",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:303",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:318",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:344",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:354",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:400",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:417",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:575",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:590",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:616",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:626",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:672",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:698",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:706",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:776",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:783",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:840",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:892",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:993",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1054",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1069",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1094",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1116",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1129",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1137",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1152",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1167",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1192",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1214",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1227",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1235",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1249",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1264",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1289",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1299",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1318",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1332",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1347",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1369",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1381",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1400",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1416",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1435",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1453",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1466",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1485",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1503",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1522",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1540",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1553",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1573",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1752",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1780",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1850",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1866",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1878",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1890",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1903",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1915",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1931",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1948",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1966",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1979",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1997",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2034",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2046",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2082",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2094",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2117",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2178",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2193",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2214",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2223",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2233",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2243",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2248",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2265",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2280",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2305",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2315",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2338",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2350",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2357",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2380",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2391",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2415",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2427",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2447",
+        "src\\EMMCWorkThreadSmartReports.cpp:29",
+        "src\\EMMCWorkThreadSmartReports.cpp:44",
+        "src\\EMMCWorkThreadSmartReports.cpp:69",
+        "src\\EMMCWorkThreadSmartReports.cpp:79",
+        "src\\EMMCWorkThreadSmartReports.cpp:97",
+        "src\\EMMCWorkThreadSmartReports.cpp:105",
+        "src\\EMMCWorkThreadSmartReports.cpp:135",
+        "src\\EMMCWorkThreadSmartReports.cpp:150",
+        "src\\EMMCWorkThreadSmartReports.cpp:175",
+        "src\\EMMCWorkThreadSmartReports.cpp:185",
+        "src\\EMMCWorkThreadSmartReports.cpp:203",
+        "src\\EMMCWorkThreadSmartReports.cpp:211",
+        "src\\EMMCWorkThreadWrite.cpp:76",
+        "src\\EMMCWorkThreadWrite.cpp:84",
+        "src\\EMMCWorkThreadWrite.cpp:108",
+        "src\\EMMCWorkThreadWrite.cpp:122",
+        "src\\EMMCWorkThreadWrite.cpp:157",
+        "src\\EMMCWorkThreadWrite.cpp:232",
+        "src\\EMMCWorkThreadWrite.cpp:260",
+        "src\\EMMCWorkThreadWrite.cpp:279",
+        "src\\EMMCWorkThreadWrite.cpp:289",
+        "src\\EMMCWorkThreadWrite.cpp:321",
+        "src\\EMMCWorkThreadWrite.cpp:375",
+        "src\\EMMCWorkThreadWrite.cpp:399",
+        "src\\EMMCWorkThreadWrite.cpp:425",
+        "src\\EMMCWorkThreadWrite.cpp:508",
+        "src\\EMMCWorkThreadWrite.cpp:515",
+        "src\\EMMCWorkThreadWrite.cpp:522",
+        "src\\EMMCWorkThreadWrite.cpp:529",
+        "src\\EMMCWorkThreadWrite.cpp:535",
+        "src\\EMMCWorkThreadWrite.cpp:544",
+        "src\\EMMCWorkThreadWrite.cpp:623",
+        "src\\EMMCWorkThreadWrite.cpp:650",
+        "src\\EMMCWorkThreadWrite.cpp:670",
+        "src\\EMMCWorkThreadWrite.cpp:679",
+        "src\\EMMCWorkThreadWrite.cpp:711",
+        "src\\EMMCWorkThreadWrite.cpp:782",
+        "src\\EMMCWorkThreadWrite.cpp:808",
+        "src\\EMMCWorkThreadWrite.cpp:837",
+        "src\\EMMCWorkThreadWrite.cpp:851",
+        "src\\EMMCWorkThreadWrite.cpp:972",
+        "src\\EMMCWorkThreadWrite.cpp:981",
+        "src\\EMMCWorkThreadWrite.cpp:990",
+        "src\\EMMCWorkThreadWrite.cpp:999",
+        "src\\EMMCWorkThreadWrite.cpp:1017",
+        "src\\EMMCWorkThreadWrite.cpp:1075",
+        "src\\EMMCWorkThreadWrite.cpp:1102",
+        "src\\EMMCWorkThreadWrite.cpp:1122",
+        "src\\EMMCWorkThreadWrite.cpp:1134",
+        "src\\EMMCWorkThreadWrite.cpp:1166",
+        "src\\EMMCWorkThreadWrite.cpp:1221",
+        "src\\EMMCWorkThreadWrite.cpp:1241",
+        "src\\EMMCWorkThreadWrite.cpp:1259",
+        "src\\EMMCWorkThreadWrite.cpp:1288",
+        "src\\EMMCWorkThreadWrite.cpp:1303",
+        "src\\EMMCWorkThreadWrite.cpp:1330",
+        "src\\EMMCWorkThreadWrite.cpp:1543",
+        "src\\EMMCWorkThreadWrite.cpp:1570",
+        "src\\EMMCWorkThreadWrite.cpp:1584",
+        "src\\EMMCWorkThreadWrite.cpp:1605",
+        "src\\EMMCWorkThreadWrite.cpp:1613",
+        "src\\EMMCWorkThreadWrite.cpp:1978",
+        "src\\EMMCWorkThreadWrite.cpp:2001",
+        "src\\EMMCWorkThreadWrite.cpp:2016",
+        "src\\EMMCWorkThreadWrite.cpp:2064",
+        "src\\EMMCWorkThreadWrite.cpp:2071",
+        "src\\EMMCWorkThreadWrite.cpp:2083",
+        "src\\EMMCWorkThreadWrite.cpp:2187",
+        "src\\FileWorkThread.cpp:97",
+        "src\\FileWorkThread.cpp:528",
+        "src\\LAFWorkThread.cpp:723",
+        "src\\MTKWorkThread.cpp:113",
+        "src\\NANDWorkThread.cpp:1187",
+        "src\\NANDWorkThread.cpp:1263",
+        "src\\NANDWorkThread.cpp:1591",
+        "src\\NANDWorkThread.cpp:1811",
+        "src\\NANDWorkThread.cpp:2010",
+        "src\\NANDWorkThread.cpp:2049",
+        "src\\NANDWorkThread.cpp:2326",
+        "src\\QCWorkThread2.cpp:321",
+        "src\\QCWorkThread2.cpp:742",
+        "src\\UFSWorkThread.cpp:264",
+        "src\\UFSWorkThread.cpp:292",
+        "src\\UFSWorkThread.cpp:379",
+        "src\\UFSWorkThread.cpp:417",
+        "src\\UFSWorkThread.cpp:516",
+        "src\\UFSWorkThread.cpp:533",
+        "src\\UFSWorkThread.cpp:572",
+        "src\\UFSWorkThread.cpp:590",
+        "src\\UFSWorkThread.cpp:835",
+        "src\\UFSWorkThread.cpp:1476",
+        "src\\UFSWorkThread.cpp:1501",
+        "src\\UFSWorkThread.cpp:1707",
+        "src\\UFSWorkThread.cpp:3076",
+        "src\\USBWorkThread.cpp:138"
+      ],
+      "message": ""
+    },
+    {
+      "references": [
+        "EasyJtagMain.cpp:2796"
+      ],
+      "message": "bDeviceFFUStatus"
+    },
+    {
+      "references": [
+        "eMMCConfirmationFrame.cpp:112"
+      ],
+      "message": "FFU File CID"
+    },
+    {
+      "references": [
+        "EasyJtagMainSDMMC.cpp:3075"
+      ],
+      "message": "Running:SAMSUNG: eMMC firmware update..."
+    },
+    {
+      "references": [
+        "EasyJtagMainSDMMC.cpp:3134"
+      ],
+      "message": "Downloading FFU:%s"
+    },
+    {
+      "references": [
+        "EasyJtagMainSDMMC.cpp:3846",
+        "EasyJtagMainADB.cpp:410",
+        "src\\BaseWorkThread.cpp:98",
+        "src\\BaseWorkThread.cpp:191",
+        "src\\BaseWorkThread.cpp:2008",
+        "src\\BaseWorkThread.cpp:2029",
+        "src\\BaseWorkThread.cpp:2033",
+        "src\\BaseWorkThread.cpp:2291",
+        "src\\BaseWorkThread.cpp:2349",
+        "src\\BaseWorkThread.cpp:2384",
+        "src\\BaseWorkThread.cpp:2443",
+        "src\\BaseWorkThread.cpp:4471",
+        "src\\BaseWorkThread.cpp:4541",
+        "src\\EMMCWorkThread2.cpp:900",
+        "src\\EMMCWorkThread2.cpp:923",
+        "src\\EMMCWorkThread2.cpp:931",
+        "src\\EMMCWorkThread2.cpp:1013",
+        "src\\EMMCWorkThread2.cpp:1044",
+        "src\\EMMCWorkThread2.cpp:1094",
+        "src\\EMMCWorkThread2.cpp:1120",
+        "src\\EMMCWorkThread2.cpp:1147",
+        "src\\EMMCWorkThread2.cpp:1199",
+        "src\\EMMCWorkThread2.cpp:1271",
+        "src\\EMMCWorkThread2.cpp:1294",
+        "src\\EMMCWorkThread2.cpp:1302",
+        "src\\EMMCWorkThread2.cpp:1385",
+        "src\\EMMCWorkThread2.cpp:1408",
+        "src\\EMMCWorkThread2.cpp:1416",
+        "src\\EMMCWorkThread2.cpp:1460",
+        "src\\EMMCWorkThread2.cpp:1468",
+        "src\\EMMCWorkThread2.cpp:1476",
+        "src\\EMMCWorkThread2.cpp:1487",
+        "src\\EMMCWorkThread2.cpp:1525",
+        "src\\EMMCWorkThread2.cpp:1583",
+        "src\\EMMCWorkThread2.cpp:1607",
+        "src\\EMMCWorkThread2.cpp:1627",
+        "src\\EMMCWorkThread2.cpp:1677",
+        "src\\EMMCWorkThread2.cpp:1734",
+        "src\\EMMCWorkThread2.cpp:1769",
+        "src\\EMMCWorkThread2.cpp:1776",
+        "src\\EMMCWorkThread2.cpp:1838",
+        "src\\EMMCWorkThread2.cpp:1845",
+        "src\\EMMCWorkThread2.cpp:1852",
+        "src\\EMMCWorkThread2.cpp:1859",
+        "src\\EMMCWorkThread2.cpp:1869",
+        "src\\EMMCWorkThread2.cpp:1890",
+        "src\\EMMCWorkThread2.cpp:1919",
+        "src\\EMMCWorkThread2.cpp:1928",
+        "src\\EMMCWorkThread2.cpp:1949",
+        "src\\EMMCWorkThread2.cpp:1998",
+        "src\\EMMCWorkThread2.cpp:2022",
+        "src\\EMMCWorkThread2.cpp:2047",
+        "src\\EMMCWorkThread2.cpp:2097",
+        "src\\EMMCWorkThread2.cpp:2283",
+        "src\\EMMCWorkThread2.cpp:2301",
+        "src\\EMMCWorkThread2.cpp:2337",
+        "src\\EMMCWorkThread2.cpp:2367",
+        "src\\EMMCWorkThread2.cpp:2410",
+        "src\\EMMCWorkThread2.cpp:2448",
+        "src\\EMMCWorkThread2.cpp:2455",
+        "src\\EMMCWorkThread2.cpp:2570",
+        "src\\EMMCWorkThread2.cpp:2586",
+        "src\\EMMCWorkThread2.cpp:2621",
+        "src\\EMMCWorkThread2.cpp:2648",
+        "src\\EMMCWorkThread2.cpp:2870",
+        "src\\EMMCWorkThread2.cpp:3839",
+        "src\\EMMCWorkThread2.cpp:3863",
+        "src\\EMMCWorkThreadAndroidTools.cpp:257",
+        "src\\EMMCWorkThreadAndroidTools.cpp:286",
+        "src\\EMMCWorkThreadAndroidTools.cpp:319",
+        "src\\EMMCWorkThreadAndroidTools.cpp:344",
+        "src\\EMMCWorkThreadAndroidTools.cpp:381",
+        "src\\EMMCWorkThreadAndroidTools.cpp:410",
+        "src\\EMMCWorkThreadextCSD.cpp:72",
+        "src\\EMMCWorkThreadextCSD.cpp:97",
+        "src\\EMMCWorkThreadextCSD.cpp:112",
+        "src\\EMMCWorkThreadextCSD.cpp:177",
+        "src\\EMMCWorkThreadextCSD.cpp:220",
+        "src\\EMMCWorkThreadextCSD.cpp:245",
+        "src\\EMMCWorkThreadextCSD.cpp:258",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:96",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:172",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:238",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:323",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:376",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:406",
+        "src\\EMMCWorkThreadGPP.cpp:124",
+        "src\\EMMCWorkThreadGPP.cpp:151",
+        "src\\EMMCWorkThreadGPP.cpp:326",
+        "src\\EMMCWorkThreadGPP.cpp:352",
+        "src\\EMMCWorkThreadGPP.cpp:436",
+        "src\\EMMCWorkThreadGPP.cpp:472",
+        "src\\EMMCWorkThreadGPP.cpp:498",
+        "src\\EMMCWorkThreadGPP.cpp:533",
+        "src\\EMMCWorkThreadGPP.cpp:570",
+        "src\\EMMCWorkThreadGPP.cpp:596",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:39",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:61",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:122",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:144",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:176",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:190",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:239",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:261",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:318",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:346",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:368",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:400",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:429",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:451",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:505",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:136",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:161",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:172",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:181",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:230",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:240",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:317",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:343",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:353",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:399",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:416",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:589",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:615",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:625",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:671",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:697",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:775",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:891",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:914",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:926",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:992",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1068",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1093",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1115",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1128",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1166",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1191",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1213",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1226",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1263",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1288",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1298",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1317",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1346",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1368",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1380",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1399",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1415",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1434",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1452",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1465",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1484",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1502",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1521",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1539",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1552",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1751",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1779",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1849",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1865",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1877",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1889",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1902",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1914",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1930",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1947",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1965",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1978",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1996",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2033",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2045",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2081",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2093",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2116",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2192",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2213",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2222",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2232",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2242",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2247",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2279",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2304",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2314",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2337",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2356",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2379",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2390",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2426",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2446",
+        "src\\EMMCWorkThreadSmartReports.cpp:43",
+        "src\\EMMCWorkThreadSmartReports.cpp:68",
+        "src\\EMMCWorkThreadSmartReports.cpp:78",
+        "src\\EMMCWorkThreadSmartReports.cpp:96",
+        "src\\EMMCWorkThreadSmartReports.cpp:149",
+        "src\\EMMCWorkThreadSmartReports.cpp:174",
+        "src\\EMMCWorkThreadSmartReports.cpp:184",
+        "src\\EMMCWorkThreadSmartReports.cpp:202",
+        "src\\EMMCWorkThreadWrite.cpp:75",
+        "src\\EMMCWorkThreadWrite.cpp:83",
+        "src\\EMMCWorkThreadWrite.cpp:121",
+        "src\\EMMCWorkThreadWrite.cpp:156",
+        "src\\EMMCWorkThreadWrite.cpp:231",
+        "src\\EMMCWorkThreadWrite.cpp:259",
+        "src\\EMMCWorkThreadWrite.cpp:278",
+        "src\\EMMCWorkThreadWrite.cpp:288",
+        "src\\EMMCWorkThreadWrite.cpp:320",
+        "src\\EMMCWorkThreadWrite.cpp:374",
+        "src\\EMMCWorkThreadWrite.cpp:398",
+        "src\\EMMCWorkThreadWrite.cpp:507",
+        "src\\EMMCWorkThreadWrite.cpp:514",
+        "src\\EMMCWorkThreadWrite.cpp:521",
+        "src\\EMMCWorkThreadWrite.cpp:528",
+        "src\\EMMCWorkThreadWrite.cpp:534",
+        "src\\EMMCWorkThreadWrite.cpp:543",
+        "src\\EMMCWorkThreadWrite.cpp:622",
+        "src\\EMMCWorkThreadWrite.cpp:649",
+        "src\\EMMCWorkThreadWrite.cpp:669",
+        "src\\EMMCWorkThreadWrite.cpp:678",
+        "src\\EMMCWorkThreadWrite.cpp:710",
+        "src\\EMMCWorkThreadWrite.cpp:781",
+        "src\\EMMCWorkThreadWrite.cpp:807",
+        "src\\EMMCWorkThreadWrite.cpp:850",
+        "src\\EMMCWorkThreadWrite.cpp:971",
+        "src\\EMMCWorkThreadWrite.cpp:980",
+        "src\\EMMCWorkThreadWrite.cpp:989",
+        "src\\EMMCWorkThreadWrite.cpp:998",
+        "src\\EMMCWorkThreadWrite.cpp:1016",
+        "src\\EMMCWorkThreadWrite.cpp:1074",
+        "src\\EMMCWorkThreadWrite.cpp:1101",
+        "src\\EMMCWorkThreadWrite.cpp:1121",
+        "src\\EMMCWorkThreadWrite.cpp:1133",
+        "src\\EMMCWorkThreadWrite.cpp:1165",
+        "src\\EMMCWorkThreadWrite.cpp:1220",
+        "src\\EMMCWorkThreadWrite.cpp:1240",
+        "src\\EMMCWorkThreadWrite.cpp:1302",
+        "src\\EMMCWorkThreadWrite.cpp:1329",
+        "src\\EMMCWorkThreadWrite.cpp:1583",
+        "src\\EMMCWorkThreadWrite.cpp:1604",
+        "src\\EMMCWorkThreadWrite.cpp:1612",
+        "src\\EMMCWorkThreadWrite.cpp:2015",
+        "src\\EMMCWorkThreadWrite.cpp:2063",
+        "src\\EMMCWorkThreadWrite.cpp:2070",
+        "src\\EMMCWorkThreadWrite.cpp:2082",
+        "src\\FileWorkThread.cpp:527",
+        "src\\LAFWorkThread.cpp:722",
+        "src\\MTKWorkThread.cpp:112",
+        "src\\NANDWorkThread.cpp:1262",
+        "src\\QCWorkThread2.cpp:741",
+        "src\\UFSWorkThread.cpp:1697",
+        "src\\UFSWorkThread.cpp:1706",
+        "src\\UFSWorkThread.cpp:3075",
+        "src\\USBWorkThread.cpp:137"
+      ],
+      "message": "Done."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:550"
+      ],
+      "message": "FFU features [FFU_FEATURES: 0x%02x]\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:552"
+      ],
+      "message": "FFU Argument [FFU_ARG: 0x%08x]"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:887",
+        "src\\EMMCWorkThread2.cpp:1259",
+        "src\\EMMCWorkThread2.cpp:1373",
+        "src\\EMMCWorkThread2.cpp:1722",
+        "src\\EMMCWorkThread2.cpp:2398",
+        "src\\EMMCWorkThreadextCSD.cpp:59",
+        "src\\EMMCWorkThreadextCSD.cpp:207",
+        "src\\EMMCWorkThreadGPP.cpp:110",
+        "src\\EMMCWorkThreadGPP.cpp:312",
+        "src\\EMMCWorkThreadGPP.cpp:458",
+        "src\\EMMCWorkThreadGPP.cpp:556",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:23",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:27",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:110",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:227",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:334",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:417",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:123",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:202",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:304",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:576",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1055",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1153",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1250",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1333",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2179",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2266",
+        "src\\EMMCWorkThreadSmartReports.cpp:30",
+        "src\\EMMCWorkThreadSmartReports.cpp:136",
+        "src\\EMMCWorkThreadWrite.cpp:109",
+        "src\\EMMCWorkThreadWrite.cpp:838",
+        "src\\EMMCWorkThreadWrite.cpp:1289",
+        "src\\EMMCWorkThreadWrite.cpp:1571",
+        "src\\EMMCWorkThreadWrite.cpp:2002"
+      ],
+      "message": "Loading eMMC Addon Firmware..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:892",
+        "src\\EMMCWorkThread2.cpp:1264",
+        "src\\EMMCWorkThread2.cpp:1378",
+        "src\\EMMCWorkThread2.cpp:1727",
+        "src\\EMMCWorkThread2.cpp:2403",
+        "src\\EMMCWorkThreadextCSD.cpp:64",
+        "src\\EMMCWorkThreadextCSD.cpp:212",
+        "src\\EMMCWorkThreadGPP.cpp:116",
+        "src\\EMMCWorkThreadGPP.cpp:318",
+        "src\\EMMCWorkThreadGPP.cpp:464",
+        "src\\EMMCWorkThreadGPP.cpp:562",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:31",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:114",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:231",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:338",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:421",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:128",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:206",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:309",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:581",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1060",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1158",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1255",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1338",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1724",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2184",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2271",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2351",
+        "src\\EMMCWorkThreadSmartReports.cpp:35",
+        "src\\EMMCWorkThreadSmartReports.cpp:141",
+        "src\\EMMCWorkThreadWrite.cpp:114",
+        "src\\EMMCWorkThreadWrite.cpp:843",
+        "src\\EMMCWorkThreadWrite.cpp:1294",
+        "src\\EMMCWorkThreadWrite.cpp:1576",
+        "src\\EMMCWorkThreadWrite.cpp:2007"
+      ],
+      "message": "Skip loading eMMC Addon Firmware"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:899",
+        "src\\EMMCWorkThread2.cpp:1270",
+        "src\\EMMCWorkThread2.cpp:1384",
+        "src\\EMMCWorkThread2.cpp:1733",
+        "src\\EMMCWorkThread2.cpp:2409",
+        "src\\EMMCWorkThread2.cpp:4213",
+        "src\\EMMCWorkThreadextCSD.cpp:71",
+        "src\\EMMCWorkThreadextCSD.cpp:219",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:95",
+        "src\\EMMCWorkThreadGPP.cpp:123",
+        "src\\EMMCWorkThreadGPP.cpp:325",
+        "src\\EMMCWorkThreadGPP.cpp:471",
+        "src\\EMMCWorkThreadGPP.cpp:569",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:38",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:121",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:175",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:238",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:345",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:428",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:135",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:211",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:316",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:588",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1067",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1165",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1262",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1345",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1750",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2191",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2278",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2355",
+        "src\\EMMCWorkThreadSmartReports.cpp:42",
+        "src\\EMMCWorkThreadSmartReports.cpp:148",
+        "src\\EMMCWorkThreadWrite.cpp:120",
+        "src\\EMMCWorkThreadWrite.cpp:849",
+        "src\\EMMCWorkThreadWrite.cpp:1301",
+        "src\\EMMCWorkThreadWrite.cpp:1582",
+        "src\\EMMCWorkThreadWrite.cpp:2014"
+      ],
+      "message": "USB Open Failed, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:911",
+        "src\\EMMCWorkThread2.cpp:1282",
+        "src\\EMMCWorkThread2.cpp:1396",
+        "src\\EMMCWorkThread2.cpp:1757",
+        "src\\EMMCWorkThread2.cpp:2434",
+        "src\\EMMCWorkThreadextCSD.cpp:83",
+        "src\\EMMCWorkThreadextCSD.cpp:231",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:117",
+        "src\\EMMCWorkThreadGPP.cpp:135",
+        "src\\EMMCWorkThreadGPP.cpp:337",
+        "src\\EMMCWorkThreadGPP.cpp:483",
+        "src\\EMMCWorkThreadGPP.cpp:581",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:49",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:132",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:249",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:356",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:439",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:147",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:219",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:328",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:600",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1079",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1177",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1274",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1355",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1765",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2200",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2290",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2367",
+        "src\\EMMCWorkThreadSmartReports.cpp:54",
+        "src\\EMMCWorkThreadSmartReports.cpp:160",
+        "src\\EMMCWorkThreadWrite.cpp:131",
+        "src\\EMMCWorkThreadWrite.cpp:860",
+        "src\\EMMCWorkThreadWrite.cpp:1312",
+        "src\\EMMCWorkThreadWrite.cpp:1593",
+        "src\\EMMCWorkThreadWrite.cpp:2051"
+      ],
+      "message": "CMD Pullup Level:%d mV"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:913",
+        "src\\EMMCWorkThread2.cpp:1284",
+        "src\\EMMCWorkThread2.cpp:1398",
+        "src\\EMMCWorkThread2.cpp:1759",
+        "src\\EMMCWorkThread2.cpp:2436",
+        "src\\EMMCWorkThreadextCSD.cpp:85",
+        "src\\EMMCWorkThreadextCSD.cpp:233",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:120",
+        "src\\EMMCWorkThreadGPP.cpp:137",
+        "src\\EMMCWorkThreadGPP.cpp:339",
+        "src\\EMMCWorkThreadGPP.cpp:485",
+        "src\\EMMCWorkThreadGPP.cpp:583",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:51",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:134",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:251",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:358",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:441",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:149",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:221",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:330",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:602",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1081",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1179",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1276",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1357",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1767",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2202",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2292",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2369",
+        "src\\EMMCWorkThreadSmartReports.cpp:56",
+        "src\\EMMCWorkThreadSmartReports.cpp:162",
+        "src\\EMMCWorkThreadWrite.cpp:132",
+        "src\\EMMCWorkThreadWrite.cpp:861",
+        "src\\EMMCWorkThreadWrite.cpp:1313",
+        "src\\EMMCWorkThreadWrite.cpp:1594",
+        "src\\EMMCWorkThreadWrite.cpp:2052"
+      ],
+      "message": "CMD Active Level:%d mV"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:914",
+        "src\\EMMCWorkThread2.cpp:1285",
+        "src\\EMMCWorkThread2.cpp:1399",
+        "src\\EMMCWorkThread2.cpp:1760",
+        "src\\EMMCWorkThread2.cpp:2437",
+        "src\\EMMCWorkThreadextCSD.cpp:86",
+        "src\\EMMCWorkThreadextCSD.cpp:234",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:121",
+        "src\\EMMCWorkThreadGPP.cpp:138",
+        "src\\EMMCWorkThreadGPP.cpp:340",
+        "src\\EMMCWorkThreadGPP.cpp:486",
+        "src\\EMMCWorkThreadGPP.cpp:584",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:52",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:135",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:252",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:359",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:442",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:150",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:222",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:331",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:603",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1082",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1180",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1277",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1358",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1768",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2203",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2293",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2370",
+        "src\\EMMCWorkThreadSmartReports.cpp:57",
+        "src\\EMMCWorkThreadSmartReports.cpp:163"
+      ],
+      "message": "Box IO Level:%d mV"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:915",
+        "src\\EMMCWorkThread2.cpp:1286",
+        "src\\EMMCWorkThread2.cpp:1400",
+        "src\\EMMCWorkThread2.cpp:1761",
+        "src\\EMMCWorkThread2.cpp:2438",
+        "src\\EMMCWorkThreadextCSD.cpp:87",
+        "src\\EMMCWorkThreadextCSD.cpp:235",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:122",
+        "src\\EMMCWorkThreadGPP.cpp:139",
+        "src\\EMMCWorkThreadGPP.cpp:341",
+        "src\\EMMCWorkThreadGPP.cpp:487",
+        "src\\EMMCWorkThreadGPP.cpp:585",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:53",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:136",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:253",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:360",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:443",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:151",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:223",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:332",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:604",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1083",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1181",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1278",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1359",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1769",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2204",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2294",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2371",
+        "src\\EMMCWorkThreadSmartReports.cpp:58",
+        "src\\EMMCWorkThreadSmartReports.cpp:164"
+      ],
+      "message": "CLK Rate:%d kHz"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:922",
+        "src\\EMMCWorkThread2.cpp:1293",
+        "src\\EMMCWorkThread2.cpp:1407",
+        "src\\EMMCWorkThread2.cpp:1768",
+        "src\\EMMCWorkThread2.cpp:2447",
+        "src\\EMMCWorkThread2.cpp:4234",
+        "src\\EMMCWorkThreadextCSD.cpp:96",
+        "src\\EMMCWorkThreadextCSD.cpp:244",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:322",
+        "src\\EMMCWorkThreadGPP.cpp:150",
+        "src\\EMMCWorkThreadGPP.cpp:351",
+        "src\\EMMCWorkThreadGPP.cpp:497",
+        "src\\EMMCWorkThreadGPP.cpp:595",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:60",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:143",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:189",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:260",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:367",
+        "src\\EMMCWorkThreadMMCPasswords.cpp:450",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:160",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:256",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1092",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1114",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1190",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1212",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1287",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1367",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1778",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2032",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2080",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2212",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2303",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2378",
+        "src\\EMMCWorkThreadSmartReports.cpp:95",
+        "src\\EMMCWorkThreadSmartReports.cpp:201",
+        "src\\EMMCWorkThreadWrite.cpp:74",
+        "src\\EMMCWorkThreadWrite.cpp:1603",
+        "src\\EMMCWorkThreadWrite.cpp:2062",
+        "src\\NANDWorkThread.cpp:273"
+      ],
+      "message": "Can't init device, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThread2.cpp:3056"
+      ],
+      "message": "Use firmware update button istead!!!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:107",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1760",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2362"
+      ],
+      "message": "Box S/N: %8.8X%8.8X, ,FW Ver.: %2.2d.%2.2d"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:171",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:237",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:398",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:670"
+      ],
+      "message": "Check Data Line!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:220",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:379",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:651"
+      ],
+      "message": "IC Name: %S , %S , %s"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:225",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:384",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:656"
+      ],
+      "message": "Possible eMMC NAME Mismatch"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:236",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:229",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:342",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:397",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:614",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:669",
+        "src\\EMMCWorkThreadSmartReports.cpp:67",
+        "src\\EMMCWorkThreadSmartReports.cpp:173"
+      ],
+      "message": "Can't init EMMC, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:250",
+        "src\\EMMCWorkThreadFlashIdentify.cpp:256",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:406",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:678",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2324",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2332"
+      ],
+      "message": "EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadFlashIdentify.cpp:253",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:404",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:676"
+      ],
+      "message": "EMMC ROM1 (Main User Data)   Capacity: %lld MB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:80"
+      ],
+      "message": "Card already have requested config !"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:81"
+      ],
+      "message": "Old and new EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:82"
+      ],
+      "message": "Old and new EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:86"
+      ],
+      "message": "Old EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:87"
+      ],
+      "message": "Old EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:88",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2325"
+      ],
+      "message": "Sending Internal Reconfiguration Request..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:91",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2328"
+      ],
+      "message": "Waiting configuration Apply!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:93",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2330"
+      ],
+      "message": "Restoring configuration..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:94"
+      ],
+      "message": "New EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:95"
+      ],
+      "message": "New EMMC RPMB (Replay Protected Memory Block) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:97",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1313",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2334"
+      ],
+      "message": "Wiping Card... Please do not touch it!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:171",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:239",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:352",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:624",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1297",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1378",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2221",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2313",
+        "src\\EMMCWorkThreadSmartReports.cpp:183"
+      ],
+      "message": "This eMMC is not Samsung! Hold Shift during operation to skip this check"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:180",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1316",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1571",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2114",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2336",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2444"
+      ],
+      "message": "Please don't forget to repair extCSD from backup!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:250"
+      ],
+      "message": "Checking eMMC BootROM mode"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:291",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:563"
+      ],
+      "message": "Warning Dumping firmware in advance mode..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:366",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:638"
+      ],
+      "message": "--- EasyJTAG Samsung eMMC Backup Tool ---"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:367",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:639"
+      ],
+      "message": "EMMC CID : %08X%08X%08X%08X\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:368",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:640"
+      ],
+      "message": "EMMC CSD : %08X%08X%08X%08X\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:369",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:641"
+      ],
+      "message": "EMMC Manufacturer ID: %04X , OEM ID: %04X"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:370",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:642"
+      ],
+      "message": "EMMC Date: %02d/%04d  Rev.0x%X"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:371",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:643"
+      ],
+      "message": "EMMC NAME: %s , S/N: %10u"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:372",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:644"
+      ],
+      "message": "EMMC Part Number: %s"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:389",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:661"
+      ],
+      "message": "Possible IC Name[%i]: %S , %S ,%s"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:405",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:677"
+      ],
+      "message": "EMMC ROM2 (Boot Partition 1/2) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:408"
+      ],
+      "message": "Setup firmware read mode, wait 2..30 sec... "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:415",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1848",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1913",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1929"
+      ],
+      "message": "Can't setup firmware normal update mode, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:426"
+      ],
+      "message": "Reading eMMC NAND..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:444"
+      ],
+      "message": "Trying Block %x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:471"
+      ],
+      "message": "Read Block %x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:475"
+      ],
+      "message": "Coarse eMMC Firmware end reached, length %x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:482"
+      ],
+      "message": "Fine eMMC Firmware end reached, length %x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:484"
+      ],
+      "message": "Done result= %x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:489"
+      ],
+      "message": "Firmware Dump Success at %x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:510",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:965"
+      ],
+      "message": "Firmware Hash:"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:513",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:968"
+      ],
+      "message": "Firmware already exist in base as:"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:521",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:972"
+      ],
+      "message": "Saving eMMC CID Data..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:533"
+      ],
+      "message": "You are lucky and found unique FFU file, please contact support ;-)"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:538"
+      ],
+      "message": "Reading eMMC NAND Done."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:679"
+      ],
+      "message": "Reading eMMC Boot Identification Data..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:696",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:774",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:833",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:913"
+      ],
+      "message": "EMMC FW Read Failed, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:705",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:782",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:839",
+        "src\\EMMCWorkThreadWrite.cpp:2176"
+      ],
+      "message": "Done with error(s)"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:735"
+      ],
+      "message": "BootLoader ID Hash:"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:765",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:825"
+      ],
+      "message": "Reading eMMC Firmware Identification Data..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:805",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:860",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1825"
+      ],
+      "message": "Firmware EP Offset:%8.8X"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:818",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:872"
+      ],
+      "message": "Firmware ID Hash:"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:821"
+      ],
+      "message": "Firmware ID is wrong , changing mode..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:875"
+      ],
+      "message": "Firmware alternate ID is wrong , contact support"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:882"
+      ],
+      "message": "Reading eMMC Firmware Data..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:925"
+      ],
+      "message": "Success read EMMC FW , Size: %d blocks "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:985"
+      ],
+      "message": "Firmware processing done... Scanning regions..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:987"
+      ],
+      "message": "Firmware processing done..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1020"
+      ],
+      "message": "Processing firmware data..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1100",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1198"
+      ],
+      "message": "Warinig eMMC is not Samsung! CID Patch may not work on it!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1109",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1207",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2016"
+      ],
+      "message": "Repairing eMMC CID..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1127",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1225",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2044"
+      ],
+      "message": "Can't write eMMC CID, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1134",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1232",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1424",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1444",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1474",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1511",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1531",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1939",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1955",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1989",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2004",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2106"
+      ],
+      "message": "Success!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1136",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1234"
+      ],
+      "message": "Now Reconnect all eMMC Lines [POWER, CMD, CLK, DAT0] to finalize CID Patch !"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1308"
+      ],
+      "message": "Sending Smart Wipe Request..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1379",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1398"
+      ],
+      "message": "Warning! eMMC can be totaly damaged after this operation!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1393"
+      ],
+      "message": "Repair VTU00M eMMC:"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1397"
+      ],
+      "message": "This eMMC is not 'VTU00M'/'000000' !"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1407"
+      ],
+      "message": "Entering repair mode 1..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1413"
+      ],
+      "message": "Can't enter repair mode 1, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1414",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1433",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1451",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1464",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1483",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1501",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1520",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1538"
+      ],
+      "message": "Please, Reconnect eMMC power lines and press 'VTU00M Repair' again"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1428",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1515"
+      ],
+      "message": "Erasing repair area..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1432"
+      ],
+      "message": "Warning Erasing repair area fail, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1446",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1533"
+      ],
+      "message": "Writing repair area..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1450"
+      ],
+      "message": "Can't write repair area, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1463"
+      ],
+      "message": "Warning Writing repair area fail"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1475"
+      ],
+      "message": "Exit repair mode 1..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1479",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1561",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1569",
+        "src\\QCWorkThread2.cpp:79",
+        "src\\USBWorkThread.cpp:107"
+      ],
+      "message": "Success"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1481"
+      ],
+      "message": "NOTE: This stage was reapir only eMMC NAME , not wear leveling data!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1482"
+      ],
+      "message": "NOTE: Repair Stage 2 must be done to make eMMC repair completely!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1494"
+      ],
+      "message": "Entering repair mode 2..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1500"
+      ],
+      "message": "Warning Can't enter repair mode 2, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1519"
+      ],
+      "message": "Erasing repair area fail, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1537"
+      ],
+      "message": "Can't write repair area: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1550"
+      ],
+      "message": "Writing repair area fail"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1551"
+      ],
+      "message": "Please, Reconnect EMMC power lines and press 'VTU00M Repair' again"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1562"
+      ],
+      "message": "Exit repair mode 2..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1570"
+      ],
+      "message": "EMMC repair Done , Reconect eMMC and check S.M.A.R.T Report."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1572",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2115",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2445"
+      ],
+      "message": "Please don't forget to configure BOOT sizes!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1636"
+      ],
+      "message": "Header 1 found"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1648"
+      ],
+      "message": "Header 2 found"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1657"
+      ],
+      "message": "Header 2 found , older file mode"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1788",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1790"
+      ],
+      "message": "Current eMMC CID is not belong to Samsung Family.\n Continue with FFU Update?"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1788",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2152"
+      ],
+      "message": "Continue"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1789"
+      ],
+      "message": "&Force Write FFU"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1789",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2153"
+      ],
+      "message": "&Quit"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1792",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2156"
+      ],
+      "message": "Do you really want to quit?"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1797",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2161"
+      ],
+      "message": "OK;"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1800",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2165"
+      ],
+      "message": "Break;"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1839"
+      ],
+      "message": "Update Firmware ID Hash:"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1841"
+      ],
+      "message": "Setup firmware update mode, wait 2..30 sec... "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1864"
+      ],
+      "message": "Can't setup firmware update mode, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1876",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1946"
+      ],
+      "message": "Can't send eMMC firmware, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1888"
+      ],
+      "message": "Can't apply firmware update mode, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1901"
+      ],
+      "message": "Can't reinit device, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1942"
+      ],
+      "message": "Sending eMMC firmware..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1960"
+      ],
+      "message": "Verifying eMMC firmware..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1964"
+      ],
+      "message": "Can't read firmware buffer: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1977"
+      ],
+      "message": "Verifying eMMC firmware fail!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1991",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2421"
+      ],
+      "message": "Flashing eMMC firmware..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:1995",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2425"
+      ],
+      "message": "Can't flash eMMC firmware, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2009"
+      ],
+      "message": "eMMC CID : %08X%08X%08X%08X\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2013"
+      ],
+      "message": "New CID : %08X%08X%08X%08X\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2021",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2069"
+      ],
+      "message": "Now Reconnect all eMMC Lines [POWER, CMD, CLK, DAT0]!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2022",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2070"
+      ],
+      "message": "Do it until progress bar is moving (20 sec timeout)!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2057"
+      ],
+      "message": "eMMC CSD : %08X%08X%08X%08X\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2061"
+      ],
+      "message": "New CSD : %08X%08X%08X%08X\n"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2064"
+      ],
+      "message": "Repairing eMMC CSD..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2092"
+      ],
+      "message": "Can't write eMMC CSD, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2109",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2439"
+      ],
+      "message": "eMMC firmware is updated now! "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2112",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2442"
+      ],
+      "message": "Please reconnect all eMMC lines before next operation!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2137"
+      ],
+      "message": "Checking firmware type..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2140"
+      ],
+      "message": "Detected emmc 4.x Z3X Signed Firmware..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2145"
+      ],
+      "message": "Detected eMMC FFU5 Signed Firmware..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2152"
+      ],
+      "message": "Its unable to get firmware file information!\n Chip may die after update.\n Continue with FFU Update?"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2153"
+      ],
+      "message": "&Write FFU"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2154"
+      ],
+      "message": "Unable to get info from FFU file!\n Chip may die after update.\n What do you want to do?"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2231"
+      ],
+      "message": "This eMMC is not Write Protected!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2237"
+      ],
+      "message": "Removing write protection..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2241"
+      ],
+      "message": "Can't remove write protection, Reason: %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2323",
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2331"
+      ],
+      "message": "EMMC ROM2/3 (Boot Partitions) Capacity: %d kB"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2389"
+      ],
+      "message": "Can't open eMMC firmware file!"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2401"
+      ],
+      "message": "Using firmware file : %s "
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2410"
+      ],
+      "message": "Checking eMMC FFU options..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2414"
+      ],
+      "message": "FFU Update is not available for this chip."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2433"
+      ],
+      "message": "Checking Status..."
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadMoviFirmware.cpp:2436"
+      ],
+      "message": "Success! Version %x.%x"
+    },
+    {
+      "references": [
+        "src\\EMMCWorkThreadSmartReports.cpp:316"
+      ],
+      "message": "sFFU Failure Reason : 0x%2.2x "
+    },
+    {
+      "references": [
+        "src\\UFSWorkThread.cpp:2409"
+      ],
+      "message": "Firmware update is not supported by this chip"
+    },
+    {
+      "references": [
+        "src\\UFSWorkThread.cpp:2416"
+      ],
+      "message": "Can't read Firmware update disable flag, Code: %d, Reason: %s"
+    },
+    {
+      "references": [
+        "src\\UFSWorkThread.cpp:2422"
+      ],
+      "message": "Firmware update is permanently disabled in this chip"
+    },
+    {
+      "references": [
+        "src\\UFSWorkThread.cpp:2589"
+      ],
+      "message": "Can't read Firmware update status, Code: %d, Reason: %s"
+    },
+    {
+      "references": [
+        "src\\UFSWorkThread.cpp:2602"
+      ],
+      "message": "No information about firmware update"
+    },
+    {
+      "references": [
+        "src\\UFSWorkThread.cpp:2624"
+      ],
+      "message": "Firmware update failed: %s"
+    }
+  ],
+  "limitations": [
+    "Translation source references are historical build metadata; their line order is not a recovered runtime call graph.",
+    "ffu.txt membership is inventory evidence only; its use as a runtime allowlist has not been established.",
+    "Packed executable and DLL have no raw .text bytes. Exact parsing, checksums, 512+16 transformation and CMD sequence are not recovered.",
+    "No program or DLL executed, no process attached, no hardware operation performed."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

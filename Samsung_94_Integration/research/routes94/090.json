@@ -1,0 +1,18 @@
+{
+  "id": "090",
+  "label": "KLM4G1FEPD-B031.bin",
+  "sha256": "93b51dbf9c6dd93646a3b21c3a83b4a83ad59e540dbf35b3d364029d8fbebc9b",
+  "format_marker": "VPX0",
+  "bytes": 258096,
+  "header": "bebabeba56505830070000000200c10013120711000001000200000001000000",
+  "entropy_first64k": 7.6021,
+  "entropy_payload": 7.9466,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

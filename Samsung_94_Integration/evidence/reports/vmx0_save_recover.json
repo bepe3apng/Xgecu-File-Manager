@@ -1,0 +1,73 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "counter_before": 37,
+  "counter_after_fresh_recovery": 0,
+  "saved_generation": 99,
+  "saved_metadata_hex": "0000ffff63000000424f0000",
+  "saved_image_sha256": "e47947c57cfa9ba401b391f40d6d018c63f834ce3a5b5509a9d93eb72dd4b1c4",
+  "recovery": {
+    "name": "saved_descriptor_to_fresh_recovery",
+    "selected_copy": 3,
+    "counter": 0,
+    "returned": true,
+    "events": [
+      {
+        "block": 11,
+        "lane": 0,
+        "page": 0,
+        "destination": "0x60000",
+        "status": 0
+      },
+      {
+        "block": 11,
+        "lane": 1,
+        "page": 0,
+        "destination": "0x60000",
+        "status": 0
+      },
+      {
+        "block": 22,
+        "lane": 0,
+        "page": 0,
+        "destination": "0x60000",
+        "status": 0
+      },
+      {
+        "block": 22,
+        "lane": 1,
+        "page": 0,
+        "destination": "0x60000",
+        "status": 0
+      },
+      {
+        "block": 22,
+        "lane": 1,
+        "page": 0,
+        "destination": "0x0",
+        "status": 0
+      },
+      {
+        "block": 22,
+        "lane": 1,
+        "page": 1,
+        "destination": "0x0",
+        "status": 16
+      },
+      {
+        "block": 22,
+        "lane": 1,
+        "page": 0,
+        "destination": "0x60000",
+        "status": 0
+      }
+    ]
+  },
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "NAND submit/completion, allocator and address translation are substituted.",
+    "The two save buffers and generated generation cross to a fresh Unicorn machine; marker is checked then recreated.",
+    "Recovery reads use a synthetic one-page storage model and fixed physical block mapping.",
+    "No physical persistence, real key survival, firmware install or USB transport is established."
+  ]
+}

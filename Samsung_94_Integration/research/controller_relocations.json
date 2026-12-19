@@ -1,0 +1,694 @@
+{
+  "status": "PASS_CROSS_VARIANT_RELOCATION_MEASUREMENTS",
+  "scenario_script_sha256": "faf22eb2de9063a8761c9cc381e974a250a644041899fb968d3d86386ece760f",
+  "layout_sha256": "b27643250baeca7610d6eff5abb4f27d98537a3c5061e0167e2d656f5dafbd7f",
+  "reference_id": "018",
+  "identical_controller_ids": [
+    "018",
+    "019",
+    "034",
+    "035",
+    "084"
+  ],
+  "pairs": [
+    {
+      "other_id": "004",
+      "aligned_words": 4056,
+      "scores": {
+        "absolute_word": {
+          "agree": 317
+        },
+        "relative_unsigned_pc1": {
+          "agree": 57,
+          "unmapped": 191,
+          "disagree": 69
+        },
+        "relative_signed_pc1": {
+          "agree": 4,
+          "unmapped": 74,
+          "disagree": 239
+        }
+      },
+      "changed_operands_absolute_score": {
+        "agree": 297
+      },
+      "absolute_disagreements": [],
+      "relocation_examples": [
+        {
+          "reference_pc": "0xa6",
+          "other_pc": "0xa6",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc61",
+          "mapped_reference_target": "0xc61"
+        },
+        {
+          "reference_pc": "0xae",
+          "other_pc": "0xae",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb5e",
+          "mapped_reference_target": "0xb5e"
+        },
+        {
+          "reference_pc": "0xb0",
+          "other_pc": "0xb0",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9d7",
+          "mapped_reference_target": "0x9d7"
+        },
+        {
+          "reference_pc": "0xc4",
+          "other_pc": "0xc4",
+          "reference_low12": "0xde6",
+          "other_low12": "0xde3",
+          "mapped_reference_target": "0xde3"
+        },
+        {
+          "reference_pc": "0xd6",
+          "other_pc": "0xd6",
+          "reference_low12": "0xf51",
+          "other_low12": "0xf4e",
+          "mapped_reference_target": "0xf4e"
+        },
+        {
+          "reference_pc": "0xea",
+          "other_pc": "0xea",
+          "reference_low12": "0xa13",
+          "other_low12": "0xa10",
+          "mapped_reference_target": "0xa10"
+        },
+        {
+          "reference_pc": "0xfb",
+          "other_pc": "0xfb",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb5e",
+          "mapped_reference_target": "0xb5e"
+        },
+        {
+          "reference_pc": "0xfd",
+          "other_pc": "0xfd",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9d7",
+          "mapped_reference_target": "0x9d7"
+        },
+        {
+          "reference_pc": "0x101",
+          "other_pc": "0x101",
+          "reference_low12": "0x9e2",
+          "other_low12": "0x9df",
+          "mapped_reference_target": "0x9df"
+        },
+        {
+          "reference_pc": "0x119",
+          "other_pc": "0x119",
+          "reference_low12": "0xc89",
+          "other_low12": "0xc86",
+          "mapped_reference_target": "0xc86"
+        },
+        {
+          "reference_pc": "0x133",
+          "other_pc": "0x133",
+          "reference_low12": "0xf51",
+          "other_low12": "0xf4e",
+          "mapped_reference_target": "0xf4e"
+        },
+        {
+          "reference_pc": "0x139",
+          "other_pc": "0x139",
+          "reference_low12": "0xde6",
+          "other_low12": "0xde3",
+          "mapped_reference_target": "0xde3"
+        }
+      ]
+    },
+    {
+      "other_id": "017",
+      "aligned_words": 4005,
+      "scores": {
+        "absolute_word": {
+          "agree": 299,
+          "disagree": 14
+        },
+        "relative_unsigned_pc1": {
+          "agree": 9,
+          "disagree": 115,
+          "unmapped": 189
+        },
+        "relative_signed_pc1": {
+          "agree": 5,
+          "unmapped": 76,
+          "disagree": 232
+        }
+      },
+      "changed_operands_absolute_score": {
+        "disagree": 14,
+        "agree": 272
+      },
+      "absolute_disagreements": [
+        {
+          "reference_pc": "0xa6",
+          "other_pc": "0xa6",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x13e",
+          "other_pc": "0x13e",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x197",
+          "other_pc": "0x197",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x1f2",
+          "other_pc": "0x1f2",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x3ec",
+          "other_pc": "0x3ec",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x469",
+          "other_pc": "0x463",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x529",
+          "other_pc": "0x516",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x7db",
+          "other_pc": "0x7c8",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x850",
+          "other_pc": "0x83d",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x875",
+          "other_pc": "0x862",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x8bd",
+          "other_pc": "0x8aa",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x8fe",
+          "other_pc": "0x8eb",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x926",
+          "other_pc": "0x913",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc4f",
+          "mapped_reference_target": "0xc5a"
+        },
+        {
+          "reference_pc": "0x933",
+          "other_pc": "0x917",
+          "reference_low12": "0x936",
+          "other_low12": "0xb45",
+          "mapped_reference_target": "0x91a"
+        }
+      ],
+      "relocation_examples": [
+        {
+          "reference_pc": "0xae",
+          "other_pc": "0xae",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb45",
+          "mapped_reference_target": "0xb45"
+        },
+        {
+          "reference_pc": "0xb0",
+          "other_pc": "0xb0",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9be",
+          "mapped_reference_target": "0x9be"
+        },
+        {
+          "reference_pc": "0xc4",
+          "other_pc": "0xc4",
+          "reference_low12": "0xde6",
+          "other_low12": "0xdd4",
+          "mapped_reference_target": "0xdd4"
+        },
+        {
+          "reference_pc": "0xd6",
+          "other_pc": "0xd6",
+          "reference_low12": "0xf51",
+          "other_low12": "0xf3d",
+          "mapped_reference_target": "0xf3d"
+        },
+        {
+          "reference_pc": "0xea",
+          "other_pc": "0xea",
+          "reference_low12": "0xa13",
+          "other_low12": "0x9f7",
+          "mapped_reference_target": "0x9f7"
+        },
+        {
+          "reference_pc": "0xfb",
+          "other_pc": "0xfb",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb45",
+          "mapped_reference_target": "0xb45"
+        },
+        {
+          "reference_pc": "0xfd",
+          "other_pc": "0xfd",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9be",
+          "mapped_reference_target": "0x9be"
+        },
+        {
+          "reference_pc": "0x101",
+          "other_pc": "0x101",
+          "reference_low12": "0x9e2",
+          "other_low12": "0x9c6",
+          "mapped_reference_target": "0x9c6"
+        },
+        {
+          "reference_pc": "0x119",
+          "other_pc": "0x119",
+          "reference_low12": "0xc89",
+          "other_low12": "0xc70",
+          "mapped_reference_target": "0xc70"
+        },
+        {
+          "reference_pc": "0x133",
+          "other_pc": "0x133",
+          "reference_low12": "0xf51",
+          "other_low12": "0xf3d",
+          "mapped_reference_target": "0xf3d"
+        },
+        {
+          "reference_pc": "0x139",
+          "other_pc": "0x139",
+          "reference_low12": "0xde6",
+          "other_low12": "0xdd4",
+          "mapped_reference_target": "0xdd4"
+        },
+        {
+          "reference_pc": "0x142",
+          "other_pc": "0x142",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb45",
+          "mapped_reference_target": "0xb45"
+        }
+      ]
+    },
+    {
+      "other_id": "026",
+      "aligned_words": 3857,
+      "scores": {
+        "absolute_word": {
+          "agree": 284,
+          "disagree": 15,
+          "unmapped": 1
+        },
+        "relative_unsigned_pc1": {
+          "disagree": 113,
+          "agree": 3,
+          "unmapped": 184
+        },
+        "relative_signed_pc1": {
+          "disagree": 221,
+          "unmapped": 79
+        }
+      },
+      "changed_operands_absolute_score": {
+        "disagree": 15,
+        "agree": 283,
+        "unmapped": 1
+      },
+      "absolute_disagreements": [
+        {
+          "reference_pc": "0xa6",
+          "other_pc": "0xa6",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x133",
+          "other_pc": "0x124",
+          "reference_low12": "0xf51",
+          "other_low12": "0x10e",
+          "mapped_reference_target": null
+        },
+        {
+          "reference_pc": "0x13e",
+          "other_pc": "0x12f",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x197",
+          "other_pc": "0x188",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x1f2",
+          "other_pc": "0x1e3",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x3ec",
+          "other_pc": "0x3d1",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x469",
+          "other_pc": "0x448",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x4af",
+          "other_pc": "0x48e",
+          "reference_low12": "0x4ba",
+          "other_low12": "0x499",
+          "mapped_reference_target": "0x49b"
+        },
+        {
+          "reference_pc": "0x4b7",
+          "other_pc": "0x496",
+          "reference_low12": "0x4ba",
+          "other_low12": "0x499",
+          "mapped_reference_target": "0x49b"
+        },
+        {
+          "reference_pc": "0x529",
+          "other_pc": "0x4fd",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x7db",
+          "other_pc": "0x7af",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x850",
+          "other_pc": "0x824",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x875",
+          "other_pc": "0x849",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x8bd",
+          "other_pc": "0x891",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x8fe",
+          "other_pc": "0x8d2",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        },
+        {
+          "reference_pc": "0x926",
+          "other_pc": "0x8fa",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc38",
+          "mapped_reference_target": "0xc43"
+        }
+      ],
+      "relocation_examples": [
+        {
+          "reference_pc": "0xae",
+          "other_pc": "0xae",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb2e",
+          "mapped_reference_target": "0xb2e"
+        },
+        {
+          "reference_pc": "0xb0",
+          "other_pc": "0xb0",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9a7",
+          "mapped_reference_target": "0x9a7"
+        },
+        {
+          "reference_pc": "0xc4",
+          "other_pc": "0xc4",
+          "reference_low12": "0xde6",
+          "other_low12": "0xdbd",
+          "mapped_reference_target": "0xdbd"
+        },
+        {
+          "reference_pc": "0xea",
+          "other_pc": "0xe6",
+          "reference_low12": "0xa13",
+          "other_low12": "0x9e0",
+          "mapped_reference_target": "0x9e0"
+        },
+        {
+          "reference_pc": "0xf1",
+          "other_pc": "0xed",
+          "reference_low12": "0xdb",
+          "other_low12": "0xd7",
+          "mapped_reference_target": "0xd7"
+        },
+        {
+          "reference_pc": "0xfb",
+          "other_pc": "0xf7",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb2e",
+          "mapped_reference_target": "0xb2e"
+        },
+        {
+          "reference_pc": "0xfd",
+          "other_pc": "0xf9",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9a7",
+          "mapped_reference_target": "0x9a7"
+        },
+        {
+          "reference_pc": "0x101",
+          "other_pc": "0xfd",
+          "reference_low12": "0x9e2",
+          "other_low12": "0x9af",
+          "mapped_reference_target": "0x9af"
+        },
+        {
+          "reference_pc": "0x119",
+          "other_pc": "0x115",
+          "reference_low12": "0xc89",
+          "other_low12": "0xc59",
+          "mapped_reference_target": "0xc59"
+        },
+        {
+          "reference_pc": "0x139",
+          "other_pc": "0x12a",
+          "reference_low12": "0xde6",
+          "other_low12": "0xdbd",
+          "mapped_reference_target": "0xdbd"
+        },
+        {
+          "reference_pc": "0x142",
+          "other_pc": "0x133",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb2e",
+          "mapped_reference_target": "0xb2e"
+        },
+        {
+          "reference_pc": "0x14b",
+          "other_pc": "0x13c",
+          "reference_low12": "0x152",
+          "other_low12": "0x143",
+          "mapped_reference_target": "0x143"
+        }
+      ]
+    },
+    {
+      "other_id": "086",
+      "aligned_words": 4028,
+      "scores": {
+        "absolute_word": {
+          "agree": 315,
+          "disagree": 1
+        },
+        "relative_unsigned_pc1": {
+          "agree": 57,
+          "unmapped": 190,
+          "disagree": 69
+        },
+        "relative_signed_pc1": {
+          "agree": 4,
+          "unmapped": 77,
+          "disagree": 235
+        }
+      },
+      "changed_operands_absolute_score": {
+        "agree": 295,
+        "disagree": 1
+      },
+      "absolute_disagreements": [
+        {
+          "reference_pc": "0x933",
+          "other_pc": "0x914",
+          "reference_low12": "0x936",
+          "other_low12": "0xb42",
+          "mapped_reference_target": "0x917"
+        }
+      ],
+      "relocation_examples": [
+        {
+          "reference_pc": "0xa6",
+          "other_pc": "0xa6",
+          "reference_low12": "0xc64",
+          "other_low12": "0xc45",
+          "mapped_reference_target": "0xc45"
+        },
+        {
+          "reference_pc": "0xae",
+          "other_pc": "0xae",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb42",
+          "mapped_reference_target": "0xb42"
+        },
+        {
+          "reference_pc": "0xb0",
+          "other_pc": "0xb0",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9bb",
+          "mapped_reference_target": "0x9bb"
+        },
+        {
+          "reference_pc": "0xc4",
+          "other_pc": "0xc4",
+          "reference_low12": "0xde6",
+          "other_low12": "0xdc7",
+          "mapped_reference_target": "0xdc7"
+        },
+        {
+          "reference_pc": "0xd6",
+          "other_pc": "0xd6",
+          "reference_low12": "0xf51",
+          "other_low12": "0xf32",
+          "mapped_reference_target": "0xf32"
+        },
+        {
+          "reference_pc": "0xea",
+          "other_pc": "0xea",
+          "reference_low12": "0xa13",
+          "other_low12": "0x9f4",
+          "mapped_reference_target": "0x9f4"
+        },
+        {
+          "reference_pc": "0xfb",
+          "other_pc": "0xfb",
+          "reference_low12": "0xb61",
+          "other_low12": "0xb42",
+          "mapped_reference_target": "0xb42"
+        },
+        {
+          "reference_pc": "0xfd",
+          "other_pc": "0xfd",
+          "reference_low12": "0x9da",
+          "other_low12": "0x9bb",
+          "mapped_reference_target": "0x9bb"
+        },
+        {
+          "reference_pc": "0x101",
+          "other_pc": "0x101",
+          "reference_low12": "0x9e2",
+          "other_low12": "0x9c3",
+          "mapped_reference_target": "0x9c3"
+        },
+        {
+          "reference_pc": "0x119",
+          "other_pc": "0x119",
+          "reference_low12": "0xc89",
+          "other_low12": "0xc6a",
+          "mapped_reference_target": "0xc6a"
+        },
+        {
+          "reference_pc": "0x133",
+          "other_pc": "0x133",
+          "reference_low12": "0xf51",
+          "other_low12": "0xf32",
+          "mapped_reference_target": "0xf32"
+        },
+        {
+          "reference_pc": "0x139",
+          "other_pc": "0x139",
+          "reference_low12": "0xde6",
+          "other_low12": "0xdc7",
+          "mapped_reference_target": "0xdc7"
+        }
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "method": [
+    "SequenceMatcher with autojunk=False aligns word streams after replacing every class0xd word by 0x0d000.",
+    "Low12 bits of class0xd words are excluded from alignment; all other words remain exact.",
+    "Only aligned class0xd words outside candidate table and prefix (reference word index >=0x63) are scored.",
+    "Absolute low12 word index is compared with unsigned and signed low12 displacement from next word.",
+    "Changed-operand counts and all absolute disagreements/unmapped targets are retained."
+  ],
+  "limits": [
+    "Static alignment is heuristic, particularly in repetitive instruction sequences; disagreement is not automatically a firmware difference or alignment error.",
+    "Normalization keeps class0xd positions as anchors; this is structural evidence, not independent execution.",
+    "Only three address interpretations were tested; other encodings remain possible.",
+    "Agreement supports an absolute word-index operand interpretation but does not prove branch/call conditions or side effects.",
+    "No controller ISA execution, RAM addressing, handshake, native loading, persistence or cold reload established."
+  ]
+}

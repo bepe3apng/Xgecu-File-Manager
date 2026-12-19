@@ -1,0 +1,202 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "entry": "0x5d0f0",
+  "cases": [
+    {
+      "name": "reset_copy_selected",
+      "selected_copy": 3,
+      "counter": 0,
+      "returned": true,
+      "events": [
+        {
+          "block": 11,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 11,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x0",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 1,
+          "destination": "0x0",
+          "status": 16
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "name": "older_reset_copy_ignored",
+      "selected_copy": 0,
+      "counter": 37,
+      "returned": true,
+      "events": [
+        {
+          "block": 11,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 11,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 11,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x0",
+          "status": 0
+        },
+        {
+          "block": 11,
+          "lane": 0,
+          "page": 1,
+          "destination": "0x0",
+          "status": 16
+        },
+        {
+          "block": 11,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "name": "missing_copies",
+      "selected_copy": 3,
+      "counter": 0,
+      "returned": true,
+      "events": [
+        {
+          "block": 11,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 18
+        },
+        {
+          "block": 11,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 18
+        },
+        {
+          "block": 22,
+          "lane": 0,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x0",
+          "status": 0
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 1,
+          "destination": "0x0",
+          "status": 16
+        },
+        {
+          "block": 22,
+          "lane": 1,
+          "page": 0,
+          "destination": "0x60000",
+          "status": 0
+        }
+      ]
+    },
+    {
+      "name": "invalid_marker",
+      "rejected": true,
+      "fatal_callers": [
+        "0x5d1b7"
+      ],
+      "reads": 1
+    },
+    {
+      "name": "no_readable_copy",
+      "rejected": true,
+      "fatal_callers": [
+        "0x5d1ff"
+      ],
+      "reads": 4
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "All reads at 0x48b14 are substituted; no NAND or USB executes.",
+    "Geometry, block addresses, metadata and page images are synthetic; one populated page per lane.",
+    "Original recovery selects metadata and reloads the entire 0x4000-byte service image at 0x60000.",
+    "Preserved synthetic context bytes do not establish real key location or key survival.",
+    "Caller, real NAND metadata, torn writes, retries, version compatibility and transport remain unverified."
+  ]
+}

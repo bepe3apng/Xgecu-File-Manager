@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "reproduced_error": "languageA.ini File Lost",
+  "failed_exe_directory": "emmc_continue/firmware_candidates/startup_probe_142214",
+  "fixed_exe_directory": "run_142249",
+  "test_cwd": "F:\\XGecu_prog\\OR",
+  "candidate_relative_to": "kit root, independent of calling cwd",
+  "result": "STARTUP_SUCCESS; main window opened without translation dialogs and closed normally",
+  "firmware_changes": false
+}

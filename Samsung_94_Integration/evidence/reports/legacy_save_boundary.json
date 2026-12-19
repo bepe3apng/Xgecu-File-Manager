@@ -1,0 +1,51 @@
+{
+  "source": "firmware_database\\original\\KMQN1000SM-B316_F4B17E9F.bin",
+  "source_sha256": "6bafc30590b87d36894ca5684b785b05126faccd41fc60e874cb435327c463ad",
+  "cases": [
+    {
+      "inhibit_bit": 0,
+      "backend_reached": true,
+      "boundary": [
+        {
+          "arguments": [
+            "0x2000ffc8",
+            "0x60000",
+            "0x2000ffd8"
+          ],
+          "descriptor": "0400000200100000",
+          "selector": 5,
+          "type5_sequence": 1,
+          "remaining": 1
+        }
+      ],
+      "executed_instructions": 66
+    },
+    {
+      "inhibit_bit": 1,
+      "backend_reached": false,
+      "boundary": [],
+      "executed_instructions": 28
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Save entry and configuration state are synthetic; no RPMB key pointer linkage asserted.",
+    "Execution stops before f97c; NAND controller and recovery are not modeled.",
+    "The file-coordinate execution arrangement does not prove runtime section placement."
+  ],
+  "static_backend": {
+    "entry": "0xf97c",
+    "configuration_argument": "r1",
+    "calls": [
+      "0x14a7a",
+      "0x147ba",
+      "0x14b02"
+    ],
+    "observations": [
+      "copies configuration +8 into operation descriptor",
+      "passes configuration base as stacked argument to 0x147ba",
+      "0x147ba uses that argument as transfer source in per-slot descriptors"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "058",
+  "model": "KMK5W000VM-B312.bin",
+  "source": "work\\originals\\058_KMK5W000VM-B312.bin",
+  "source_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+  "payload_bytes": 143360,
+  "tail_bytes": 32,
+  "stock_payload_sha256": "d77f202015d3912b4312428f1f290f1adcb5380da26c08dce4eae53328aefa55",
+  "stored_checksum": "0x39b24717",
+  "calculated_checksum": "0x39adf26b",
+  "original_checksum_valid": false,
+  "patch_exported": false,
+  "patched_payload_sha256": null,
+  "patched_container_sha256": null,
+  "gate_offset": "0x20d36",
+  "gate_cases": [
+    {
+      "state": 0,
+      "stock_pc": 134476,
+      "patched_pc": 134456
+    },
+    {
+      "state": 1,
+      "stock_pc": 134476,
+      "patched_pc": 134456
+    },
+    {
+      "state": 2,
+      "stock_pc": 134476,
+      "patched_pc": 134456
+    },
+    {
+      "state": 8,
+      "stock_pc": 134476,
+      "patched_pc": 134456
+    },
+    {
+      "state": 128,
+      "stock_pc": 134456,
+      "patched_pc": 134456
+    },
+    {
+      "state": 256,
+      "stock_pc": 134456,
+      "patched_pc": 134456
+    },
+    {
+      "state": 384,
+      "stock_pc": 134456,
+      "patched_pc": 134456
+    },
+    {
+      "state": 512,
+      "stock_pc": 134476,
+      "patched_pc": 134456
+    },
+    {
+      "state": 4294967295,
+      "stock_pc": 134456,
+      "patched_pc": 134456
+    }
+  ],
+  "validator_layout": {
+    "entry": "0x449b4",
+    "anchor": "0x44a5e",
+    "receiver": "0x4466e",
+    "skipped": [
+      "0x4e39e",
+      "0x5a358",
+      "0x5a1ec",
+      "0x4dde6"
+    ],
+    "save": "0x44618",
+    "stop": "0x44a9e",
+    "magic": "0x6aed4",
+    "error": "0x41c22"
+  },
+  "validator_cases": [
+    {
+      "name": "stock",
+      "accepted": false,
+      "receives": 5,
+      "synthetic_saves": 4,
+      "pc": "0x41c22"
+    },
+    {
+      "name": "diagnostic_gate_checksum_only",
+      "accepted": true,
+      "receives": 5,
+      "synthetic_saves": 5,
+      "pc": "0x44a9e"
+    },
+    {
+      "name": "corrupt_data",
+      "accepted": false,
+      "receives": 5,
+      "synthetic_saves": 4,
+      "pc": "0x41c22"
+    },
+    {
+      "name": "corrupt_checksum",
+      "accepted": false,
+      "receives": 5,
+      "synthetic_saves": 4,
+      "pc": "0x41c22"
+    },
+    {
+      "name": "wrong_magic",
+      "accepted": false,
+      "receives": 1,
+      "synthetic_saves": 0,
+      "pc": "0x41c22"
+    }
+  ],
+  "hardware_ready": false,
+  "chip_profile_reviewed": false,
+  "full_backend_verified": false,
+  "installed_code_identity_verified": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "blocked_reasons": [
+    "Stock rejected by its own validator; checksum anomaly. No repair or patch exported.",
+    "Independent chip compatibility profile and actual register snapshot required before hardware trial.",
+    "Full backend and physical transport/completion/restart are not verified."
+  ]
+}

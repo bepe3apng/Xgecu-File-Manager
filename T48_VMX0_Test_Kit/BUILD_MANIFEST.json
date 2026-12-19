@@ -1,0 +1,26 @@
+{
+  "README_RU.txt": {
+    "bytes": 2517,
+    "sha256": "152d0d1a2c66d0c99072ff0edb8083119dff41ea850536bc17018064da6fede1"
+  },
+  "T48_eMMC_VMX0_Offline.exe": {
+    "bytes": 55887213,
+    "sha256": "d7c546120f67b0ff95fb719e91770be9a0e87fb4d822eb3b2c5f23a1fcaebf16"
+  },
+  "VMX0_Offline\\manifest.json": {
+    "bytes": 595,
+    "sha256": "a3f8ff78b0309da5e1a9a3ba2fc5333f11796a0aaffbf2f03fe9a87ae9848458"
+  },
+  "VMX0_Offline\\patched.bin": {
+    "bytes": 143392,
+    "sha256": "8599d1461566ad61021122ea3597f73a0265d633ec5d4a1a38788b38f36a3769"
+  },
+  "VMX0_Offline\\README_RU.txt": {
+    "bytes": 1196,
+    "sha256": "dd9c52eef381a51b8c4ba1c863231e22171a59e813681f3d3591e0902207c59e"
+  },
+  "VMX0_Offline\\stock.bin": {
+    "bytes": 143392,
+    "sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc"
+  }
+}

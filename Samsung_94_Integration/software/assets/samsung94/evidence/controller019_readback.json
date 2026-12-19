@@ -1,0 +1,59 @@
+{
+  "id": "019",
+  "status": "PASS_ORIGINAL_READBACK_WITH_EXPLICIT_PROGRAM_RAM_MODEL",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "b86acd44e923d1e3b0eeca429c1e751d3339d416e036a3fe05ab7b1124d2463c",
+  "setup_sha256": "3d8559ab172d4f10701ceb73bb858218fd29acd5e381c7c032f664d83602b1f9",
+  "candidate_packed_sha256": "3187c2311fee81ca7047d8e4a477c1d441370b289e74f7ca4a30c7b31a3a4e0b",
+  "scenarios": [
+    {
+      "corrupt_word": null,
+      "uploaded_words": 4067,
+      "read_words": 4067,
+      "stop_pc": "0xf0000",
+      "start_register_writes": [
+        {
+          "pc": "0x54990",
+          "address": "0x4001a128",
+          "value": "0xa5a5c037"
+        },
+        {
+          "pc": "0x54998",
+          "address": "0x4001a128",
+          "value": "0xa5a5d037"
+        }
+      ],
+      "handshake": 0
+    },
+    {
+      "corrupt_word": 0,
+      "uploaded_words": 4067,
+      "read_words": 1,
+      "stop_pc": "0x54972",
+      "start_register_writes": [],
+      "handshake": 0
+    },
+    {
+      "corrupt_word": 4066,
+      "uploaded_words": 4067,
+      "read_words": 4067,
+      "stop_pc": "0x54972",
+      "start_register_writes": [],
+      "handshake": 0
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "model": [
+    "17-bit data latch at controller+0x140; index|0x1000 at +0x13c stores the latch into program RAM.",
+    "Index without write bit selects a stored word; +0x138 returns that word.",
+    "Model is inferred from ARM protocol; actual hardware timing and register semantics are unverified.",
+    "No expected-value comparison is bypassed; corrupt stored words are returned unchanged."
+  ],
+  "limits": [
+    "Explicit candidate staging at 0x20030400; native firmware placement remains unproven.",
+    "Partial reset/context setup, not continuous startup.",
+    "Register writes after readback do not execute the controller ISA.",
+    "No response, completion, handshake, NAND persistence or cold reload supplied or verified."
+  ]
+}

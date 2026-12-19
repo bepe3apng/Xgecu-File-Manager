@@ -1,0 +1,18 @@
+{
+  "id": "023",
+  "label": "KLMAG2WEPD_Rev00.bin",
+  "sha256": "10a07edb788286ff367ff1e5ce741e412985c9cfb422abb77f988a789c71f7e0",
+  "format_marker": "VPX0",
+  "bytes": 258064,
+  "header": "bebabeba56505830070000000000710018071113000001000000000001000000",
+  "entropy_first64k": 7.6019,
+  "entropy_payload": 7.9468,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

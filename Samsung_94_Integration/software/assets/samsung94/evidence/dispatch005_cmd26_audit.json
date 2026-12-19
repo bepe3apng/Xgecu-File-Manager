@@ -1,0 +1,86 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PARTIAL_DISPATCH_TARGET_UNRESOLVED",
+  "table": "0x66c04",
+  "command": 26,
+  "dispatch_trace": [
+    "0x42270",
+    "0x42272",
+    "0x42274",
+    "0x42278",
+    "0x5a966"
+  ],
+  "initializer_checks": [
+    {
+      "stage": "main_initializer",
+      "entry": "0x42248",
+      "changes": [],
+      "cmd26": "0x5a967"
+    },
+    {
+      "stage": "ovl2_install",
+      "entry": "0x7052c",
+      "changes": [
+        {
+          "command": 17,
+          "before": "0x42187",
+          "after": "0x704e9"
+        },
+        {
+          "command": 18,
+          "before": "0x42187",
+          "after": "0x704e9"
+        },
+        {
+          "command": 24,
+          "before": "0x41fe9",
+          "after": "0x704c5"
+        },
+        {
+          "command": 25,
+          "before": "0x41fe9",
+          "after": "0x704c5"
+        }
+      ],
+      "cmd26": "0x5a967"
+    },
+    {
+      "stage": "ovl2_restore",
+      "entry": "0x70542",
+      "changes": [
+        {
+          "command": 17,
+          "before": "0x704e9",
+          "after": "0x42187"
+        },
+        {
+          "command": 18,
+          "before": "0x704e9",
+          "after": "0x42187"
+        },
+        {
+          "command": 24,
+          "before": "0x704c5",
+          "after": "0x41fe9"
+        },
+        {
+          "command": 25,
+          "before": "0x704c5",
+          "after": "0x41fe9"
+        }
+      ],
+      "cmd26": "0x5a967"
+    }
+  ],
+  "target_bytes": "5849096891f8bb10",
+  "sp_unchanged": true,
+  "storage_read_executed": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "Real boot scatter, main table initializer, OVL2 install/restore and dispatcher execute; parts are staged at prefix-selector destinations.",
+    "CMD26 selects 0x5a967, not the locally verified CID entry 0x4294a. Target decoding appears to be an internal function fragment; subsequent relocation/table initialization remains unresolved.",
+    "Request and RAM are synthetic. This does not prove a complete CMD26 route, unlock or persistence."
+  ]
+}

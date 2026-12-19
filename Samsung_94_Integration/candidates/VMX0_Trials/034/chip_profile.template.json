@@ -1,0 +1,13 @@
+{
+  "id": "034",
+  "model": "KLMBG4GEAC-B001.bin",
+  "source_sha256": "902a990acb0c2ba5719fdc1b6200c5758fa4b607bfe5e7dfbf8c6ed3017fc928",
+  "reviewed": false,
+  "compatibility_evidence": "",
+  "firmware": null,
+  "csd": null,
+  "sec_count": null,
+  "boot_size_mult": null,
+  "rpmb_size_mult": null,
+  "ext_csd_rev": null
+}

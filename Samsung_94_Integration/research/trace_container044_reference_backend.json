@@ -1,0 +1,58 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "reference_sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+  "entry": "0x2001cecc",
+  "argument": 2,
+  "instructions": 95,
+  "pc": "0xacc",
+  "stops": [
+    {
+      "reason": "outside_loaded_code",
+      "pc": "0xacc"
+    }
+  ],
+  "error": null,
+  "tail": [
+    "0x2001cfd4",
+    "0x2001cfd6",
+    "0x2001cfd8",
+    "0x2001b86e",
+    "0x2001b872",
+    "0x2001b876",
+    "0x6d4e",
+    "0x6d50",
+    "0x6d52",
+    "0x6d54",
+    "0x6d58",
+    "0x6d5c",
+    "0x6d60",
+    "0x6d64",
+    "0x6d68",
+    "0x6d6a",
+    "0x6d12",
+    "0x6d16",
+    "0x6d18",
+    "0x6d1a",
+    "0x6d1c",
+    "0x6d20",
+    "0x6d24",
+    "0x6d26",
+    "0x6d28",
+    "0x68be",
+    "0x68c0",
+    "0x68c2",
+    "0x68c4",
+    "0x68c6",
+    "0x68c8",
+    "0xacc"
+  ],
+  "limitations": [
+    "Direct backend entry; preceding handler/save-prefix wait not bypassed in any continuous proof.",
+    "Reference OV09 and original main explicitly loaded; RAM otherwise zero and stack provided.",
+    "No helper, allocator, IRQ, completion or controller response substituted.",
+    "No persistent write or cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

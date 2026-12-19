@@ -1,0 +1,83 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "17527859b5348f05f6c94a07ac9c3717b28cd61bd679e3b933b3f207635d99d6",
+  "setup_sha256": "3d8559ab172d4f10701ceb73bb858218fd29acd5e381c7c032f664d83602b1f9",
+  "status": "PARTIAL_ORIGINAL_TYPE6_QUERY_TO_HANDSHAKE",
+  "descriptor": {
+    "address": "0x20070000",
+    "words": [
+      "0x0",
+      "0x6",
+      "0x0",
+      "0x400000",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x540c3",
+      "0x0"
+    ]
+  },
+  "stages": [
+    {
+      "entry": "0x546e6",
+      "end_pc": "0x553ae",
+      "invalid": [
+        {
+          "pc": "0x553ae",
+          "address": "0x400021b0",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "handshake": 0
+    },
+    {
+      "entry": "0x553ae",
+      "end_pc": "0x554e0",
+      "invalid": [
+        {
+          "pc": "0x554e0",
+          "address": "0x4001a000",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "handshake": 0
+    },
+    {
+      "entry": "0x554e0",
+      "end_pc": "0x55380",
+      "invalid": [],
+      "error": null,
+      "handshake": 0
+    }
+  ],
+  "config_unchanged": true,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "static_provenance": [
+    "0x546e6 builds type6 descriptor with callback 0x540c3 and calls submit 0x55508 before wait 0x5564c.",
+    "0x54720..0x54738 reads descriptor words +0x10..+0x24 only after the wait returns.",
+    "0x54766..0x54856 parses response into config 0x71cf4; this suffix has NOT executed in this scenario.",
+    "0x54cbe copies 0xac bytes from 0x71cf4; 0x4daae calls it and calculates geometry.",
+    "0x4db0e writes pair at geometry +0x14/+0x18; +0x18 derives from config +0x0c divided by 4, multiplied by original count / capped count.",
+    "Native callers 0x5dd88 and 0x5ddaa run geometry calculation after controller initialization paths."
+  ],
+  "limits": [
+    "Partial reset and explicit real queue/context setup; no continuous startup.",
+    "Query arguments r0=0,r1=1 are prepared inputs; no actual device identity is claimed.",
+    "Passive MMIO retains writes only. No ready, IRQ, response, handshake or completion supplied.",
+    "Type6 is an internal descriptor type, not evidence of physical eMMC CMD6.",
+    "Response decoding and nonzero geometry remain unexecuted."
+  ]
+}

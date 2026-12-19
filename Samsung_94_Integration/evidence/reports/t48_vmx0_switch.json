@@ -1,0 +1,25 @@
+{
+  "source": "reverse\\software_crypto\\output\\t48_v9.bin",
+  "source_sha256": "1db67387304b0f60cb9ac18b2a2870add5eea9cd177129e88de3937d08c17e22",
+  "packet": "2746000000018503",
+  "legacy_handler": "0x1f022",
+  "descriptors": [
+    [
+      59048192,
+      6,
+      64,
+      0,
+      1024
+    ]
+  ],
+  "wait_commands": [
+    6
+  ],
+  "hardware_operations": false,
+  "limitations": [
+    "USB dispatcher argument loads are reproduced from disassembly, not executed.",
+    "Original command descriptor handler executes; SDIO submit 0x30632 and response wait 0x20768 are substituted.",
+    "Global A3 special mode is clear; no concurrent SCV3 stream is active.",
+    "Does not prove actual command completion or installation on a physical VMX0 chip."
+  ]
+}

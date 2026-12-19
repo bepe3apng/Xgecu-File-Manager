@@ -1,0 +1,877 @@
+{
+  "summary": {
+    "images": 7,
+    "handlers": 7,
+    "cases": 35,
+    "hardware_operations": false,
+    "full_cmd26_route_verified": false
+  },
+  "files": [
+    {
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "payload_sha256": "d07fad9607e8592153fe14695074b85893ad46e0ce4ee30b9905304af59ac0a3",
+      "handlers": [
+        {
+          "entry": "0xbd3a",
+          "context_pointer": "0x672c8",
+          "calls": [
+            {
+              "offset": "0xbd4c",
+              "numeric_target": "#0x1446c"
+            },
+            {
+              "offset": "0xbd5a",
+              "numeric_target": "#0x14474"
+            },
+            {
+              "offset": "0xbd62",
+              "numeric_target": "#0x14558"
+            },
+            {
+              "offset": "0xbd7c",
+              "numeric_target": "#0x9d12"
+            },
+            {
+              "offset": "0xbd82",
+              "numeric_target": "#0x23004"
+            }
+          ],
+          "instructions": [
+            "0xbd3a 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0xbd3c 0446 mov r4, r0",
+            "0xbd3e 3d48 ldr r0, [pc, #0xf4]",
+            "0xbd40 0025 movs r5, #0",
+            "0xbd42 0668 ldr r6, [r0]",
+            "0xbd44 0095 str r5, [sp]",
+            "0xbd46 8df80450 strb.w r5, [sp, #4]",
+            "0xbd4a 6846 mov r0, sp",
+            "0xbd4c 08f08efb bl #0x1446c",
+            "0xbd50 0098 ldr r0, [sp]",
+            "0xbd52 c107 lsls r1, r0, #0x1f",
+            "0xbd54 19d0 beq #0xbd8a",
+            "0xbd56 20f00100 bic r0, r0, #1",
+            "0xbd5a 08f08bfb bl #0x14474",
+            "0xbd5e 2146 mov r1, r4",
+            "0xbd60 01a8 add r0, sp, #4",
+            "0xbd62 08f0f9fb bl #0x14558",
+            "0xbd66 9df80410 ldrb.w r1, [sp, #4]",
+            "0xbd6a 2068 ldr r0, [r4]",
+            "0xbd6c 1022 movs r2, #0x10",
+            "0xbd6e 61f34700 bfi r0, r1, #1, #7",
+            "0xbd72 40f00100 orr r0, r0, #1",
+            "0xbd76 2060 str r0, [r4]",
+            "0xbd78 2146 mov r1, r4",
+            "0xbd7a 3046 mov r0, r6",
+            "0xbd7c fdf7c9ff bl #0x9d12",
+            "0xbd80 3046 mov r0, r6",
+            "0xbd82 17f03ff9 bl #0x23004",
+            "0xbd86 0125 movs r5, #1",
+            "0xbd88 03e0 b #0xbd92",
+            "0xbd8a 4ff48030 mov.w r0, #0x10000",
+            "0xbd8e 17f06ff9 bl #0x23070",
+            "0xbd92 2846 mov r0, r5",
+            "0xbd94 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "payload_sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7",
+      "handlers": [
+        {
+          "entry": "0xbd3a",
+          "context_pointer": "0x672c8",
+          "calls": [
+            {
+              "offset": "0xbd4c",
+              "numeric_target": "#0x1446c"
+            },
+            {
+              "offset": "0xbd5a",
+              "numeric_target": "#0x14474"
+            },
+            {
+              "offset": "0xbd62",
+              "numeric_target": "#0x14558"
+            },
+            {
+              "offset": "0xbd7c",
+              "numeric_target": "#0x9d12"
+            },
+            {
+              "offset": "0xbd82",
+              "numeric_target": "#0x23004"
+            }
+          ],
+          "instructions": [
+            "0xbd3a 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0xbd3c 0446 mov r4, r0",
+            "0xbd3e 3d48 ldr r0, [pc, #0xf4]",
+            "0xbd40 0025 movs r5, #0",
+            "0xbd42 0668 ldr r6, [r0]",
+            "0xbd44 0095 str r5, [sp]",
+            "0xbd46 8df80450 strb.w r5, [sp, #4]",
+            "0xbd4a 6846 mov r0, sp",
+            "0xbd4c 08f08efb bl #0x1446c",
+            "0xbd50 0098 ldr r0, [sp]",
+            "0xbd52 c107 lsls r1, r0, #0x1f",
+            "0xbd54 19d0 beq #0xbd8a",
+            "0xbd56 20f00100 bic r0, r0, #1",
+            "0xbd5a 08f08bfb bl #0x14474",
+            "0xbd5e 2146 mov r1, r4",
+            "0xbd60 01a8 add r0, sp, #4",
+            "0xbd62 08f0f9fb bl #0x14558",
+            "0xbd66 9df80410 ldrb.w r1, [sp, #4]",
+            "0xbd6a 2068 ldr r0, [r4]",
+            "0xbd6c 1022 movs r2, #0x10",
+            "0xbd6e 61f34700 bfi r0, r1, #1, #7",
+            "0xbd72 40f00100 orr r0, r0, #1",
+            "0xbd76 2060 str r0, [r4]",
+            "0xbd78 2146 mov r1, r4",
+            "0xbd7a 3046 mov r0, r6",
+            "0xbd7c fdf7c9ff bl #0x9d12",
+            "0xbd80 3046 mov r0, r6",
+            "0xbd82 17f03ff9 bl #0x23004",
+            "0xbd86 0125 movs r5, #1",
+            "0xbd88 03e0 b #0xbd92",
+            "0xbd8a 4ff48030 mov.w r0, #0x10000",
+            "0xbd8e 17f06ff9 bl #0x23070",
+            "0xbd92 2846 mov r0, r5",
+            "0xbd94 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "payload_sha256": "9003da78cedb5eb708703ddbd07403f1b7d5b9dade8d2006eb2f48a43b963b7e",
+      "handlers": [
+        {
+          "entry": "0xbd48",
+          "context_pointer": "0x67300",
+          "calls": [
+            {
+              "offset": "0xbd5a",
+              "numeric_target": "#0x1443c"
+            },
+            {
+              "offset": "0xbd68",
+              "numeric_target": "#0x14444"
+            },
+            {
+              "offset": "0xbd70",
+              "numeric_target": "#0x14524"
+            },
+            {
+              "offset": "0xbd8a",
+              "numeric_target": "#0x9e02"
+            },
+            {
+              "offset": "0xbd90",
+              "numeric_target": "#0x22c00"
+            }
+          ],
+          "instructions": [
+            "0xbd48 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0xbd4a 0446 mov r4, r0",
+            "0xbd4c 3448 ldr r0, [pc, #0xd0]",
+            "0xbd4e 0025 movs r5, #0",
+            "0xbd50 0668 ldr r6, [r0]",
+            "0xbd52 0095 str r5, [sp]",
+            "0xbd54 8df80450 strb.w r5, [sp, #4]",
+            "0xbd58 6846 mov r0, sp",
+            "0xbd5a 08f06ffb bl #0x1443c",
+            "0xbd5e 0098 ldr r0, [sp]",
+            "0xbd60 c107 lsls r1, r0, #0x1f",
+            "0xbd62 19d0 beq #0xbd98",
+            "0xbd64 20f00100 bic r0, r0, #1",
+            "0xbd68 08f06cfb bl #0x14444",
+            "0xbd6c 2146 mov r1, r4",
+            "0xbd6e 01a8 add r0, sp, #4",
+            "0xbd70 08f0d8fb bl #0x14524",
+            "0xbd74 9df80410 ldrb.w r1, [sp, #4]",
+            "0xbd78 2068 ldr r0, [r4]",
+            "0xbd7a 1022 movs r2, #0x10",
+            "0xbd7c 61f34700 bfi r0, r1, #1, #7",
+            "0xbd80 40f00100 orr r0, r0, #1",
+            "0xbd84 2060 str r0, [r4]",
+            "0xbd86 2146 mov r1, r4",
+            "0xbd88 3046 mov r0, r6",
+            "0xbd8a fef73af8 bl #0x9e02",
+            "0xbd8e 3046 mov r0, r6",
+            "0xbd90 16f036ff bl #0x22c00",
+            "0xbd94 0125 movs r5, #1",
+            "0xbd96 03e0 b #0xbda0",
+            "0xbd98 4ff48030 mov.w r0, #0x10000",
+            "0xbd9c 16f066ff bl #0x22c6c",
+            "0xbda0 2846 mov r0, r5",
+            "0xbda2 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "payload_sha256": "3524608b8430e4cfa52ff8a15b5af88ff137e4350ab7c4cc3738cfd7f887406f",
+      "handlers": [
+        {
+          "entry": "0x2a14",
+          "context_pointer": "0x67300",
+          "calls": [
+            {
+              "offset": "0x2a26",
+              "numeric_target": "#0xb108"
+            },
+            {
+              "offset": "0x2a34",
+              "numeric_target": "#0xb110"
+            },
+            {
+              "offset": "0x2a3c",
+              "numeric_target": "#0xb1f0"
+            },
+            {
+              "offset": "0x2a56",
+              "numeric_target": "#0xaca"
+            },
+            {
+              "offset": "0x2a5c",
+              "numeric_target": "#0x198cc"
+            }
+          ],
+          "instructions": [
+            "0x2a14 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0x2a16 0446 mov r4, r0",
+            "0x2a18 3448 ldr r0, [pc, #0xd0]",
+            "0x2a1a 0025 movs r5, #0",
+            "0x2a1c 0668 ldr r6, [r0]",
+            "0x2a1e 0095 str r5, [sp]",
+            "0x2a20 8df80450 strb.w r5, [sp, #4]",
+            "0x2a24 6846 mov r0, sp",
+            "0x2a26 08f06ffb bl #0xb108",
+            "0x2a2a 0098 ldr r0, [sp]",
+            "0x2a2c c107 lsls r1, r0, #0x1f",
+            "0x2a2e 19d0 beq #0x2a64",
+            "0x2a30 20f00100 bic r0, r0, #1",
+            "0x2a34 08f06cfb bl #0xb110",
+            "0x2a38 2146 mov r1, r4",
+            "0x2a3a 01a8 add r0, sp, #4",
+            "0x2a3c 08f0d8fb bl #0xb1f0",
+            "0x2a40 9df80410 ldrb.w r1, [sp, #4]",
+            "0x2a44 2068 ldr r0, [r4]",
+            "0x2a46 1022 movs r2, #0x10",
+            "0x2a48 61f34700 bfi r0, r1, #1, #7",
+            "0x2a4c 40f00100 orr r0, r0, #1",
+            "0x2a50 2060 str r0, [r4]",
+            "0x2a52 2146 mov r1, r4",
+            "0x2a54 3046 mov r0, r6",
+            "0x2a56 fef738f8 bl #0xaca",
+            "0x2a5a 3046 mov r0, r6",
+            "0x2a5c 16f036ff bl #0x198cc",
+            "0x2a60 0125 movs r5, #1",
+            "0x2a62 03e0 b #0x2a6c",
+            "0x2a64 4ff48030 mov.w r0, #0x10000",
+            "0x2a68 16f066ff bl #0x19938",
+            "0x2a6c 2846 mov r0, r5",
+            "0x2a6e 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "payload_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "handlers": [
+        {
+          "entry": "0x2b64",
+          "context_pointer": "0x67300",
+          "calls": [
+            {
+              "offset": "0x2b76",
+              "numeric_target": "#0xb258"
+            },
+            {
+              "offset": "0x2b84",
+              "numeric_target": "#0xb260"
+            },
+            {
+              "offset": "0x2b8c",
+              "numeric_target": "#0xb340"
+            },
+            {
+              "offset": "0x2ba6",
+              "numeric_target": "#0xc1a"
+            },
+            {
+              "offset": "0x2bac",
+              "numeric_target": "#0x19a1c"
+            }
+          ],
+          "instructions": [
+            "0x2b64 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0x2b66 0446 mov r4, r0",
+            "0x2b68 3448 ldr r0, [pc, #0xd0]",
+            "0x2b6a 0025 movs r5, #0",
+            "0x2b6c 0668 ldr r6, [r0]",
+            "0x2b6e 0095 str r5, [sp]",
+            "0x2b70 8df80450 strb.w r5, [sp, #4]",
+            "0x2b74 6846 mov r0, sp",
+            "0x2b76 08f06ffb bl #0xb258",
+            "0x2b7a 0098 ldr r0, [sp]",
+            "0x2b7c c107 lsls r1, r0, #0x1f",
+            "0x2b7e 19d0 beq #0x2bb4",
+            "0x2b80 20f00100 bic r0, r0, #1",
+            "0x2b84 08f06cfb bl #0xb260",
+            "0x2b88 2146 mov r1, r4",
+            "0x2b8a 01a8 add r0, sp, #4",
+            "0x2b8c 08f0d8fb bl #0xb340",
+            "0x2b90 9df80410 ldrb.w r1, [sp, #4]",
+            "0x2b94 2068 ldr r0, [r4]",
+            "0x2b96 1022 movs r2, #0x10",
+            "0x2b98 61f34700 bfi r0, r1, #1, #7",
+            "0x2b9c 40f00100 orr r0, r0, #1",
+            "0x2ba0 2060 str r0, [r4]",
+            "0x2ba2 2146 mov r1, r4",
+            "0x2ba4 3046 mov r0, r6",
+            "0x2ba6 fef738f8 bl #0xc1a",
+            "0x2baa 3046 mov r0, r6",
+            "0x2bac 16f036ff bl #0x19a1c",
+            "0x2bb0 0125 movs r5, #1",
+            "0x2bb2 03e0 b #0x2bbc",
+            "0x2bb4 4ff48030 mov.w r0, #0x10000",
+            "0x2bb8 16f066ff bl #0x19a88",
+            "0x2bbc 2846 mov r0, r5",
+            "0x2bbe 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "payload_sha256": "5a707728fa201703c217010fa9d71e2a79a148685b5809ed5a50118a090690c9",
+      "handlers": [
+        {
+          "entry": "0xbd4c",
+          "context_pointer": "0x67300",
+          "calls": [
+            {
+              "offset": "0xbd5e",
+              "numeric_target": "#0x14440"
+            },
+            {
+              "offset": "0xbd6c",
+              "numeric_target": "#0x14448"
+            },
+            {
+              "offset": "0xbd74",
+              "numeric_target": "#0x14528"
+            },
+            {
+              "offset": "0xbd8e",
+              "numeric_target": "#0x9e02"
+            },
+            {
+              "offset": "0xbd94",
+              "numeric_target": "#0x22c04"
+            }
+          ],
+          "instructions": [
+            "0xbd4c 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0xbd4e 0446 mov r4, r0",
+            "0xbd50 3448 ldr r0, [pc, #0xd0]",
+            "0xbd52 0025 movs r5, #0",
+            "0xbd54 0668 ldr r6, [r0]",
+            "0xbd56 0095 str r5, [sp]",
+            "0xbd58 8df80450 strb.w r5, [sp, #4]",
+            "0xbd5c 6846 mov r0, sp",
+            "0xbd5e 08f06ffb bl #0x14440",
+            "0xbd62 0098 ldr r0, [sp]",
+            "0xbd64 c107 lsls r1, r0, #0x1f",
+            "0xbd66 19d0 beq #0xbd9c",
+            "0xbd68 20f00100 bic r0, r0, #1",
+            "0xbd6c 08f06cfb bl #0x14448",
+            "0xbd70 2146 mov r1, r4",
+            "0xbd72 01a8 add r0, sp, #4",
+            "0xbd74 08f0d8fb bl #0x14528",
+            "0xbd78 9df80410 ldrb.w r1, [sp, #4]",
+            "0xbd7c 2068 ldr r0, [r4]",
+            "0xbd7e 1022 movs r2, #0x10",
+            "0xbd80 61f34700 bfi r0, r1, #1, #7",
+            "0xbd84 40f00100 orr r0, r0, #1",
+            "0xbd88 2060 str r0, [r4]",
+            "0xbd8a 2146 mov r1, r4",
+            "0xbd8c 3046 mov r0, r6",
+            "0xbd8e fef738f8 bl #0x9e02",
+            "0xbd92 3046 mov r0, r6",
+            "0xbd94 16f036ff bl #0x22c04",
+            "0xbd98 0125 movs r5, #1",
+            "0xbd9a 03e0 b #0xbda4",
+            "0xbd9c 4ff48030 mov.w r0, #0x10000",
+            "0xbda0 16f066ff bl #0x22c70",
+            "0xbda4 2846 mov r0, r5",
+            "0xbda6 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "payload_sha256": "f5e731e1d1d49d681675f9959de5205b04dcedf0eb401126d2bd152f44089da9",
+      "handlers": [
+        {
+          "entry": "0xbd48",
+          "context_pointer": "0x67300",
+          "calls": [
+            {
+              "offset": "0xbd5a",
+              "numeric_target": "#0x1443c"
+            },
+            {
+              "offset": "0xbd68",
+              "numeric_target": "#0x14444"
+            },
+            {
+              "offset": "0xbd70",
+              "numeric_target": "#0x14524"
+            },
+            {
+              "offset": "0xbd8a",
+              "numeric_target": "#0x9e02"
+            },
+            {
+              "offset": "0xbd90",
+              "numeric_target": "#0x22c00"
+            }
+          ],
+          "instructions": [
+            "0xbd48 7cb5 push {r2, r3, r4, r5, r6, lr}",
+            "0xbd4a 0446 mov r4, r0",
+            "0xbd4c 3448 ldr r0, [pc, #0xd0]",
+            "0xbd4e 0025 movs r5, #0",
+            "0xbd50 0668 ldr r6, [r0]",
+            "0xbd52 0095 str r5, [sp]",
+            "0xbd54 8df80450 strb.w r5, [sp, #4]",
+            "0xbd58 6846 mov r0, sp",
+            "0xbd5a 08f06ffb bl #0x1443c",
+            "0xbd5e 0098 ldr r0, [sp]",
+            "0xbd60 c107 lsls r1, r0, #0x1f",
+            "0xbd62 19d0 beq #0xbd98",
+            "0xbd64 20f00100 bic r0, r0, #1",
+            "0xbd68 08f06cfb bl #0x14444",
+            "0xbd6c 2146 mov r1, r4",
+            "0xbd6e 01a8 add r0, sp, #4",
+            "0xbd70 08f0d8fb bl #0x14524",
+            "0xbd74 9df80410 ldrb.w r1, [sp, #4]",
+            "0xbd78 2068 ldr r0, [r4]",
+            "0xbd7a 1022 movs r2, #0x10",
+            "0xbd7c 61f34700 bfi r0, r1, #1, #7",
+            "0xbd80 40f00100 orr r0, r0, #1",
+            "0xbd84 2060 str r0, [r4]",
+            "0xbd86 2146 mov r1, r4",
+            "0xbd88 3046 mov r0, r6",
+            "0xbd8a fef73af8 bl #0x9e02",
+            "0xbd8e 3046 mov r0, r6",
+            "0xbd90 16f036ff bl #0x22c00",
+            "0xbd94 0125 movs r5, #1",
+            "0xbd96 03e0 b #0xbda0",
+            "0xbd98 4ff48030 mov.w r0, #0x10000",
+            "0xbd9c 16f066ff bl #0x22c6c",
+            "0xbda0 2846 mov r0, r5",
+            "0xbda2 7cbd pop {r2, r3, r4, r5, r6, pc}"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x2",
+              "accepted": false,
+              "helper_events": [],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x1",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x3",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            },
+            {
+              "state": "0x181",
+              "accepted": true,
+              "helper_events": [
+                "clear_unlock",
+                "crc_model",
+                "copy16_model",
+                "persistence_boundary"
+              ],
+              "neighboring_bytes_preserved": true
+            }
+          ],
+          "dispatch_mapping_verified": false,
+          "persistence_verified": false,
+          "modeled_helpers": [
+            "state getter/setter",
+            "CRC7",
+            "copy16",
+            "persistence boundary"
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Handler entry is synthetic; command dispatcher and runtime mapping unresolved.",
+    "Helper contracts modeled; no backend storage executed.",
+    "This evidence must not enable GUI programming by itself."
+  ]
+}

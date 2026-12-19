@@ -1,0 +1,583 @@
+{
+  "summary": {
+    "images": 18,
+    "state_bit_setter_verified": 14,
+    "emulation_cases": 56,
+    "full_cid_route_verified": 0,
+    "hardware_operations": false
+  },
+  "files": [
+    {
+      "label": "KLM8G1GEAC-B031_M8G1GC_VMX0_BABAK_NURI_230592CD.bin",
+      "payload_sha256": "f7c3edec90b1bd90111fae701b2f6fd18e99cb4cf43c9e9b8d210de640be721f",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20afc",
+        "equal_branch": "0x20b04",
+        "hops": [
+          "0x20be6"
+        ],
+        "setter_path": "0x20ce0",
+        "instructions": [
+          "0x20ce0 6846 mov r0, sp",
+          "0x20ce2 eef750fd bl #0xf786",
+          "0x20ce6 0098 ldr r0, [sp]",
+          "0x20ce8 40f00100 orr r0, r0, #1",
+          "0x20cec eef74ffd bl #0xf78e"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KLMAG2GEAC-B001.bin",
+      "payload_sha256": "f04d029031010af279151a71c30521563f951a290a57643a81fec1b7cdc7c8ba",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x207f6",
+        "equal_branch": "0x207fe",
+        "hops": [
+          "0x208e0"
+        ],
+        "setter_path": "0x209da",
+        "instructions": [
+          "0x209da 6846 mov r0, sp",
+          "0x209dc eff70af9 bl #0xfbf4",
+          "0x209e0 0098 ldr r0, [sp]",
+          "0x209e2 40f00100 orr r0, r0, #1",
+          "0x209e6 eff709f9 bl #0xfbfc"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KLMAG2GEAC-B001_3102A8B2.bin",
+      "payload_sha256": "3deb7524b14060e19ddc55b61e68e79756f2613da0da24e0467130f7d97740f2",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x207fa",
+        "equal_branch": "0x20802",
+        "hops": [
+          "0x208e4"
+        ],
+        "setter_path": "0x209de",
+        "instructions": [
+          "0x209de 6846 mov r0, sp",
+          "0x209e0 eff73af9 bl #0xfc58",
+          "0x209e4 0098 ldr r0, [sp]",
+          "0x209e6 40f00100 orr r0, r0, #1",
+          "0x209ea eff739f9 bl #0xfc60"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KLMAG2GEAC-B031_MAG2GC_VMX0_BABAK_NURI_F616E9A3.bin",
+      "payload_sha256": "65a0b2482b41677a8c5828ef13c7ec8d7dabc9ad2bffb2dafe7004588018429a",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20918",
+        "equal_branch": "0x20920",
+        "hops": [
+          "0x20a02"
+        ],
+        "setter_path": "0x20bb2",
+        "instructions": [
+          "0x20bb2 6846 mov r0, sp",
+          "0x20bb4 eef753fe bl #0xf85e",
+          "0x20bb8 0098 ldr r0, [sp]",
+          "0x20bba 40f00100 orr r0, r0, #1",
+          "0x20bbe eef752fe bl #0xf866"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KLMAG4FEAB-B002.bin",
+      "payload_sha256": "9c48cfa947d16c6e97873f325596a3689e413ebc6c356105865e399b6e272312",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x207f8",
+        "equal_branch": "0x20800",
+        "hops": [
+          "0x208e2"
+        ],
+        "setter_path": "0x209dc",
+        "instructions": [
+          "0x209dc 6846 mov r0, sp",
+          "0x209de eff7cbfa bl #0xff78",
+          "0x209e2 0098 ldr r0, [sp]",
+          "0x209e4 40f00100 orr r0, r0, #1",
+          "0x209e8 eff7cafa bl #0xff80"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KLMAG4FEJA-A001.bin",
+      "payload_sha256": "b05f6133e18ff0871d7afae548c833ef58d1434f4587ecd1b7acd45d3aabf8cf",
+      "full_cid_route_verified": false,
+      "error": "AssertionError: ('verified paths', 0, 'rejected halfword candidates', ['AssertionError: '])"
+    },
+    {
+      "label": "KLMAG4FEJA-A001_4968834C.bin",
+      "payload_sha256": "a8f972a5ba443e70d5b326b3a2600940dd6a0cb49aaea6c1c615a51321d57e9d",
+      "full_cid_route_verified": false,
+      "error": "AssertionError: ('verified paths', 0, 'rejected halfword candidates', ['AssertionError: '])"
+    },
+    {
+      "label": "KLMAG4FEJA-A002.bin",
+      "payload_sha256": "834d577b379e941428df41a795b3c3e7666e7d4df799ae37dc4ea9991155c81f",
+      "full_cid_route_verified": false,
+      "error": "AssertionError: ('verified paths', 0, 'rejected halfword candidates', ['AssertionError: '])"
+    },
+    {
+      "label": "KLMBG4GEAC-B001.bin",
+      "payload_sha256": "4200ae35d241c082d4d28ce441dcec62b4f1665b295a7278afecbe8e09807ff9",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x2090c",
+        "equal_branch": "0x20914",
+        "hops": [
+          "0x209f6"
+        ],
+        "setter_path": "0x20ba6",
+        "instructions": [
+          "0x20ba6 6846 mov r0, sp",
+          "0x20ba8 eef75efe bl #0xf868",
+          "0x20bac 0098 ldr r0, [sp]",
+          "0x20bae 40f00100 orr r0, r0, #1",
+          "0x20bb2 eef75dfe bl #0xf870"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KLMBG4GEAC-B031_MBG4GC_VMX0_BABAK_NURI_421F4259.bin",
+      "payload_sha256": "c10e592fad601338700783346632cdac7e50522c348bacd24ef1d59cb681e5ae",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20b08",
+        "equal_branch": "0x20b10",
+        "hops": [
+          "0x20bf2"
+        ],
+        "setter_path": "0x20cec",
+        "instructions": [
+          "0x20cec 6846 mov r0, sp",
+          "0x20cee eef793fe bl #0xfa18",
+          "0x20cf2 0098 ldr r0, [sp]",
+          "0x20cf4 40f00100 orr r0, r0, #1",
+          "0x20cf8 eef792fe bl #0xfa20"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMK5W000VM-B312.bin",
+      "payload_sha256": "d77f202015d3912b4312428f1f290f1adcb5380da26c08dce4eae53328aefa55",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x209d2",
+        "equal_branch": "0x209da",
+        "hops": [
+          "0x20ac2",
+          "0x20bd4"
+        ],
+        "setter_path": "0x20c34",
+        "instructions": [
+          "0x20c34 6846 mov r0, sp",
+          "0x20c36 e9f7e4fc bl #0xa602",
+          "0x20c3a 0098 ldr r0, [sp]",
+          "0x20c3c 40f00100 orr r0, r0, #1",
+          "0x20c40 e9f7e3fc bl #0xa60a"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMN5W000ZM-B207.bin",
+      "payload_sha256": "64882d71ef4e9c03ddb892a2ff153d0ac8854f5a46d01655f4310edc0ceb46cb",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x209d2",
+        "equal_branch": "0x209da",
+        "hops": [
+          "0x20ac2",
+          "0x20bd4"
+        ],
+        "setter_path": "0x20c34",
+        "instructions": [
+          "0x20c34 6846 mov r0, sp",
+          "0x20c36 e9f7e4fc bl #0xa602",
+          "0x20c3a 0098 ldr r0, [sp]",
+          "0x20c3c 40f00100 orr r0, r0, #1",
+          "0x20c40 e9f7e3fc bl #0xa60a"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMN9W000RM-B203.bin",
+      "payload_sha256": "01be40e8a72a6eb190e5535c28f8d3bb269da96ef3194ea46f09596a7c44d87b",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20926",
+        "equal_branch": "0x2092e",
+        "hops": [
+          "0x20a10"
+        ],
+        "setter_path": "0x20bc8",
+        "instructions": [
+          "0x20bc8 6846 mov r0, sp",
+          "0x20bca e9f7c6f9 bl #0x9f5a",
+          "0x20bce 0098 ldr r0, [sp]",
+          "0x20bd0 40f00100 orr r0, r0, #1",
+          "0x20bd4 e9f7c5f9 bl #0x9f62"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMQNW000SM-B316_QNW00M_VMX0_BABAK_NURI_C30470F3.bin",
+      "payload_sha256": "df74260c115fc833c8c9761c6aa83cfdf942e4f3127d23e047665e891cfe6820",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x207f6",
+        "equal_branch": "0x207fe",
+        "hops": [
+          "0x208e0"
+        ],
+        "setter_path": "0x209da",
+        "instructions": [
+          "0x209da 6846 mov r0, sp",
+          "0x209dc eff7daf8 bl #0xfb94",
+          "0x209e0 0098 ldr r0, [sp]",
+          "0x209e2 40f00100 orr r0, r0, #1",
+          "0x209e6 eff7d9f8 bl #0xfb9c"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMRNW0001M-B503_RNW00M_VMX0.bin",
+      "payload_sha256": "24b05ed851827f8aeefa5c033db18dc60b076695f2248b9a833c514069a8bfaa",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20b08",
+        "equal_branch": "0x20b10",
+        "hops": [
+          "0x20bf2"
+        ],
+        "setter_path": "0x20cec",
+        "instructions": [
+          "0x20cec 6846 mov r0, sp",
+          "0x20cee eef769fe bl #0xf9c4",
+          "0x20cf2 0098 ldr r0, [sp]",
+          "0x20cf4 40f00100 orr r0, r0, #1",
+          "0x20cf8 eef768fe bl #0xf9cc"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMV3W000LM-B310.bin",
+      "payload_sha256": "2b93898ab19d7a38a699ca8cf711385b3a977dad8c21d7d4ccb6f2681975321c",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20af8",
+        "equal_branch": "0x20b00",
+        "hops": [
+          "0x20be2"
+        ],
+        "setter_path": "0x20cdc",
+        "instructions": [
+          "0x20cdc 6846 mov r0, sp",
+          "0x20cde eef703fe bl #0xf8e8",
+          "0x20ce2 0098 ldr r0, [sp]",
+          "0x20ce4 40f00100 orr r0, r0, #1",
+          "0x20ce8 eef702fe bl #0xf8f0"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    },
+    {
+      "label": "KMVYL000LM-B503.bin",
+      "payload_sha256": "665ec1c3eef06a02d30a5595c5da907a5516d07490919e19ee79a17f4e0893e5",
+      "full_cid_route_verified": false,
+      "error": "AssertionError: ('verified paths', 0, 'rejected halfword candidates', ['AssertionError: '])"
+    },
+    {
+      "label": "KLM4G1FEAC-B031.bin",
+      "payload_sha256": "007989a4c5775f1655cfc0975292c872c127b07b16797dba47a4bcd4fa3fc29a",
+      "full_cid_route_verified": false,
+      "state_bit_setter_evidence": {
+        "xref": "0x20b08",
+        "equal_branch": "0x20b10",
+        "hops": [
+          "0x20bf2"
+        ],
+        "setter_path": "0x20cec",
+        "instructions": [
+          "0x20cec 6846 mov r0, sp",
+          "0x20cee eef761fe bl #0xf9b4",
+          "0x20cf2 0098 ldr r0, [sp]",
+          "0x20cf4 40f00100 orr r0, r0, #1",
+          "0x20cf8 eef760fe bl #0xf9bc"
+        ],
+        "cases": [
+          {
+            "input_state": "0x0",
+            "setter_argument": "0x1"
+          },
+          {
+            "input_state": "0x2",
+            "setter_argument": "0x3"
+          },
+          {
+            "input_state": "0x180",
+            "setter_argument": "0x181"
+          },
+          {
+            "input_state": "0xffffffff",
+            "setter_argument": "0xffffffff"
+          }
+        ],
+        "scope": "Executed comparison and state argument preparation only; getter/setter mocked. CMD26 and persistence unresolved."
+      }
+    }
+  ]
+}

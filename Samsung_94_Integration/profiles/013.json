@@ -1,0 +1,186 @@
+{
+  "id": "013",
+  "label": "KLMAG2GE2A-A001_90010000.bin",
+  "file": "originals/013_KLMAG2GE2A-A001_90010000.bin",
+  "bytes": 131088,
+  "sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7",
+  "payload_sha256": "be142bc1ddd210d306d08cf71a8e27e8615ac27286cf40ab8f481d2036a6b275",
+  "comparison_payload_bytes": 131072,
+  "tail_bytes": 16,
+  "format_marker": "VH20",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KLMAG2GE2A-A001_90010000.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLMAG2GE2A-A001_90010000.bin",
+      "source_sha256": "7c7551c2a09aa8be202c8ea13775b2eee3261ee251f7bfbd923a4765255a30b7"
+    },
+    {
+      "name": "KLMAG2GE2A-A001.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KLMAG2GE2A-A001_90010000.bin",
+      "source_sha256": "0df4ffe0e210d5818ca2e01eff78a028bfe46264471c2e9d6c1e59be1ee8b038"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KLMAG2GE2A-A001_90010000.bin",
+    "payload_sha256": "be142bc1ddd210d306d08cf71a8e27e8615ac27286cf40ab8f481d2036a6b275",
+    "constants": {
+      "vendor62": [
+        "0x9d10"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x9d10",
+        "xref": "0x9b5a",
+        "listing": [
+          "0x9b4a 704b ldr r3, [pc, #0x1c0]",
+          "0x9b4c d96d ldr r1, [r3, #0x5c]",
+          "0x9b4e da6d ldr r2, [r3, #0x5c]",
+          "0x9b50 9142 cmp r1, r2",
+          "0x9b52 fbd1 bne #0x9b4c",
+          "0x9b54 11f4c07f tst.w r1, #0x180",
+          "0x9b58 09d0 beq #0x9b6e",
+          "0x9b5a 6d49 ldr r1, [pc, #0x1b4]",
+          "0x9b5c 6868 ldr r0, [r5, #4]",
+          "0x9b5e 6d4e ldr r6, [pc, #0x1b4]",
+          "0x9b60 4ff6ff77 movw r7, #0xffff",
+          "0x9b64 8842 cmp r0, r1",
+          "0x9b66 2bd1 bne #0x9bc0",
+          "0x9b68 7068 ldr r0, [r6, #4]",
+          "0x9b6a 10bb cbnz r0, #0x9bb2",
+          "0x9b6c 04e0 b #0x9b78",
+          "0x9b6e bde8f041 pop.w {r4, r5, r6, r7, r8, lr}",
+          "0x9b72 0c20 movs r0, #0xc",
+          "0x9b74 0bf0fcbd b.w #0x15770",
+          "0x9b78 1868 ldr r0, [r3]",
+          "0x9b7a 5868 ldr r0, [r3, #4]",
+          "0x9b7c 9968 ldr r1, [r3, #8]",
+          "0x9b7e d968 ldr r1, [r3, #0xc]",
+          "0x9b80 2060 str r0, [r4]",
+          "0x9b82 586a ldr r0, [r3, #0x24]",
+          "0x9b84 644d ldr r5, [pc, #0x190]",
+          "0x9b86 a060 str r0, [r4, #8]",
+          "0x9b88 2869 ldr r0, [r5, #0x10]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x9b6e"
+          },
+          {
+            "state": "0x80",
+            "next": "0x9b5a"
+          },
+          {
+            "state": "0x100",
+            "next": "0x9b5a"
+          },
+          {
+            "state": "0x180",
+            "next": "0x9b5a"
+          },
+          {
+            "state": "0x400",
+            "next": "0x9b6e"
+          }
+        ]
+      },
+      {
+        "kind": "vendor62",
+        "literal": "0x9d10",
+        "xref": "0x9c4c",
+        "listing": [
+          "0x9c3c 334b ldr r3, [pc, #0xcc]",
+          "0x9c3e d96d ldr r1, [r3, #0x5c]",
+          "0x9c40 da6d ldr r2, [r3, #0x5c]",
+          "0x9c42 9142 cmp r1, r2",
+          "0x9c44 fbd1 bne #0x9c3e",
+          "0x9c46 11f4c07f tst.w r1, #0x180",
+          "0x9c4a 07d0 beq #0x9c5c",
+          "0x9c4c 304a ldr r2, [pc, #0xc0]",
+          "0x9c4e 6868 ldr r0, [r5, #4]",
+          "0x9c50 3049 ldr r1, [pc, #0xc0]",
+          "0x9c52 9042 cmp r0, r2",
+          "0x9c54 62d1 bne #0x9d1c",
+          "0x9c56 4868 ldr r0, [r1, #4]",
+          "0x9c58 60b9 cbnz r0, #0x9c74",
+          "0x9c5a 04e0 b #0x9c66",
+          "0x9c5c bde87040 pop.w {r4, r5, r6, lr}",
+          "0x9c60 0c20 movs r0, #0xc",
+          "0x9c62 0bf085bd b.w #0x15770",
+          "0x9c66 1868 ldr r0, [r3]",
+          "0x9c68 5868 ldr r0, [r3, #4]",
+          "0x9c6a 9a68 ldr r2, [r3, #8]",
+          "0x9c6c da68 ldr r2, [r3, #0xc]",
+          "0x9c6e 2060 str r0, [r4]",
+          "0x9c70 586a ldr r0, [r3, #0x24]",
+          "0x9c72 a060 str r0, [r4, #8]",
+          "0x9c74 4868 ldr r0, [r1, #4]",
+          "0x9c76 40f00a00 orr r0, r0, #0xa",
+          "0x9c7a 4860 str r0, [r1, #4]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x9c5c"
+          },
+          {
+            "state": "0x80",
+            "next": "0x9c4c"
+          },
+          {
+            "state": "0x100",
+            "next": "0x9c4c"
+          },
+          {
+            "state": "0x180",
+            "next": "0x9c4c"
+          },
+          {
+            "state": "0x400",
+            "next": "0x9c5c"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

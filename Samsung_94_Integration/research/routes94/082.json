@@ -1,0 +1,39 @@
+{
+  "id": "082",
+  "label": "KMR4Z0001A-B803_R4Z1AB_VNX1.bin",
+  "sha256": "ec670f98575124621fc490a684504549ffac3943a1238fad399f60cc1c8d5ba1",
+  "format_marker": "VNX1",
+  "bytes": 262160,
+  "header": "0050070081010400352b0400372b0400532b0400552b0400572b0400564e5831",
+  "entropy_first64k": 6.9362,
+  "entropy_payload": 5.7314,
+  "literal_occurrences": [
+    {
+      "offset": "0x27dc4",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x27e04",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x27e44",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x27e84",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x27ec4",
+      "kind": "vendor_entry"
+    }
+  ],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

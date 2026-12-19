@@ -1,0 +1,1008 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PARTIAL_SYNTHETIC_VECTOR_MATRIX",
+  "case_count": 33,
+  "cases": [
+    {
+      "vector_index": 16,
+      "entry": "0x4403d",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44040",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x4403c",
+        "0x4403e",
+        "0x44040"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44040",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 17,
+      "entry": "0x440ab",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x440ae",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x440aa",
+        "0x440ac",
+        "0x440ae"
+      ],
+      "invalid": [
+        {
+          "pc": "0x440ae",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 20,
+      "entry": "0x440cb",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x440ce",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x440ca",
+        "0x440cc",
+        "0x440ce"
+      ],
+      "invalid": [
+        {
+          "pc": "0x440ce",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 21,
+      "entry": "0x44141",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 1,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44140"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 22,
+      "entry": "0x44143",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44146",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44142",
+        "0x44144",
+        "0x44146"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44146",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 23,
+      "entry": "0x4415b",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x4415e",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x4415a",
+        "0x4415c",
+        "0x4415e"
+      ],
+      "invalid": [
+        {
+          "pc": "0x4415e",
+          "address": "0x40000034",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 24,
+      "entry": "0x44181",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44184",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44180",
+        "0x44182",
+        "0x44184"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44184",
+          "address": "0x40000058",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 25,
+      "entry": "0x441fd",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44206",
+      "steps": 6,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x441fc",
+        "0x441fe",
+        "0x44200",
+        "0x44202",
+        "0x44204",
+        "0x44206"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44206",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 26,
+      "entry": "0x44223",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 9,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44222",
+        "0x44224",
+        "0x4bd4e",
+        "0x4bd50",
+        "0x4bd52",
+        "0x4bd54",
+        "0x4bd56",
+        "0x4bd58",
+        "0x4bd5a"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 27,
+      "entry": "0x44229",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x4422c",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44228",
+        "0x4422a",
+        "0x4422c"
+      ],
+      "invalid": [
+        {
+          "pc": "0x4422c",
+          "address": "0x40000054",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 28,
+      "entry": "0x44245",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44248",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44244",
+        "0x44246",
+        "0x44248"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44248",
+          "address": "0x40000034",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 29,
+      "entry": "0x44259",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 9,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44258",
+        "0x4425a",
+        "0x4bd4e",
+        "0x4bd50",
+        "0x4bd52",
+        "0x4bd54",
+        "0x4bd56",
+        "0x4bd58",
+        "0x4bd5a"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 30,
+      "entry": "0x4425f",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 28,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x4073c",
+        "0x4073e",
+        "0x40740",
+        "0x40744",
+        "0x40748",
+        "0x4074a",
+        "0x4074c",
+        "0x4074e",
+        "0x40750",
+        "0x40752",
+        "0x40756",
+        "0x44270"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 31,
+      "entry": "0x44273",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 14,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44276",
+        "0x4bd4e",
+        "0x4bd50",
+        "0x4bd52",
+        "0x4bd54",
+        "0x4bd56",
+        "0x4bd58",
+        "0x4bd5a",
+        "0x4427a",
+        "0x4427c",
+        "0x4427e",
+        "0x44280"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 32,
+      "entry": "0x44283",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44286",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44282",
+        "0x44284",
+        "0x44286"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44286",
+          "address": "0x40000034",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 33,
+      "entry": "0x44297",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 1,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44296"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 34,
+      "entry": "0x44299",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 9,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44298",
+        "0x4429a",
+        "0x4bd4e",
+        "0x4bd50",
+        "0x4bd52",
+        "0x4bd54",
+        "0x4bd56",
+        "0x4bd58",
+        "0x4bd5a"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 35,
+      "entry": "0x4429f",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x442a2",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x4429e",
+        "0x442a0",
+        "0x442a2"
+      ],
+      "invalid": [
+        {
+          "pc": "0x442a2",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 36,
+      "entry": "0x442b7",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x442ba",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x442b6",
+        "0x442b8",
+        "0x442ba"
+      ],
+      "invalid": [
+        {
+          "pc": "0x442ba",
+          "address": "0x40000030",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 46,
+      "entry": "0x44375",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 186,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 1,
+      "changes": [
+        {
+          "after_pc": "0x4c52c",
+          "address": "0x706cc",
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "milestones": [
+        "0x55662",
+        "0x4c4d4"
+      ],
+      "tail": [
+        "0x557d2",
+        "0x557d6",
+        "0x556d2",
+        "0x556d4",
+        "0x556d8",
+        "0x556da",
+        "0x556de",
+        "0x556e0",
+        "0x4c52a",
+        "0x4c52c",
+        "0x4c52e",
+        "0x556d0"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 47,
+      "entry": "0x4437b",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 48,
+      "entry": "0x44381",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 49,
+      "entry": "0x44387",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 50,
+      "entry": "0x4438d",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 51,
+      "entry": "0x44393",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 52,
+      "entry": "0x442cf",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x4d1f4",
+      "steps": 4,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x4d1ee"
+      ],
+      "tail": [
+        "0x442ce",
+        "0x4d1ee",
+        "0x4d1f2",
+        "0x4d1f4"
+      ],
+      "invalid": [
+        {
+          "pc": "0x4d1f4",
+          "address": "0x40006014",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 54,
+      "entry": "0x44399",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 55,
+      "entry": "0x4439f",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x0",
+      "steps": 34,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x55662"
+      ],
+      "tail": [
+        "0x55698",
+        "0x5569a",
+        "0x5569c",
+        "0x5569e",
+        "0x556a0",
+        "0x556a2",
+        "0x556c6",
+        "0x556c8",
+        "0x556ca",
+        "0x556cc",
+        "0x556ce",
+        "0x0"
+      ],
+      "invalid": [],
+      "outside_image": [
+        "0x0"
+      ],
+      "error": null
+    },
+    {
+      "vector_index": 58,
+      "entry": "0x442d3",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": true,
+      "final_pc": "0xf0000",
+      "steps": 1,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x442d2"
+      ],
+      "invalid": [],
+      "outside_image": [],
+      "error": null
+    },
+    {
+      "vector_index": 59,
+      "entry": "0x442d5",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x442d8",
+      "steps": 3,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x442d4",
+        "0x442d6",
+        "0x442d8"
+      ],
+      "invalid": [
+        {
+          "pc": "0x442d8",
+          "address": "0x4000004c",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    },
+    {
+      "vector_index": 60,
+      "entry": "0x44353",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x4c7cc",
+      "steps": 18,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x5503e",
+        "0x4c7ca"
+      ],
+      "tail": [
+        "0x44358",
+        "0x5503e",
+        "0x55040",
+        "0x55042",
+        "0x55044",
+        "0x55046",
+        "0x5504a",
+        "0x5504e",
+        "0x55050",
+        "0x55052",
+        "0x4c7ca",
+        "0x4c7cc"
+      ],
+      "invalid": [
+        {
+          "pc": "0x4c7cc",
+          "address": "0x4000a01c",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+    },
+    {
+      "vector_index": 61,
+      "entry": "0x44353",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x4c7cc",
+      "steps": 18,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [
+        "0x5503e",
+        "0x4c7ca"
+      ],
+      "tail": [
+        "0x44358",
+        "0x5503e",
+        "0x55040",
+        "0x55042",
+        "0x55044",
+        "0x55046",
+        "0x5504a",
+        "0x5504e",
+        "0x55050",
+        "0x55052",
+        "0x4c7ca",
+        "0x4c7cc"
+      ],
+      "invalid": [
+        {
+          "pc": "0x4c7cc",
+          "address": "0x4000a01c",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)"
+    },
+    {
+      "vector_index": 62,
+      "entry": "0x44367",
+      "status": "DIAGNOSTIC_VECTOR_CALL",
+      "returned": false,
+      "final_pc": "0x44368",
+      "steps": 2,
+      "instruction_limit": 5000,
+      "handshake": 0,
+      "completion": 0,
+      "changes": [],
+      "milestones": [],
+      "tail": [
+        "0x44366",
+        "0x44368"
+      ],
+      "invalid": [
+        {
+          "pc": "0x44368",
+          "address": "0x4000006c",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "outside_image": [],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+    }
+  ],
+  "scenario_source_sha256": "3d8559ab172d4f10701ceb73bb858218fd29acd5e381c7c032f664d83602b1f9",
+  "pending_submission_pc": "0x5537c",
+  "positive_control": {
+    "vector_index": 46,
+    "completion": 1,
+    "handshake": 0,
+    "returned": true
+  },
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Reuses real partial startup, queue initialization and patched setter/backend through the original pending submission. Original script report writes are excluded using AST; previous reports are preserved.",
+    "Each nonzero vector 16..63 is called as a function on an independent cloned memory snapshot, with initially zero general registers and a separate synthetic stack. This does not emulate hardware exception entry or IRQ priority.",
+    "MMIO is limited to the passive ranges already mapped by the baseline setup; no descriptor statuses or completion signals are supplied. Missing MMIO, loops and missing callbacks are boundaries, not successful interrupt handling.",
+    "At most 5000 instructions per vector; execution stops on leaving the original image. Loaded external code and actual runtime vector relocation are not modeled.",
+    "Handshake/completion changes are observed between instructions using actual memory reads; UC_HOOK_MEM_WRITE is not used. Attribution is to the preceding observed instruction.",
+    "Synthetic vector-46 callback completion is a positive control only; it proves neither hardware completion nor persistent metadata storage."
+  ]
+}

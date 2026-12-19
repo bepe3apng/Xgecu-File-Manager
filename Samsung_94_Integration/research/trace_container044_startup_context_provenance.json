@@ -1,0 +1,163 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "case_count": 4,
+  "reset": {
+    "entry": "0x140",
+    "pc": "0x1fc",
+    "instructions": 57198,
+    "events": [
+      {
+        "kind": "requested_boundary",
+        "pc": "0x1fc"
+      }
+    ],
+    "error": null,
+    "tail": [
+      "0x1e0",
+      "0x1e2",
+      "0x1e4",
+      "0x1e6",
+      "0x1e0",
+      "0x1e2",
+      "0x1e6",
+      "0x1e8",
+      "0x1ea",
+      "0x1ec",
+      "0x1ee",
+      "0x1f2",
+      "0x156",
+      "0x158",
+      "0x15a",
+      "0x1fc"
+    ]
+  },
+  "after_reset": {
+    "0x20013c0c": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "0x20014790": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "startup": {
+    "entry": "0x1fc",
+    "pc": "0x290e",
+    "instructions": 17,
+    "events": [
+      {
+        "kind": "unmodeled_access",
+        "pc": "0x290e",
+        "address": "0x4000c00c",
+        "size": 4,
+        "access": 20
+      }
+    ],
+    "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+    "tail": [
+      "0x200",
+      "0x1f4",
+      "0x1f6",
+      "0x204",
+      "0x2774",
+      "0x2776",
+      "0x2778",
+      "0x277a",
+      "0x2da4",
+      "0x2da6",
+      "0x2da8",
+      "0x2daa",
+      "0x2dac",
+      "0x2908",
+      "0x290a",
+      "0x290e"
+    ]
+  },
+  "native_copy_boundaries": [
+    {
+      "entry": "0x4c28",
+      "pc": "0x24ac",
+      "instructions": 18,
+      "events": [
+        {
+          "kind": "unmodeled_access",
+          "pc": "0x24ac",
+          "address": "0x41180000",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "tail": [
+        "0x4c2c",
+        "0x4c2e",
+        "0x4a38",
+        "0x4a3c",
+        "0x4a40",
+        "0x2732",
+        "0x23ce",
+        "0x23d0",
+        "0x23d4",
+        "0x23d8",
+        "0x2406",
+        "0x240a",
+        "0x24a4",
+        "0x24a6",
+        "0x24a8",
+        "0x24ac"
+      ],
+      "source": "0x41180000",
+      "destination": "0x20013c0c",
+      "copy_bytes": 168,
+      "source_supplied": false
+    },
+    {
+      "entry": "0x4c32",
+      "pc": "0x24ac",
+      "instructions": 19,
+      "events": [
+        {
+          "kind": "unmodeled_access",
+          "pc": "0x24ac",
+          "address": "0x41181000",
+          "size": 4,
+          "access": 19
+        }
+      ],
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "tail": [
+        "0x4c3a",
+        "0x4c3c",
+        "0x4a38",
+        "0x4a3c",
+        "0x4a40",
+        "0x2732",
+        "0x23ce",
+        "0x23d0",
+        "0x23d4",
+        "0x23d8",
+        "0x2406",
+        "0x240a",
+        "0x24a4",
+        "0x24a6",
+        "0x24a8",
+        "0x24ac"
+      ],
+      "source": "0x41181000",
+      "destination": "0x20013cb4",
+      "copy_bytes": 824,
+      "source_supplied": false
+    }
+  ],
+  "source_provenance": {
+    "first_copy_caller": "boot 0x4eb6 -> 0x4eb8 -> 0x4c28",
+    "second_copy_caller": "boot 0x4ebc -> 0x4ebe -> 0x4c32",
+    "context_getter": "OV04 0x1e770 reads context+0x1c and +0x20, returns their sum",
+    "controller_buffer_alias": "boot 0xd24 sets slot buffers 0x41180000+0x180*slot; copying a file header here is not established",
+    "source_header_equivalence_proven": false
+  },
+  "limitations": [
+    "Boot bytes file0x2000..0x7800 explicitly staged; storage placement is not executed.",
+    "RAM starts poisoned; original reset clears both contexts. No ready geometry is present after scatter.",
+    "Copy helpers entered separately with native caller source pointers; controller/source memory remains unmapped, no fabricated input.",
+    "No reference tail, controller completion, IRQ, storage write or cold reload result; this audit establishes input boundaries only."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

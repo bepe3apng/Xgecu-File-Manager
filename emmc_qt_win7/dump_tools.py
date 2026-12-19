@@ -18,7 +18,7 @@ def checkpoint(cancel):
 
 
 def partitions(path):
-    """Read bounded GPT/primary MBR metadata; report invalid tables explicitly."""
+    """Read bounded partition metadata and report invalid tables explicitly."""
     result, warnings = [], []
     size = Path(path).stat().st_size
     with open(path, "rb") as f:
@@ -82,7 +82,16 @@ def partitions(path):
                     continue
                 result.append(dict(name=f"mbr_{i+1}", offset=first*512, size=count*512))
         else:
-            warnings.append("Основная GPT/MBR не найдена; это не доказывает повреждение дампа")
+            import amlogic_partitions as mpt
+            f.seek(mpt.TABLE_OFFSET)
+            data = f.read(mpt.TABLE_SECTORS * 512)
+            try:
+                rows = mpt.parse(data, size)
+            except ValueError as error:
+                return [], [str(error)]
+            if rows:
+                return rows, ["Обнаружена разметка Amlogic MPT"]
+            warnings.append("GPT, MBR и Amlogic MPT не найдены; это не доказывает повреждение дампа")
     return result, warnings
 
 

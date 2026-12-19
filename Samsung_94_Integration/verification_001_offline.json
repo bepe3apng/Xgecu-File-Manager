@@ -1,0 +1,208 @@
+{
+  "id": "001",
+  "source_file": "work\\originals\\001_KLM4G1FE3B-B001.bin",
+  "source_sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+  "source_sha256_expected": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+  "source_sha256_pass": true,
+  "payload_sha256": "4dca0168730b1f88735f01a6d03ed4ab9645e38713e2237fd0688a0445742d2f",
+  "payload_sha256_expected": "4dca0168730b1f88735f01a6d03ed4ab9645e38713e2237fd0688a0445742d2f",
+  "payload_sha256_pass": true,
+  "vendor_entry_candidate": [
+    {
+      "load": "0x195e",
+      "literal": "0x19ec",
+      "kind": "vendor_entry",
+      "listing": [
+        {
+          "offset": "0x195e",
+          "bytes": "234b",
+          "mnemonic": "ldr",
+          "operands": "r3, [pc, #0x8c]"
+        },
+        {
+          "offset": "0x1960",
+          "bytes": "0968",
+          "mnemonic": "ldr",
+          "operands": "r1, [r1]"
+        },
+        {
+          "offset": "0x1962",
+          "bytes": "0122",
+          "mnemonic": "movs",
+          "operands": "r2, #1"
+        },
+        {
+          "offset": "0x1964",
+          "bytes": "dff888b0",
+          "mnemonic": "ldr.w",
+          "operands": "fp, [pc, #0x88]"
+        },
+        {
+          "offset": "0x1968",
+          "bytes": "2c3c",
+          "mnemonic": "subs",
+          "operands": "r4, #0x2c"
+        },
+        {
+          "offset": "0x196a",
+          "bytes": "01f1780a",
+          "mnemonic": "add.w",
+          "operands": "sl, r1, #0x78"
+        },
+        {
+          "offset": "0x196e",
+          "bytes": "9842",
+          "mnemonic": "cmp",
+          "operands": "r0, r3"
+        },
+        {
+          "offset": "0x1970",
+          "bytes": "10d1",
+          "mnemonic": "bne",
+          "operands": "#0x1994"
+        },
+        {
+          "offset": "0x1972",
+          "bytes": "2260",
+          "mnemonic": "str",
+          "operands": "r2, [r4]"
+        },
+        {
+          "offset": "0x1974",
+          "bytes": "e068",
+          "mnemonic": "ldr",
+          "operands": "r0, [r4, #0xc]"
+        },
+        {
+          "offset": "0x1976",
+          "bytes": "48b9",
+          "mnemonic": "cbnz",
+          "operands": "r0, #0x198c"
+        },
+        {
+          "offset": "0x1978",
+          "bytes": "9107",
+          "mnemonic": "lsls",
+          "operands": "r1, r2, #0x1e"
+        },
+        {
+          "offset": "0x197a",
+          "bytes": "4a68",
+          "mnemonic": "ldr",
+          "operands": "r2, [r1, #4]"
+        },
+        {
+          "offset": "0x197c",
+          "bytes": "04f13800",
+          "mnemonic": "add.w",
+          "operands": "r0, r4, #0x38"
+        },
+        {
+          "offset": "0x1980",
+          "bytes": "0260",
+          "mnemonic": "str",
+          "operands": "r2, [r0]"
+        },
+        {
+          "offset": "0x1982",
+          "bytes": "496a",
+          "mnemonic": "ldr",
+          "operands": "r1, [r1, #0x24]"
+        },
+        {
+          "offset": "0x1984",
+          "bytes": "8160",
+          "mnemonic": "str",
+          "operands": "r1, [r0, #8]"
+        },
+        {
+          "offset": "0x1986",
+          "bytes": "dbf81010",
+          "mnemonic": "ldr.w",
+          "operands": "r1, [fp, #0x10]"
+        },
+        {
+          "offset": "0x198a",
+          "bytes": "4160",
+          "mnemonic": "str",
+          "operands": "r1, [r0, #4]"
+        },
+        {
+          "offset": "0x198c",
+          "bytes": "4ff40070",
+          "mnemonic": "mov.w",
+          "operands": "r0, #0x200"
+        },
+        {
+          "offset": "0x1990",
+          "bytes": "e060",
+          "mnemonic": "str",
+          "operands": "r0, [r4, #0xc]"
+        },
+        {
+          "offset": "0x1992",
+          "bytes": "a5e1",
+          "mnemonic": "b",
+          "operands": "#0x1ce0"
+        },
+        {
+          "offset": "0x1994",
+          "bytes": "2368",
+          "mnemonic": "ldr",
+          "operands": "r3, [r4]"
+        },
+        {
+          "offset": "0x1996",
+          "bytes": "4ff00009",
+          "mnemonic": "mov.w",
+          "operands": "sb, #0"
+        },
+        {
+          "offset": "0x199a",
+          "bytes": "e3b1",
+          "mnemonic": "cbz",
+          "operands": "r3, #0x19d6"
+        },
+        {
+          "offset": "0x199c",
+          "bytes": "dff85880",
+          "mnemonic": "ldr.w",
+          "operands": "r8, [pc, #0x58]"
+        },
+        {
+          "offset": "0x19a0",
+          "bytes": "144d",
+          "mnemonic": "ldr",
+          "operands": "r5, [pc, #0x50]"
+        },
+        {
+          "offset": "0x19a2",
+          "bytes": "4ff4804e",
+          "mnemonic": "mov.w",
+          "operands": "lr, #0x4000"
+        },
+        {
+          "offset": "0x19a6",
+          "bytes": "d8f80060",
+          "mnemonic": "ldr.w",
+          "operands": "r6, [r8]"
+        },
+        {
+          "offset": "0x19aa",
+          "bytes": "431b",
+          "mnemonic": "subs",
+          "operands": "r3, r0, r5"
+        }
+      ]
+    }
+  ],
+  "cid_unlock_present": false,
+  "cid_route_verified": false,
+  "rpmb_handler_present": false,
+  "rpmb_save_call_present": false,
+  "hardware_enabled": false,
+  "persistence_verified": false,
+  "cid_change_ready": false,
+  "rpmb_reset_ready": false,
+  "decision": "Кандидат vendor entry не является подтверждённым CID unlock или RPMB маршрутом."
+}

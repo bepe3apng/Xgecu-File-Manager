@@ -1,0 +1,136 @@
+{
+  "source_file": "046_KMF310012M-B305_F312MB_Rev06.bin",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "getter_entry": "0x6fd8",
+  "operation7_transfer_boundary": [
+    {
+      "helper": "0xaca",
+      "arguments": [
+        "0x12347678",
+        "0x62400",
+        "0x1400"
+      ],
+      "descriptor": "0x62400",
+      "selector": 7,
+      "marker_from_argument_r3": "0x87654321",
+      "item_count": 0
+    }
+  ],
+  "operation7_skipped_helpers": [
+    "0x4c66"
+  ],
+  "formula": "(enabled==1 ? *(*(0x6c850)+0x389c) : 0) + uint16(*(0x6c984)) + *(0x637c4), modulo 2^32",
+  "getter_cases": [
+    {
+      "enabled": 0,
+      "indirect_term": 0,
+      "short_term": 37,
+      "word_term": 9,
+      "result": 46
+    },
+    {
+      "enabled": 1,
+      "indirect_term": 2,
+      "short_term": 3,
+      "word_term": 4,
+      "result": 9
+    },
+    {
+      "enabled": 1,
+      "indirect_term": 4294967295,
+      "short_term": 2,
+      "word_term": 0,
+      "result": 1
+    },
+    {
+      "enabled": 1,
+      "indirect_term": 10,
+      "short_term": 65539,
+      "word_term": 4,
+      "result": 17
+    }
+  ],
+  "reset_entry": "0x6f9e",
+  "reset_calls": [
+    {
+      "target": "0x6200",
+      "arguments": [
+        "0x0",
+        "0x1",
+        "0x0",
+        "0x0"
+      ],
+      "stack_words": [
+        "0x0",
+        "0xf0001"
+      ]
+    },
+    {
+      "target": "0xad9e",
+      "arguments": [
+        "0x6c568",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      "stack_words": [
+        "0x0",
+        "0xf0001"
+      ]
+    },
+    {
+      "target": "0x46bc",
+      "arguments": [
+        "0x12345678",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      "stack_words": [
+        "0x0",
+        "0xf0001"
+      ]
+    },
+    {
+      "target": "0x4f72",
+      "arguments": [
+        "0x7",
+        "0x0",
+        "0x0",
+        "0x12345678"
+      ],
+      "stack_words": [
+        "0x0",
+        "0xf0001"
+      ]
+    },
+    {
+      "target": "0xdee4",
+      "arguments": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x12345678"
+      ],
+      "stack_words": [
+        "0x0",
+        "0xf0001"
+      ]
+    }
+  ],
+  "direct_zero_stores": [
+    "0x6c984",
+    "0x637c4"
+  ],
+  "indirect_term_unchanged_when_helpers_skipped": true,
+  "save_operation_selector": 7,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limitations": [
+    "Synthetic RAM and file-coordinate execution; runtime map unverified.",
+    "Reset external calls are skipped; their writes, return values (except injected marker) and storage effects are not modeled.",
+    "Unchanged indirect term with skipped helpers is not evidence that the real reset fails.",
+    "Operation selector 7 differs from key-clear selector 5; preserving the latter call does not establish persistent counter reset.",
+    "Pointer initialization, indirect counter storage and backend 0x4972 remain to be traced."
+  ]
+}

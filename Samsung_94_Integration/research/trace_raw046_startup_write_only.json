@@ -1,0 +1,114 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "0x40181",
+  "phase": "application_initializer",
+  "instructions": 13767,
+  "pc": "0x412b4",
+  "records": [
+    {
+      "source": "0x43bec",
+      "destination": "0x66800",
+      "bytes": 1024,
+      "dispatch": "0x40218"
+    },
+    {
+      "source": "0x43fec",
+      "destination": "0x66c00",
+      "bytes": 868,
+      "dispatch": "0x401bc"
+    },
+    {
+      "source": "0x43bec",
+      "destination": "0x65800",
+      "bytes": 4096,
+      "dispatch": "0x40234"
+    },
+    {
+      "source": "0x4415c",
+      "destination": "0x66f64",
+      "bytes": 33036,
+      "dispatch": "0x40234"
+    }
+  ],
+  "scatter_destinations": [
+    {
+      "destination": "0x66800",
+      "bytes": 1024,
+      "sha256": "46a5686a0639331c03cfe0d44de93cf0ab53ab5bfe9bbe94ddc54d654ef4f544",
+      "all_zero": false,
+      "prefix": "00208a6f8868821a4244caf800200c668a6f52b1486f2844031b01f164040244"
+    },
+    {
+      "destination": "0x66c00",
+      "bytes": 868,
+      "sha256": "7f274914da8ceb358f57a4c9834ea13e61ba846be2d8275782f3f075966a0b13",
+      "all_zero": false,
+      "prefix": "e900230e2d05d10cb1012c02d1a54200d016463a000000204608f0dc00000000"
+    },
+    {
+      "destination": "0x65800",
+      "bytes": 4096,
+      "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+      "all_zero": true,
+      "prefix": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "destination": "0x66f64",
+      "bytes": 33036,
+      "sha256": "d02d70736055e5920afe1a6bcaa9e16997f99b7883ff583bf18232a691fb63a4",
+      "all_zero": false,
+      "prefix": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "events": [
+    {
+      "kind": "native_application_initializer_entered",
+      "pc": "0x41432"
+    },
+    {
+      "kind": "unmodeled_access",
+      "pc": "0x412b4",
+      "access": 20,
+      "address": "0xe000e400",
+      "size": 4
+    }
+  ],
+  "tail": [
+    "0x40b60",
+    "0x40b62",
+    "0x40b66",
+    "0x40b6a",
+    "0x40b6e",
+    "0x40b72",
+    "0x40b76",
+    "0x40b78",
+    "0x40b7c",
+    "0x40b80",
+    "0x40b82",
+    "0x40b84",
+    "0x40b86",
+    "0x40b8a",
+    "0x40b8e",
+    "0x40b98",
+    "0x40b9a",
+    "0x412a4",
+    "0x412a6",
+    "0x412a8",
+    "0x412aa",
+    "0x412ac",
+    "0x412b0",
+    "0x412b4"
+  ],
+  "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+  "limitations": [
+    "Original image explicitly staged at vector-derived0x40000; physical loading is not executed.",
+    "Mapped RAM initially poisoned; no ready metadata, geometry or controller state supplied.",
+    "Every executed instruction must match original file bytes; no substituted helpers and no MEM_WRITE hook.",
+    "Continuous reset/scatter/application execution, stopping at first absent dependency or instruction bound.",
+    "Register window0x40000000..0x40020000 accepts writes only; all CPU reads forbidden. This does not model register side effects or hardware completion.",
+    "No CID command, persistent RPMB reset or cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

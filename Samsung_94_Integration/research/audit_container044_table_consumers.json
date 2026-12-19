@@ -1,0 +1,111 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "reference_path": "C:\\Program Files\\Z3X\\EASYJTAG\\eMMC Firmware\\KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+  "reference_sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+  "reference_overlay": {
+    "index": 13,
+    "file_start": "0x50000",
+    "runtime": "0x20022800",
+    "bytes": 3956
+  },
+  "literal_callsite_candidates": [
+    {
+      "pc": "0x20023022",
+      "table_offset": "0x1800"
+    },
+    {
+      "pc": "0x20023276",
+      "table_offset": "0x3000"
+    },
+    {
+      "pc": "0x2002343c",
+      "table_offset": "0x3000"
+    }
+  ],
+  "native_helper": {
+    "entry": "0x2002375e",
+    "destination": "0x20014000",
+    "length": 32,
+    "chain": [
+      "0x20023764 -> 0x20022908",
+      "0x20022908 -> 0x2732",
+      "0x2732 -> 0x23ce"
+    ]
+  },
+  "cases": [
+    {
+      "table_offset": "0x1800",
+      "diagnostic_index": 0,
+      "trace": [
+        "0x2002375e",
+        "0x20023760",
+        "0x20023762",
+        "0x20023764",
+        "0x20022908",
+        "0x2002290c",
+        "0x20022910",
+        "0x2732",
+        "0x23ce",
+        "0x23d0",
+        "0x23d4",
+        "0x23d8",
+        "0x2406",
+        "0x240a",
+        "0x24a4",
+        "0x24a6",
+        "0x24a8",
+        "0x24ac"
+      ],
+      "boundary": {
+        "pc": "0x24ac",
+        "access": 19,
+        "address": "0x6000e010",
+        "size": 4
+      },
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "destination_unchanged": true
+    },
+    {
+      "table_offset": "0x3000",
+      "diagnostic_index": 0,
+      "trace": [
+        "0x2002375e",
+        "0x20023760",
+        "0x20023762",
+        "0x20023764",
+        "0x20022908",
+        "0x2002290c",
+        "0x20022910",
+        "0x2732",
+        "0x23ce",
+        "0x23d0",
+        "0x23d4",
+        "0x23d8",
+        "0x2406",
+        "0x240a",
+        "0x24a4",
+        "0x24a6",
+        "0x24a8",
+        "0x24ac"
+      ],
+      "boundary": {
+        "pc": "0x24ac",
+        "access": 19,
+        "address": "0x6000f810",
+        "size": 4
+      },
+      "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)",
+      "destination_unchanged": true
+    }
+  ],
+  "limitations": [
+    "Callsite candidates found by aligned instruction decoding; enclosing callers and their reachability were not executed.",
+    "Only helper suffix executed, with explicit diagnostic index zero and source addresses. No source bytes supplied; first unmapped source read stops execution.",
+    "This demonstrates another consumer of table address, not its writer, alias or physical meaning.",
+    "Reference OV13 missing from truncated original044; exact revision extension remains unproven.",
+    "No storage completion, persistent write, RPMB reset or cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,362 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "a82480037dc35c85eaaf4563babe3e525a4f174821b3fbf2b93dd16504152ad6",
+  "parent_script_sha256": "6b1ca415b3aba4aae3b77170906e88435d77acd0906ac2fcdd4f9af6d7dc175a",
+  "cases": [
+    {
+      "argument": "0xfac0050",
+      "gate": "0x40",
+      "initializers": [
+        {
+          "entry": "0x5aa4e",
+          "instructions": 22824
+        },
+        {
+          "entry": "0x5a6c8",
+          "instructions": 5
+        }
+      ],
+      "context_pointer": "0x60f50",
+      "instructions": 135,
+      "stop_pc": "0x51a5a",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51a5a",
+          "address": "0xe000e184",
+          "instruction": "ldr.w",
+          "operands": "r1, [r2, #0x184]"
+        }
+      ],
+      "reached": [
+        "0x42e46",
+        "0x44604",
+        "0x44490"
+      ],
+      "call_snapshots": [
+        {
+          "pc": "0x42e46",
+          "r0": "0xfac0022",
+          "r1": "0x2e",
+          "r2": "0x0",
+          "r3": "0x0"
+        },
+        {
+          "pc": "0x44604",
+          "r0": "0x60f50",
+          "r1": "0x0",
+          "r2": "0x0",
+          "r3": "0x0"
+        },
+        {
+          "pc": "0x44490",
+          "r0": "0x5",
+          "r1": "0x0",
+          "r2": "0x0",
+          "r3": "0x0"
+        }
+      ],
+      "workbuffer_prefix": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "key_bytes_unchanged": true,
+      "flag_after": 0,
+      "counter_after": 287454020,
+      "tail": [
+        "0x467c4",
+        "0x467c8",
+        "0x467ca",
+        "0x467cc",
+        "0x467ce",
+        "0x467d0",
+        "0x467d4",
+        "0x467d6",
+        "0x4b712",
+        "0x4b714",
+        "0x4b716",
+        "0x4b718",
+        "0x4b71a",
+        "0x4b71c",
+        "0x4b71e",
+        "0x4b720",
+        "0x52a70",
+        "0x52a74",
+        "0x52a76",
+        "0x52a78",
+        "0x52a7a",
+        "0x51a54",
+        "0x51a58",
+        "0x51a5a"
+      ],
+      "error": null
+    },
+    {
+      "argument": "0xfac0051",
+      "gate": "0x40",
+      "initializers": [
+        {
+          "entry": "0x5aa4e",
+          "instructions": 22824
+        },
+        {
+          "entry": "0x5a6c8",
+          "instructions": 5
+        }
+      ],
+      "context_pointer": "0x60f50",
+      "instructions": 264,
+      "stop_pc": "0x4a504",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x4a504",
+          "address": "0x2001c06c",
+          "instruction": "ldr",
+          "operands": "r1, [r1]"
+        }
+      ],
+      "reached": [
+        "0x42e52",
+        "0x46200"
+      ],
+      "call_snapshots": [
+        {
+          "pc": "0x42e52",
+          "r0": "0xfac0022",
+          "r1": "0x2f",
+          "r2": "0x0",
+          "r3": "0x0"
+        },
+        {
+          "pc": "0x46200",
+          "r0": "0x0",
+          "r1": "0x1",
+          "r2": "0x0",
+          "r3": "0x0"
+        }
+      ],
+      "workbuffer_prefix": "a5a5a5a500000000a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff03000000000000ffffff03ffffff0300000000",
+      "key_bytes_unchanged": true,
+      "flag_after": 1,
+      "counter_after": 0,
+      "tail": [
+        "0x45fca",
+        "0x45fce",
+        "0x45fd0",
+        "0x45fd4",
+        "0x45fd8",
+        "0x45fdc",
+        "0x45fde",
+        "0x45fe2",
+        "0x45fe6",
+        "0x45fe8",
+        "0x45fec",
+        "0x45ff0",
+        "0x45ff2",
+        "0x45ff6",
+        "0x45ffa",
+        "0x45ffc",
+        "0x46000",
+        "0x46004",
+        "0x46008",
+        "0x4600c",
+        "0x4600e",
+        "0x4a4fe",
+        "0x4a500",
+        "0x4a504"
+      ],
+      "error": null
+    },
+    {
+      "argument": "0xfac0050",
+      "gate": "0x48",
+      "initializers": [
+        {
+          "entry": "0x5aa4e",
+          "instructions": 22824
+        },
+        {
+          "entry": "0x5a6c8",
+          "instructions": 5
+        }
+      ],
+      "context_pointer": "0x60f50",
+      "instructions": 32,
+      "stop_pc": "0x90000",
+      "events": [],
+      "reached": [
+        "0x70c0c"
+      ],
+      "call_snapshots": [
+        {
+          "pc": "0x70c0c",
+          "r0": "0x80000000",
+          "r1": "0x48",
+          "r2": "0x0",
+          "r3": "0x0"
+        }
+      ],
+      "workbuffer_prefix": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "key_bytes_unchanged": true,
+      "flag_after": 1,
+      "counter_after": 287454020,
+      "tail": [
+        "0x70898",
+        "0x7089c",
+        "0x7089e",
+        "0x708a0",
+        "0x708b8",
+        "0x708ba",
+        "0x708bc",
+        "0x708be",
+        "0x708c0",
+        "0x708c2",
+        "0x708c4",
+        "0x4b108",
+        "0x4b10a",
+        "0x4b10c",
+        "0x4b10e",
+        "0x708c8",
+        "0x708ca",
+        "0x708cc",
+        "0x709b0",
+        "0x70af2",
+        "0x70c0c",
+        "0x70c10",
+        "0x70c14",
+        "0x70c18"
+      ],
+      "error": null
+    },
+    {
+      "argument": "0xfac0051",
+      "gate": "0x48",
+      "initializers": [
+        {
+          "entry": "0x5aa4e",
+          "instructions": 22824
+        },
+        {
+          "entry": "0x5a6c8",
+          "instructions": 5
+        }
+      ],
+      "context_pointer": "0x60f50",
+      "instructions": 32,
+      "stop_pc": "0x90000",
+      "events": [],
+      "reached": [
+        "0x70c0c"
+      ],
+      "call_snapshots": [
+        {
+          "pc": "0x70c0c",
+          "r0": "0x80000000",
+          "r1": "0x48",
+          "r2": "0x0",
+          "r3": "0x0"
+        }
+      ],
+      "workbuffer_prefix": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "key_bytes_unchanged": true,
+      "flag_after": 1,
+      "counter_after": 287454020,
+      "tail": [
+        "0x70898",
+        "0x7089c",
+        "0x7089e",
+        "0x708a0",
+        "0x708b8",
+        "0x708ba",
+        "0x708bc",
+        "0x708be",
+        "0x708c0",
+        "0x708c2",
+        "0x708c4",
+        "0x4b108",
+        "0x4b10a",
+        "0x4b10c",
+        "0x4b10e",
+        "0x708c8",
+        "0x708ca",
+        "0x708cc",
+        "0x709b0",
+        "0x70af2",
+        "0x70c0c",
+        "0x70c10",
+        "0x70c14",
+        "0x70c18"
+      ],
+      "error": null
+    },
+    {
+      "argument": "0xfac004f",
+      "gate": "0x40",
+      "initializers": [
+        {
+          "entry": "0x5aa4e",
+          "instructions": 22824
+        },
+        {
+          "entry": "0x5a6c8",
+          "instructions": 5
+        }
+      ],
+      "context_pointer": "0x60f50",
+      "instructions": 54,
+      "stop_pc": "0x90000",
+      "events": [],
+      "reached": [
+        "0x70c0c"
+      ],
+      "call_snapshots": [
+        {
+          "pc": "0x70c0c",
+          "r0": "0x67300",
+          "r1": "0x2d",
+          "r2": "0x0",
+          "r3": "0x0"
+        }
+      ],
+      "workbuffer_prefix": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "key_bytes_unchanged": true,
+      "flag_after": 1,
+      "counter_after": 287454020,
+      "tail": [
+        "0x708d6",
+        "0x708d8",
+        "0x708da",
+        "0x708de",
+        "0x708e0",
+        "0x708e2",
+        "0x709b8",
+        "0x70a16",
+        "0x70a18",
+        "0x70a1a",
+        "0x70a1c",
+        "0x70a1e",
+        "0x70a20",
+        "0x70a22",
+        "0x70a24",
+        "0x70a26",
+        "0x70a28",
+        "0x70a2a",
+        "0x70a2c",
+        "0x70af2",
+        "0x70c0c",
+        "0x70c10",
+        "0x70c14",
+        "0x70c18"
+      ],
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Parent vendor diagnostic retained: explicit staged parts, synthetic context and BOOT gate, native context/metadata initializers.",
+    "Only workbuffer page 0x2001c000 is additionally mapped write-only. No external read response is provided.",
+    "CPU external reads retain original strict code guard; buffer snapshot is host inspection only.",
+    "No NVIC state, IRQ, helper success, controller completion or NAND ID supplied.",
+    "Buffer construction is not persistent storage. Continuous startup and independent cold read remain unverified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

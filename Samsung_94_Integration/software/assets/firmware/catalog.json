@@ -1,0 +1,222 @@
+[
+  {
+    "label": "KLM4G1FETE-B041.bin",
+    "file": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9.bin",
+    "sha256": "37b511fb65e283fe884f8fa11b402f3e6cb7ee5995456c288a215a59db357ca9"
+  },
+  {
+    "label": "KLM8G1GETF-B041_DAC6ECAC.bin",
+    "file": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9.bin",
+    "sha256": "f41c8bbe6dd4d87905a937bae6c7c32b472624debe0a218456b921b18191a4b9"
+  },
+  {
+    "label": "KLMAG1JENB-B031_AJNB3R_VNC0_FARSHAD_RAS_8BC78F27.bin",
+    "file": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2.bin",
+    "sha256": "6d120ab1bc1f7038c666084557b4b09b22b85a1faaf769c9e505a5fe2d9bb6b2"
+  },
+  {
+    "label": "KLMAG2JENB-B041_BJNB4R_VNC0_BABAK_NURI_D46E3F5E.bin",
+    "file": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73.bin",
+    "sha256": "30f839421d927724fc24e748b4cdba6a3e2bdb80cada4df7f74cdf712806af73"
+  },
+  {
+    "label": "KLMBG2JENB-B041_1508485F.bin",
+    "file": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193.bin",
+    "sha256": "a11606e2337a714c1feb8c8d505ffd35fe0a96fcee4f4fdf551c5bf348003193"
+  },
+  {
+    "label": "KLMBG2JETD-B041_BJTD4R_Rev9.bin",
+    "file": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0.bin",
+    "sha256": "a56de2cb2b80754d876d87eeca3b6c51109307c2c093572535ad641eb7880ca0"
+  },
+  {
+    "label": "KLMCG2KCTA-B041_V2.bin",
+    "file": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943.bin",
+    "sha256": "4e5264315e1950ea7786af904d420648af6e60020238384058e42d500222c943"
+  },
+  {
+    "label": "KLMCG2KETM-B041_CKTM4R.bin",
+    "file": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095.bin",
+    "sha256": "ce947f4733facb18e098b175bb079229efad5335a2eb1d342324746287a3b095"
+  },
+  {
+    "label": "KLMCG2KETM-B041_CKTM4R_V3.bin",
+    "file": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d.bin",
+    "sha256": "c99ec8496af002208614e0e4a7e287a543c76b8d64a3489ff67c188eee60487d"
+  },
+  {
+    "label": "KLMCG2KETM-B041_CKTM4R_VCT0_FARSHAD_RAS_6228F8CE.bin",
+    "file": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3.bin",
+    "sha256": "8a3813078461f1f32ab2f6f29df382d31a0d4c3d711ff18da8b72f5945fa45a3"
+  },
+  {
+    "label": "KLMCG2UCTA-B04164GB_V2.bin",
+    "file": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18.bin",
+    "sha256": "1cf3055d2ffc01d12428533d33e561cb4f4e0503ae48b58d16ea4ef2432dec18"
+  },
+  {
+    "label": "KLMCG2UCTA-B041_CUTA42_VCT0_BCEADA99.bin",
+    "file": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f.bin",
+    "sha256": "249b74195415aa7831e42d33d29f97c443eab3f4b68196e6f7662fb3a372373f"
+  },
+  {
+    "label": "KLMCG4JETD-B041_D7353DCE.bin",
+    "file": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396.bin",
+    "sha256": "79adf81e384993b55b0f4df03bac91b6a90a91ace40f3221cc59c442ee741396"
+  },
+  {
+    "label": "KLMDG4UCTA-B041_128G_REV0.bin",
+    "file": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e.bin",
+    "sha256": "411994653d3d635ae91048d414a53e40f265486ebc1fad8e73d8f3907578b54e"
+  },
+  {
+    "label": "KM3H6001CA-B515_8DD5A951.bin",
+    "file": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21.bin",
+    "sha256": "dd2b4e207bedf650a566bc16b9be923252bd3720382399dca669b2467773ed21"
+  },
+  {
+    "label": "KM4X60002M-B321.bin",
+    "file": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48.bin",
+    "sha256": "604e4b90d071fa81c579f734a175230d8cada723d6048bfa3f2969d13f429f48"
+  },
+  {
+    "label": "KMDD60018M-B320_REV2.bin",
+    "file": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743.bin",
+    "sha256": "8340dc65b1b50aa7d48162f3d25b0505c51f0ef4a6162ec6350d70c0a6478743"
+  },
+  {
+    "label": "KMDD60018M_B320_DD68MB_VCT0_8_0.bin",
+    "file": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb.bin",
+    "sha256": "59cb4436a1ded93a42c41a78ac636f00c334d39fa86e441af70acc7a94433bcb"
+  },
+  {
+    "label": "KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+    "file": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134.bin",
+    "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134"
+  },
+  {
+    "label": "KMDH6001DM-B422_64212EB8.bin",
+    "file": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7.bin",
+    "sha256": "b9a6804d0b63433934a5e40e19c1d4d3d37b76412203bdb0f3b0eb5a8c84ddc7"
+  },
+  {
+    "label": "KMDP60018M_B425_DP68MB_VCT0__8_0.bin",
+    "file": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8.bin",
+    "sha256": "2277e443947c3f9692184e46ecbeae4cbbcbe94e4bf707300d9471ece9ebcaa8"
+  },
+  {
+    "label": "KMDP6001DA-B425_DP6DAB_Rev1.bin",
+    "file": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf.bin",
+    "sha256": "83e8cdf4af7f723d767b52ec465a89ee834b3f7f28f0f90d4f9bb330c87b78cf"
+  },
+  {
+    "label": "KMDP6001DA-B425_DP6DAB_Rev3.bin",
+    "file": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae.bin",
+    "sha256": "6a0b1845089f4391437d61ae62770b3975bfb14be1b519e28d5b7fae94d5deae"
+  },
+  {
+    "label": "KMFE60012M-B214_16GB@BGA221.bin",
+    "file": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781.bin",
+    "sha256": "9cc5d4506f1f7494b958ac362b46240501013fa4b0f1b5c5596162324a968781"
+  },
+  {
+    "label": "KMFN10012A-B214_FN12AB_VNC0_BABAK_NURI_1B580994.bin",
+    "file": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2.bin",
+    "sha256": "6f67547d36d5e3ab85ce1e3e0da58116c713ae59be01fad6e872c6d0e1f1e5c2"
+  },
+  {
+    "label": "KMFN60012M_FN62MB_2017_Rev_0x0.bin",
+    "file": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2.bin",
+    "sha256": "a783a89fae984542685b510cd2f0345a21aa217f858b2fc25bac301d2ac962c2"
+  },
+  {
+    "label": "KMFN60012M_FN62MB_2019_Rev_0x0.bin",
+    "file": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5.bin",
+    "sha256": "71d327667a6ea12020c1470af57d1892c0591cfd8724af2b7b0d437b20fa7ce5"
+  },
+  {
+    "label": "KMGD6001BM-B421.bin",
+    "file": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5.bin",
+    "sha256": "58f50cc8cae3eb4927013b12ecda3df39847c52000570b9086fdaf196df4c1c5"
+  },
+  {
+    "label": "KMGD6001BM-B421_32G.bin",
+    "file": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433.bin",
+    "sha256": "9f7c5342760b168dd21cd7e08661855539e55e0fef5a6c83f3dca261573bf433"
+  },
+  {
+    "label": "KMGD6001BM-B421_Rev5.bin",
+    "file": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435.bin",
+    "sha256": "49ee1d999d0488974bef3aa0af63b7cda1d9fe84a3b1cc34a323d0aa9c8dc435"
+  },
+  {
+    "label": "KMGP6001BM-B514_GP6BMB.bin",
+    "file": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431.bin",
+    "sha256": "e7906566e412a853be2e6579a9dae878c22358bb1113928a70cdfe13dac54431"
+  },
+  {
+    "label": "KMQ310013B-B419_Q313BB.bin",
+    "file": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2.bin",
+    "sha256": "14e9ebe2bba2aa40508a9a6e18c523f739b70b1d450a0a43926f3954756f7bb2"
+  },
+  {
+    "label": "KMQD60013M-B318-Rev1.bin",
+    "file": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7.bin",
+    "sha256": "0754aa1d9b8c927745ef039ea9d9e9f7eed36e10209c384fca36f530dcc9a5e7"
+  },
+  {
+    "label": "KMQD60013M-B318_QD63MB.bin",
+    "file": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690.bin",
+    "sha256": "240f88f28837d9ce04f19e1a8b987af5eedd60c73d7565f2d72ad46056fc6690"
+  },
+  {
+    "label": "KMQD60013M-Rev3.bin",
+    "file": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323.bin",
+    "sha256": "fd85b036b335e9f87d343b6cea023b3517cafb7ced6f2a3a30e28c6a353c5323"
+  },
+  {
+    "label": "KMQE10013M-B318_QE13MB_VNC0_BABAK_NURI_B76E7FC2.bin",
+    "file": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b.bin",
+    "sha256": "528b9713184b8a57bc223e2042be07439f79997fe81dd14b73cfdfadce8dd08b"
+  },
+  {
+    "label": "KMQE60013M-B318_4FEE09E4.bin",
+    "file": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822.bin",
+    "sha256": "738f0c4fcaa7ffc3e78559b5f8cb0408e9c5274c9cba529760bc0cab8cefc822"
+  },
+  {
+    "label": "KMQX10013M-B419_32GB.bin",
+    "file": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2.bin",
+    "sha256": "ee0380eed761f138eb1a8ad692c63164ebf325a1a9134a7e9b093218121762a2"
+  },
+  {
+    "label": "KMQX10013M-B419_Rev07.bin",
+    "file": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8.bin",
+    "sha256": "342db9aa564af7ebe7f494622661b96b03b238f6a2c31243e11c66f33402d9e8"
+  },
+  {
+    "label": "KMRE1000BM-B512_16GB@BGA221.bin",
+    "file": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c.bin",
+    "sha256": "5be2c8e197bfd6887a4ab353ecae1f9e46b9c63eb54041fe64c0d3a570fe520c"
+  },
+  {
+    "label": "KMRX10014M-B614_Rev01.bin",
+    "file": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e.bin",
+    "sha256": "3d0ed07725d2c506a1b29198a153263d330d40dcd51a9a927c105ffeb1ae524e"
+  },
+  {
+    "label": "KMRX10014M-B614_Rev0F.bin",
+    "file": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854.bin",
+    "sha256": "79a95c324e8169dcae114a2dda7e449386779b7cec2d1996b790fae02eec2854"
+  },
+  {
+    "label": "KMRX10014M-B614_RX14MB_Rev0.bin",
+    "file": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8.bin",
+    "sha256": "df53e033cce0cdbb21b137ccc4834736fd671ec7a9ef02b0768a2e3d314b88a8"
+  },
+  {
+    "label": "KMRX60014M-B614_RX64MB.bin",
+    "file": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98.bin",
+    "sha256": "349a05837ae168a09346bf4db9fdb1fec934e0e12c5ddf02b79068698a968f98"
+  }
+]

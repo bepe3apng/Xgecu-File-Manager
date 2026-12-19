@@ -1,0 +1,106 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "entry": "0x40181",
+  "phase": "after_scatter",
+  "instructions": 13640,
+  "pc": "0x41432",
+  "records": [
+    {
+      "source": "0x43bec",
+      "destination": "0x66800",
+      "bytes": 1024,
+      "dispatch": "0x40218"
+    },
+    {
+      "source": "0x43fec",
+      "destination": "0x66c00",
+      "bytes": 868,
+      "dispatch": "0x401bc"
+    },
+    {
+      "source": "0x43bec",
+      "destination": "0x65800",
+      "bytes": 4096,
+      "dispatch": "0x40234"
+    },
+    {
+      "source": "0x4415c",
+      "destination": "0x66f64",
+      "bytes": 33036,
+      "dispatch": "0x40234"
+    }
+  ],
+  "scatter_destinations": [
+    {
+      "destination": "0x66800",
+      "bytes": 1024,
+      "sha256": "46a5686a0639331c03cfe0d44de93cf0ab53ab5bfe9bbe94ddc54d654ef4f544",
+      "all_zero": false,
+      "prefix": "00208a6f8868821a4244caf800200c668a6f52b1486f2844031b01f164040244"
+    },
+    {
+      "destination": "0x66c00",
+      "bytes": 868,
+      "sha256": "7f274914da8ceb358f57a4c9834ea13e61ba846be2d8275782f3f075966a0b13",
+      "all_zero": false,
+      "prefix": "e900230e2d05d10cb1012c02d1a54200d016463a000000204608f0dc00000000"
+    },
+    {
+      "destination": "0x65800",
+      "bytes": 4096,
+      "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+      "all_zero": true,
+      "prefix": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "destination": "0x66f64",
+      "bytes": 33036,
+      "sha256": "bbb2708b8dbe4fc26233eec76a673e24bbd10bbfbd99a90bd1c400e01f2fb2a5",
+      "all_zero": true,
+      "prefix": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "events": [
+    {
+      "kind": "native_application_initializer_boundary",
+      "pc": "0x41432"
+    }
+  ],
+  "tail": [
+    "0x40242",
+    "0x4023c",
+    "0x4023e",
+    "0x40240",
+    "0x40242",
+    "0x4023c",
+    "0x4023e",
+    "0x40242",
+    "0x40244",
+    "0x40246",
+    "0x40248",
+    "0x4024a",
+    "0x4024c",
+    "0x4024e",
+    "0x40196",
+    "0x40198",
+    "0x4019a",
+    "0x4025c",
+    "0x40260",
+    "0x40250",
+    "0x40252",
+    "0x40256",
+    "0x40264",
+    "0x41432"
+  ],
+  "error": null,
+  "limitations": [
+    "Original image explicitly staged at vector-derived0x40000; physical loading is not executed.",
+    "Mapped RAM initially poisoned; no ready metadata, geometry or controller state supplied.",
+    "Every executed instruction must match original file bytes; no substituted helpers and no MEM_WRITE hook.",
+    "Bounded execution stops before application initializer0x41432 or at first absent dependency.",
+    "No CID command, persistent RPMB reset or cold reload established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,141 @@
+{
+  "images": [
+    {
+      "id": "019",
+      "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+      "candidate_load_base": "0x40000",
+      "entry": "0x40181",
+      "steps": 4483,
+      "pc": "0x4022a",
+      "invalid": [
+        {
+          "pc": "0x40228",
+          "address": "0x40004000",
+          "size": 4,
+          "access": 20
+        },
+        {
+          "pc": "0x40228",
+          "address": "0x40004004",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "recent": [
+        "0x40196",
+        "0x40198",
+        "0x4019e",
+        "0x401a2",
+        "0x401a6",
+        "0x401aa",
+        "0x401ae",
+        "0x401b2",
+        "0x40218",
+        "0x4021a",
+        "0x40220",
+        "0x40222",
+        "0x40224",
+        "0x40226",
+        "0x40228",
+        "0x4022a"
+      ],
+      "inspected_pointer": "0x6a984",
+      "pointer_value": "0x40002000",
+      "startup_complete": false
+    },
+    {
+      "id": "037",
+      "source_sha256": "97d980d57c7e4382b65f4943fd06d1ebe5a3b3860b889dc1fb415384a1343062",
+      "candidate_load_base": "0x40000",
+      "entry": "0x40181",
+      "steps": 7585,
+      "pc": "0x4022a",
+      "invalid": [
+        {
+          "pc": "0x40228",
+          "address": "0x40004000",
+          "size": 4,
+          "access": 20
+        },
+        {
+          "pc": "0x40228",
+          "address": "0x40004004",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "recent": [
+        "0x40196",
+        "0x40198",
+        "0x4019e",
+        "0x401a2",
+        "0x401a6",
+        "0x401aa",
+        "0x401ae",
+        "0x401b2",
+        "0x40218",
+        "0x4021a",
+        "0x40220",
+        "0x40222",
+        "0x40224",
+        "0x40226",
+        "0x40228",
+        "0x4022a"
+      ],
+      "inspected_pointer": "0x67a60",
+      "pointer_value": "0x3000",
+      "startup_complete": false
+    },
+    {
+      "id": "058",
+      "source_sha256": "b7091a3c3541cc133753c1741642e02f5a24fd153d9aade36c891b80c88fc99c",
+      "candidate_load_base": "0x40000",
+      "entry": "0x40181",
+      "steps": 4931,
+      "pc": "0x4022a",
+      "invalid": [
+        {
+          "pc": "0x40228",
+          "address": "0x40004000",
+          "size": 4,
+          "access": 20
+        },
+        {
+          "pc": "0x40228",
+          "address": "0x40004004",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "recent": [
+        "0x40196",
+        "0x40198",
+        "0x4019e",
+        "0x401a2",
+        "0x401a6",
+        "0x401aa",
+        "0x401ae",
+        "0x401b2",
+        "0x40218",
+        "0x4021a",
+        "0x40220",
+        "0x40222",
+        "0x40224",
+        "0x40226",
+        "0x40228",
+        "0x4022a"
+      ],
+      "inspected_pointer": "0x6a984",
+      "pointer_value": "0x0",
+      "startup_complete": false
+    }
+  ],
+  "limits": [
+    "Vector-derived base; code/data overlap and scatter placement remain under investigation.",
+    "RAM defaults to zero. No controller or interrupt responses are injected.",
+    "Inspected pointer for 037 is a provisional comparison address, not a verified controller pointer."
+  ]
+}

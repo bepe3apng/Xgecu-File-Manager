@@ -1,0 +1,322 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "0a7049273532f9dbd4a408473ca135a4dd8798850d58a4fd5365253c13ba98bc",
+  "parent_script_sha256": "26e7a233988c7708320ad59e2cd385eb6f18a72f8697d911cc783f15ce72dee5",
+  "setup_sha256": "ffa4ea480bb0424f03e485c50ae18119f13bf8a23245e2ee25ef2339a6c612d8",
+  "transform": {
+    "instructions": [
+      [
+        "bfc",
+        "r0, #0, #0x11"
+      ],
+      [
+        "orr",
+        "r0, r0, #0x20000000"
+      ],
+      [
+        "bfi",
+        "r0, r2, #0x11, #0xc"
+      ],
+      [
+        "bic",
+        "r0, r0, #0xc0000000"
+      ]
+    ],
+    "remaining_input_mask": 0,
+    "result": "0x303c0000",
+    "native_cases": [
+      {
+        "input": "0x0",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0xffffffff",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0xa5a5a5a5",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x1",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x2",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x4",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x8",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x10",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x20",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x40",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x80",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x100",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x200",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x400",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x800",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x1000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x2000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x4000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x8000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x10000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x20000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x40000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x80000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x100000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x200000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x400000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x800000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x1000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x2000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x4000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x8000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x10000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x20000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x40000000",
+        "result": "0x303c0000"
+      },
+      {
+        "input": "0x80000000",
+        "result": "0x303c0000"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "fill": "0x0",
+      "instructions": 84196,
+      "verified_words": 2078,
+      "scratch_sha256": "cf77134f364ca725d776d6956d9a1fbda94cf9eb3a4d2fc123fd777a2622a187",
+      "stop_pc": "0x51a5a",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51a5a",
+          "address": "0xe000e184",
+          "instruction": "ldr.w",
+          "operands": "r1, [r2, #0x184]"
+        }
+      ],
+      "reached": [
+        "0x5ac26",
+        "0x45130"
+      ],
+      "error": null,
+      "tail": [
+        "0x4a04e",
+        "0x49c84",
+        "0x49c86",
+        "0x4996a",
+        "0x449a6",
+        "0x449aa",
+        "0x449ac",
+        "0x449ae",
+        "0x4b712",
+        "0x4b714",
+        "0x4b716",
+        "0x4b718",
+        "0x4b71a",
+        "0x4b71c",
+        "0x4b71e",
+        "0x4b720",
+        "0x52a70",
+        "0x52a74",
+        "0x52a76",
+        "0x52a78",
+        "0x52a7a",
+        "0x51a54",
+        "0x51a58",
+        "0x51a5a"
+      ]
+    },
+    {
+      "fill": "0xff",
+      "instructions": 84196,
+      "verified_words": 2078,
+      "scratch_sha256": "cf77134f364ca725d776d6956d9a1fbda94cf9eb3a4d2fc123fd777a2622a187",
+      "stop_pc": "0x51a5a",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51a5a",
+          "address": "0xe000e184",
+          "instruction": "ldr.w",
+          "operands": "r1, [r2, #0x184]"
+        }
+      ],
+      "reached": [
+        "0x5ac26",
+        "0x45130"
+      ],
+      "error": null,
+      "tail": [
+        "0x4a04e",
+        "0x49c84",
+        "0x49c86",
+        "0x4996a",
+        "0x449a6",
+        "0x449aa",
+        "0x449ac",
+        "0x449ae",
+        "0x4b712",
+        "0x4b714",
+        "0x4b716",
+        "0x4b718",
+        "0x4b71a",
+        "0x4b71c",
+        "0x4b71e",
+        "0x4b720",
+        "0x52a70",
+        "0x52a74",
+        "0x52a76",
+        "0x52a78",
+        "0x52a7a",
+        "0x51a54",
+        "0x51a58",
+        "0x51a5a"
+      ]
+    },
+    {
+      "fill": "0xa5",
+      "instructions": 84196,
+      "verified_words": 2078,
+      "scratch_sha256": "cf77134f364ca725d776d6956d9a1fbda94cf9eb3a4d2fc123fd777a2622a187",
+      "stop_pc": "0x51a5a",
+      "events": [
+        {
+          "kind": "unsupplied_read_stopped_before_instruction",
+          "pc": "0x51a5a",
+          "address": "0xe000e184",
+          "instruction": "ldr.w",
+          "operands": "r1, [r2, #0x184]"
+        }
+      ],
+      "reached": [
+        "0x5ac26",
+        "0x45130"
+      ],
+      "error": null,
+      "tail": [
+        "0x4a04e",
+        "0x49c84",
+        "0x49c86",
+        "0x4996a",
+        "0x449a6",
+        "0x449aa",
+        "0x449ac",
+        "0x449ae",
+        "0x4b712",
+        "0x4b714",
+        "0x4b716",
+        "0x4b718",
+        "0x4b71a",
+        "0x4b71c",
+        "0x4b71e",
+        "0x4b720",
+        "0x52a70",
+        "0x52a74",
+        "0x52a76",
+        "0x52a78",
+        "0x52a7a",
+        "0x51a54",
+        "0x51a58",
+        "0x51a5a"
+      ]
+    }
+  ],
+  "limitations": [
+    "Diagnostic fallback entry after scatter with explicitly staged main/part2 and separately executed native initializers; production geometry and record remain absent.",
+    "Synthetic scratch fills are sensitivity controls. Restricted read exception applies only at PC0x5c3ca to allocator scratch range; every resulting native store is checked.",
+    "Input-bit independence is proved for this four-instruction transform with r2=0x81e and confirmed at all loop iterations; it supplies no device status.",
+    "Other external reads retain strict guard; no IRQ, helper success, controller completion, persistent write or cold-read is supplied."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "images": 11,
+    "routes_verified_offline": 1,
+    "counter_cases": 3,
+    "hardware_operations": false
+  },
+  "files": [
+    {
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "payload_sha256": "d07fad9607e8592153fe14695074b85893ad46e0ce4ee30b9905304af59ac0a3",
+      "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xa8ca', '0xc17a')"
+    },
+    {
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "payload_sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xa8ca', '0xc17a')"
+    },
+    {
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "payload_sha256": "9003da78cedb5eb708703ddbd07403f1b7d5b9dade8d2006eb2f48a43b963b7e",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xe18e', '0xc186')"
+    },
+    {
+      "label": "KMDD60018M-B320_REV0.bin",
+      "payload_sha256": "6be893382de706b5e11068ce0f1ded022c7cc118298bc070dae6ade0d8414c48",
+      "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+      "blocked": "AssertionError: ('single wrapper count', 0)"
+    },
+    {
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "payload_sha256": "3524608b8430e4cfa52ff8a15b5af88ff137e4350ab7c4cc3738cfd7f887406f",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "native_reset": {
+        "command": "0x0fac0051",
+        "dispatch": "0x30882",
+        "calls": [
+          "0xb108",
+          "0x2e52"
+        ],
+        "wrapper_file": "0x2e52",
+        "wrapper_runtime": null,
+        "context_pointer": "0x6730c",
+        "storage_entry_numeric": "0x6f9e",
+        "wrapper_bytes": "f94800210068416204f0a0b8",
+        "cases": [
+          {
+            "before": 1,
+            "after": 0,
+            "neighbor_bytes_preserved": true
+          },
+          {
+            "before": 37,
+            "after": 0,
+            "neighbor_bytes_preserved": true
+          },
+          {
+            "before": 4294967295,
+            "after": 0,
+            "neighbor_bytes_preserved": true
+          }
+        ],
+        "mapping": "direct numeric target in file coordinates",
+        "storage_listing": [
+          "0x6f9e 10b5 push {r4, lr}",
+          "0x6fa0 1e4c ldr r4, [pc, #0x78]",
+          "0x6fa2 0121 movs r1, #1",
+          "0x6fa4 0020 movs r0, #0",
+          "0x6fa6 fff72bf9 bl #0x6200",
+          "0x6faa 1d48 ldr r0, [pc, #0x74]",
+          "0x6fac 0021 movs r1, #0",
+          "0x6fae 04f58054 add.w r4, r4, #0x1000",
+          "0x6fb2 c0f81c14 str.w r1, [r0, #0x41c]",
+          "0x6fb6 c4f8c413 str.w r1, [r4, #0x3c4]",
+          "0x6fba 03f0f0fe bl #0xad9e",
+          "0x6fbe 0446 mov r4, r0",
+          "0x6fc0 fdf77cfb bl #0x46bc",
+          "0x6fc4 0022 movs r2, #0",
+          "0x6fc6 2346 mov r3, r4",
+          "0x6fc8 1146 mov r1, r2",
+          "0x6fca 0720 movs r0, #7",
+          "0x6fcc fdf7d1ff bl #0x4f72",
+          "0x6fd0 bde81040 pop.w {r4, lr}",
+          "0x6fd4 03f0d5b8 b.w #0xa182",
+          "0x6fd8 70b5 push {r4, r5, r6, lr}",
+          "0x6fda 124c ldr r4, [pc, #0x48]",
+          "0x6fdc 0f4d ldr r5, [pc, #0x3c]"
+        ],
+        "hardware_verified": false,
+        "persistence_verified": false,
+        "storage_backend_executed": false
+      }
+    },
+    {
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "payload_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "blocked": "KeyError: 'rpmb_ram_evidence'"
+    },
+    {
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "payload_sha256": "5a707728fa201703c217010fa9d71e2a79a148685b5809ed5a50118a090690c9",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xe192', '0xc18a')"
+    },
+    {
+      "label": "KMQ310006A-B419_Q316AB_VNC0_BABAK_NURI_F2E15A33.bin",
+      "payload_sha256": "eb01aeb88b9c9524a99072c4dbc17921c0e824c6ce64b908d8cfb7e2ba0bb0ad",
+      "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xab42', '0xc202')"
+    },
+    {
+      "label": "KMQ310013M-B419_Q313MB_VNC0_R1_02_BABAK_NURI_CF3534BD.bin",
+      "payload_sha256": "0d19d9308afe5e74ca1030744c515c74865fa914407c6e82486f7df6e01db42d",
+      "source_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xe272', '0xc232')"
+    },
+    {
+      "label": "KMQN10006M-B318_QN16MB_VNC0_BABAK_NURI_DED6C84B.bin",
+      "payload_sha256": "8812a1c6b2964cb83fabf0b0e0f854b4d0168228716b7b30f39dda49018b5e0f",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xe346', '0xc206')"
+    },
+    {
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "payload_sha256": "f5e731e1d1d49d681675f9959de5205b04dcedf0eb401126d2bd152f44089da9",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "blocked": "AssertionError: ('unresolved wrapper linkage', '0xe18e', '0xc186')"
+    }
+  ],
+  "limits": [
+    "Dispatcher helpers are substituted: the first writes zero state; other calls are skipped.",
+    "Wrapper executes original instructions only until storage entry in file coordinates.",
+    "Vendor entry preconditions, complete runtime map, storage and recovery remain unverified.",
+    "This report does not authorize treating a RAM reset as a persistent reset."
+  ]
+}

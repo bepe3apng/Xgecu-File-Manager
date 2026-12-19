@@ -1,0 +1,817 @@
+{
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "payload_sha256": "d07fad9607e8592153fe14695074b85893ad46e0ce4ee30b9905304af59ac0a3",
+  "coordinate_basis": "sector payload file offsets; not runtime addresses",
+  "patches": [
+    {
+      "offset": "0xc6a2",
+      "old": "1ad0",
+      "new": "00bf",
+      "before": [
+        "0xc6a2 1ad0 beq #0xc6da"
+      ],
+      "after": [
+        "0x0 00bf nop "
+      ]
+    },
+    {
+      "offset": "0xc62c",
+      "old": "df4f",
+      "new": "0027",
+      "before": [
+        "0xc62c df4f ldr r7, [pc, #0x37c]"
+      ],
+      "after": [
+        "0x0 0027 movs r7, #0"
+      ]
+    },
+    {
+      "offset": "0xc630",
+      "old": "53f82100",
+      "new": "00205062",
+      "before": [
+        "0xc630 53f82100 ldr.w r0, [r3, r1, lsl #2]"
+      ],
+      "after": [
+        "0x0 0020 movs r0, #0",
+        "0x2 5062 str r0, [r2, #0x24]"
+      ]
+    },
+    {
+      "offset": "0xc640",
+      "old": "0120",
+      "new": "0020",
+      "before": [
+        "0xc640 0120 movs r0, #1"
+      ],
+      "after": [
+        "0x0 0020 movs r0, #0"
+      ]
+    },
+    {
+      "offset": "0xc6d6",
+      "old": "706a",
+      "new": "0020",
+      "purpose": "substitute zero only for internal counter check; preserve shared rejection assignment and request validation"
+    }
+  ],
+  "validation": {
+    "original": [
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      }
+    ],
+    "key_clear_zero_only": [
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": null,
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      }
+    ],
+    "nonzero": [
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 0,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 1,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 37,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 0,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 0,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 1,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 37,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": null,
+        "accepted": true
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f4",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1f8",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fa",
+        "accepted": false
+      },
+      {
+        "key_present": 1,
+        "counter": 4294967295,
+        "bad_request_field": "0x1fc",
+        "accepted": false
+      }
+    ]
+  },
+  "handler_cases": [
+    {
+      "initial_counter": 1,
+      "bank": 0,
+      "zeroed_bytes": 40,
+      "neighbor_and_request_preserved": true,
+      "stopped_before_save": true
+    },
+    {
+      "initial_counter": 37,
+      "bank": 0,
+      "zeroed_bytes": 40,
+      "neighbor_and_request_preserved": true,
+      "stopped_before_save": true
+    },
+    {
+      "initial_counter": 4294967295,
+      "bank": 0,
+      "zeroed_bytes": 40,
+      "neighbor_and_request_preserved": true,
+      "stopped_before_save": true
+    }
+  ],
+  "save_call_preserved": true,
+  "storage_backend_executed": false,
+  "checksum_key_offset": 16,
+  "checksum_patch": {
+    "offset": "0x3effc",
+    "old": "f4b17e9f",
+    "new": "b9b01a84"
+  }
+}

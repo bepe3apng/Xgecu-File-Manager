@@ -1,0 +1,88 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "4e2dfdf9043b859bfa9b44f1813841feffe03aa8f1512debe9a2325911a0319f",
+  "setup_sha256": "9a923f217f8a74f77de5ebcb6bcb0c8b281e90eeacaecd1625589c81ec545e23",
+  "static_startup_call": {
+    "pc": "0x41328",
+    "target": "0x5aa4e",
+    "source_part": 0,
+    "bytes": "19f091fb"
+  },
+  "cases": [
+    {
+      "initial_r0": "0x0",
+      "trace": [
+        "0x5aa4e",
+        "0x5aa52",
+        "0x5aa54",
+        "0x5aa56",
+        "0x5aa58",
+        "0x5aa5c",
+        "0x5aa5e",
+        "0x5aa62",
+        "0x5aa64",
+        "0x5aa68",
+        "0x5aa6a",
+        "0x5aa6e",
+        "0x5aa72",
+        "0x5aa74",
+        "0x5aa78",
+        "0x5aa7c",
+        "0x5aa80",
+        "0x5aa84"
+      ],
+      "fields": {
+        "0x8": "0x0",
+        "0xc": "0x60000",
+        "0x10": "0x62400",
+        "0x14": "0x63800"
+      },
+      "metadata_flags_halfword": "0x0",
+      "stop_pc": "0x5aa84"
+    },
+    {
+      "initial_r0": "0xdeadbeef",
+      "trace": [
+        "0x5aa4e",
+        "0x5aa52",
+        "0x5aa54",
+        "0x5aa56",
+        "0x5aa58",
+        "0x5aa5c",
+        "0x5aa5e",
+        "0x5aa62",
+        "0x5aa64",
+        "0x5aa68",
+        "0x5aa6a",
+        "0x5aa6e",
+        "0x5aa72",
+        "0x5aa74",
+        "0x5aa78",
+        "0x5aa7c",
+        "0x5aa80",
+        "0x5aa84"
+      ],
+      "fields": {
+        "0x8": "0x0",
+        "0xc": "0x60000",
+        "0x10": "0x62400",
+        "0x14": "0x63800"
+      },
+      "metadata_flags_halfword": "0x0",
+      "stop_pc": "0x5aa84"
+    }
+  ],
+  "findings": [
+    "Part2 initializer binds BOOT/save buffers in metadata at 0x67568 without supplied metadata or helper arguments.",
+    "Native pointer offsets are +0x0c,+0x10,+0x14; +8 is not the BOOT buffer pointer.",
+    "Startup has an original direct call at 0x41328 to this initializer."
+  ],
+  "limitations": [
+    "Original parts explicitly staged; entry is diagnostic at 0x5aa4e, not continuous reset.",
+    "Stops before BL 0x5dd12 at 0x5aa84. Remaining initialization, geometry, startup MMIO and overlay loading unresolved.",
+    "Pointer binding initializes no storage bytes and proves no read, write, completion or persistence."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

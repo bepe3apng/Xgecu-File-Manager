@@ -1,0 +1,188 @@
+{
+  "id": "069",
+  "label": "KMN5W000ZM-B207.bin",
+  "file": "originals/069_KMN5W000ZM-B207.bin",
+  "bytes": 143392,
+  "sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a",
+  "payload_sha256": "64882d71ef4e9c03ddb892a2ff153d0ac8854f5a46d01655f4310edc0ceb46cb",
+  "comparison_payload_bytes": 143360,
+  "tail_bytes": 32,
+  "format_marker": "VMX0",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KMN5W000ZM-B207.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMN5W000ZM-B207.bin",
+      "source_sha256": "5caf2be368ba58e0067733116d7ceefc1315c4b1591ce6b370fbd56c1f55d91a"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KMN5W000ZM-B207.bin",
+    "payload_sha256": "64882d71ef4e9c03ddb892a2ff153d0ac8854f5a46d01655f4310edc0ceb46cb",
+    "constants": {
+      "vendor62": [
+        "0x20f64"
+      ],
+      "cid_unlock": [
+        "0x20ab4"
+      ]
+    },
+    "literal_references": [
+      {
+        "kind": "cid_unlock",
+        "literal": "0x20ab4",
+        "xref": "0x206ba",
+        "listing": [
+          "0x206aa 01d0 beq #0x206b0",
+          "0x206ac 0020 movs r0, #0",
+          "0x206ae 70bd pop {r4, r5, r6, pc}",
+          "0x206b0 521c adds r2, r2, #1",
+          "0x206b2 8a42 cmp r2, r1",
+          "0x206b4 f5d3 blo #0x206a2",
+          "0x206b6 70bd pop {r4, r5, r6, pc}",
+          "0x206b8 2de9fe4f push.w {r1, r2, r3, r4, r5, r6, r7, r8, sb, sl, fp, lr}",
+          "0x206bc e44d ldr r5, [pc, #0x390]",
+          "0x206be 4ff00009 mov.w sb, #0",
+          "0x206c2 0126 movs r6, #1",
+          "0x206c4 2c68 ldr r4, [r5]",
+          "0x206c6 b346 mov fp, r6",
+          "0x206c8 cdf80090 str.w sb, [sp]",
+          "0x206cc cdf80490 str.w sb, [sp, #4]",
+          "0x206d0 cdf80890 str.w sb, [sp, #8]",
+          "0x206d4 fef740f9 bl #0x1e958",
+          "0x206d8 01a8 add r0, sp, #4",
+          "0x206da fef72df8 bl #0x1e738",
+          "0x206de 0198 ldr r0, [sp, #4]",
+          "0x206e0 10f4e07f tst.w r0, #0x1c0",
+          "0x206e4 16d0 beq #0x20714",
+          "0x206e6 db48 ldr r0, [pc, #0x36c]",
+          "0x206e8 0068 ldr r0, [r0]"
+        ]
+      },
+      {
+        "kind": "cid_unlock",
+        "literal": "0x20ab4",
+        "xref": "0x209d2",
+        "listing": [
+          "0x209c2 0007 lsls r0, r0, #0x1c",
+          "0x209c4 38d4 bmi #0x20a38",
+          "0x209c6 3a48 ldr r0, [pc, #0xe8]",
+          "0x209c8 224a ldr r2, [pc, #0x88]",
+          "0x209ca 291a subs r1, r5, r0",
+          "0x209cc 8542 cmp r5, r0",
+          "0x209ce 3cd0 beq #0x20a4a",
+          "0x209d0 76dc bgt #0x20ac0",
+          "0x209d2 3848 ldr r0, [pc, #0xe0]",
+          "0x209d4 a5eb0001 sub.w r1, r5, r0",
+          "0x209d8 8542 cmp r5, r0",
+          "0x209da 72d0 beq #0x20ac2",
+          "0x209dc 72dc bgt #0x20ac4",
+          "0x209de 3649 ldr r1, [pc, #0xd8]",
+          "0x209e0 a5eb0100 sub.w r0, r5, r1",
+          "0x209e4 8d42 cmp r5, r1",
+          "0x209e6 0ad0 beq #0x209fe",
+          "0x209e8 7edc bgt #0x20ae8",
+          "0x209ea 10f5e06f cmn.w r0, #0x700",
+          "0x209ee 06d0 beq #0x209fe",
+          "0x209f0 72dc bgt #0x20ad8",
+          "0x209f2 10f5f86f cmn.w r0, #0x7c0",
+          "0x209f6 02d0 beq #0x209fe",
+          "0x209f8 10f5f06f cmn.w r0, #0x780",
+          "0x209fc 73d1 bne #0x20ae6",
+          "0x209fe 61e1 b #0x20cc4"
+        ]
+      },
+      {
+        "kind": "vendor62",
+        "literal": "0x20f64",
+        "xref": "0x20d38",
+        "listing": [
+          "0x20d28 17fe6846 cdp2 p6, #1, c4, c7, c8, #3",
+          "0x20d2c fdf704fd bl #0x1e738",
+          "0x20d30 0099 ldr r1, [sp]",
+          "0x20d32 11f4c07f tst.w r1, #0x180",
+          "0x20d36 09d0 beq #0x20d4c",
+          "0x20d38 8a49 ldr r1, [pc, #0x228]",
+          "0x20d3a 6868 ldr r0, [r5, #4]",
+          "0x20d3c 8a4d ldr r5, [pc, #0x228]",
+          "0x20d3e 4ff6ff76 movw r6, #0xffff",
+          "0x20d42 8842 cmp r0, r1",
+          "0x20d44 23d1 bne #0x20d8e",
+          "0x20d46 a868 ldr r0, [r5, #8]",
+          "0x20d48 20b1 cbz r0, #0x20d54",
+          "0x20d4a 1ce0 b #0x20d86",
+          "0x20d4c 0c20 movs r0, #0xc",
+          "0x20d4e f0f73afc bl #0x115c6",
+          "0x20d52 f8bd pop {r3, r4, r5, r6, r7, pc}",
+          "0x20d54 8548 ldr r0, [pc, #0x214]",
+          "0x20d56 0168 ldr r1, [r0]",
+          "0x20d58 4168 ldr r1, [r0, #4]",
+          "0x20d5a 8268 ldr r2, [r0, #8]",
+          "0x20d5c c268 ldr r2, [r0, #0xc]",
+          "0x20d5e 2160 str r1, [r4]",
+          "0x20d60 406a ldr r0, [r0, #0x24]",
+          "0x20d62 834f ldr r7, [pc, #0x20c]",
+          "0x20d64 a060 str r0, [r4, #8]",
+          "0x20d66 3869 ldr r0, [r7, #0x10]"
+        ],
+        "state_validation": [
+          {
+            "state": "0x0",
+            "next": "0x20d4c"
+          },
+          {
+            "state": "0x80",
+            "next": "0x20d38"
+          },
+          {
+            "state": "0x100",
+            "next": "0x20d38"
+          },
+          {
+            "state": "0x180",
+            "next": "0x20d38"
+          },
+          {
+            "state": "0x400",
+            "next": "0x20d4c"
+          }
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

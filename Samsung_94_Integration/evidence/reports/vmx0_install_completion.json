@@ -1,0 +1,283 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "cases": [
+    {
+      "fail_at": null,
+      "status": 1,
+      "storage_steps": 15,
+      "save_selectors": [
+        6
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 0,
+      "status": 3,
+      "storage_steps": 1,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 1,
+      "status": 3,
+      "storage_steps": 2,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 2,
+      "status": 3,
+      "storage_steps": 3,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 3,
+      "status": 3,
+      "storage_steps": 4,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 4,
+      "status": 3,
+      "storage_steps": 5,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 5,
+      "status": 3,
+      "storage_steps": 6,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 6,
+      "status": 3,
+      "storage_steps": 7,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 7,
+      "status": 3,
+      "storage_steps": 8,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 8,
+      "status": 3,
+      "storage_steps": 9,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 9,
+      "status": 3,
+      "storage_steps": 10,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 10,
+      "status": 3,
+      "storage_steps": 11,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 11,
+      "status": 3,
+      "storage_steps": 12,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 12,
+      "status": 3,
+      "storage_steps": 13,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 13,
+      "status": 3,
+      "storage_steps": 14,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    },
+    {
+      "fail_at": 14,
+      "status": 3,
+      "storage_steps": 15,
+      "save_selectors": [
+        2
+      ],
+      "reached_epilogue": true,
+      "substitutions": [
+        "0x5afa8",
+        "0x409da",
+        "0x4c152",
+        "0x5b010",
+        "0x411a0",
+        "0x4b6a8"
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "limitations": [
+    "Starts after validator with synthetic stack, geometry and metadata.",
+    "Install storage helpers return injected outcomes; NAND submit is completed synthetically.",
+    "Original status setter, save backend and completion waiter execute.",
+    "Cleanup MMIO/response helpers are substituted, including 0x411a0.",
+    "Stops at epilogue 0x4444e; no physical restart, installed firmware boot or original restore is proven."
+  ]
+}

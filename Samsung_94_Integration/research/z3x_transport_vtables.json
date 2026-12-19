@@ -1,0 +1,224 @@
+{
+  "source_sections": [
+    {
+      "section": ".text",
+      "va": "0x401000",
+      "size": 29416432,
+      "readable": 29416432,
+      "sha256": "dc3070591711f4786ff4d17191dea23ed7fed782632bcacec7f02437b128a51b"
+    },
+    {
+      "section": ".data",
+      "va": "0x2029000",
+      "size": 1654672,
+      "readable": 1654672,
+      "sha256": "690cc66cabcf07d347a38680a24695dc741378ee0e522bbacf7c0b8c225fdae3"
+    },
+    {
+      "section": ".rdata",
+      "va": "0x21c3000",
+      "size": 15438084,
+      "readable": 15438084,
+      "sha256": "7f89803e23c283a7da264ab18af3712d2cef73f4aadcbdf4ae6d5059382dada9"
+    },
+    {
+      "section": ".idata",
+      "va": "0x3161000",
+      "size": 30708,
+      "readable": 30708,
+      "sha256": "99b3b7cdd369ae3060633afb2f358c421b20174a6236fe43c0048e65dee89359"
+    }
+  ],
+  "script_sha256": "d8c296b28f44f47eb99fcc140ed385288c163da76f5b6047d74c28df4a347aaf",
+  "classes": [
+    {
+      "name": "11FastMMCCore",
+      "name_va": "0x2fd45b4",
+      "typeinfo_candidates": [
+        {
+          "address": "0x2fcaed4",
+          "section": ".rdata",
+          "vtables": [
+            {
+              "vptr": "0x2ff9550",
+              "section": ".rdata",
+              "methods": {
+                "0x0": "0x7db1dc",
+                "0x4": "0x7db220",
+                "0x8": "0x7e2276",
+                "0xc": "0x7db24a",
+                "0x10": "0x7db28c",
+                "0x14": "0x7db2c6",
+                "0x18": "0x7de53e",
+                "0x1c": "0x7de576",
+                "0x20": "0x7df63e",
+                "0x24": "0x7de472",
+                "0x28": "0x7db682",
+                "0x2c": "0x7dda1e",
+                "0x30": "0x7dda5a",
+                "0x34": "0x7de5ae",
+                "0x38": "0x7df518",
+                "0x3c": "0x7df5ec",
+                "0x40": "0x7de2e2",
+                "0x44": "0x7db418",
+                "0x48": "0x0",
+                "0x4c": "0x2fcaf18",
+                "0x50": "0x1c8601c",
+                "0x54": "0x1c85ff0",
+                "0x58": "0x1c85eac",
+                "0x5c": "0x1de9b6c"
+              },
+              "text_operand_occurrences": [
+                "0x7daba4",
+                "0x7db1e6"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "21FastMMCCore_LegacyLPC",
+      "name_va": "0x2fdd4d0",
+      "typeinfo_candidates": [
+        {
+          "address": "0x2fcf27c",
+          "section": ".rdata",
+          "vtables": [
+            {
+              "vptr": "0x3042998",
+              "section": ".rdata",
+              "methods": {
+                "0x0": "0x1d0ecf8",
+                "0x4": "0x1d0eccc",
+                "0x8": "0x7e2276",
+                "0xc": "0x7e8432",
+                "0x10": "0x7e84ec",
+                "0x14": "0x7db2c6",
+                "0x18": "0x7e86fe",
+                "0x1c": "0x7e8760",
+                "0x20": "0x7e8518",
+                "0x24": "0x7de472",
+                "0x28": "0x7db682",
+                "0x2c": "0x7e8ea6",
+                "0x30": "0x7dda5a",
+                "0x34": "0x7de5ae",
+                "0x38": "0x7df518",
+                "0x3c": "0x7df5ec",
+                "0x40": "0x7de2e2",
+                "0x44": "0x7e87f8",
+                "0x48": "0x0",
+                "0x4c": "0x2fcf288",
+                "0x50": "0x1d0ed48",
+                "0x54": "0x1d0ed1c",
+                "0x58": "0x7e2276",
+                "0x5c": "0x7ec208"
+              },
+              "text_operand_occurrences": [
+                "0x7e83c8",
+                "0x1d0ed02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "21FastMMCCore_WinUSBSMI",
+      "name_va": "0x2fdd4e8",
+      "typeinfo_candidates": [
+        {
+          "address": "0x2fcf288",
+          "section": ".rdata",
+          "vtables": [
+            {
+              "vptr": "0x30429e8",
+              "section": ".rdata",
+              "methods": {
+                "0x0": "0x1d0ed48",
+                "0x4": "0x1d0ed1c",
+                "0x8": "0x7e2276",
+                "0xc": "0x7ec208",
+                "0x10": "0x7ec39e",
+                "0x14": "0x7db2c6",
+                "0x18": "0x7ec816",
+                "0x1c": "0x7ec848",
+                "0x20": "0x7ec682",
+                "0x24": "0x7de472",
+                "0x28": "0x7db682",
+                "0x2c": "0x7ecc06",
+                "0x30": "0x7dda5a",
+                "0x34": "0x7de5ae",
+                "0x38": "0x7df518",
+                "0x3c": "0x7df5ec",
+                "0x40": "0x7de2e2",
+                "0x44": "0x7ec3f0",
+                "0x48": "0x0",
+                "0x4c": "0x2fcf29c",
+                "0x50": "0x1d0ede0",
+                "0x54": "0x1d0edb0",
+                "0x58": "0x1476310",
+                "0x5c": "0x13b2b60"
+              },
+              "text_operand_occurrences": [
+                "0x7ec158",
+                "0x1d0ed52"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "23FastMMCCore_CyUSBArtix7",
+      "name_va": "0x2fde818",
+      "typeinfo_candidates": [
+        {
+          "address": "0x2fcfa50",
+          "section": ".rdata",
+          "vtables": [
+            {
+              "vptr": "0x304a87c",
+              "section": ".rdata",
+              "methods": {
+                "0x0": "0x7e362c",
+                "0x4": "0x7e367e",
+                "0x8": "0x7e2276",
+                "0xc": "0x7e36a8",
+                "0x10": "0x7e3808",
+                "0x14": "0x7db2c6",
+                "0x18": "0x7e5174",
+                "0x1c": "0x7e51bc",
+                "0x20": "0x7e3e42",
+                "0x24": "0x7e3dd8",
+                "0x28": "0x7e54ce",
+                "0x2c": "0x7e72fe",
+                "0x30": "0x7e5210",
+                "0x34": "0x7e4306",
+                "0x38": "0x7df518",
+                "0x3c": "0x7e5122",
+                "0x40": "0x7e575c",
+                "0x44": "0x7e385a",
+                "0x48": "0x0",
+                "0x4c": "0x2fcfa5c",
+                "0x50": "0xc53ee0",
+                "0x54": "0xc53f02",
+                "0x58": "0x10612a0",
+                "0x5c": "0x13b2b60"
+              },
+              "text_operand_occurrences": [
+                "0x7e350c",
+                "0x7e3636"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "RTTI layout, zero offset-to-top and executable pointer checks identify candidate primary vtables. Runtime object selection and constructor reachability require code verification."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

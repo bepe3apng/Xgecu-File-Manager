@@ -10,7 +10,7 @@ from PyInstaller.utils.win32.versioninfo import (
     VarFileInfo, VarStruct, VSVersionInfo,
 )
 
-release = '2.1.53'
+release = '2.2.0'
 release_tuple = (*map(int, release.split('.')), 0)
 version_info = VSVersionInfo(
     ffi=FixedFileInfo(filevers=release_tuple, prodvers=release_tuple, fileType=1),

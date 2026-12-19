@@ -1,0 +1,18 @@
+{
+  "id": "044",
+  "label": "KMDD60018M-B320_REV0.bin",
+  "sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "format_marker": "unresolved",
+  "bytes": 260112,
+  "header": "bebabeba00000000000000000200000056435430000075002007070000000100",
+  "entropy_first64k": 6.238,
+  "entropy_payload": 5.9933,
+  "literal_occurrences": [],
+  "literal_load_candidates": [],
+  "rpmb_handler": "0x35a5c",
+  "rpmb_save_call": "0x35a96",
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

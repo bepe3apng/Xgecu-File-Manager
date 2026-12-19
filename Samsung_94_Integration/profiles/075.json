@@ -1,0 +1,87 @@
+{
+  "id": "075",
+  "label": "KMQ820013M-B419_16GB@BGA221.bin",
+  "file": "originals/075_KMQ820013M-B419_16GB@BGA221.bin",
+  "bytes": 258064,
+  "sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9",
+  "payload_sha256": "6212c4df54e3da39129e599ffc7a1d623da3bcb7efa012c6f6524e5bdee57aa6",
+  "comparison_payload_bytes": 258048,
+  "tail_bytes": 16,
+  "format_marker": "VPX0",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KMQ820013M-B419_16GB@BGA221.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "f064b9e043944036e02ffee441df2aa5af4a520788f8e6664ac67e9e7b9949d9"
+    },
+    {
+      "name": "KMR820001M-B60916GB+LPDDR316Gb@BGA221.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "8217d3af3b2e27309d44f8598c6ef7a73d05c87c59ab4f44dadc171233195fd8"
+    },
+    {
+      "name": "KMF820012M-B305.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "5273a60cf3eecaf4583a0d0c7690e14269a9d1ffee6b092deb4966843818a527"
+    },
+    {
+      "name": "KMQ820013M-B419_B1009DAE.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "adc973155f8afbd8f70882dd3738854057501974b62d787e2b8d807be13616cc"
+    },
+    {
+      "name": "KMR820001M-B609_B1009DAE.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/KMQ820013M-B419_16GB@BGA221.bin",
+      "source_sha256": "1a357c5d46f12917a2790448a2e8a2f43564693b0365c7bc881b7e8833b15863"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KMQ820013M-B419_16GB@BGA221.bin",
+    "payload_sha256": "6212c4df54e3da39129e599ffc7a1d623da3bcb7efa012c6f6524e5bdee57aa6",
+    "constants": {
+      "vendor62": [],
+      "cid_unlock": []
+    },
+    "literal_references": [],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

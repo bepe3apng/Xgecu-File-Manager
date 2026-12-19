@@ -1,0 +1,450 @@
+{
+  "id": "049",
+  "source_file": "originals/049_KMFN10012M-B2148GB@BGA221_0x6.bin",
+  "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+  "normalized_sha256": "814e26937c37dd4b42794de5d6975683b2cace85f283484050c3f365d74611ba",
+  "format": "raw_512_plus_16_per_page",
+  "patches": [
+    {
+      "offset": "0x337a",
+      "source_file_offset": "0x350a",
+      "old": "1ad0",
+      "new": "00bf"
+    },
+    {
+      "offset": "0x3304",
+      "source_file_offset": "0x3494",
+      "old": "df4f",
+      "new": "0027"
+    },
+    {
+      "offset": "0x3308",
+      "source_file_offset": "0x3498",
+      "old": "53f82100",
+      "new": "00205062"
+    },
+    {
+      "offset": "0x3318",
+      "source_file_offset": "0x34a8",
+      "old": "0120",
+      "new": "0020"
+    },
+    {
+      "offset": "0x33ae",
+      "source_file_offset": "0x353e",
+      "old": "706a",
+      "new": "0020"
+    }
+  ],
+  "checksum_patch": null,
+  "save_call": {
+    "offset": "0x331c",
+    "bytes": "01f072f9",
+    "unchanged": true
+  },
+  "tests": [
+    {
+      "test": "handler_before_save",
+      "mode": "original",
+      "counter": 0,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "original",
+      "counter": 1,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "original",
+      "counter": 37,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "original",
+      "counter": 4294967295,
+      "pass_": true
+    },
+    {
+      "test": "key_gate",
+      "mode": "original",
+      "key_present": 0,
+      "pass_": true
+    },
+    {
+      "test": "key_gate",
+      "mode": "original",
+      "key_present": 1,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 0,
+      "bad_field": null,
+      "accepted": true,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 0,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 0,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 0,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 0,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 1,
+      "bad_field": null,
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 1,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 1,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 1,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 1,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 37,
+      "bad_field": null,
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 37,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 37,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 37,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 37,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 4294967295,
+      "bad_field": null,
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 4294967295,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 4294967295,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 4294967295,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "original",
+      "counter": 4294967295,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "patched",
+      "counter": 0,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "patched",
+      "counter": 1,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "patched",
+      "counter": 37,
+      "pass_": true
+    },
+    {
+      "test": "handler_before_save",
+      "mode": "patched",
+      "counter": 4294967295,
+      "pass_": true
+    },
+    {
+      "test": "key_gate",
+      "mode": "patched",
+      "key_present": 0,
+      "pass_": true
+    },
+    {
+      "test": "key_gate",
+      "mode": "patched",
+      "key_present": 1,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 0,
+      "bad_field": null,
+      "accepted": true,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 0,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 0,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 0,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 0,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 1,
+      "bad_field": null,
+      "accepted": true,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 1,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 1,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 1,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 1,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 37,
+      "bad_field": null,
+      "accepted": true,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 37,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 37,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 37,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 37,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 4294967295,
+      "bad_field": null,
+      "accepted": true,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 4294967295,
+      "bad_field": "0x1f4",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 4294967295,
+      "bad_field": "0x1f8",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 4294967295,
+      "bad_field": "0x1fa",
+      "accepted": false,
+      "pass_": true
+    },
+    {
+      "test": "fields_and_counter_after_helpers",
+      "mode": "patched",
+      "counter": 4294967295,
+      "bad_field": "0x1fc",
+      "accepted": false,
+      "pass_": true
+    }
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false,
+  "load_protocol_verified": false,
+  "status": "research_dump_patch_only_NOT_FFU_IMAGE",
+  "packaging": {
+    "page_data_bytes": 512,
+    "extra_bytes": 16,
+    "pages": 512,
+    "all_extra_bytes_preserved": true,
+    "normalized_literal_problem_resolved": true
+  }
+}

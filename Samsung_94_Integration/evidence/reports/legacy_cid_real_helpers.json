@@ -1,0 +1,1034 @@
+{
+  "summary": {
+    "images_executed": 6,
+    "cases": 120,
+    "blocked": 1,
+    "hardware_operations": false
+  },
+  "files": [
+    {
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "payload_sha256": "d07fad9607e8592153fe14695074b85893ad46e0ce4ee30b9905304af59ac0a3",
+      "handlers": [
+        {
+          "entry": "0xbd3a",
+          "targets": [
+            "0x1446c",
+            "0x14474",
+            "0x14558",
+            "0x9d12",
+            "0x23004"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x1",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            }
+          ],
+          "executed_helpers": [
+            "getter",
+            "setter",
+            "CRC7",
+            "register_writer"
+          ],
+          "modeled_helpers": [
+            "copy16"
+          ],
+          "runtime_mapping_verified": false,
+          "persistence_verified": false
+        }
+      ]
+    },
+    {
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "payload_sha256": "5c93efdbba3e5636a13f7b892f61e444d4904df7b1d260a60fa1e421c49d6bc7",
+      "handlers": [
+        {
+          "entry": "0xbd3a",
+          "targets": [
+            "0x1446c",
+            "0x14474",
+            "0x14558",
+            "0x9d12",
+            "0x23004"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x1",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            }
+          ],
+          "executed_helpers": [
+            "getter",
+            "setter",
+            "CRC7",
+            "register_writer"
+          ],
+          "modeled_helpers": [
+            "copy16"
+          ],
+          "runtime_mapping_verified": false,
+          "persistence_verified": false
+        }
+      ]
+    },
+    {
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "payload_sha256": "9003da78cedb5eb708703ddbd07403f1b7d5b9dade8d2006eb2f48a43b963b7e",
+      "handlers": [
+        {
+          "entry": "0xbd48",
+          "targets": [
+            "0x1443c",
+            "0x14444",
+            "0x14524",
+            "0x9e02",
+            "0x22c00"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x1",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            }
+          ],
+          "executed_helpers": [
+            "getter",
+            "setter",
+            "CRC7",
+            "register_writer"
+          ],
+          "modeled_helpers": [
+            "copy16"
+          ],
+          "runtime_mapping_verified": false,
+          "persistence_verified": false
+        }
+      ]
+    },
+    {
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "payload_sha256": "3524608b8430e4cfa52ff8a15b5af88ff137e4350ab7c4cc3738cfd7f887406f",
+      "handlers": [
+        {
+          "entry": "0x2a14",
+          "targets": [
+            "0xb108",
+            "0xb110",
+            "0xb1f0",
+            "0xaca",
+            "0x198cc"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x1",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            }
+          ],
+          "executed_helpers": [
+            "getter",
+            "setter",
+            "CRC7",
+            "register_writer"
+          ],
+          "modeled_helpers": [
+            "copy16"
+          ],
+          "runtime_mapping_verified": false,
+          "persistence_verified": false
+        }
+      ]
+    },
+    {
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "payload_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "blocked": "AssertionError: "
+    },
+    {
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "payload_sha256": "5a707728fa201703c217010fa9d71e2a79a148685b5809ed5a50118a090690c9",
+      "handlers": [
+        {
+          "entry": "0xbd4c",
+          "targets": [
+            "0x14440",
+            "0x14448",
+            "0x14528",
+            "0x9e02",
+            "0x22c04"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x1",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            }
+          ],
+          "executed_helpers": [
+            "getter",
+            "setter",
+            "CRC7",
+            "register_writer"
+          ],
+          "modeled_helpers": [
+            "copy16"
+          ],
+          "runtime_mapping_verified": false,
+          "persistence_verified": false
+        }
+      ]
+    },
+    {
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "payload_sha256": "f5e731e1d1d49d681675f9959de5205b04dcedf0eb401126d2bd152f44089da9",
+      "handlers": [
+        {
+          "entry": "0xbd48",
+          "targets": [
+            "0x1443c",
+            "0x14444",
+            "0x14524",
+            "0x9e02",
+            "0x22c00"
+          ],
+          "cases": [
+            {
+              "state": "0x0",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x0",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00000000000000000000000000000000",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x2",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": false,
+              "crc7": null,
+              "register_writes": 0
+            },
+            {
+              "state": "0x1",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x1",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x3",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "000102030405060708090a0b0c0d0e0f",
+              "accepted": true,
+              "crc7": 35,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00000000000000000000000000000000",
+              "accepted": true,
+              "crc7": 0,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "ffffffffffffffffffffffffffffffff",
+              "accepted": true,
+              "crc7": 127,
+              "register_writes": 4
+            },
+            {
+              "state": "0x181",
+              "input": "00112233445566778899aabbccddeeff",
+              "accepted": true,
+              "crc7": 55,
+              "register_writes": 4
+            }
+          ],
+          "executed_helpers": [
+            "getter",
+            "setter",
+            "CRC7",
+            "register_writer"
+          ],
+          "modeled_helpers": [
+            "copy16"
+          ],
+          "runtime_mapping_verified": false,
+          "persistence_verified": false
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Original file coordinates are a synthetic execution arrangement, not a proven runtime map.",
+    "Register writes in mapped MMIO establish data flow only, not NAND persistence.",
+    "Copy16 is the only substituted helper; command dispatcher is not executed."
+  ]
+}

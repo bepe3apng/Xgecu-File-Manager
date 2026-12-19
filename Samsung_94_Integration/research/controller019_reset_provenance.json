@@ -1,0 +1,80 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PASS_FULL_RESET_SCATTER_BUFFER_PROVENANCE_BOUNDARY",
+  "scenario_script_sha256": "cb3f33f5c906c34399665e795be22d98d3333fd8f70436fdf3bafc81aa60e94e",
+  "table_begin": "0x5bfa8",
+  "table_end": "0x5bff8",
+  "scatter_records": [
+    {
+      "source": "0x5df18",
+      "destination": "0x6a800",
+      "length": "0x31c",
+      "helper": "0x401bc"
+    },
+    {
+      "source": "0x5dff0",
+      "destination": "0x40004000",
+      "length": "0x8",
+      "helper": "0x40218"
+    },
+    {
+      "source": "0x5df18",
+      "destination": "0x60000",
+      "length": "0x9800",
+      "helper": "0x40234"
+    },
+    {
+      "source": "0x5df18",
+      "destination": "0x69800",
+      "length": "0x1000",
+      "helper": "0x40234"
+    },
+    {
+      "source": "0x5dff0",
+      "destination": "0x6ab1c",
+      "length": "0x7948",
+      "helper": "0x40234"
+    }
+  ],
+  "controller_buffer": "0x20030400",
+  "controller_buffer_bytes": 8704,
+  "scenarios": [
+    {
+      "initial_fill": "0x0",
+      "stop_pc": "0x4025c",
+      "scatter_records_executed": 5,
+      "buffer_preserved": true,
+      "buffer_sha256": "e8b31e302d11fbf7da124b537ba2d44f88e165da03c6557e2b0f6dc486e025bb",
+      "count": 4067,
+      "parameter": "0x37",
+      "decompressed_context_sha256": "f8db5a07cd169153f8b932d2feb6cda40444a98150940a462964c651e1815eaf",
+      "passive_scatter_mmio_bytes": "0000000000000000"
+    },
+    {
+      "initial_fill": "0xa5",
+      "stop_pc": "0x4025c",
+      "scatter_records_executed": 5,
+      "buffer_preserved": true,
+      "buffer_sha256": "f5c842d3335e16e01a40bd1b8408a5ae3d4711c264132ace8aadf82cfb65aef1",
+      "count": 4067,
+      "parameter": "0x37",
+      "decompressed_context_sha256": "f8db5a07cd169153f8b932d2feb6cda40444a98150940a462964c651e1815eaf",
+      "passive_scatter_mmio_bytes": "0000000000000000"
+    }
+  ],
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "confirmed": [
+    "All five original scatter records executed before application entry 0x4025c.",
+    "Count4067 and parameter0x37 are initialized by original reset scatter.",
+    "The candidate controller buffer is preserved with both zero and nonzero initial fill; reset scatter does not populate or clear it."
+  ],
+  "limits": [
+    "Passive mapping of 0x40004000 permits the original eight-byte scatter store; no peripheral behavior modeled.",
+    "Execution stops before application entry; later firmware code and external boot-ROM/host transfers are not excluded.",
+    "The nonzero fill is an explicit memory provenance probe, not a valid native startup image.",
+    "No controller candidate is staged, no controller program is executed and no handshake or persistence is supplied.",
+    "Absence of transfer in this bounded reset path does not prove its absence elsewhere."
+  ]
+}

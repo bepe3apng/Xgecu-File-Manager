@@ -1,0 +1,77 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PARTIAL_CMD26_AFTER_UNLOCK_OBSERVATION",
+  "case_count": 2,
+  "cases": [
+    {
+      "token": "0xef50",
+      "gate_state": 1,
+      "context_bb": 0,
+      "table_target": "0x5a967",
+      "trace": [
+        "0x5a966",
+        "0x5a968",
+        "0x5a96a",
+        "0x5a96e",
+        "0x5a970",
+        "0x5a99c",
+        "0x0"
+      ],
+      "return_boundary": [
+        {
+          "pc": "0x5a99c",
+          "sp": "0x75000",
+          "stack_bytes": "000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "final_pc": "0x0",
+      "initial_sp": "0x75000",
+      "final_sp": "0x75018",
+      "returned_to_sentinel": false,
+      "cid_context_changed": false,
+      "invalid": [],
+      "error": null
+    },
+    {
+      "token": "0xcced82",
+      "gate_state": 1,
+      "context_bb": 0,
+      "table_target": "0x5a967",
+      "trace": [
+        "0x5a966",
+        "0x5a968",
+        "0x5a96a",
+        "0x5a96e",
+        "0x5a970",
+        "0x5a99c",
+        "0x0"
+      ],
+      "return_boundary": [
+        {
+          "pc": "0x5a99c",
+          "sp": "0x75000",
+          "stack_bytes": "000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "final_pc": "0x0",
+      "initial_sp": "0x75000",
+      "final_sp": "0x75018",
+      "returned_to_sentinel": false,
+      "cid_context_changed": false,
+      "invalid": [],
+      "error": null
+    }
+  ],
+  "hardware_operations": false,
+  "helper_stubs": false,
+  "table_modified": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Main/part2/OVL2 are manually staged after real boot scatter; final runtime placement remains unresolved.",
+    "Two actual internal command-62 requests establish the gate. Context pointer and ready/status MMIO are prepared inputs.",
+    "CMD26 executes original table target with a synthetic request. Execution stops on leaving firmware memory or after 1000 instructions; this is an observation, not validation of a valid CID route.",
+    "Stack is left as produced by previous original-code requests, then SP/LR are initialized for a normal call; no return frame is fabricated for the internal fragment."
+  ]
+}

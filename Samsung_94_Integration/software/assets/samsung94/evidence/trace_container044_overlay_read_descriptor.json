@@ -1,0 +1,124 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "reference_sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+  "setup": [
+    {
+      "entry": "0xa04",
+      "pc": "0x30000",
+      "instructions": 4,
+      "events": [],
+      "tail": [
+        "0xa04",
+        "0xa06",
+        "0xa0a",
+        "0xa0c"
+      ],
+      "error": null
+    },
+    {
+      "entry": "0xd24",
+      "pc": "0x30000",
+      "instructions": 85,
+      "events": [],
+      "tail": [
+        "0xd68",
+        "0xd6a",
+        "0xd6c",
+        "0xd70",
+        "0xd74",
+        "0xd60",
+        "0xd64",
+        "0xd68",
+        "0xd6a",
+        "0xd6c",
+        "0xd70",
+        "0xd74",
+        "0xd60",
+        "0xd64",
+        "0xd68",
+        "0xd6a",
+        "0xd6c",
+        "0xd70",
+        "0xd74",
+        "0xd76"
+      ],
+      "error": null
+    },
+    {
+      "entry": "0x5d80",
+      "pc": "0x30000",
+      "instructions": 486,
+      "events": [],
+      "tail": [
+        "0x5dec",
+        "0x5df0",
+        "0x5df4",
+        "0x5df8",
+        "0x5dfc",
+        "0x2728",
+        "0x272a",
+        "0x272c",
+        "0x272e",
+        "0x2508",
+        "0x250c",
+        "0x2510",
+        "0x2514",
+        "0x251c",
+        "0x251e",
+        "0x2546",
+        "0x254a",
+        "0x2554",
+        "0x2556",
+        "0x255a"
+      ],
+      "error": null
+    }
+  ],
+  "read_entry": {
+    "entry": "0x2001d97c",
+    "pc": "0x1432",
+    "instructions": 34,
+    "events": [
+      {
+        "kind": "unmodeled_access",
+        "pc": "0x1432",
+        "access": 19,
+        "address": "0xe000e184",
+        "size": 4
+      }
+    ],
+    "tail": [
+      "0x68c0",
+      "0x68c2",
+      "0x68c4",
+      "0x68c6",
+      "0x68c8",
+      "0xacc",
+      "0xace",
+      "0xad0",
+      "0xad2",
+      "0xad4",
+      "0xad6",
+      "0xad8",
+      "0xada",
+      "0xadc",
+      "0xade",
+      "0x1428",
+      "0x142a",
+      "0x142c",
+      "0x1430",
+      "0x1432"
+    ],
+    "error": "Invalid memory read (UC_ERR_READ_UNMAPPED)"
+  },
+  "descriptor_prefix": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "limitations": [
+    "Reference OV09 explicitly staged; exact revision tail identity unproven.",
+    "Diagnostic read parameters: internal block0x28,one page,destination0x20022800; no caller completion claimed.",
+    "Descriptor window is passive diagnostic storage, not a controller model. All peripheral response reads remain unmapped.",
+    "RAM begins zero; geometry and startup contexts not supplied. No write, persistent reset or cold read executed."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

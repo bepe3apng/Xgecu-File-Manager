@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source_root": "work\\originals",
+  "read_only": true,
+  "results": [
+    {
+      "id": "046",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "reference_id": "050",
+      "embedded_header_offset": "0x273b0",
+      "window_bytes": 512,
+      "reference_window_bytes": 512,
+      "equal_prefix_bytes": 0,
+      "different_bytes": 483,
+      "full_window_equal": false,
+      "ffu_ready": false
+    },
+    {
+      "id": "049",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "reference_id": "050",
+      "embedded_header_offset": "0x273b0",
+      "window_bytes": 512,
+      "reference_window_bytes": 512,
+      "equal_prefix_bytes": 0,
+      "different_bytes": 480,
+      "full_window_equal": false,
+      "ffu_ready": false
+    }
+  ],
+  "decision": "Неполное совпадение встроенного окна не подтверждает полный FFU-контейнер."
+}

@@ -1,0 +1,527 @@
+{
+  "summary": {
+    "images": 7,
+    "handlers": 7,
+    "zero_copy_windows": 5,
+    "hardware_operations": false
+  },
+  "files": [
+    {
+      "label": "KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "source": "005_KLM8G1GEND-B031_8GND3R_VNC0_BABAK_NURI_F4B17E9F.bin",
+      "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+      "handlers": [
+        {
+          "entry": "0xbd3a",
+          "cid_pointer_literal": "0x672c8",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0x1446c",
+              "file_window": "1149096d016070470f49086570470f480168491c01600120f9f73dbb0a48406d",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0x14474",
+              "file_window": "0f49086570470f480168491c01600120f9f73dbb0a48406d704700002c750600",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0x14558",
+              "file_window": "70b500220f2500244b5d83ea0206360601d582f0090252065b06120e1b0e641c",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0x9d12",
+              "file_window": "0000000000000000000000000000000000000000000000000000000000000000",
+              "file_window_is_zero": true,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x23004",
+              "file_window": "044902680a6042684a6082688a60c068c86070470000004009490128886e07d0",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source": "020_KLMAG2GEND-B031_AGND3R_VNC0_BABAK_NURI_5CB2269F.bin",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "handlers": [
+        {
+          "entry": "0xbd3a",
+          "cid_pointer_literal": "0x672c8",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0x1446c",
+              "file_window": "1149096d016070470f49086570470f480168491c01600120f9f73dbb0a48406d",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0x14474",
+              "file_window": "0f49086570470f480168491c01600120f9f73dbb0a48406d704700002c750600",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0x14558",
+              "file_window": "70b500220f2500244b5d83ea0206360601d582f0090252065b06120e1b0e641c",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0x9d12",
+              "file_window": "0000000000000000000000000000000000000000000000000000000000000000",
+              "file_window_is_zero": true,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x23004",
+              "file_window": "044902680a6042684a6082688a60c068c86070470000004009490128886e07d0",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KLMCG8GEND-B031_7697F6B1.bin",
+      "source": "043_KLMCG8GEND-B031_7697F6B1.bin",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "handlers": [
+        {
+          "entry": "0xbd48",
+          "cid_pointer_literal": "0x67300",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0x1443c",
+              "file_window": "1049096d016070470e49086570470e480168491c01600120f9f7cdbb0948406d",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0x14444",
+              "file_window": "0e49086570470e480168491c01600120f9f7cdbb0948406d7047000080750600",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0x14524",
+              "file_window": "70b500220f2500244b5d83ea0206360601d582f0090252065b06120e1b0e641c",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0x9e02",
+              "file_window": "0000000000000000000000000000000000000000000000000000000000000000",
+              "file_window_is_zero": true,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x22c00",
+              "file_window": "044902680a6042684a6082688a60c068c86070470000004009490128886e07d0",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "source": "046_KMF310012M-B305_F312MB_Rev06.bin",
+      "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+      "handlers": [
+        {
+          "entry": "0x2a14",
+          "cid_pointer_literal": "0x67300",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0xb108",
+              "file_window": "1049096d016070470e49086570470e480168491c01600120f9f7cdbb0948406d",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0xb110",
+              "file_window": "0e49086570470e480168491c01600120f9f7cdbb0948406d7047000080750600",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0xb1f0",
+              "file_window": "70b500220f2500244b5d83ea0206360601d582f0090252065b06120e1b0e641c",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0xaca",
+              "file_window": "032a40f2308010f0030c00f0158011f8013bbcf1020f624498bf11f801cb00f8",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x198cc",
+              "file_window": "044902680a6042684a6082688a60c068c86070470000004009490128886e07d0",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "source": "049_KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "source_sha256": "9dcb30290671f369201cc4ba299cae9d8a95ec3264d016c5f7c462aa6fa33f4c",
+      "handlers": [
+        {
+          "entry": "0x2b64",
+          "cid_pointer_literal": "0x67300",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0xb258",
+              "file_window": "73ff0646504506d1641c05f58055b8f80200a042ead2fff738fa3046bde8f09f",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0xb260",
+              "file_window": "641c05f58055b8f80200a042ead2fff738fa3046bde8f09f2de9f0470346dff8",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0xb340",
+              "file_window": "d1f8c85dc0ebc00101eb410103eb8101401cc1f89850616a8142efd830bdce48",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0xc1a",
+              "file_window": "00020429c0f0128010f0030c00f01b80ccf1040cbcf1020f18bf00f8012ba8bf",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x19a1c",
+              "file_window": "0446b4b000200e461546329031903390c42221466846e7f7bffe08980023c0f3",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "source": "050_KMFN10012M-B214_FN12MB_VNC0_BABAK_NURI_53B9B37C.bin",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "handlers": [
+        {
+          "entry": "0xbd4c",
+          "cid_pointer_literal": "0x67300",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0x14440",
+              "file_window": "1049096d016070470e49086570470e480168491c01600120f9f7cdbb0948406d",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0x14448",
+              "file_window": "0e49086570470e480168491c01600120f9f7cdbb0948406d7047000080750600",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0x14528",
+              "file_window": "70b500220f2500244b5d83ea0206360601d582f0090252065b06120e1b0e641c",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0x9e02",
+              "file_window": "0000000000000000000000000000000000000000000000000000000000000000",
+              "file_window_is_zero": true,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x22c04",
+              "file_window": "044902680a6042684a6082688a60c068c86070470000004009490128886e07d0",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "source": "078_KMQN1000SM-B316_QN1SMB_VNC0_BABAK_NURI_AE9C4EB0.bin",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "handlers": [
+        {
+          "entry": "0xbd48",
+          "cid_pointer_literal": "0x67300",
+          "helpers": [
+            {
+              "name": "getter",
+              "numeric_target": "0x1443c",
+              "file_window": "1049096d016070470e49086570470e480168491c01600120f9f7cdbb0948406d",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "setter",
+              "numeric_target": "0x14444",
+              "file_window": "0e49086570470e480168491c01600120f9f7cdbb0948406d7047000080750600",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "CRC7",
+              "numeric_target": "0x14524",
+              "file_window": "70b500220f2500244b5d83ea0206360601d582f0090252065b06120e1b0e641c",
+              "file_window_is_zero": false,
+              "in_file": true
+            },
+            {
+              "name": "copy16",
+              "numeric_target": "0x9e02",
+              "file_window": "0000000000000000000000000000000000000000000000000000000000000000",
+              "file_window_is_zero": true,
+              "in_file": true
+            },
+            {
+              "name": "register_writer",
+              "numeric_target": "0x22c00",
+              "file_window": "044902680a6042684a6082688a60c068c86070470000004009490128886e07d0",
+              "file_window_is_zero": false,
+              "in_file": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unsubstituted_copy_attempts": [
+    {
+      "label": "KMF310012M-B305_F312MB_Rev06.bin",
+      "entry": "0x2a14",
+      "execution": {
+        "entry": "0x2a14",
+        "targets": [
+          "0xb108",
+          "0xb110",
+          "0xb1f0",
+          "0xaca",
+          "0x198cc"
+        ],
+        "cases": [
+          {
+            "state": "0x0",
+            "input": "000102030405060708090a0b0c0d0e0f",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x0",
+            "input": "00000000000000000000000000000000",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x0",
+            "input": "ffffffffffffffffffffffffffffffff",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x0",
+            "input": "00112233445566778899aabbccddeeff",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x2",
+            "input": "000102030405060708090a0b0c0d0e0f",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x2",
+            "input": "00000000000000000000000000000000",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x2",
+            "input": "ffffffffffffffffffffffffffffffff",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x2",
+            "input": "00112233445566778899aabbccddeeff",
+            "accepted": false,
+            "crc7": null,
+            "register_writes": 0
+          },
+          {
+            "state": "0x1",
+            "input": "000102030405060708090a0b0c0d0e0f",
+            "accepted": true,
+            "crc7": 35,
+            "register_writes": 4
+          },
+          {
+            "state": "0x1",
+            "input": "00000000000000000000000000000000",
+            "accepted": true,
+            "crc7": 0,
+            "register_writes": 4
+          },
+          {
+            "state": "0x1",
+            "input": "ffffffffffffffffffffffffffffffff",
+            "accepted": true,
+            "crc7": 127,
+            "register_writes": 4
+          },
+          {
+            "state": "0x1",
+            "input": "00112233445566778899aabbccddeeff",
+            "accepted": true,
+            "crc7": 55,
+            "register_writes": 4
+          },
+          {
+            "state": "0x3",
+            "input": "000102030405060708090a0b0c0d0e0f",
+            "accepted": true,
+            "crc7": 35,
+            "register_writes": 4
+          },
+          {
+            "state": "0x3",
+            "input": "00000000000000000000000000000000",
+            "accepted": true,
+            "crc7": 0,
+            "register_writes": 4
+          },
+          {
+            "state": "0x3",
+            "input": "ffffffffffffffffffffffffffffffff",
+            "accepted": true,
+            "crc7": 127,
+            "register_writes": 4
+          },
+          {
+            "state": "0x3",
+            "input": "00112233445566778899aabbccddeeff",
+            "accepted": true,
+            "crc7": 55,
+            "register_writes": 4
+          },
+          {
+            "state": "0x181",
+            "input": "000102030405060708090a0b0c0d0e0f",
+            "accepted": true,
+            "crc7": 35,
+            "register_writes": 4
+          },
+          {
+            "state": "0x181",
+            "input": "00000000000000000000000000000000",
+            "accepted": true,
+            "crc7": 0,
+            "register_writes": 4
+          },
+          {
+            "state": "0x181",
+            "input": "ffffffffffffffffffffffffffffffff",
+            "accepted": true,
+            "crc7": 127,
+            "register_writes": 4
+          },
+          {
+            "state": "0x181",
+            "input": "00112233445566778899aabbccddeeff",
+            "accepted": true,
+            "crc7": 55,
+            "register_writes": 4
+          }
+        ],
+        "executed_helpers": [
+          "getter",
+          "setter",
+          "CRC7",
+          "register_writer",
+          "copy16"
+        ],
+        "modeled_helpers": [],
+        "runtime_mapping_verified": false,
+        "persistence_verified": false
+      },
+      "passed": true
+    },
+    {
+      "label": "KMFN10012M-B2148GB@BGA221_0x6.bin",
+      "entry": "0x2b64",
+      "passed": false,
+      "error": "AssertionError: "
+    }
+  ],
+  "limitations": [
+    "Numeric branch targets are inspected as file offsets only; this does not establish runtime placement.",
+    "A zero file window cannot implement the required copy there; ROM or another loaded section may supply the runtime function.",
+    "Nonzero bytes alone do not prove an executable helper or a complete load map.",
+    "CID persistence and RPMB storage linkage remain unverified."
+  ]
+}

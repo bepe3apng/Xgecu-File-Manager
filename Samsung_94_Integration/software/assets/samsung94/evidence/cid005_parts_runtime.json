@@ -1,0 +1,263 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PASS_STAGED_PART_CID",
+  "selector": [
+    {
+      "index": 1,
+      "destination": "0x41410",
+      "first_slot": 5,
+      "slots": 8,
+      "last_slot_used": 2108,
+      "storage_read_executed": false
+    },
+    {
+      "index": 2,
+      "destination": "0x5a5f0",
+      "first_slot": 13,
+      "slots": 2,
+      "last_slot_used": 256,
+      "storage_read_executed": false
+    }
+  ],
+  "entry": "0x4294a",
+  "context_pointer": "0x672c8",
+  "state_base": "0x60000",
+  "state_offset": "0x50",
+  "helpers": [
+    "0x4b07c",
+    "0x4b084",
+    "0x4b168",
+    "0x40922",
+    "0x59c14"
+  ],
+  "case_count": 20,
+  "cases": [
+    {
+      "state": "0x0",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x0",
+      "input": "00000000000000000000000000000000",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x0",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x0",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "00000000000000000000000000000000",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x2",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": false,
+      "executed_helpers": [
+        "0x4b07c"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "00000000000000000000000000000000",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x1",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "00000000000000000000000000000000",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x3",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "000102030405060708090a0b0c0d0e0f",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "00000000000000000000000000000000",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "ffffffffffffffffffffffffffffffff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    },
+    {
+      "state": "0x181",
+      "input": "00112233445566778899aabbccddeeff",
+      "accepted": true,
+      "executed_helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ]
+    }
+  ],
+  "part1": {
+    "file_offset": "0xa800",
+    "destination": "0x41410",
+    "bytes": 102460,
+    "sha256": "fbef5f8930ddfac9d5cf00ec5ddcfdbd8e3fafb9449b5439ff4e2cb4941567b7"
+  },
+  "shared_cases_sha256": "1c66805c451277935e357cc953c4484a5bc8f80e01c4b25a54e4375e9274bfe3",
+  "crc_reference_sha256": "1e2789733dc2abd62891f8a0d7811a5413d821fba5f32de288063f59eb890413",
+  "helper_stubs": false,
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Original header is supplied as a synthetic descriptor input; real selector executes only to the first loop test.",
+    "Original main-part bytes are staged at the selected address; storage reader and ROM copy are not executed.",
+    "Real startup scatter and five CID helpers execute with synthetic state/request and passive MMIO.",
+    "Dispatcher, unlock, controller completion and cold reload remain unverified."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "9fdfad3304c832d09677b56a41a11da28dc423861cad3498b36d9c8ddbc295fe",
+  "staged_part3": {
+    "destination": "0x20010000",
+    "bytes": 24732,
+    "sha256": "97724bd5a8e365c286a363ffe36fe90c2733c8e5419f8d58bf1e83943d133c44"
+  },
+  "scatter_instructions": 14934,
+  "scatter_slots": {
+    "0x6730c": "00000000",
+    "0x67568": "00000000",
+    "0x67570": "00000000",
+    "0x6d1e8": "00000000"
+  },
+  "instructions": 15161,
+  "stop_pc": "0x40cee",
+  "events": [
+    {
+      "kind": "unsupplied_read_stopped_before_instruction",
+      "pc": "0x40cee",
+      "address": "0x4000a010",
+      "instruction": "ldr",
+      "operands": "r2, [r1, #0x10]"
+    }
+  ],
+  "write_only_pages": [
+    {
+      "first_write_pc": "0x412a6",
+      "address": "0x4000a018",
+      "size": 4
+    },
+    {
+      "first_write_pc": "0x412b4",
+      "address": "0xe000e400",
+      "size": 4
+    }
+  ],
+  "tail": [
+    "0x412b4",
+    "0x412b8",
+    "0x412ba",
+    "0x412bc",
+    "0x412b0",
+    "0x412b4",
+    "0x412b8",
+    "0x412ba",
+    "0x412bc",
+    "0x412be",
+    "0x412c2",
+    "0x412c4",
+    "0x412c6",
+    "0x412ca",
+    "0x412cc",
+    "0x412ce",
+    "0x412d2",
+    "0x412d4",
+    "0x412d6",
+    "0x40cf8",
+    "0x40cfa",
+    "0x40cfc",
+    "0x40cec",
+    "0x40cee"
+  ],
+  "error": null,
+  "limitations": [
+    "Boot staged at vector-derived base; main transfer explicitly staged after native scatter, not executed by physical loader.",
+    "Part3 is explicitly staged at SHA-bound selector destination; transfer itself is not executed. Other external RAM, MMIO reads and completion remain unsupplied.",
+    "Peripheral first writes receive write-only pages without modeled effects; guarded loads stop before external/peripheral reads.",
+    "Indexed LDR handling is bounded to no shift/LSL; other dependencies stop without substitution.",
+    "No persistent operation or cold-read verified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,39 @@
+{
+  "id": "080",
+  "label": "KMR4Z0001A-B803_32GB@BGA221.bin",
+  "sha256": "5a6b8175905019303e7a7eddcea029cb84354a0c1dfa7855083c9bf1488d190d",
+  "format_marker": "VNX1",
+  "bytes": 270336,
+  "header": "0050070081010400352b0400372b0400532b0400552b0400572b0400564e5831",
+  "entropy_first64k": 6.9621,
+  "entropy_payload": 5.7896,
+  "literal_occurrences": [
+    {
+      "offset": "0x29174",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x291b4",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x29204",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x29244",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x29284",
+      "kind": "vendor_entry"
+    }
+  ],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

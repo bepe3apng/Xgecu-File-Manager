@@ -1,0 +1,88 @@
+
+=== 0x474300 ===
+00474300: d0e3               shl     bl, 1
+00474302: 810183ec188b       add     dword ptr [ecx], 0x8b18ec83
+00474308: 8504e8             test    dword ptr [eax + ebp*8], eax
+0047430b: fd                 std     
+0047430c: ff898530d5fd       dec     dword ptr [ecx - 0x22acf7b]
+00474312: ffc7               inc     edi
+00474314: 8538               test    dword ptr [eax], edi
+00474316: d5fd               aad     0xfd
+
+=== 0x485500 ===
+00485500: 85cc               test    esp, ecx
+00485502: e7fd               out     0xfd, eax
+00485504: ff8d85f47cfe       dec     dword ptr [ebp - 0x1830b7b]
+0048550a: ff89c1e88aa3       dec     dword ptr [ecx - 0x5c75173f]
+00485510: 94                 xchg    esp, eax
+00485511: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00485517: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+0048551d: ff8d85d47cfe       dec     dword ptr [ebp - 0x1832b7b]
+00485523: ff89c1e871a3       dec     dword ptr [ecx - 0x5c8e173f]
+00485529: 94                 xchg    esp, eax
+0048552a: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00485530: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x487700 ===
+00487700: 7899               js      0x48769b
+
+=== 0x487e80 ===
+00487e80: e7fd               out     0xfd, eax
+00487e82: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x488f50 ===
+00488f50: 85cc               test    esp, ecx
+00488f52: e7fd               out     0xfd, eax
+00488f54: ff8d852cadfe       dec     dword ptr [ebp - 0x152d37b]
+00488f5a: ff89c1e83a69       dec     dword ptr [ecx + 0x693ae8c1]
+00488f60: 94                 xchg    esp, eax
+00488f61: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00488f67: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+00488f6d: ff8d850cadfe       dec     dword ptr [ebp - 0x152f37b]
+00488f73: ff89c1e82169       dec     dword ptr [ecx + 0x6921e8c1]
+00488f79: 94                 xchg    esp, eax
+00488f7a: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00488f80: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x489500 ===
+00489500: c07a018b           sar     byte ptr [edx + 1], 0x8b
+00489504: 85cc               test    esp, ecx
+00489506: e7fd               out     0xfd, eax
+00489508: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x489c80 ===
+00489c80: ff89c1e8145c       dec     dword ptr [ecx + 0x5c14e8c1]
+00489c86: 94                 xchg    esp, eax
+00489c87: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00489c8d: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+00489c93: ff8d8508b8fe       dec     dword ptr [ebp - 0x147f77b]
+00489c99: ff89c1e8fb5b       dec     dword ptr [ecx + 0x5bfbe8c1]
+00489c9f: 94                 xchg    esp, eax
+00489ca0: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00489ca6: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x494c80 ===
+00494c80: fd                 std     
+00494c81: ff8d85f851ff       dec     dword ptr [ebp - 0xae077b]
+00494c87: ff89c1e80dac       dec     dword ptr [ecx - 0x53f2173f]
+00494c8d: 93                 xchg    ebx, eax
+00494c8e: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00494c94: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+00494c9a: ff8d85d851ff       dec     dword ptr [ebp - 0xae277b]
+00494ca0: ff89c1e8f4ab       dec     dword ptr [ecx - 0x540b173f]
+00494ca6: 93                 xchg    ebx, eax
+00494ca7: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+00494cad: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x495000 ===
+00495000: fd                 std     
+00495001: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+00495007: ff8d857054ff       dec     dword ptr [ebp - 0xab8f7b]
+0049500d: ff89c1e887a8       dec     dword ptr [ecx - 0x5778173f]
+00495013: 93                 xchg    ebx, eax
+00495014: 018b85cce7fd       add     dword ptr [ebx - 0x218337b], ecx
+0049501a: ff8985cce7fd       dec     dword ptr [ecx - 0x218337b]
+
+=== 0x48ba80 ===
+0048ba80: 85cc               test    esp, ecx
+0048ba82: e7fd               out     0xfd, eax

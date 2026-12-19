@@ -1,0 +1,59 @@
+{
+  "readback": {
+    "path": "F:\\XGecu_prog\\emmc_continue\\hardware_reports\\emmc_service_1794207082261521000_b92f89fb102b45f88e69d51fe576e457.rom.bin",
+    "sha256": "c4e87024025c83df52c0b1b2a724381ce9621ca1926071430be4533fff92e7e5",
+    "bytes": 130944
+  },
+  "stock": {
+    "path": "F:\\XGecu_prog\\emmc_continue\\hardware_reports\\emmc_service_1794207082261521000_b92f89fb102b45f88e69d51fe576e457.stock.bin",
+    "sha256": "b572098ec98848d4580f52ccaba975fbe2f6fd1653967e1b9b24485994c4c2fa",
+    "bytes": 307200
+  },
+  "maximal_exact_ranges": [
+    {
+      "readback_start": "0x0",
+      "readback_end_exclusive": "0x4674",
+      "stock_file_start": "0x2000",
+      "stock_file_end_exclusive": "0x6674",
+      "exact_bytes": 18036,
+      "seed_addresses": [
+        "0x0"
+      ]
+    },
+    {
+      "readback_start": "0x4698",
+      "readback_end_exclusive": "0x19aec",
+      "stock_file_start": "0xa000",
+      "stock_file_end_exclusive": "0x1f454",
+      "exact_bytes": 87124,
+      "seed_addresses": [
+        "0x4700",
+        "0x8a26",
+        "0xbd06",
+        "0xcbfc",
+        "0xcc20",
+        "0x113ec",
+        "0x17f90",
+        "0x181ac"
+      ]
+    },
+    {
+      "readback_start": "0x19f20",
+      "readback_end_exclusive": "0x1ff80",
+      "stock_file_start": "0x3d000",
+      "stock_file_end_exclusive": "0x43060",
+      "exact_bytes": 24672,
+      "seed_addresses": [
+        "0x1f000"
+      ]
+    }
+  ],
+  "conclusion": "Captured low-address bytes include exact archived stock firmware ranges; filename .rom.bin does not establish immutable Boot ROM provenance or independent explanation of044 startup.",
+  "limitations": [
+    "Exact byte identity does not alone determine silicon ROM versus loaded/aliased firmware mapping.",
+    "Both sources came from a different chip; neither supplies exact044 missing tail or pre-reset buffer.",
+    "The previously audited copy routine is present in the stock firmware and must not be treated as independent Boot ROM evidence."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

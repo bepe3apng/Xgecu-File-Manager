@@ -1,0 +1,138 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PASS_TO_FIRST_STORAGE_MMIO",
+  "load_base": "0x40000",
+  "startup_invalid": [
+    {
+      "pc": "0x40228",
+      "address": "0x40004000",
+      "size": 4,
+      "access": 20
+    },
+    {
+      "pc": "0x40228",
+      "address": "0x40004004",
+      "size": 4,
+      "access": 20
+    }
+  ],
+  "startup_controller_pointer": "0x40002000",
+  "milestones": [
+    {
+      "pc": "0x4b66c",
+      "function": "save_wrapper"
+    },
+    {
+      "pc": "0x45a30",
+      "function": "backend"
+    },
+    {
+      "pc": "0x4c0e2",
+      "function": "allocate_wrapper"
+    },
+    {
+      "pc": "0x55718",
+      "function": "allocator"
+    },
+    {
+      "pc": "0x4bea0",
+      "function": "descriptor_builder"
+    },
+    {
+      "pc": "0x4c138",
+      "function": "queue_wrapper"
+    },
+    {
+      "pc": "0x55508",
+      "function": "submit_wrapper"
+    },
+    {
+      "pc": "0x55392",
+      "function": "submission"
+    }
+  ],
+  "descriptor": {
+    "address": "0x20070000",
+    "words": [
+      "0x0",
+      "0x4",
+      "0x0",
+      "0x394",
+      "0x3",
+      "0x0",
+      "0x60000",
+      "0x62000",
+      "0x0",
+      "0x0",
+      "0x8",
+      "0x8",
+      "0x0",
+      "0x0",
+      "0x4c4d5",
+      "0x0"
+    ]
+  },
+  "storage_invalid": [
+    {
+      "pc": "0x553ae",
+      "address": "0x400021b0",
+      "size": 4,
+      "access": 19
+    }
+  ],
+  "cleared_context": "0x60f5c",
+  "helper_stubs": false,
+  "persistence_verified": false,
+  "limits": [
+    "Reset executes only to first peripheral access; remaining startup is not executed.",
+    "Then RPMB context initializer and patched setter are invoked explicitly.",
+    "Metadata page, allocator free mask and backend flag are synthetic inputs; NVIC is passive mapped memory.",
+    "Controller completion, cold reload and full command dispatcher remain unverified."
+  ],
+  "shared_queue_initialization": {
+    "entry": "0x5384c",
+    "actual_code_executed": true,
+    "flash_geometry_initialized": false,
+    "ready_address": "0x20070e78",
+    "ready_value": 1,
+    "handshake_address": "0x20070f14",
+    "handshake_value": 0
+  },
+  "passive_control_page_probe": {
+    "assumption": "Control registers initially zero; writes retained as RAM, no completion events",
+    "resume_pc": "0x553ae",
+    "end_pc": "0x554e0",
+    "invalid": [
+      {
+        "pc": "0x554e0",
+        "address": "0x4001a000",
+        "size": 4,
+        "access": 20
+      }
+    ],
+    "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+    "returned": false,
+    "persistence_verified": false
+  },
+  "passive_queue_probe": {
+    "assumption": "Queue port retains writes as RAM; no device completion",
+    "writes": [
+      {
+        "pc": "0x554e0",
+        "address": "0x4001a000",
+        "value": "0x30"
+      },
+      {
+        "pc": "0x554ec",
+        "address": "0x4001a004",
+        "value": "0x401"
+      }
+    ],
+    "end_pc": "0x5537c",
+    "invalid": [],
+    "error": null,
+    "returned": false,
+    "persistence_verified": false
+  }
+}

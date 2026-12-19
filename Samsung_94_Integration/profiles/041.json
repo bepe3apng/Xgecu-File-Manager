@@ -1,0 +1,113 @@
+{
+  "id": "041",
+  "label": "KLMCG8GE4A-A001.bin",
+  "file": "originals/041_KLMCG8GE4A-A001.bin",
+  "bytes": 131104,
+  "sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d",
+  "payload_sha256": "5ee92388700fb20b4635b6241ac8792e894d842630594a604399c9beaed540ef",
+  "comparison_payload_bytes": 131072,
+  "tail_bytes": 32,
+  "format_marker": "unresolved",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KLMCG8GE4A-A001.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLMCG8GE4A-A001.bin",
+      "source_sha256": "642d01ce4b86978a04a8776e38a0dfa0f3b6315cc63a84d1c745b993006ca38d"
+    },
+    {
+      "name": "KMK3U000VM-B410.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KMK3U000VM-B410.bin",
+      "source_sha256": "955ea98d129ebbf08e45f2749cf49640493ba377b45e1918347f81eccb86372d"
+    },
+    {
+      "name": "KLMCG8GE4A-A001.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/emmc_fw/KLMCG8GE4A-A001.bin",
+      "source_sha256": "fc055fe117b3c4af6e992e179a8393d9b23e604cbac2d543c0f465902e3791a4"
+    },
+    {
+      "name": "KMK3U000VM-B410.bin",
+      "source_set": "emmc_fw",
+      "original_path": "original/emmc_fw/KLMCG8GE4A-A001.bin",
+      "source_sha256": "50f9a3b46f5dc7f401029c12c32f60035295d1630525b867e4b3919e8e45a72a"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KLMCG8GE4A-A001.bin",
+    "payload_sha256": "5ee92388700fb20b4635b6241ac8792e894d842630594a604399c9beaed540ef",
+    "constants": {
+      "vendor62": [
+        "0x9530"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0x9530",
+        "xref": "0x9244",
+        "listing": [
+          "0x9234 cdf80080 str.w r8, [sp]",
+          "0x9238 01a8 add r0, sp, #4",
+          "0x923a cdf80480 str.w r8, [sp, #4]",
+          "0x923e 11f081fc bl #0x1ab44",
+          "0x9242 0198 ldr r0, [sp, #4]",
+          "0x9244 ba49 ldr r1, [pc, #0x2e8]",
+          "0x9246 00f12006 add.w r6, r0, #0x20",
+          "0x924a d9f80400 ldr.w r0, [sb, #4]",
+          "0x924e 4ff6ff77 movw r7, #0xffff",
+          "0x9252 8842 cmp r0, r1",
+          "0x9254 22d1 bne #0x929c",
+          "0x9256 2868 ldr r0, [r5]",
+          "0x9258 c8b9 cbnz r0, #0x928e",
+          "0x925a 02a8 add r0, sp, #8",
+          "0x925c 02f0b8f8 bl #0xb3d0",
+          "0x9260 0398 ldr r0, [sp, #0xc]",
+          "0x9262 2060 str r0, [r4]",
+          "0x9264 04f10800 add.w r0, r4, #8",
+          "0x9268 02f0d6f8 bl #0xb418",
+          "0x926c 201d adds r0, r4, #4",
+          "0x926e 02f049f9 bl #0xb504",
+          "0x9272 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

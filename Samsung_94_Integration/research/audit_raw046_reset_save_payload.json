@@ -1,0 +1,79 @@
+{
+  "id": "046",
+  "source_sha256": "d30d46bf3736db27fc5297b16df2b4c925f877a3b421bbfb1a45db320933b961",
+  "native_scatter": {
+    "pc": "0x41432",
+    "code_hook_hits": 13640,
+    "records": [
+      {
+        "source": "0x43bec",
+        "destination": "0x66800",
+        "bytes": 1024,
+        "dispatch": "0x40218"
+      },
+      {
+        "source": "0x43fec",
+        "destination": "0x66c00",
+        "bytes": 868,
+        "dispatch": "0x401bc"
+      },
+      {
+        "source": "0x43bec",
+        "destination": "0x65800",
+        "bytes": 4096,
+        "dispatch": "0x40234"
+      },
+      {
+        "source": "0x4415c",
+        "destination": "0x66f64",
+        "bytes": 33036,
+        "dispatch": "0x40234"
+      }
+    ]
+  },
+  "diagnostic_reset_suffix": {
+    "entry": "0x46faa",
+    "boundary": "0x46fba",
+    "glob": "0x62400",
+    "cleared_counter": "0x637c4",
+    "cleared_runtime": "0x6c984",
+    "counter_marker": "0x11223344",
+    "runtime_marker": "0x55667788"
+  },
+  "separate_save_entry": {
+    "entry": "0x44f72",
+    "boundary": "0x44972",
+    "arguments": {
+      "r0": 7,
+      "r1": 0,
+      "r2": 0,
+      "r3": "0x20010000"
+    },
+    "copied_bytes": 5120,
+    "destination": "0x20012000",
+    "sha256": "7d9c5d101a03dd8a255a8db3c60e691e73354a53460f82a54f6ca2c04a9f1d30",
+    "packed_matches_current_glob": true,
+    "counter_zero_in_packed_payload": true,
+    "save_changed_glob_byte_offsets": [
+      "0x4",
+      "0x10"
+    ],
+    "untouched_buffer_prefix": true,
+    "write_helper_registers": {
+      "r0": "0x63804",
+      "r1": "0x20010000",
+      "r2": "0x4c47",
+      "r3": "0x6"
+    }
+  },
+  "limitations": [
+    "Original image/scatter establishes BOOT/GLOB memory placement after explicitly staging firmware; no physical load is executed.",
+    "Nonzero counter/runtime markers are diagnostic inputs, not real device data.",
+    "Reset entered at suffix0x46faa after prerequisite call0x46200; stops before allocator0x4ad9e. Prerequisite and read0x446bc were not completed or bypassed with fake return values.",
+    "Save0x44f72 entered separately with explicit buffer pointer; discontinuity is not a full reset/CID route.",
+    "Payload copied by native code; execution stops before write helper0x44972. No submit, controller completion, persistent storage or cold reload executed.",
+    "Field clear and serialization alone do not establish authenticated RPMB semantics or permanent key removal."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

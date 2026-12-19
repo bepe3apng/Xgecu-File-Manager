@@ -1,0 +1,710 @@
+UART_115200
+
+AC_ON
+AutoDQS0-[6789ABCDEF][6789ABCDEF][6789ABCDE][6789ABCDE]-[0xAAAA]
+AutoDQS1-[56789ABCDEF][6789ABCDEF][456789ABCDE][456789ABCDE]-[0x99AA]
+BIST0-OK
+BIST1-OK
+_U
+Relocation Offset is: 008da000
+[AT][MB][start ub][374]
+
+U-Boot 2011.06-svn (May 12 2016 - 15:52:36)
+
+[NOS] UtopiaInit
+1st UTOPIARegisterToUtopia is done[MBoot] Driver Register to Utopia
+uboot held at [2d0ddf60~2f000000],size=01f220a0
+CPU  : Madison
+Board: BD_MST070B_10AVXM_14293_MADISON
+DRAM:  240 MiB
+Now running in RAM - U-Boot at: 2e100000
+
+eMMC: DDR 48MHz
+eMMC 3.63 GB [747FF8h]
+In:    serial
+Out:   serial
+Err:   serial
+Net:   No ethernet found.
+MAC:  0xb8: 0x3d: 0x4e: 0x52:0x1a: 0x2
+msIR_Initialize
+[AT][MBoot][Driver Init][695]
+USAGE example: project_id_set 0x0000
+MPOOL size : 0x200000
+
+Changelist:     24543697
+============= set bootargs ===============
+Hit any key to stop autoboot:  0
+setCtvFacTestMode==bootargs =console=ttyS0,115200 androidboot.console=ttyS0 root=/dev/ram rw rootwait init=/init EMAC_MEM=0x40000 LX_MEM2=0xA0000000,0xD600000 cma_miu1=0xA0000000,0x4000000 CORE_DUMP_PATH=/data/core_dump.%%p.gz KDebug=1 delaylogo=true security=selinux LX_MEM=0x8B00000 PM51_ADDR=0x28D50000 PM51_LEN=0x10000 DRAM_LEN=0x20000000 BOOTLOGO_IN_MBOOT ENV_VAR_OFFSET=0x0 ENV_VAR_SIZE=0x10000 ENV=EMMC SECURITY=ON IsUseFactorCmdbBin=0
+AC on
+Check USB port[0]:
+Host type:2
+scanning bus for devices...
+[USB] interface[0] conf:1 value ff:
+1 USB Device(s) found
+       scanning bus for storage devices... 0 Storage Device(s) found
+Check USB port[1]:
+No USB is connecting
+usb init failed
+Error, couldn't init Lowlevel part
+Check USB port[2]:
+No USB is connecting
+usb init failed
+Error, couldn't init Lowlevel part
+[ERROR] Factory_Check_Usb_Files:531: FAIL : can not init usb!!
+Writing to MMC(0)... 128 blocks written: OK
+128 blocks written: OK
+done
+fore uup IRKey [0xff]
+AC on
+env AutoFacMode = 0
+env project_id = 0x0001
+mmc change mount : tvconfig
+Size of file "/config/sys.ini" from mmc device 0 partition tvconfig: 1078 bytes
+Loading file "/config/sys.ini" at offset 0x0 from mmc device 0 partition tvconfig
+1078 bytes read
+sizeof( sys ini script ) --------> 1078 bytes
+emmc project_id  is [0x00000001]
+mmc change mount : tvconfig
+Loading file "/config/PM.bin" at offset 0x0 from mmc device 0 partition tvconfig
+24575 bytes read
+Wait for PM51 standby...........PM51 run ok...........
+
+
+
+ВЫШЕ - СОСТОЯНИЕ ДО НАЖАТИЯ POWER, НИЖЕ - ПОСЛЕ.
+
+
+
+UART_115200
+
+AC_ON
+AutoDQS0-[6789ABCDE][6789ABCDEF][6789ABCDE][6789ABCDE]-[0xAAAA]
+AutoDQS1-[56789ABCDEF][6789ABCDEF][456789ABCDE][456789ABCDE]-[0x99AA]
+BIST0-OK
+BIST1-OK
+_U
+Relocation Offset is: 008da000
+[AT][MB][start ub][359]
+
+U-Boot 2011.06-svn (May 12 2016 - 15:52:36)
+
+[NOS] UtopiaInit
+1st UTOPIARegisterToUtopia is done[MBoot] Driver Register to Utopia
+uboot held at [2d0ddf60~2f000000],size=01f220a0
+CPU  : Madison
+Board: BD_MST070B_10AVXM_14293_MADISON
+DRAM:  240 MiB
+Now running in RAM - U-Boot at: 2e100000
+
+eMMC: DDR 48MHz
+eMMC 3.63 GB [747FF8h]
+In:    serial
+Out:   serial
+Err:   serial
+Net:   No ethernet found.
+MAC:  0xb8: 0x3d: 0x4e: 0x52:0x1a: 0x2
+msIR_Initialize
+[AT][MBoot][Driver Init][681]
+USAGE example: project_id_set 0x0000
+MPOOL size : 0x200000
+
+Changelist:     24543697
+============= set bootargs ===============
+Hit any key to stop autoboot:  0
+setCtvFacTestMode==bootargs =console=ttyS0,115200 androidboot.console=ttyS0 root=/dev/ram rw rootwait init=/init EMAC_MEM=0x40000 LX_MEM2=0xA0000000,0xD600000 cma_miu1=0xA0000000,0x4000000 CORE_DUMP_PATH=/data/core_dump.%%p.gz KDebug=1 delaylogo=true security=selinux LX_MEM=0x8B00000 PM51_ADDR=0x28D50000 PM51_LEN=0x10000 DRAM_LEN=0x20000000 BOOTLOGO_IN_MBOOT ENV_VAR_OFFSET=0x0 ENV_VAR_SIZE=0x10000 ENV=EMMC SECURITY=ON IsUseFactorCmdbBin=0
+DC on !!
+Writing to MMC(0)... 128 blocks written: OK
+128 blocks written: OK
+done
+fore uup IRKey [0xff]
+DC on !!
+create instance at 2d1d7ab8 with private size 196 bytes at 2d1d7b00
+MDrv_PNL_Init u32PnlRiuBaseAddr = 1f200000
+MDrv_PNL_Init u32PMRiuBaseAddr = 1f000000
+[_MDrv_PNL_Init_LPLL][315]pstPanelInitData->u16Width=1366, pstPanelInitData->u16Height=768
+[_MDrv_PNL_Init_LPLL][317]u16HTotal=1560,u16VTotal=806,pstPanelInitData->u16HTotal=1560,pstPanelInitData->u16VTotal=806, u16DefaultVFreq=600
+[_MDrv_PNL_Init_Output_Dclk][361]pstPanelInitData->u16Width=1366, pstPanelInitData->u16Height=768
+[_MDrv_PNL_Init_Output_Dclk][363]u16HTotal=1560,u16VTotal=806,pstPanelInitData->u16HTotal=1560,pstPanelInitData->u16VTotal=806, u16DefaultVFreq=600
+[MApi_XC_MLG_GetStatus, 1602]No instance existed, please get an instance by calling MApi_XC_Init() first
+Init PWM1[eason] Wait for PM51 standby DRAM ...........Wait for PM51 standby DRAM ...........PM51 run ok...........create instance at 2d1d7bc8 with private size 304 bytes at 2d1d7c10
+[AT][MB][JPD Decode][1374]
+
+[UTOPIA INFO] close moduleNames[35]: MODULE_NJPEG_EX
+
+mmc change mount : tvconfig
+Size of file "/config/mmap.ini" from mmc device 0 partition tvconfig: 39076 bytes
+Loading file "/config/mmap.ini" at offset 0x0 from mmc device 0 partition tvconfig
+39076 bytes read
+create instance at 2d1e1470 with private size 66720 bytes at 2d1e14b8
+
+[GOP INFO] gop opencreate instance at 2d1f1960 with private size 7164 bytes at 2d1f19a8
+
+
+
+[IZZY] (_GOP_RegisterAllCBFunc)
+
+
+<<set_mirror ON!!>>[GOP_Set_Hscale][2906]GOP can not scaling down
+[AT][MB][Show Logo][1577]
+
+---MsDrv_PNL_BackLigth_On:736 Set MsDrv_PNL_BackLigth_On DelayTask 28
+The version of tee.bin is 00:00:00:00
+MPOOL size : 0x200000
+[AT][MBoot][Boot Nuttx][2313]
+## Booting kernel from Legacy Image at 25000000 ...
+   Image Name:   MStar-linux
+   Image Type:   ARM Linux Multi-File Image (uncompressed)
+   Data Size:    3660263 Bytes = 3.5 MiB
+   Load Address: 20208000
+   Entry Point:  20208000
+   Contents:
+      Image 0: 3333048 Bytes = 3.2 MiB
+      Image 1: 327203 Bytes = 319.5 KiB
+## Loading init Ramdisk from multi component Legacy Image at 25000000 ...
+-usb_stop(USB_PORT0)
+-usb_stop(USB_PORT1)
+-usb_stop(USB_PORT2)
+   Loading Multi-File Image ... OK
+[AT][MB][start kr][2365]
+
+Starting kernel   ...
+
+#######################################################################
+#######################################################################
+Uncompressing Linux... done, booting the kernel.
+KERN-3.1.10.00837024
+[    0.000000] Initializing cgroup subsys cpu
+[    0.000000] Linux version 3.1.10 (dongguangxing@yf150) (gcc version 4.7.2 (Sourcery CodeBench Lite 2012.09-64) ) #5 SMP PREEMPT Wed Sep 9 14:41:18 CST 2015
+[    0.000000] CPU: ARMv7 Processor [410fc073] revision 3 (ARMv7), cr=10c53c7d
+[    0.000000] CPU: VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] Machine: Madison
+[    0.000000] KDebug = 1
+[    0.000000]
+[    0.000000] LX_MEM  = 0x20200000, 0x8B00000
+[    0.000000] LX_MEM2 = 0xA0000000, 0xD600000
+[    0.000000] LX_MEM3 = 0x0, 0x0
+[    0.000000] EMAC_LEN= 0x40000
+[    0.000000] DRAM_LEN= 0x20000000
+[    0.000000] Function = cma_contiguous_reserve, Line = 243, cma: cma_contiguous_reserve: reserving [addr 0xa0000000, size 67108864
+[    0.000000]
+[    0.000000] Function = cma_declare_contiguous, Line = 195, base is 0xA0000000
+[    0.000000] Function = cma_declare_contiguous, Line = 210, cma: CMA: reserved 64 MiB at a0000000
+[    0.000000]
+[    0.000000] Memory policy: ECC disabled, Data cache writealloc
+[    0.000000] PERCPU: Embedded 7 pages/cpu @cd415000 s5952 r8192 d14528 u32768
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 85283
+[    0.000000] Kernel command line: console=ttyS0,115200 androidboot.console=ttyS0 root=/dev/ram rw rootwait init=/init EMAC_MEM=0x40000 LX_MEM2=0xA0000000,0xD600000 cma_miu1=0xA0000000,0x4000000 CORE_DUMP_PATH=/data/core_dump.%%p.gz KDebug=1 delaylogo=true security=selinux LX_MEM=0x8B00000 PM51_ADDR=0x28D50000 PM51_LEN=0x10000 DRAM_LEN=0x20000000 BOOTLOGO_IN_MBOOT ENV_VAR_OFFSET=0x0 ENV_VAR_SIZE=0x10000 ENV=EMMC SECURITY=ON IsUseFactorCmdbBin=0 BOOTTIME_SBOOT=359 BOOTTIME_UBOOT=2365
+[    0.000000] PID hash table entries: 2048 (order: 1, 8192 bytes)
+[    0.000000] Dentry cache hash table entries: 65536 (order: 6, 262144 bytes)
+[    0.000000] Inode-cache hash table entries: 32768 (order: 5, 131072 bytes)
+[    0.000000] Memory: 139MB 214MB = 353MB total
+[    0.000000] Memory: 283740k/283740k available, 77732k reserved, 0K highmem
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+[    0.000000]     DMA     : 0xffc00000 - 0xffe00000   (   2 MB)
+[    0.000000]     vmalloc : 0xd6800000 - 0xf8000000   ( 536 MB)
+[    0.000000]     lowmem  : 0xc0000000 - 0xd6100000   ( 353 MB)
+[    0.000000]     pkmap   : 0xbfe00000 - 0xc0000000   (   2 MB)
+[    0.000000]     modules : 0xbf000000 - 0xbfe00000   (  14 MB)
+[    0.000000]       .text : 0xc0008000 - 0xc0612000   (6184 kB)
+[    0.000000]       .init : 0xc0612000 - 0xc0642740   ( 194 kB)
+[    0.000000]       .data : 0xc0644000 - 0xc067c9c0   ( 227 kB)
+[    0.000000]        .bss : 0xc067c9e4 - 0xc07cbdf8   (1342 kB)
+[    0.000000] SLUB: Genslabs=11, HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] Preemptible hierarchical RCU implementation.
+[    0.000000] NR_IRQS:256 nr_irqs:256 256
+[    0.000000] Static Timer Frequency = 12 MHz
+[    0.000000] Global Timer Frequency = 450 MHz
+[    0.000000] CPU Clock Frequency = 900 MHz
+[    0.000000] fre = 12000000, mult= 2796202667, shift= 25
+[    0.000000] sched_clock: 32 bits at 12MHz, resolution 83ns, wraps every 357913ms
+[    0.000000] [AT][KR][reset timer][2718]
+[    0.000000] Console: colour dummy device 80x30
+[    0.000000] console [ttyS0] enabled
+[    0.000000] allocated 4194304 bytes of page_cgroup
+[    0.000000] please try 'cgroup_disable=memory' option if you don't want memory cgroups
+[    0.322321] Calibrating delay loop... 1785.85 BogoMIPS (lpj=4464640)
+[    0.345118] pid_max: default: 32768 minimum: 301
+[    0.349927] Security Framework initialized
+[    0.354055] SELinux:  Initializing.
+[    0.357717] Mount-cache hash table entries: 512
+[    0.363168] Initializing cgroup subsys debug
+[    0.367463] Initializing cgroup subsys cpuacct
+[    0.371996] Initializing cgroup subsys memory
+[    0.376415] Initializing cgroup subsys freezer
+[    0.380944] CPU: Testing write buffer coherency: ok
+[    0.386162]
+[    0.386170]  Kernel_Level test :kernel_init  936
+[    0.392334] smp_twd: clock not found: -2
+[    0.396269] Calibrating local timer... 4294.96MHz.
+[    0.431372] hw perfevents: enabled with ARMv7 Cortex-A7 PMU driver, 5 counters available
+[    0.489820] pen_release = 0x00000001, addr= 0xc067c83c, pen_release ptr = 0x00000001
+[    0.489833]  CPU1: Booted secondary processor
+[    0.522099] CPU1: Unknown IPI message 0x1
+[    0.542265] pen_release = 0x00000002, addr= 0xc067c83c, pen_release ptr = 0x00000002
+[    0.542280]  CPU2: Booted secondary processor
+[    0.574534] CPU2: Unknown IPI message 0x1
+[    0.594698] pen_release = 0x00000003, addr= 0xc067c83c, pen_release ptr = 0x00000003
+[    0.594713]  CPU3: Booted secondary processor
+[    0.626961] CPU3: Unknown IPI message 0x1
+[    0.627022] Brought up 4 CPUs
+[    0.627039] SMP: Total of 4 processors activated (7177.83 BogoMIPS).
+[    0.628027] devtmpfs: initialized
+[    0.636406] Function = cma_init_reserved_areas, Line = 1031
+[    0.636430] Function = cma_create_area, Line = 288, cma: cma_create_area(base 000a0000, count 4000, bitmap_size 2048(bytes))
+[    0.636446]
+[    0.636463] Function = cma_activate_area, Line = 262, pfn: 0xA0000 is in zone Normal
+[    0.639946] NET: Registered protocol family 16
+[    0.644721] hw-breakpoint: found 6 breakpoint and 1 watchpoint registers.
+[    0.644738] hw-breakpoint: 1 breakpoint(s) reserved for watchpoint single-step.
+[    0.690305] hw-breakpoint: maximum watchpoint size is 8 bytes.
+[    0.731526] bio: create slab <bio-0> at 0
+[    0.737558] SCSI subsystem initialized
+[    0.742011] usbcore: registered new interface driver usbfs
+[    0.748083] usbcore: registered new interface driver hub
+[    0.753764] usbcore: registered new device driver usb
+[    0.760410] eMMC: has SD 0609
+[    0.764627] Advanced Linux Sound Architecture Driver Version 1.0.24.
+[    0.772275] Switching to clocksource timer1
+[    0.776612] stop_machine_cpu_stop smp=1
+[    0.776626] stop_machine_cpu_stop smp=3
+[    0.776638] stop_machine_cpu_stop smp=2
+[    0.776652] stop_machine_cpu_stop smp=0
+[    0.819547] NET: Registered protocol family 2
+[    0.824172] IP route cache hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.831637] TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+[    0.839188] TCP bind hash table entries: 16384 (order: 5, 196608 bytes)
+[    0.846141] TCP: Hash tables configured (established 16384 bind 16384)
+[    0.852718] TCP reno registered
+[    0.855881] UDP hash table entries: 256 (order: 1, 8192 bytes)
+[    0.861780] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes)
+[    0.868465] NET: Registered protocol family 1
+[    0.873239] RPC: Registered named UNIX socket transport module.
+[    0.874511]
+[    0.874519] eMMC: DDR 48MHz
+[    0.880942] [mmc]:mmc_decode_cid:113 cid.prv 0x2
+[    0.881130] [mmc]:mmc_read_ext_csd:291 ext_csd.sectors 0x748000 prod_name 4FPD3R BOOT_MULTI 0x20
+[    0.881414] mmc0: new high speed MMC card at address 0001
+[    0.881875] [mmc]:mmc_rescan_try_freq:1970 mmc0: eMMC completed
+[    0.908403] RPC: Registered udp transport module.
+[    0.913159] RPC: Registered tcp transport module.
+[    0.917906] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.924693] Trying to unpack rootfs image as initramfs...
+[    0.955977] Freeing initrd memory: 320K
+[    0.959997] NetWinder Floating Point Emulator V0.97 (extended precision)
+[    0.966829] PMU: registered new PMU device of type 0
+[    0.973558] audit: initializing netlink socket (disabled)
+[    0.979065] type=2000 audit(0.620:1): initialized
+[    1.061743] ashmem: initialized
+[    1.083908] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.092306] Installing knfsd (copyright (C) 1996 okir@monad.swb.de).
+[    1.100251] NTFS driver 2.1.30 [Flags: R/O].
+[    1.105555] ROMFS MTD (C) 2007 Red Hat, Inc.
+[    1.110251] fuse init (API version 7.17)
+[    1.116203] msgmni has been set to 682
+[    1.122181] io scheduler noop registered
+[    1.126128] io scheduler deadline registered
+[    1.130609] io scheduler cfq registered (default)
+[    1.136091] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    1.142878] serial8250: ttyS0 at I/O 0xfd201300 (irq = 192) is a 16550
+[    1.149946] serial8250: ttyS1 at I/O 0xfd220c00 (irq = 231) is a 16550
+[    1.156954] serial8250: ttyS2 at I/O 0xfd220d00 (irq = 242) is a 16550
+[    1.178137] brd: module loaded
+[    1.189051] loop: module loaded
+[    1.193949] nbd: registered device at major 43
+[    1.213323] PPP generic driver version 2.4.2
+[    1.218414] PPP Deflate Compression module registered
+[    1.223526] PPP BSD Compression module registered
+[    1.229216] PPP MPPE Compression module registered
+[    1.234064] NET: Registered protocol family 24
+[    1.238608] tun: Universal TUN/TAP device driver, 1.6
+[    1.243706] tun: (C) 1999-2004 Max Krasnyansky <maxk@qualcomm.com>
+[    1.250481] MStar xHCI init...
+[    1.253654] xHCI_5c0200
+[    1.256199] Mstar-xhci-1 H.W init
+[    1.259555] Mstar_xhc_init version:20140416_b
+[    1.264969] XHCI_enable_PPC: Turn on USB3.0 port power
+[    1.270237] Addr: 0x101e98 bit_num: 5 low_active:0
+[    1.275078] BC disable
+[    1.277569] Mstar-xhci-1 Mstar-xhci-1.0: Mstar xHCI Host Controller
+[    1.283908] Mstar-xhci-1 Mstar-xhci-1.0: new USB bus registered, assigned bus number 1
+[    1.292212] Mstar-xhci-1 Mstar-xhci-1.0: irq 220, io mem 0xfd320000
+[    1.298635] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+[    1.305472] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    1.312742] usb usb1: Product: Mstar xHCI Host Controller
+[    1.318183] usb usb1: Manufacturer: Linux 3.1.10 mstar_xhci_hcd
+[    1.324144] usb usb1: SerialNumber: mstar
+[    1.329344] hub 1-0:1.0: USB hub found
+[    1.333175] hub 1-0:1.0: 1 port detected
+[    1.337719] Mstar-xhci-1 Mstar-xhci-1.0: Mstar xHCI Host Controller
+[    1.344057] Mstar-xhci-1 Mstar-xhci-1.0: new USB bus registered, assigned bus number 2
+[    1.352189] usb usb2: New USB device found, idVendor=1d6b, idProduct=0003
+[    1.359030] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    1.366298] usb usb2: Product: Mstar xHCI Host Controller
+[    1.371741] usb usb2: Manufacturer: Linux 3.1.10 mstar_xhci_hcd
+[    1.377705] usb usb2: SerialNumber: mstar
+[    1.382819] hub 2-0:1.0: USB hub found
+[    1.386610] hub 2-0:1.0: 1 port detected
+[    1.392254] mousedev: PS/2 mouse device common for all mice
+[    1.398499] usbcore: registered new interface driver xpad
+[    1.405736] using rtc device, rtc-mstar, for alarms
+[    1.410536] rtc-mstar rtc-mstar: rtc core: registered rtc-mstar as rtc0
+[    1.418069] lirc_dev: IR Remote Control driver registered, major 253
+[    1.424565] IR NEC protocol handler initialized
+[    1.429139] IR RC5(x) protocol handler initialized
+[    1.433971] IR RC6 protocol handler initialized
+[    1.438619] IR JVC protocol handler initialized
+[    1.443195] IR Sony protocol handler initialized
+[    1.447853] IR RC5 (streamzap) protocol handler initialized
+[    1.453467] IR MCE Keyboard/mouse protocol handler initialized
+[    1.459340] IR LIRC bridge handler initialized
+[    1.463822] Linux video capture interface: v2.00
+[    1.468724] gspca: v2.13.0 registered
+[    1.472734] usbcore: registered new interface driver uvcvideo
+[    1.478528] USB Video Class driver (1.1.1)
+[    1.484201] device-mapper: uevent: version 1.0.3
+[    1.489932] device-mapper: ioctl: 4.21.0-ioctl (2011-07-06) initialised: dm-devel@redhat.com
+[    1.498885] mmcblk0: mmc0:0001 4FPD3R 3.64 GiB
+[    1.503742] mmcblk0boot0: mmc0:0001 4FPD3R partition 1 4.00 MiB
+[    1.509990] mmcblk0boot1: mmc0:0001 4FPD3R partition 2 4.00 MiB
+[    1.516802] emmc_partition()
+[    1.520458]  [emmc]Start_block=4096, block_count=6144
+[    1.525592] Start_block=10240, block_count=4096
+[    1.530169] Start_block=14336, block_count=1024
+[    1.534746] Start_block=15360, block_count=20480
+[    1.539408] Start_block=35840, block_count=8192
+[    1.543982] Start_block=44032, block_count=12288
+[    1.548645] Start_block=56320, block_count=512
+[    1.553653] Start_block=56832, block_count=1024000
+[    1.558495] Start_block=1080832, block_count=3022848
+[    1.563505] Start_block=4103680, block_count=614400
+[    1.568428] Start_block=4718080, block_count=122880
+[    1.573350] Start_block=4840960, block_count=20480
+[    1.578185] Start_block=4861440, block_count=16384
+[    1.583020] Start_block=4877824, block_count=32768
+[    1.587855] Start_block=4910592, block_count=2097152
+[    1.593350] Start_block=7007744, block_count=20480
+[    1.598189]
+[    1.599692]  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16emmc_partition()
+[    1.617770] 0x0
+[    1.619587]  mmcblk0boot1: unknown partition table
+[    1.625777] emmc_partition()
+[    1.629360] 0x5eaa
+[    1.631433]  mmcblk0boot0: unknown partition table
+[    1.637459] This is hidraw init for linux source with original trylock  patch!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+[    1.653204] usbcore: registered new interface driver usbhid
+[    1.658832] usbhid: USB HID core driver
+[    1.664053] logger: created 256K log 'log_main'
+[    1.669036] logger: created 256K log 'log_events'
+[    1.674172] logger: created 256K log 'log_radio'
+[    1.679217] logger: created 256K log 'log_system'
+[    1.684213] zram init with using lzo
+[    1.687840] zram: num_devices not specified. Using default: 1
+[    1.693629] zram: Creating 1 devices ...
+[    1.698808] /proc/zramstat created
+[    1.703765] Mstar_emac: [ PHY Addr ] ==> :0
+[    1.708047] Mstar_emac: alloRAM_VA_BASE = 0xD6880000 alloRAM_PA_BASE= 0x28D00000  alloRAM_SIZE= 0x40000
+[    1.718074] RBQP_BASE = 28d04000
+[    1.722787] >> [sdmmc] ms_sdmmc Driver Initializing...
+[    1.728815] >> [sdmmc_0] Get CD => (0)
+[    1.732677] >> [sdmmc_0] CDZ use Ext GPIO IRQ: 193
+[    1.737515] >> [sdmmc_0] Probe Devices...(Ret:0)
+[    1.743069] [0000000277][MAD_ALSA][001714]     <6>Linux Kernel Version : 3.1.10
+[    1.750438] [0000000278][MAD_ALSA][001718]     <6>ALSA Kernel Version : 1.0.24
+[    1.757710] [0000000280][MAD_ALSA][001720]     <6>MStar ALSA Driver Version : 3.1.8
+[    1.765413] [0000000281][MAD_ALSA][001721]     <6>Initiate MStar ALSA driver engine
+[    1.773115] [0000000283][MAD_ALSA][001586]     <6>Go to register MStar ALSA driver
+[    1.783530] [0000000285][MAD_ALSA][001650]     <6>MStar ALSA driver is registered to slot 0
+[    1.792297] [0000000287][MAD_ALSA][001434]     <6>Initiate MStar ALSA core driver
+[    1.799837] [0000000288][MAD_ALSA][000285]     <6>Hal Driver 'MAD Madison' is hooked.
+[    1.807716] [0000000290][MAD_ALSA][000286]     <6>MStar Core Version : 3.1.10
+[    1.815620] Function = CPU_calibrating_init, Line = 712
+[    1.821597] Function = init_procfs_msg, Line = 694, current_frequency = 900000
+[    1.829576] Function = integrator_cpufreq_init, Line = 210, integrator_get return 900000
+[    1.838751] Function = integrator_cpufreq_init, Line = 210, integrator_get return 900000
+[    1.847921] Function = integrator_cpufreq_init, Line = 210, integrator_get return 900000
+[    1.857141] Function = integrator_cpufreq_init, Line = 210, integrator_get return 900000
+[    1.866359] blcr: vmadump: (from bproc-BPROC_VERSION) Erik Hendriks <erik@hendriks.cx>
+[    1.874331] blcr: vmadump: Modified for blcr 0.8.5 <http://ftg.lbl.gov/checkpoint>
+[    1.881945] blcr: Berkeley Lab Checkpoint/Restart (BLCR) module version 0.8.5.
+[    1.889211] blcr:   Parameter cr_io_max = 0x4000000
+[    1.894128] blcr:   Supports kernel interface version 0.10.3.
+[    1.899915] blcr:   Supports context file format versions 8 though 9.
+[    1.906396] blcr: http://ftg.lbl.gov/checkpoint
+[    1.917264] usbcore: registered new interface driver snd-usb-audio
+[    1.923499] ALSA device list:
+[    1.926481]   #0: MStar MPEG Audio Decoder No.00
+[    1.932418] oprofile: using timer interrupt.
+[    1.936952] Netfilter messages via NETLINK v0.30.
+[    1.941858] nf_conntrack version 0.5.0 (5462 buckets, 21848 max)
+[    1.948670] ctnetlink v0.93: registering with nfnetlink.
+[    1.954045] NF_TPROXY: Transparent proxy support initialized, version 4.1.0
+[    1.961054] NF_TPROXY: Copyright (c) 2006-2007 BalaBit IT Ltd.
+[    1.967707] xt_time: kernel timezone is -0000
+[    1.972356] ip_tables: (C) 2000-2006 Netfilter Core Team
+[    1.978031] TCP cubic registered
+[    1.983078] NET: Registered protocol family 10
+[    1.988978] ip6_tables: (C) 2000-2006 Netfilter Core Team
+[    1.994681] IPv6 over IPv4 tunneling driver
+[    2.001523] NET: Registered protocol family 17
+[    2.006078] NET: Registered protocol family 15
+[    2.010827] Bridge firewalling registered
+[    2.014906] 8021q: 802.1Q VLAN Support v1.8
+[    2.019172] VFP support v0.3: implementor 41 architecture 2 part 30 variant 7 rev 3
+[    2.030123] rtc-mstar rtc-mstar: setting system clock to 2007-01-01 12:00:00 UTC (1167652800)
+[    2.039253] [AT][KR][start init][4757]
+[    2.043055] [AutoTest][Kernel][start Initprocess][4757]
+[    2.130406] type=1403 audit(1167652800.595:2): policy loaded auid=4294967295 ses=4294967295
+[    2.139105] SELinux: Loaded policy from /sepolicy
+[    3.611959] init (1): /proc/1/oom_adj is deprecated, please use /proc/1/oom_score_adj instead.
+[    3.876501] init: /dev/hw_random not found
+
+
+
+             A N D R O I D
+
+[    3.971189] fs_mgr: Warning: unknown flag block_validity
+[    3.976649] fs_mgr: Warning: unknown flag nodiscard
+[    3.981586] fs_mgr: Warning: unknown flag data=ordered
+[    3.986777] fs_mgr: Warning: unknown flag journal_checksum
+[    3.992375] fs_mgr: Warning: unknown flag block_validity
+[    3.997743] fs_mgr: Warning: unknown flag nodiscard
+[    4.002676] fs_mgr: Warning: unknown flag data=ordered
+[    4.007867] fs_mgr: Warning: unknown flag journal_checksum
+[    4.013458] fs_mgr: Warning: unknown flag block_validity
+[    4.018856] fs_mgr: Warning: unknown flag nodiscard
+[    4.023787] fs_mgr: Warning: unknown flag data=ordered
+[    4.028976] fs_mgr: Warning: unknown flag journal_checksum
+[    4.034554] fs_mgr: Warning: unknown flag block_validity
+[    4.039919] fs_mgr: Warning: unknown flag nodiscard
+[    4.044847] fs_mgr: Warning: unknown flag data=ordered
+[    4.050036] fs_mgr: Warning: unknown flag journal_checksum
+[    4.055611] fs_mgr: Warning: unknown flag block_validity
+[    4.060975] fs_mgr: Warning: unknown flag nodiscard
+[    4.065903] fs_mgr: Warning: unknown flag data=ordered
+[    4.071092] fs_mgr: Warning: unknown flag journal_checksum
+[    4.076668] fs_mgr: Warning: unknown flag block_validity
+[    4.082033] fs_mgr: Warning: unknown flag nodiscard
+[    4.086961] fs_mgr: Warning: unknown flag data=ordered
+[    4.092176] fs_mgr: Warning: unknown flag journal_checksum
+[    4.097728] fs_mgr: Warning: unknown flag block_validity
+[    4.103092] fs_mgr: Warning: unknown flag nodiscard
+[    4.108020] fs_mgr: Warning: unknown flag data=ordered
+[    4.113235] fs_mgr: Warning: unknown flag journal_checksum
+[    4.389599] fs_mgr: Cannot mount filesystem on /dev/block/platform/mstar_mci.0/by-name/RTPM at /RTPM
+[    4.398879] init: fs_mgr_mount_all returned an error
+[    4.404769] fs_mgr: Warning: unknown flag block_validity
+[    4.410162] fs_mgr: Warning: unknown flag nodiscard
+[    4.415142] fs_mgr: Warning: unknown flag data=ordered
+[    4.420460] fs_mgr: Warning: unknown flag journal_checksum
+[    4.426020] fs_mgr: Warning: unknown flag block_validity
+[    4.431391] fs_mgr: Warning: unknown flag nodiscard
+[    4.436321] fs_mgr: Warning: unknown flag data=ordered
+[    4.441545] fs_mgr: Warning: unknown flag journal_checksum
+[    4.447127] fs_mgr: Warning: unknown flag block_validity
+[    4.452492] fs_mgr: Warning: unknown flag nodiscard
+[    4.457444] fs_mgr: Warning: unknown flag data=ordered
+[    4.462635] fs_mgr: Warning: unknown flag journal_checksum
+[    4.468185] fs_mgr: Warning: unknown flag block_validity
+[    4.473547] fs_mgr: Warning: unknown flag nodiscard
+[    4.478499] fs_mgr: Warning: unknown flag data=ordered
+[    4.483689] fs_mgr: Warning: unknown flag journal_checksum
+[    4.489246] fs_mgr: Warning: unknown flag block_validity
+[    4.494610] fs_mgr: Warning: unknown flag nodiscard
+[    4.499562] fs_mgr: Warning: unknown flag data=ordered
+[    4.504751] fs_mgr: Warning: unknown flag journal_checksum
+[    4.510303] fs_mgr: Warning: unknown flag block_validity
+[    4.515666] fs_mgr: Warning: unknown flag nodiscard
+[    4.520633] fs_mgr: Warning: unknown flag data=ordered
+[    4.525823] fs_mgr: Warning: unknown flag journal_checksum
+[    4.531373] fs_mgr: Warning: unknown flag block_validity
+[    4.536737] fs_mgr: Warning: unknown flag nodiscard
+[    4.541688] fs_mgr: Warning: unknown flag data=ordered
+[    4.546879] fs_mgr: Warning: unknown flag journal_checksum
+[    4.634032] mdrv_software_ir: version magic 'SMP mod_unload ARMv7 ' should be '3.1.10 SMP preempt mod_unload ARMv7 '
+[    4.700959] init: /dev/hw_random not found
+[    4.718863] healthd: wakealarm_init: timerfd_create failed
+[    4.725443] healthd: No charger supplies found
+[    4.743969] init: cannot find '/system/etc/install-recovery.sh', disabling 'flash_recovery'
+[    4.755557] init: boot time check(need add timer gap): start 'tvservice'
+[    4.773050] init: property 'sys.powerctl' doesn't exist while expanding '${sys.powerctl}'
+[    4.782475] init: powerctl: cannot expand '${sys.powerctl}'
+[    4.788349] init: property 'sys.sysctl.extra_free_kbytes' doesn't exist while expanding '${sys.sysctl.extra_free_kbytes}'
+[    4.799439] init: cannot expand '${sys.sysctl.extra_free_kbytes}' while writing to '/proc/sys/vm/extra_free_kbytes'
+[    4.934742] input: xiaocong_acc as /devices/virtual/input/input3
+[    4.948099] input: xiaocong keyboard as /devices/virtual/input/input4
+[    4.959495] input: xcuts as /devices/virtual/input/input5
+[    5.125109] fs_mgr: Warning: unknown flag block_validity
+[    5.130559] fs_mgr: Warning: unknown flag nodiscard
+[    5.135521] fs_mgr: Warning: unknown flag data=ordered
+[    5.140733] fs_mgr: Warning: unknown flag journal_checksum
+[    5.146327] fs_mgr: Warning: unknown flag block_validity
+[    5.151718] fs_mgr: Warning: unknown flag nodiscard
+[    5.156674] fs_mgr: Warning: unknown flag data=ordered
+[    5.161879] fs_mgr: Warning: unknown flag journal_checksum
+[    5.167458] fs_mgr: Warning: unknown flag block_validity
+[    5.172847] fs_mgr: Warning: unknown flag nodiscard
+[    5.177796] fs_mgr: Warning: unknown flag data=ordered
+[    5.183002] fs_mgr: Warning: unknown flag journal_checksum
+[    5.188678] fs_mgr: Warning: unknown flag block_validity
+[    5.194068] fs_mgr: Warning: unknown flag nodiscard
+[    5.199014] fs_mgr: Warning: unknown flag data=ordered
+[    5.204220] fs_mgr: Warning: unknown flag journal_checksum
+[    5.209812] fs_mgr: Warning: unknown flag block_validity
+[    5.215195] fs_mgr: Warning: unknown flag nodiscard
+[    5.220139] fs_mgr: Warning: unknown flag data=ordered
+[    5.225350] fs_mgr: Warning: unknown flag journal_checksum
+[    5.230925] fs_mgr: Warning: unknown flag block_validity
+[    5.236307] fs_mgr: Warning: unknown flag nodiscard
+[    5.241251] fs_mgr: Warning: unknown flag data=ordered
+[    5.246456] fs_mgr: Warning: unknown flag journal_checksum
+[    5.252024] fs_mgr: Warning: unknown flag block_validity
+[    5.257405] fs_mgr: Warning: unknown flag nodiscard
+[    5.262362] fs_mgr: Warning: unknown flag data=ordered
+[    5.267566] fs_mgr: Warning: unknown flag journal_checksum
+[    5.638504] input: MStar Smart TV Keypad as /devices/virtual/input/input6
+[    6.061957] init: sys_prop: permission denied uid:1002  name:persist.bt.fwdump
+[    6.325582] [0000001193][MAD_ALSA][000558]     <6>Open 'subdevice #0'(0) of MStar ALSA playback device
+[    6.335278] [0000001195][MAD_ALSA][000408]     <6>Open software timer.
+[    6.342077] [0000001196][MAD_ALSA][000713]     <6>Configure PCM HW resource
+[    6.375543] [0000001203][MAD_ALSA][000558]     <6>Open 'subdevice #0'(0) of MStar ALSA playback device
+[    6.385600] [0000001205][MAD_ALSA][000408]     <6>Open software timer.
+[    6.394462] [0000001207][MAD_ALSA][000713]     <6>Configure PCM HW resource
+[    7.163587] --------->MBX DRIVER OPEN
+[    7.174032] _MDrv_MBXIO_FASYNC is invoked
+shell@grape:/ $ [   12.721393] type=1400 audit(4.549:4): avc:  denied  { read write } for  pid=990 comm="zygote" name="semutex" dev=tmpfs ino=2300 scontext=u:r:zygote:s0 tcontext=u:object_r:device:s0 tclass=chr_file
+[   14.341309] warning: `zygote' uses 32-bit capabilities (legacy support in use)
+TVOS *checkPoint*
+[   15.885122] init: no such service 'renice-tvos-0'
+[   21.566262] healthd: battery l=0 v=0 t=0.0 h=1 st=1 chg=
+[   23.435136] type=1400 audit(15.469:5): avc:  denied  { module_request } for  pid=1094 comm="vold" kmod="ntfs3g" scontext=u:r:vold:s0 tcontext=u:r:kernel:s0 tclass=system
+[   23.484980] init: no such service 'fuse_4598-F7CC'
+[   25.782752] type=1400 audit(17.114:6): avc:  denied  { getattr } for  pid=1683 comm="zygote" path="socket:[623]" dev=sockfs ino=623 scontext=u:r:untrusted_app:s0 tcontext=u:r:zygote:s0 tclass=unix_stream_socket
+[   25.805830] type=1400 audit(17.134:7): avc:  denied  { getopt } for  pid=1683 comm="zygote" path="/dev/socket/zygote" scontext=u:r:untrusted_app:s0 tcontext=u:r:zygote:s0 tclass=unix_stream_socket
+[   26.787574] type=1400 audit(18.119:8): avc:  denied  { getattr } for  pid=1683 comm=".gms.persistent" path="/data/app" dev=mmcblk0p9 ino=31489 scontext=u:r:untrusted_app:s0 tcontext=u:object_r:apk_data_file:s0 tclass=dir
+[   38.423410] init: sys_prop: permission denied uid:1003  name:service.bootanim.exit
+[   38.649655] Initializing USB Mass Storage driver...
+[   38.655599] usbcore: registered new interface driver usb-storage
+[   38.661917] USB Mass Storage support registered.
+[   38.677241] Mstar-ehci-2 H.W init
+[   38.680676] Titania3_series_start_ehc start: 20141127
+[   38.687272] BC disable
+[   38.689771] Mstar-ehci-2 Mstar-ehci-2.1: Mstar EHCI
+[   38.694902] Mstar-ehci-2 Mstar-ehci-2.1: new USB bus registered, assigned bus number 3
+[   38.703268] Mstar-ehci-2 Mstar-ehci-2.1: irq 226, io mem 0xfd201a00
+[   38.717349] usb usb3: New USB device found, idVendor=1d6b, idProduct=0002
+[   38.724390] usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   38.731786] usb usb3: Product: Mstar EHCI
+[   38.735986] usb usb3: Manufacturer: Linux 3.1.10 ehci_hcd
+[   38.741629] usb usb3: SerialNumber: mstar
+[   38.754151] hub 3-0:1.0: USB hub found
+[   38.758208] hub 3-0:1.0: 1 port detected
+[   38.765072] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[   38.771981] Mstar-ehci-1 H.W init
+[   38.775430] Titania3_series_start_ehc start: 20141127
+[   38.783677] BC disable
+[   38.786408] Mstar-ehci-1 Mstar-ehci-1.0: Mstar EHCI
+[   38.791772] Mstar-ehci-1 Mstar-ehci-1.0: new USB bus registered, assigned bus number 4
+[   38.800687] Mstar-ehci-1 Mstar-ehci-1.0: irq 199, io mem 0xfd204800
+[   38.817374] usb usb4: New USB device found, idVendor=1d6b, idProduct=0002
+[   38.824622] usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   38.832160] usb usb4: Product: Mstar EHCI
+[   38.836511] usb usb4: Manufacturer: Linux 3.1.10 ehci_hcd
+[   38.842399] usb usb4: SerialNumber: mstar
+[   38.853047] hub 4-0:1.0: USB hub found
+[   38.856987] hub 4-0:1.0: 1 port detected
+[   38.866262] Mstar-ehci-3 H.W init
+[   38.869812] Titania3_series_start_ehc start: 20141127
+[   38.876309] BC disable
+[   38.878863] Mstar-ehci-3 Mstar-ehci-3.2: Mstar EHCI
+[   38.883982] Mstar-ehci-3 Mstar-ehci-3.2: new USB bus registered, assigned bus number 5
+[   38.892540] Mstar-ehci-3 Mstar-ehci-3.2: irq 250, io mem 0xfd227200
+[   38.907312] usb usb5: New USB device found, idVendor=1d6b, idProduct=0002
+[   38.914347] usb usb5: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   38.921731] usb usb5: Product: Mstar EHCI
+[   38.925958] usb usb5: Manufacturer: Linux 3.1.10 ehci_hcd
+[   38.931470] usb usb5: SerialNumber: mstar
+[   38.942525] hub 5-0:1.0: USB hub found
+[   38.946471] hub 5-0:1.0: 1 port detected
+[   39.012844] Bluetooth: Core ver 2.16
+[   39.017829] NET: Registered protocol family 31
+[   39.022383] Bluetooth: HCI device and connection manager initialized
+[   39.028905] Bluetooth: HCI socket layer initialized
+[   39.033982] Bluetooth: L2CAP socket layer initialized
+[   39.039294] Bluetooth: SCO socket layer initialized
+[   39.053473] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+[   39.062431] ==20141127==> hub_port_init 1
+[   39.062685] ADDRCONF(NETDEV_UP): eth0: link is not ready
+[   39.072938] Plug in USB Port1
+[   39.085991] Bluetooth: RFCOMM TTY layer initialized
+[   39.091238] Bluetooth: RFCOMM socket layer initialized
+[   39.097204] Bluetooth: RFCOMM ver 1.11
+[   39.133227] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+[   39.138779] Bluetooth: BNEP filters: protocol multicast
+[   39.252253] usb 4-1: new high speed USB device number 2 using Mstar-ehci-1
+[   39.309296] init: untracked pid 1875 exited
+[   39.682982] usb 4-1: New USB device found, idVendor=0bda, idProduct=0179
+[   39.689826] usb 4-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[   39.697275] usb 4-1: Product: 802.11n NIC
+[   39.701443] usb 4-1: Manufacturer: Realtek
+[   39.705709] usb 4-1: SerialNumber: 00E04C0001
+[   42.603327] mtprealloc: module license 'unspecified' taints kernel.
+[   42.609707] Disabling lock debugging due to kernel taint
+[   42.617812] insmod: page allocation failure: order:6, mode:0x4021
+[   42.624039] Backtrace:
+[   42.626582] [<c001b204>] (dump_backtrace+0x0/0x10c) from [<c04c11b0>] (dump_stack+0x18/0x1c)
+[   42.635204]  r6:00000006 r5:00004021 r4:00000000 r3:00000000
+[   42.641147] [<c04c1198>] (dump_stack+0x0/0x1c) from [<c009205c>] (warn_alloc_failed+0xf8/0x118)
+[   42.650991] [<c0091f64>] (warn_alloc_failed+0x0/0x118) from [<c0094e08>] (__alloc_pages_nodemask+0x69c/0x72c)
+[   42.661102]  r3:c0c21da4 r2:00000000
+[   42.664811]  r7:00000030 r6:c0c20000 r5:00000006 r4:00004021
+[   42.670675] [<c009476c>] (__alloc_pages_nodemask+0x0/0x72c) from [<c0094eb0>] (__get_free_pages+0x18/0x34)
+[   42.680479] [<c0094e98>] (__get_free_pages+0x0/0x34) from [<bf0e402c>] (init_module+0x2c/0x3a8 [mtprealloc])
+[   42.690760] [<bf0e4000>] (init_module+0x0/0x3a8 [mtprealloc]) from [<c00087e0>] (do_one_initcall+0x9c/0x16c)
+[   42.700903] [<c0008744>] (do_one_initcall+0x0/0x16c) from [<c0069c9c>] (sys_init_module+0x16c4/0x184c)
+[   42.710369] [<c00685d8>] (sys_init_module+0x0/0x184c) from [<c0017280>] (ret_fast_syscall+0x0/0x30)
+[   42.719541] Mem-info:
+[   42.721845] Normal per-cpu:
+[   42.724739] CPU    0: hi:   90, btch:  15 usd:   0
+[   42.729641] CPU    1: hi:   90, btch:  15 usd:  13
+[   42.734717] CPU    2: hi:   90, btch:  15 usd:   0
+[   42.739657] CPU    3: hi:   90, btch:  15 usd:   0
+[   42.744636] active_anon:11351 inactive_anon:11358 isolated_anon:0
+[   42.744649]  active_file:4337 inactive_file:4440 isolated_file:30
+[   42.744663]  unevictable:171 dirty:0 writeback:0 unstable:0
+[   42.744673]  free:595 slab_reclaimable:1081 slab_unreclaimable:2268
+[   42.744684]  mapped:6000 shmem:10 pagetables:1566 bounce:0
+[   42.744694]  free_cma:0
+[   42.776953] Normal free:2380kB min:2336kB low:2920kB high:3504kB active_anon:45404kB inactive_anon:45432kB active_file:17348kB inactive_file:17612kB unevictable:684kB isolated(anon):0kB isolated(file):120kB present:341132kB mlocked:0kB dirty:0kB writeback:0kB mapped:24000kB shmem:40kB slab_reclaimable:4324kB slab_unreclaimable:9072kB kernel_stack:3456kB pagetables:6264kB unstable:0kB bounce:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[   42.818233] lowmem_reserve[]: 0 0 0
+[   42.821835] Normal: 271*4kB (UEMR) 72*8kB (EM) 31*16kB (UMR) 4*32kB (M) 1*64kB (M) 2*128kB (UR) 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 2604kB
+[   42.835726] 9104 total pagecache pages
+[   42.839582] 142 pages in swap cache
+[   42.843233] Swap cache stats: add 6604, delete 6462, find 2/243
+[   42.849289] Free swap  = 77884kB
+[   42.852613] Total swap = 102396kB
+[   42.861136] 90368 pages of RAM
+[   42.864302] 1225 free pages
+[   42.867185] 2970 reserved pages
+[   42.870433] 2216 slab pages
+[   42.873309] 63770 pages shared
+[   42.876398] 142 pages swap cached
+[   42.897258] stop_machine_cpu_stop smp=2
+[   42.897274] stop_machine_cpu_stop smp=3
+[   42.897288] stop_machine_cpu_stop smp=0
+[   42.897302] stop_machine_cpu_stop smp=1
+[   43.065156] rtw_mem_init
+[   43.069701] rtw_mem_init, rtk_skb_mem_q len : 32
+[   45.863633] select 1646 (externalstorage), adj 15, size 3520, to kill
+[   45.870278] send sigkill to 1646 (externalstorage), adj 15, size 3520
+[   46.886782] select 1726 (id.printspooler), adj 11, size 3044, to kill
+[   46.893348] select 1744 (d.process.acore), adj 13, size 3636, to kill
+[   46.899889] send sigkill to 1744 (d.process.acore), adj 13, size 3636
+[   55.107080] type=1400 audit(46.589:9): avc:  denied  { getattr } for  pid=1944 comm="zygote" path="socket:[623]" dev=sockfs ino=623 scontext=u:r:untrusted_app:s0 tcontext=u:r:zygote:s0 tclass=unix_stream_socket
+[   55.126934] type=1400 audit(46.614:10): avc:  denied  { getopt } for  pid=1944 comm="zygote" path="/dev/socket/zygote" scontext=u:r:untrusted_app:s0 tcontext=u:r:zygote:s0 tclass=unix_stream_socket
+[   55.346681] type=1400 audit(46.829:11): avc:  denied  { getattr } for  pid=1944 comm="gle.android.gms" path="/data/app" dev=mmcblk0p9 ino=31489 scontext=u:r:untrusted_app:s0 tcontext=u:object_r:apk_data_file:s0 tclass=dir
+[   85.795228] type=1400 audit(77.564:12): avc:  denied  { write } for  pid=2329 comm="ThreadPoolForeg" scontext=u:r:untrusted_app:s0 tcontext=u:r:untrusted_app:s0 tclass=netlink_route_socket
+[   89.780790] type=1400 audit(81.549:13): avc:  denied  { write } for  pid=2355 comm="setprop" name="property_service" dev=tmpfs ino=211 scontext=u:r:untrusted_app:s0 tcontext=u:object_r:property_socket:s0 tclass=sock_file
+[   89.801694] init: sys_prop: permission denied uid:10014  name:finsky.early_startup_opt
+[   42.776953] Normal free:2380kB min:2336kB low:2920kB high:3504kB active_anon:45404kB inactive_anon:45432kB active_file:17348kB inactive_file:17612kB unevictable:684kB isolated(anon):0kB isolated(file):120kB present:341132kB mlocked:0kB dirty:0kB writeback:0kB mapped:24000kB shmem:40kB slab_reclaimable:4324kB slab_unreclaimable:9072kB kernel_stack:3456kB pagetables:6264kB unstable:0kB bounce:0kB free_cma:0kB wr[   55.107080] type=1400 audit(46.589:9): avc:  denied  { getattr } for  pid=1944 comm="zygote" path="socket:[623]" dev=sockfs ino=623 scontext=u:r:untrusted_app:s0 tcontext=u:r:zygote:s0 tclass=unix_stream_s[   55.346681] type=1400 audit(46.829:11): avc:  denied  { getattr } for  pid=1944 comm="gle.android.gms" path="/data/app" dev=mmcblk0p9 ino=31489 scontext=u:r:untrusted_app:s0 tcontext=u:object_r:apk_data_fi[   89.780790] type=1400 audit(81.549:13): avc:  denied  { write } for  pid=2355 comm="setprop" name="property_service" dev=tmpfs ino=211 scontext=u:r:untrusted_app:s0 tcontext=u:object_r:property_socket:s0 t[   89.801694] init: sys_prop: permission denied uid:10014  name:finsky.early_startup_opt

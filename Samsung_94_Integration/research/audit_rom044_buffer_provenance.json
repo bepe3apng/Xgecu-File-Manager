@@ -1,0 +1,60 @@
+{
+  "source": {
+    "path": "F:\\XGecu_prog\\emmc_continue\\hardware_reports\\emmc_service_1794207082261521000_b92f89fb102b45f88e69d51fe576e457.rom.bin",
+    "sha256": "c4e87024025c83df52c0b1b2a724381ce9621ca1926071430be4533fff92e7e5",
+    "bytes": 130944,
+    "metadata_sha256": "5b26292448b5e7b50bfae8283b55867a93e96eb606b2803ed473eeeee1533034",
+    "archived_operation": "readonly_low_ROM_diagnostic",
+    "different_chip_from_original044": true
+  },
+  "native_suffix_cases": [
+    {
+      "flag": 0,
+      "pointer": "0x0",
+      "instructions": 3971,
+      "boundary": "0xcc44",
+      "result": "zeroed",
+      "destination_sha256": "7b4a61e802f1930187712925151c5cb087a5423687d0c7c22e7c9041f7c1de35",
+      "untouched_suffix_verified": true
+    },
+    {
+      "flag": 1,
+      "pointer": "0x0",
+      "instructions": 3973,
+      "boundary": "0xcc44",
+      "result": "zeroed",
+      "destination_sha256": "7b4a61e802f1930187712925151c5cb087a5423687d0c7c22e7c9041f7c1de35",
+      "untouched_suffix_verified": true
+    },
+    {
+      "flag": 1,
+      "pointer": "0x20030000",
+      "instructions": 8723,
+      "boundary": "0xcc44",
+      "result": "copied",
+      "destination_sha256": "fea26d279f95b352ace9b0b7d1cf7f67847a03476e9c4c1b87a475128cecbe83",
+      "untouched_suffix_verified": true
+    }
+  ],
+  "static_chain": {
+    "copy_entry": "0xcbfc; diagnostic suffix begins 0xcc20 after call0x60a",
+    "clear": "0xcc2e ->0x3328; destination0x41180000,size0x6290,value0",
+    "conditional_copy": "flag byte0x2000e7ec !=0 and pointer[0x2000f498] !=0; 0xcc40 ->0x31ee",
+    "pointer_writer": "0xbd22 stores native0x181ac result at context+0xcac",
+    "pointer_formula": "table=0x2001073c; [table+((r0>>8)&31)*16+0x24]+(((r0>>4)&15)<<12)",
+    "request": "0xbd42 ->0x8738 ->0x67d4; r2=7,r3=pointer",
+    "callers": [
+      "0x3bb6",
+      "0x41b0"
+    ],
+    "downstream": "0xccb4 ->0x17f90 ->0x2001b636 (external to captured low ROM)"
+  },
+  "limitations": [
+    "Source came from a different chip; equal address and VCT0 signature do not establish applicability to044.",
+    "Only native zero/copy suffix executed with diagnostic flag/source pointer and known source bytes; full caller and storage request were not executed.",
+    "Copy source remains dependent on RAM table and request0x67d4; neither persistent contents nor startup provenance established.",
+    "No MMIO mapped, hardware operation, completion callback, storage emulation or cold reload performed."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

@@ -1,0 +1,138 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "script_sha256": "7e2afc128737bf621be0f9e63618c19c96c41883d4548d0e32bad63215894d10",
+  "status": "PARTIAL_REAL_CID_INITIALIZER_BEFORE_OVLY",
+  "initializer": {
+    "end_pc": "0xf0000",
+    "returned": true,
+    "error": null,
+    "invalid": [],
+    "milestones": [
+      {
+        "pc": "0x5c1fe",
+        "function": "cid_initializer"
+      },
+      {
+        "pc": "0x4b698",
+        "function": "metadata_pointer_getter"
+      },
+      {
+        "pc": "0x41a3e",
+        "function": "cid_defaults"
+      },
+      {
+        "pc": "0x5c102",
+        "function": "csd_defaults"
+      },
+      {
+        "pc": "0x417c6",
+        "function": "ext_csd_defaults"
+      }
+    ],
+    "cid_pointer": "0x60d3c",
+    "gate": "0xc61fc6c"
+  },
+  "overlay_copy": {
+    "end_pc": "0xf0000",
+    "returned": true,
+    "error": null,
+    "invalid": [],
+    "milestones": [],
+    "cid_pointer": "0x60d3c",
+    "gate": "0xc61fc6c"
+  },
+  "cases": [
+    {
+      "end_pc": "0xf0000",
+      "returned": true,
+      "error": null,
+      "invalid": [],
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x5ca94",
+          "function": "cmd62"
+        }
+      ],
+      "cid_pointer": "0x60d3c",
+      "gate": "0xc61fc6c",
+      "command": 62,
+      "argument": "0xefac62ec",
+      "cid_before": "9d00000000000030564d583030000115",
+      "cid_after": "9d00000000000030564d583030000115"
+    },
+    {
+      "end_pc": "0xf0000",
+      "returned": true,
+      "error": null,
+      "invalid": [],
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x5ca94",
+          "function": "cmd62"
+        },
+        {
+          "pc": "0x5c6ae",
+          "function": "unlock_selector"
+        }
+      ],
+      "cid_pointer": "0x60d3c",
+      "gate": "0xc61fc6c",
+      "command": 62,
+      "argument": "0xcced82",
+      "cid_before": "9d00000000000030564d583030000115",
+      "cid_after": "9d00000000000030564d583030000115"
+    },
+    {
+      "end_pc": "0x4c7cc",
+      "returned": false,
+      "error": "Invalid memory write (UC_ERR_WRITE_UNMAPPED)",
+      "invalid": [
+        {
+          "pc": "0x4c7cc",
+          "address": "0x4000a01c",
+          "size": 4,
+          "access": 20
+        }
+      ],
+      "milestones": [
+        {
+          "pc": "0x4131a",
+          "function": "dispatcher"
+        },
+        {
+          "pc": "0x41208",
+          "function": "cmd26_wrapper"
+        },
+        {
+          "pc": "0x41d88",
+          "function": "cid_handler"
+        }
+      ],
+      "cid_pointer": "0x60d3c",
+      "gate": "0xc61fc6c",
+      "command": 26,
+      "argument": "0x0",
+      "cid_before": "9d00000000000030564d583030000115",
+      "cid_after": "9d00000000000030564d583030000115"
+    }
+  ],
+  "table_unchanged": true,
+  "firmware_patched": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "Partial reset; context and queue initialization invoked explicitly.",
+    "CID initializer uses actual original code before OVLY replaces its address range; continuous startup order remains unverified.",
+    "OVLY source, request and MMIO input flags are staged synthetic inputs. MMIO pages retain writes without controller semantics.",
+    "No storage completion, handshake success or cold reload is injected."
+  ]
+}

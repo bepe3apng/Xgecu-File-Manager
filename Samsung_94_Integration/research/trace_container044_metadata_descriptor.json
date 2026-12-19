@@ -1,0 +1,214 @@
+{
+  "id": "044",
+  "source_sha256": "3f26400334cc36361ba51cdc31b8e1f3f57a5caa709f4e5133bce7166d65e39f",
+  "native_metadata_initializer": {
+    "entry": "0x1982e",
+    "cursor": "00000001",
+    "geometry": "0000000000000000000000000000000000000000000000000000000000000000",
+    "explicitly_staged_overlay": "OV04"
+  },
+  "descriptor_observations": [],
+  "descriptor_setup": {
+    "original_entries": [
+      "0xa04",
+      "0xd24"
+    ],
+    "pointers": [
+      "0x41200000",
+      "0x41200140",
+      "0x41200280",
+      "0x412003c0",
+      "0x41200500",
+      "0x41200640",
+      "0x41200780",
+      "0x412008c0"
+    ],
+    "free_bitmap": "0xffffffff",
+    "low_code_write_protected": true
+  },
+  "nvic_model": {
+    "initial_enabled": "all zero; diagnostic assumption",
+    "semantics": "ISER sets bits; ICER clears bits; both read enable state; no IRQ delivery",
+    "events": []
+  },
+  "queue_initializer": {
+    "entry": "0x5d80",
+    "returned": true,
+    "slot_words": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "geometry_input": "zero-filled RAM at 0x20007f40; not real geometry"
+  },
+  "reference": {
+    "path": "C:\\Program Files\\Z3X\\EASYJTAG\\eMMC Firmware\\KMDH6001DA-B42264+32LPDDR4@FBGA254.bin",
+    "sha256": "f0e9e8ade0dca5f132081340e7ab6f84a3ebcf504af21ce7d43406e9fbbb0134",
+    "length": 520208,
+    "matching_prefix_length": 260096,
+    "original_length": 260112,
+    "original_final_16_bytes": "150100444836444142001956dc1aa7a7",
+    "reference_same_position_16_bytes": "0a4482f8490091f85d00401cc0b281f8"
+  },
+  "original_loader_prefix": [
+    {
+      "index": 0,
+      "destination": 0,
+      "source_block": 9,
+      "last_block_bytes": 9588,
+      "pages_per_block": 3
+    },
+    {
+      "index": 1,
+      "destination": 12680,
+      "source_block": 12,
+      "last_block_bytes": 5684,
+      "pages_per_block": 3
+    },
+    {
+      "index": 2,
+      "destination": 1091567616,
+      "source_block": 19,
+      "last_block_bytes": 2248,
+      "pages_per_block": 3
+    },
+    {
+      "index": 3,
+      "destination": 102376,
+      "source_block": 22,
+      "last_block_bytes": 11236,
+      "pages_per_block": 3
+    },
+    {
+      "index": 4,
+      "destination": 102376,
+      "source_block": 24,
+      "last_block_bytes": 11124,
+      "pages_per_block": 3
+    },
+    {
+      "index": 5,
+      "destination": 126024,
+      "source_block": 26,
+      "last_block_bytes": 5044,
+      "pages_per_block": 3
+    },
+    {
+      "index": 6,
+      "destination": 126024,
+      "source_block": 27,
+      "last_block_bytes": 4972,
+      "pages_per_block": 3
+    },
+    {
+      "index": 7,
+      "destination": 1092096000,
+      "source_block": 28,
+      "last_block_bytes": 9352,
+      "pages_per_block": 3
+    },
+    {
+      "index": 8,
+      "destination": 92136,
+      "source_block": 29,
+      "last_block_bytes": 10140,
+      "pages_per_block": 3
+    },
+    {
+      "index": 9,
+      "destination": 536980404,
+      "source_block": 30,
+      "last_block_bytes": 7116,
+      "pages_per_block": 3
+    }
+  ],
+  "backend_body": {
+    "runtime": "0x2001cecc",
+    "reference_file": "0x40318",
+    "first_32_bytes": "2de9f14f8cb0ff490020fd4d8146059005f12c040690079008904868a860fa48",
+    "beyond_original_payload": true
+  },
+  "staged_save_trace": {
+    "executed_instructions": 200000,
+    "pc": "0x2001cf44",
+    "backend_entry_executed": true,
+    "tail": [
+      "0x2001cf20",
+      "0x2001cf22",
+      "0x2001cf26",
+      "0x2001cf28",
+      "0x2001cf38",
+      "0x2001cf3a",
+      "0x2001cf3c",
+      "0x2001cf40",
+      "0x2001cf42",
+      "0x2001cf44",
+      "0x2001cf46",
+      "0x2001cf4a",
+      "0x2001cf4c",
+      "0x2001cf50",
+      "0x2001cf54",
+      "0x2001cf20",
+      "0x2001cf22",
+      "0x2001cf26",
+      "0x2001cf28",
+      "0x2001cf38",
+      "0x2001cf3a",
+      "0x2001cf3c",
+      "0x2001cf40",
+      "0x2001cf42"
+    ],
+    "boundaries": [],
+    "error": null,
+    "most_frequent": [
+      [
+        "0x2001cf20",
+        13313
+      ],
+      [
+        "0x2001cf22",
+        13313
+      ],
+      [
+        "0x2001cf26",
+        13313
+      ],
+      [
+        "0x2001cf28",
+        13313
+      ],
+      [
+        "0x2001cf38",
+        13313
+      ],
+      [
+        "0x2001cf3a",
+        13313
+      ],
+      [
+        "0x2001cf3c",
+        13313
+      ],
+      [
+        "0x2001cf40",
+        13313
+      ]
+    ]
+  },
+  "limitations": [
+    "Original 044 preserved; longer reference is a separate source, not a proven extension of the exact firmware revision.",
+    "Boot loader prefix executed from original bytes with original header staged in RAM; stopped before storage reads.",
+    "Main, boot, OV06 and reference OV09 explicitly staged; original queue initializer executed with zero geometry inputs; context/request prepared; no completion or storage stubs.",
+    "Only NVIC enable-register banks modeled. Initial interrupt enable state assumed zero; no IRQ delivered.",
+    "Descriptor window mapped as zero-initialized plain storage solely to inspect original field construction. Hardware register semantics unproven; no submit or completion simulated.",
+    "Original OV04 BOOT initializer executed before handler; geometry remains zero and device query is not simulated.",
+    "No persistent write, cold reload, full CID route or successful RPMB reset established."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

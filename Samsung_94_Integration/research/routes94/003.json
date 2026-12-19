@@ -1,0 +1,47 @@
+{
+  "id": "003",
+  "label": "KLM4G1YE4C-B001_M4G1YC_VHX1.bin",
+  "sha256": "9dea66e939f2890bd36d0e20f1e88e6b2478537dc99a2a8944a32948f5b93b9c",
+  "format_marker": "VHX1",
+  "bytes": 270336,
+  "header": "0000080001010400199504001b9504001d9504001f9504002195040056485831",
+  "entropy_first64k": 6.9634,
+  "entropy_payload": 5.1387,
+  "literal_occurrences": [
+    {
+      "offset": "0x80c8",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x22798",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x227b8",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x227d8",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x227f8",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x22818",
+      "kind": "vendor_entry"
+    },
+    {
+      "offset": "0x41f1c",
+      "kind": "vendor_entry"
+    }
+  ],
+  "literal_load_candidates": [],
+  "rpmb_handler": null,
+  "rpmb_save_call": null,
+  "limits": [
+    "Instruction decoding and constant matches are candidate references, not proof of reachable code.",
+    "Container transformation, execution mapping and command dispatch must be independently confirmed."
+  ]
+}

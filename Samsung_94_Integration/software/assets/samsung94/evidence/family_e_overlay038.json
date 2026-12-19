@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "id": "038",
+      "source_sha256": "d12801656feb83aef56e485dca06b7bd572a4700545cef96c979692756df136f",
+      "status": "PASS_STAGED_OVERLAY_MAPPING",
+      "file_offset": "0x27000",
+      "runtime_address": "0x5b898",
+      "length": 18280,
+      "payload_sha256": "92114cf25f91b74e8be982069df94d00ab31c3630cf483018ba4bbf6e5a42ee1",
+      "descriptor_address": "0x671c0",
+      "descriptor_words": [
+        "0x5b898",
+        "0x4768",
+        "0x31a"
+      ],
+      "selector": 0,
+      "storage_read_executed": false,
+      "synthetic_source": "0x21000000",
+      "scatter_executed": true,
+      "descriptor_init_executed": true,
+      "copy_site": "0x4aa2e"
+    }
+  ],
+  "limits": [
+    "External scatter source 0x2003bc10 is synthetic zero memory; its contents are not established.",
+    "MMIO 0x40004000 is passive synthetic memory.",
+    "The storage operation and its return are skipped; original OVL0 bytes are explicitly staged before post-read magic/copy.",
+    "Full startup, controller completion and persistence are not verified."
+  ],
+  "hardware_operations": false
+}

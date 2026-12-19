@@ -1,0 +1,193 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "scenario_script_sha256": "0d2231ba6bbc067abc8e3505fa0b76d71f9587e211383db966d213a3b2ffcfa1",
+  "status": "PASS_ISOLATED_HEADER_COMPARISON_SUFFIX",
+  "entry": "0x5d322",
+  "case_count": 9,
+  "cases": [
+    {
+      "previous_best": "0xffffffff",
+      "candidate": "0x4",
+      "magic": "0x4f42",
+      "accepted": true,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0301",
+      "best_after": "0x4",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d328",
+        "0x5d32a",
+        "0x5d32c",
+        "0x5d330",
+        "0x5d332",
+        "0x5d33a",
+        "0x5d33e",
+        "0x5d342",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0x4",
+      "candidate": "0x5",
+      "magic": "0x4f42",
+      "accepted": false,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0002",
+      "best_after": "0x4",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0x4",
+      "candidate": "0x4",
+      "magic": "0x4f42",
+      "accepted": false,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0002",
+      "best_after": "0x4",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0xffffffff",
+      "candidate": "0xffffffff",
+      "magic": "0x4f42",
+      "accepted": false,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0002",
+      "best_after": "0xffffffff",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0xffffffff",
+      "candidate": "0x0",
+      "magic": "0x4f42",
+      "accepted": true,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0301",
+      "best_after": "0x0",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d328",
+        "0x5d32a",
+        "0x5d32c",
+        "0x5d330",
+        "0x5d332",
+        "0x5d33a",
+        "0x5d33e",
+        "0x5d342",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0xffffffff",
+      "candidate": "0x80000000",
+      "magic": "0x4f42",
+      "accepted": true,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0301",
+      "best_after": "0x80000000",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d328",
+        "0x5d32a",
+        "0x5d32c",
+        "0x5d330",
+        "0x5d332",
+        "0x5d33a",
+        "0x5d33e",
+        "0x5d342",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0x4",
+      "candidate": "0x80000000",
+      "magic": "0x4f42",
+      "accepted": false,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0002",
+      "best_after": "0x4",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d346"
+      ]
+    },
+    {
+      "previous_best": "0x5",
+      "candidate": "0x4",
+      "magic": "0x0",
+      "accepted": false,
+      "error_path": true,
+      "selected_bank_slot": "0xabcd0002",
+      "best_after": "0x5",
+      "end_pc": "0x5d334",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d328",
+        "0x5d32a",
+        "0x5d32c",
+        "0x5d330",
+        "0x5d332",
+        "0x5d334"
+      ]
+    },
+    {
+      "previous_best": "0x4",
+      "candidate": "0x5",
+      "magic": "0x0",
+      "accepted": false,
+      "error_path": false,
+      "selected_bank_slot": "0xabcd0002",
+      "best_after": "0x4",
+      "end_pc": "0x5d346",
+      "trace": [
+        "0x5d322",
+        "0x5d324",
+        "0x5d326",
+        "0x5d346"
+      ]
+    }
+  ],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "storage_write_completed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Only original instructions 0x5d322..0x5d344 execute, stopping before error helper or loop continuation. No reset, read helper, controller response or completion is executed or replaced.",
+    "Stack header records, previous-best counter and bank/slot registers are explicitly synthetic local inputs. Reader-status eligibility checks before 0x5d322 are outside this test.",
+    "The suffix selects a strictly smaller unsigned generation after magic validation. Equal values and 0xffffffff against initial 0xffffffff are not selected. This does not prove full loader behavior at generation rollover.",
+    "Physical header transfer, page scan, successful payload loading and cold reload remain unverified."
+  ]
+}

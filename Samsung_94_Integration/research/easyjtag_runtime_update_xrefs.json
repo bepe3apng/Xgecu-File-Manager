@@ -1,0 +1,145 @@
+{
+  "file": "research\\easyjtag_runtime_main.bin",
+  "bytes": 116510720,
+  "sha256": "7f5753fe57e3204aa85aa9590d6238e91db1e3c86006ffad8ef7ff5b2f803413",
+  "strings": [
+    {
+      "term": "FFU file...",
+      "offset": "0x1eec362",
+      "va": "0x22ec362",
+      "refs": [
+        "0x154aab"
+      ]
+    },
+    {
+      "term": "You must select a valid FFU file first!",
+      "offset": "0x1eec370",
+      "va": "0x22ec370",
+      "refs": [
+        "0x154b98"
+      ]
+    },
+    {
+      "term": "Checking eMMC FFU options",
+      "offset": "0x22c88e3",
+      "va": "0x26c88e3",
+      "refs": [
+        "0x494e75"
+      ]
+    },
+    {
+      "term": "Downloading FFU",
+      "offset": "0x1eedccf",
+      "va": "0x22edccf",
+      "refs": [
+        "0x16fb61"
+      ]
+    },
+    {
+      "term": "Sending eMMC firmware",
+      "offset": "0x22c7fc5",
+      "va": "0x26c7fc5",
+      "refs": [
+        "0x4890c1"
+      ]
+    },
+    {
+      "term": "Verifying eMMC firmware",
+      "offset": "0x22c7fde",
+      "va": "0x26c7fde",
+      "refs": [
+        "0x4895d1"
+      ]
+    },
+    {
+      "term": "Verifying eMMC firmware",
+      "offset": "0x22c801c",
+      "va": "0x26c801c",
+      "refs": [
+        "0x4899f9"
+      ]
+    },
+    {
+      "term": "Flashing eMMC firmware",
+      "offset": "0x22c803a",
+      "va": "0x26c803a",
+      "refs": [
+        "0x489da2",
+        "0x495130"
+      ]
+    },
+    {
+      "term": "Firmware ID Hash:",
+      "offset": "0x22c6f66",
+      "va": "0x26c6f66",
+      "refs": [
+        "0x474520",
+        "0x474f55"
+      ]
+    },
+    {
+      "term": "Firmware ID Hash:",
+      "offset": "0x22c7ed9",
+      "va": "0x26c7ed9",
+      "refs": []
+    },
+    {
+      "term": "Setup firmware update mode",
+      "offset": "0x22c7eec",
+      "va": "0x26c7eec",
+      "refs": [
+        "0x487837"
+      ]
+    },
+    {
+      "term": "Can't send eMMC firmware",
+      "offset": "0x22c7f4c",
+      "va": "0x26c7f4c",
+      "refs": [
+        "0x487ff2",
+        "0x4891f2"
+      ]
+    },
+    {
+      "term": "eMMC firmware is updated now!",
+      "offset": "0x22c8194",
+      "va": "0x26c8194",
+      "refs": [
+        "0x48bbbd",
+        "0x495718"
+      ]
+    },
+    {
+      "term": "Header 1 found",
+      "offset": "0x22c7d9c",
+      "va": "0x26c7d9c",
+      "refs": [
+        "0x485849"
+      ]
+    },
+    {
+      "term": "Header 2 found",
+      "offset": "0x22c7dab",
+      "va": "0x26c7dab",
+      "refs": [
+        "0x48596a"
+      ]
+    },
+    {
+      "term": "Header 2 found",
+      "offset": "0x22c7dbc",
+      "va": "0x26c7dbc",
+      "refs": [
+        "0x485a53"
+      ]
+    },
+    {
+      "term": "File header magic error",
+      "offset": "0x1e96af4",
+      "va": "0x2296af4",
+      "refs": [
+        "0x12f07b"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "cf938c90ce74e4a3d1ae49211df1e56b692a441b4ebafdb44563fdda33299cc9",
+  "setup_sha256": "9a923f217f8a74f77de5ebcb6bcb0c8b281e90eeacaecd1625589c81ec545e23",
+  "entry": "0x4e004",
+  "stop_pc": "0x5a486",
+  "trace": [
+    "0x4e004",
+    "0x5a480",
+    "0x5a482",
+    "0x4b0e6",
+    "0x4b0e8",
+    "0x4b0ea",
+    "0x4e008",
+    "0x42792",
+    "0x42794",
+    "0x4b0ec",
+    "0x4b0ee",
+    "0x4b0f0",
+    "0x4b0f2",
+    "0x4e00c",
+    "0x5a6d4",
+    "0x5a6d6",
+    "0x4b100",
+    "0x4b102",
+    "0x4b104",
+    "0x4b106",
+    "0x4e010",
+    "0x5a6e0",
+    "0x5a6e2",
+    "0x4b0f4",
+    "0x4b0f6",
+    "0x4b0f8",
+    "0x4e014",
+    "0x5a6c8",
+    "0x5a6ca",
+    "0x4b0fa",
+    "0x4b0fc",
+    "0x4b0fe",
+    "0x4e018",
+    "0x5a486"
+  ],
+  "slots": {
+    "0x67300": "0x60d30",
+    "0x6730c": "0x60f50",
+    "0x67314": "0x60494",
+    "0x67318": "0x60510"
+  },
+  "events": [
+    "before hardware-dependent overlay initializer"
+  ],
+  "findings": [
+    "Original main calls the overlay RPMB wrapper in one continuous context-binding chain.",
+    "CID and RPMB slots receive their native pointers without supplying helper arguments."
+  ],
+  "limitations": [
+    "Explicit staging of original050 boot/main/part2; actual overlay loading not executed.",
+    "Entry follows the unresolved 0x5b170 read and cmp r0,1 gate. Neither the read nor its successful return is supplied or executed.",
+    "Execution stops before 0x5a486; context loading, hardware readiness, save and cold-read remain unresolved.",
+    "This is a diagnostic suffix; no full startup or applicability to raw046 is claimed."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

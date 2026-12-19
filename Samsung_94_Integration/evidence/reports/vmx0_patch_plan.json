@@ -1,0 +1,32 @@
+{
+  "source_sha256": "76abb4078f23b7675c843942ad321925a668eecb420bbc59b7874932affcbfcc",
+  "source_bytes": 143392,
+  "payload_bytes": 143360,
+  "tail_bytes": 32,
+  "status": "offline_gate_plan_only",
+  "binary_exported": false,
+  "hardware_ready": false,
+  "edits": [
+    {
+      "offset": "0x20ddc",
+      "expected": "0ad0",
+      "replacement": "00bf",
+      "reason": "VMX0 vendor-entry state gate BEQ to NOP"
+    },
+    {
+      "offset": "0x22ffc",
+      "expected": "404369ab",
+      "replacement": "5a3069ab",
+      "reason": "Observed sum32 XOR field 0x24; validator code not yet identified"
+    }
+  ],
+  "service_commands": {
+    "unlock_cid": "0x00cced82",
+    "reset_counter": "0x0fac0051"
+  },
+  "constraints": [
+    "Do not apply with native firmware header/version rules.",
+    "Transport, checksum validator and permanent storage effects remain unverified.",
+    "Gate test covers branch behavior only; no end-to-end vendor entry is claimed."
+  ]
+}

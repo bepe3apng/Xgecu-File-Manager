@@ -1,0 +1,95 @@
+{
+  "id": "024",
+  "label": "KLMAG4FE4B-B002.bin",
+  "file": "originals/024_KLMAG4FE4B-B002.bin",
+  "bytes": 131104,
+  "sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4",
+  "payload_sha256": "1c3ce3148704e21749c6b59ff88c7a133d385024f70038615806ae9e95798dbf",
+  "comparison_payload_bytes": 131072,
+  "tail_bytes": 32,
+  "format_marker": "unresolved",
+  "group": "research",
+  "priority": "P3",
+  "aliases": [
+    {
+      "name": "KLMAG4FE4B-B002.bin",
+      "source_set": "easyjtag",
+      "original_path": "original/KLMAG4FE4B-B002.bin",
+      "source_sha256": "688e829fbdbd189449b26e85b261facd4a5cf39ea9505028e948c8a0a981cae4"
+    }
+  ],
+  "historical_status": "blocked",
+  "rpmb_family": null,
+  "rpmb_ram_evidence": null,
+  "cid_evidence": {
+    "label": "KLMAG4FE4B-B002.bin",
+    "payload_sha256": "1c3ce3148704e21749c6b59ff88c7a133d385024f70038615806ae9e95798dbf",
+    "constants": {
+      "vendor62": [
+        "0xb1f8"
+      ],
+      "cid_unlock": []
+    },
+    "literal_references": [
+      {
+        "kind": "vendor62",
+        "literal": "0xb1f8",
+        "xref": "0xaf06",
+        "listing": [
+          "0xaef6 cdf80080 str.w r8, [sp]",
+          "0xaefa 01a8 add r0, sp, #4",
+          "0xaefc cdf80480 str.w r8, [sp, #4]",
+          "0xaf00 12f0fafa bl #0x1d4f8",
+          "0xaf04 0198 ldr r0, [sp, #4]",
+          "0xaf06 bc49 ldr r1, [pc, #0x2f0]",
+          "0xaf08 00f12006 add.w r6, r0, #0x20",
+          "0xaf0c d9f80400 ldr.w r0, [sb, #4]",
+          "0xaf10 4ff6ff77 movw r7, #0xffff",
+          "0xaf14 8842 cmp r0, r1",
+          "0xaf16 22d1 bne #0xaf5e",
+          "0xaf18 2868 ldr r0, [r5]",
+          "0xaf1a c8b9 cbnz r0, #0xaf50",
+          "0xaf1c 02a8 add r0, sp, #8",
+          "0xaf1e 02f00dfd bl #0xd93c",
+          "0xaf22 0398 ldr r0, [sp, #0xc]",
+          "0xaf24 2060 str r0, [r4]",
+          "0xaf26 04f10800 add.w r0, r4, #8",
+          "0xaf2a 02f02bfd bl #0xd984",
+          "0xaf2e 201d adds r0, r4, #4",
+          "0xaf30 02f0adfd bl #0xda8e",
+          "0xaf34 0020 movs r0, #0"
+        ]
+      }
+    ],
+    "cid_route_verified": false,
+    "profile_blocker": "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "gate_blocker": "Local state 0x180 check is not the known bit10 gate; do not remove it without establishing state semantics and callers."
+  },
+  "artifacts": [],
+  "blockers": [
+    "RPMB handler not recovered",
+    "Container/load profile, checksums and CMD26 route require reconstruction.",
+    "Тесты до save и подмена helpers не подтверждают NAND/ROM и холодный старт."
+  ],
+  "next_steps": [
+    "M1: подтвердить карту секций и координаты file/runtime/overlay/ROM.",
+    "M2: восстановить загрузчик, формат, checksum, проверку версии и возврат штатной firmware.",
+    "M3: проследить CMD62/unlock → CMD26/CMD35 → CRC7 → сохранение CID.",
+    "M4: проследить RPMB validation → выбранный контекст → backend счётчика и ключа.",
+    "M5: выполнить полную виртуальную матрицу, включая ошибки загрузки и восстановления.",
+    "M6: оформить адаптер профиля для software; аппаратный статус оставить unverified."
+  ],
+  "integration": {
+    "catalog": true,
+    "offline_candidate": false,
+    "hardware_enabled": false,
+    "load_protocol_verified": false,
+    "persistence_verified": false,
+    "hardware_verified": false
+  },
+  "verification": {
+    "source_and_payload_sha256": "PASS",
+    "artifact_copy_sha256": "PASS",
+    "virtual_execution": "not_rerun"
+  }
+}

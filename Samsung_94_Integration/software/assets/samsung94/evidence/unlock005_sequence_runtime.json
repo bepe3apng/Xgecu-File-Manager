@@ -1,0 +1,241 @@
+{
+  "id": "005",
+  "source_sha256": "9487888a0cb06cbd90e1fc36e2ed135038d218119396198a8408ae5e92c65b2b",
+  "status": "PASS_STAGED_DISPATCH62_ARM_AND_GATE_SEQUENCE",
+  "case_count": 6,
+  "request_count": 12,
+  "cases": [
+    {
+      "arm_value": "0xefac62ec",
+      "token": "0xef50",
+      "stages": [
+        {
+          "value": "0xefac62ec",
+          "armed_state": "0xa",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x70c34",
+            "0x59a16",
+            "0x59bc4",
+            "0x59b90",
+            "0x70c66",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        },
+        {
+          "value": "0xef50",
+          "armed_state": "0x2",
+          "gate_state": 1,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x70876",
+            "0x4b07c",
+            "0x70afc",
+            "0x4b07c",
+            "0x4b084",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        }
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "arm_value": "0xefac62ec",
+      "token": "0xcced82",
+      "stages": [
+        {
+          "value": "0xefac62ec",
+          "armed_state": "0xa",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x70c34",
+            "0x59a16",
+            "0x59bc4",
+            "0x59b90",
+            "0x70c66",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        },
+        {
+          "value": "0xcced82",
+          "armed_state": "0x2",
+          "gate_state": 1,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x70876",
+            "0x4b07c",
+            "0x70afc",
+            "0x4b07c",
+            "0x4b084",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        }
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "arm_value": "0xefac62ec",
+      "token": "0xef51",
+      "stages": [
+        {
+          "value": "0xefac62ec",
+          "armed_state": "0xa",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x70c34",
+            "0x59a16",
+            "0x59bc4",
+            "0x59b90",
+            "0x70c66",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        },
+        {
+          "value": "0xef51",
+          "armed_state": "0x2",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x70876",
+            "0x4b07c",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        }
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "arm_value": "0xefac62ed",
+      "token": "0xef50",
+      "stages": [
+        {
+          "value": "0xefac62ed",
+          "armed_state": "0x0",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        },
+        {
+          "value": "0xef50",
+          "armed_state": "0x0",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        }
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "arm_value": "0xefac62ed",
+      "token": "0xcced82",
+      "stages": [
+        {
+          "value": "0xefac62ed",
+          "armed_state": "0x0",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        },
+        {
+          "value": "0xcced82",
+          "armed_state": "0x0",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        }
+      ],
+      "command_table_unchanged": true
+    },
+    {
+      "arm_value": "0xefac62ed",
+      "token": "0xef51",
+      "stages": [
+        {
+          "value": "0xefac62ed",
+          "armed_state": "0x0",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        },
+        {
+          "value": "0xef51",
+          "armed_state": "0x0",
+          "gate_state": 0,
+          "trace": [
+            "0x42270",
+            "0x70bfe",
+            "0x41956",
+            "0x4103a"
+          ],
+          "returned": true
+        }
+      ],
+      "command_table_unchanged": true
+    }
+  ],
+  "helper_stubs": false,
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "full_cid_route_verified": false,
+  "synthetic_inputs": {
+    "context_pointer": "0x672c8 -> 0x60000",
+    "mmio": {
+      "0x4000004c": 1,
+      "0x4000005c": "0x180"
+    }
+  },
+  "limits": [
+    "Original parts are manually staged after boot scatter; continuous boot/storage loading remains unresolved.",
+    "Armed flag and CID gate start at zero. Actual code establishes armed state through first request, then gate through second request.",
+    "Actual response code returns in the passive MMIO model. Ready/status MMIO and context pointer are prepared inputs; this is not physical transfer completion.",
+    "Internal command 62 is a firmware dispatcher index, not proof of physical eMMC CMD62.",
+    "CMD26 table entry remains unchanged. End-to-end CID, persistent RPMB reset and cold reload remain unverified."
+  ]
+}

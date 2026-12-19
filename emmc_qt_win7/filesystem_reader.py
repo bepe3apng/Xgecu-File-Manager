@@ -30,13 +30,19 @@ def run(args, cancel):
                 process.kill()
                 process.wait()
 
-def inspect(image, offset, size, internal="/", destination=None, cancel=None, progress=None):
+def _is_directory(record):
+    return record.get("Folder") == "+" or "D" in record.get("Attributes", "")
+
+
+def inspect(image, offset, size, internal="/", destination=None, cancel=None, progress=None,
+            *, include_directory_sizes=False):
     with open(image, "rb") as stream:
         stream.seek(offset)
         signature = fs_magic(stream.read(min(size, 2048)))
     if signature == "EXT4":
-        return ext4_reader.inspect(image, offset, size, internal, destination, cancel, progress)
-    if signature not in ("FAT32", "NTFS", "SquashFS"):
+        return ext4_reader.inspect(image, offset, size, internal, destination, cancel, progress,
+                                   include_directory_sizes=include_directory_sizes)
+    if signature not in ("FAT12", "FAT16", "FAT32", "NTFS", "SquashFS"):
         raise ValueError("Просмотр не поддерживается: " + signature)
     executable = shutil.which("7z") or shutil.which("7zz")
     if not executable:
@@ -44,7 +50,7 @@ def inspect(image, offset, size, internal="/", destination=None, cancel=None, pr
         if candidate.is_file():
             executable = str(candidate)
     if not executable:
-        raise ValueError("Для FAT32, NTFS и SquashFS установите 7-Zip")
+        raise ValueError("Для FAT12, FAT16, FAT32, NTFS и SquashFS установите 7-Zip")
     parts = internal.replace("\\", "/").split("/")
     if any(p == ".." for p in parts):
         raise ValueError("Путь не должен содержать ..")
@@ -57,7 +63,9 @@ def inspect(image, offset, size, internal="/", destination=None, cancel=None, pr
             with open(image, "rb") as stream, open(source, "xb") as output:
                 stream.seek(offset)
                 _copy(stream, output, size, cancel, progress)
-        listing = run([executable, "l", "-slt", "-sccUTF-8", source], cancel).decode("utf8", "replace")
+        archive_type = ["-tFAT"] if signature in ("FAT12", "FAT16", "FAT32") else []
+        listing = run([executable, "l", "-slt", "-sccUTF-8", *archive_type, "--", source],
+                      cancel).decode("utf8", "replace").replace("\r\n", "\n")
         body = listing.split("----------", 1)
         if len(body) != 2:
             raise ValueError("7-Zip не вернул список файлов")
@@ -68,11 +76,12 @@ def inspect(image, offset, size, internal="/", destination=None, cancel=None, pr
             if name:
                 records[name] = row
         selected = records.get(wanted)
-        directory = not wanted or (selected and (selected.get("Folder") == "+" or "D" in selected.get("Attributes", "")))
+        directory = not wanted or (selected and _is_directory(selected))
         report = dict(path=str(image), internal=internal, warnings=["Чтение через 7-Zip; целостность ФС не проверена"])
+        prefix = wanted + "/" if wanted else ""
         if directory:
             entries = {}
-            prefix = wanted + "/" if wanted else ""
+            directory_sizes = {}
             for name, row in records.items():
                 d.checkpoint(cancel)
                 if not name.startswith(prefix):
@@ -80,10 +89,20 @@ def inspect(image, offset, size, internal="/", destination=None, cancel=None, pr
                 relative = name[len(prefix):]
                 if not relative:
                     continue
-                first = relative.split("/")[0]
-                folder = "/" in relative or row.get("Folder") == "+" or "D" in row.get("Attributes", "")
-                entries[first] = dict(name=first, kind="directory" if folder else "file",
-                                      size=0 if folder else int(row.get("Size", 0)))
+                first, separator, _ = relative.partition("/")
+                folder = _is_directory(row)
+                symlink = bool(row.get("Symbolic Link"))
+                if separator or folder:
+                    entries[first] = dict(name=first, kind="directory", size=0)
+                    if include_directory_sizes and separator and not folder and not symlink:
+                        directory_sizes[first] = directory_sizes.get(first, 0) + int(row.get("Size", 0))
+                else:
+                    entries[first] = dict(name=first, kind="symlink" if symlink else "file",
+                                          size=int(row.get("Size", 0)))
+            if include_directory_sizes:
+                for name, entry in entries.items():
+                    if entry["kind"] == "directory":
+                        entry["directory_size"] = directory_sizes.get(name, 0)
             report["entries"] = list(entries.values())
         else:
             if selected is None:
@@ -91,7 +110,8 @@ def inspect(image, offset, size, internal="/", destination=None, cancel=None, pr
             length = int(selected.get("Size", 0))
             if length > 32*1024*1024:
                 raise ValueError("Файл превышает предел 32 МиБ")
-            data = run([executable, "x", "-so", "-spd", "-sccUTF-8", source, wanted], cancel)
+            data = run([executable, "x", "-so", "-spd", "-sccUTF-8", *archive_type, "--", source, wanted],
+                       cancel)
             if len(data) != length:
                 raise ValueError("Размер извлечённого файла не совпадает")
             if destination:

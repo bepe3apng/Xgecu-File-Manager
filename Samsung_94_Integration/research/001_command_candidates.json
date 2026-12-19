@@ -1,0 +1,7 @@
+{
+  "id": "001",
+  "source_sha256": "e065eba9fafba8bb2ad572c1c766968029e631ddf16102c2d74de019fbf6f68f",
+  "immediate_command_candidates": [],
+  "count": 0,
+  "decision": "Нужна трассировка вызова и проверка семантики; константа сама по себе не подтверждает маршрут."
+}

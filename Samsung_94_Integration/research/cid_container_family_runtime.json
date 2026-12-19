@@ -1,0 +1,1727 @@
+{
+  "images": [
+    {
+      "id": "020",
+      "source_sha256": "d0b8b6b394c7a4f4388a28d8a446141c4a2de812c825a54b696484068004fbc7",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x43782",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x41410",
+          "file_offset": "0xa800",
+          "bytes": 102460
+        },
+        {
+          "index": 2,
+          "destination": "0x5a5f0",
+          "file_offset": "0x26800",
+          "bytes": 14592
+        }
+      ],
+      "entry": "0x4294a",
+      "context_pointer": "0x672c8",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b07c",
+        "0x4b084",
+        "0x4b168",
+        "0x40922",
+        "0x59c14"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b07c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b07c",
+            "0x4b084",
+            "0x4b168",
+            "0x40922",
+            "0x59c14"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "043",
+      "source_sha256": "189f77335b7d1a06c25c4a3f1ca5eefdaf41666575ffe192b90d973eb73a6deb",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x4392a",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x414c8",
+          "file_offset": "0xa800",
+          "bytes": 101432
+        },
+        {
+          "index": 2,
+          "destination": "0x5a480",
+          "file_offset": "0x26800",
+          "bytes": 15232
+        }
+      ],
+      "entry": "0x42a10",
+      "context_pointer": "0x67300",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b104",
+        "0x4b10c",
+        "0x4b1ec",
+        "0x40aca",
+        "0x598c8"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "050",
+      "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x4392a",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x414c8",
+          "file_offset": "0xa800",
+          "bytes": 101436
+        },
+        {
+          "index": 2,
+          "destination": "0x5a480",
+          "file_offset": "0x26800",
+          "bytes": 15232
+        }
+      ],
+      "entry": "0x42a14",
+      "context_pointer": "0x67300",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b108",
+        "0x4b110",
+        "0x4b1f0",
+        "0x40aca",
+        "0x598cc"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b108"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b108",
+            "0x4b110",
+            "0x4b1f0",
+            "0x40aca",
+            "0x598cc"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "072",
+      "source_sha256": "e8ac81e566a00db6e7da316a4a23ee7af3c4025c2fa61a16663a390d83c96a33",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x437a2",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x41410",
+          "file_offset": "0xa800",
+          "bytes": 102564
+        },
+        {
+          "index": 2,
+          "destination": "0x5a660",
+          "file_offset": "0x26800",
+          "bytes": 14492
+        }
+      ],
+      "entry": "0x429d0",
+      "context_pointer": "0x672cc",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b0ca",
+        "0x4b0d2",
+        "0x4b1b4",
+        "0x40922",
+        "0x59c4c"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b0ca"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b0ca",
+            "0x4b0d2",
+            "0x4b1b4",
+            "0x40922",
+            "0x59c4c"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "073",
+      "source_sha256": "c63ce92efea49c604c5ed2f8579309c58d92dd373a1cb76a949d58d3526b351d",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x43942",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x41360",
+          "file_offset": "0xa800",
+          "bytes": 103296
+        },
+        {
+          "index": 2,
+          "destination": "0x5a6e0",
+          "file_offset": "0x26800",
+          "bytes": 14584
+        }
+      ],
+      "entry": "0x42948",
+      "context_pointer": "0x672cc",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b5de",
+        "0x4b5e6",
+        "0x4b6a8",
+        "0x4091a",
+        "0x59e8c"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b5de"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b5de",
+            "0x4b5e6",
+            "0x4b6a8",
+            "0x4091a",
+            "0x59e8c"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "077",
+      "source_sha256": "ad4988295b01d94def623a1425b3d8554cf9ae6a0f9573ff5740b0b6c6446086",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x437b2",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x41410",
+          "file_offset": "0xa800",
+          "bytes": 102824
+        },
+        {
+          "index": 2,
+          "destination": "0x5a620",
+          "file_offset": "0x26800",
+          "bytes": 14524
+        }
+      ],
+      "entry": "0x429d4",
+      "context_pointer": "0x672cc",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b198",
+        "0x4b1a0",
+        "0x4b280",
+        "0x40922",
+        "0x59d50"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b198"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b198",
+            "0x4b1a0",
+            "0x4b280",
+            "0x40922",
+            "0x59d50"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    },
+    {
+      "id": "078",
+      "source_sha256": "11b781753a2931e5316fe282d6055049ce0021677059f78b2c53660c54db6feb",
+      "status": "PASS_STAGED_PART_CID",
+      "selector_entry": "0x4392a",
+      "selections": [
+        {
+          "index": 1,
+          "destination": "0x414c8",
+          "file_offset": "0xa800",
+          "bytes": 101432
+        },
+        {
+          "index": 2,
+          "destination": "0x5a480",
+          "file_offset": "0x26800",
+          "bytes": 15232
+        }
+      ],
+      "entry": "0x42a10",
+      "context_pointer": "0x67300",
+      "state_base": "0x60000",
+      "state_offset": "0x50",
+      "helpers": [
+        "0x4b104",
+        "0x4b10c",
+        "0x4b1ec",
+        "0x40aca",
+        "0x598c8"
+      ],
+      "case_count": 20,
+      "cases": [
+        {
+          "state": "0x0",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x0",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00000000000000000000000000000000",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x2",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": false,
+          "executed_helpers": [
+            "0x4b104"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x1",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x3",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "000102030405060708090a0b0c0d0e0f",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00000000000000000000000000000000",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "ffffffffffffffffffffffffffffffff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        },
+        {
+          "state": "0x181",
+          "input": "00112233445566778899aabbccddeeff",
+          "accepted": true,
+          "executed_helpers": [
+            "0x4b104",
+            "0x4b10c",
+            "0x4b1ec",
+            "0x40aca",
+            "0x598c8"
+          ]
+        }
+      ],
+      "helper_stubs": false,
+      "storage_read_executed": false,
+      "persistence_verified": false
+    }
+  ],
+  "shared_cases_sha256": "1c66805c451277935e357cc953c4484a5bc8f80e01c4b25a54e4375e9274bfe3",
+  "crc_reference_sha256": "1e2789733dc2abd62891f8a0d7811a5413d821fba5f32de288063f59eb890413",
+  "hardware_operations": false,
+  "limits": [
+    "Header descriptor is synthetic input to the real selector; reader and ROM copy are not executed.",
+    "Main part is staged at selected destination after real boot scatter.",
+    "Synthetic CID request/state and passive MMIO; no dispatcher, unlock, completion or cold reload."
+  ]
+}

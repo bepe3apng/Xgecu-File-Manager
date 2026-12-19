@@ -1,0 +1,42 @@
+{
+  "status": "INSTALLED; STOCK XGPRO ANALYSIS PASSED WITH PIN DETECT DISABLED",
+  "entry": "0x2bbda",
+  "stub_bytes": 110,
+  "update_sha256": "6bde6327668d59ea586d3d2d10ee60014df2bc7f82616bc8ebc98205ed776234",
+  "image_sha256": "fc28135dc619ea06d8d58bb0971e12413dda46cd5a5d37caf77400a6d987d7fd",
+  "candidate": {
+    "version": "0xf0480127",
+    "blocks": 942,
+    "base": "0x8005000",
+    "end": "0x803fe00",
+    "all_block_crcs_valid": true,
+    "source_sha256": "6bde6327668d59ea586d3d2d10ee60014df2bc7f82616bc8ebc98205ed776234"
+  },
+  "scope": "E5000000 returns synthetic ADA00009; ALL other selectors return D0. Original dispatcher retained; no cave execution. Init gate patch retained.",
+  "checks": "Separate request/response buffers; supported + four unsupported selectors; encode/decode equality and CRC",
+  "installed_file": "F:\\XGecu_prog\\emmc_continue\\firmware_candidates\\UpdateT48_BGA153_STOCK_XGPRO_TESTED.dat",
+  "stock_exe_unmodified": true,
+  "stock_process_memory_patched": false,
+  "stock_xgpro_version": "13.16",
+  "firmware_version_usb": "1.39",
+  "crypto_disconnected_per_user": true,
+  "cid": "30000111304734365d1e003242c6486a",
+  "pin_detect_result": "Bad Pin: ISP1; disabled using stock UI for successful analysis",
+  "hardware_checks": [
+    "E0 status 00, synthetic ADA00009",
+    "Init, CID, CSD, EXT_CSD via probe",
+    "Stock Xgpro Analysis IC completed with Pin Detect off"
+  ],
+  "not_tested": [
+    "Bulk User Area read with V3",
+    "Writing and erasing eMMC",
+    "Other adapter selectors (intentionally D0)"
+  ],
+  "evidence": [
+    "reverse/t48_install_20261031_134456.jsonl",
+    "reverse/t48_bga153_v3_probe_20261031_134512.log",
+    "reverse/stock_xgpro_v3_analysis_20261031_134540.json",
+    "reverse/stock_xgpro_v3_analysis_no_pindetect_20261031_134610.json"
+  ],
+  "previous_gate_patch_preserved": true
+}

@@ -1,0 +1,14 @@
+{
+  "executable": "F:\\XGecu_prog\\emmc_continue\\dist\\T48_eMMC.exe",
+  "window_opened": true,
+  "hardware_operations": false,
+  "power_off_response_timeout_ms": 1000,
+  "selection_policy": "THGA Legacy30 -> standard HS30 -> standard20 -> standard8; first validated; standard8 reference; 4-bit 1MiB comparison",
+  "smoke_autoconfig_pass": true,
+  "smoke_stop_pass": true,
+  "icon_present": true,
+  "exit_code": 0,
+  "normal_close": true,
+  "bytes": 55899939,
+  "sha256": "43d89d78cfe281c32b35ef2c8c557324359114511a335b60b2a0fc3ae3be971b"
+}

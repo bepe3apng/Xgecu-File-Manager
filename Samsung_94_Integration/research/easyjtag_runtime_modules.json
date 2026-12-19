@@ -1,0 +1,2136 @@
+{
+  "dump": "research\\easyjtag_runtime.dmp",
+  "dump_sha256": "cec3d4c58a5633c5bae506b562e97670126cb2941c92add497bc5c2104140251",
+  "modules": [
+    {
+      "base": "0x400000",
+      "size": "0x6f1d000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\EasyJtag.exe"
+    },
+    {
+      "base": "0x7ff8f5830000",
+      "size": "0x26c000",
+      "name": "C:\\Windows\\System32\\ntdll.dll"
+    },
+    {
+      "base": "0x7ff8f3b20000",
+      "size": "0x55000",
+      "name": "C:\\Windows\\System32\\wow64.dll"
+    },
+    {
+      "base": "0x7ff8f4980000",
+      "size": "0xb000",
+      "name": "C:\\Windows\\System32\\wow64base.dll"
+    },
+    {
+      "base": "0x7ff8f39b0000",
+      "size": "0x8b000",
+      "name": "C:\\Windows\\System32\\wow64win.dll"
+    },
+    {
+      "base": "0x7ff8f40d0000",
+      "size": "0x19000",
+      "name": "C:\\Windows\\System32\\wow64con.dll"
+    },
+    {
+      "base": "0x77950000",
+      "size": "0xa000",
+      "name": "C:\\Windows\\System32\\wow64cpu.dll"
+    },
+    {
+      "base": "0x400000",
+      "size": "0x6f1d000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\EasyJtag.exe"
+    },
+    {
+      "base": "0x77960000",
+      "size": "0x1c4000",
+      "name": "C:\\Windows\\SysWOW64\\ntdll.dll"
+    },
+    {
+      "base": "0x77230000",
+      "size": "0xf0000",
+      "name": "C:\\Windows\\SysWOW64\\kernel32.dll"
+    },
+    {
+      "base": "0x76c60000",
+      "size": "0x2de000",
+      "name": "C:\\Windows\\SysWOW64\\KERNELBASE.dll"
+    },
+    {
+      "base": "0x77480000",
+      "size": "0x86000",
+      "name": "C:\\Windows\\SysWOW64\\advapi32.dll"
+    },
+    {
+      "base": "0x75960000",
+      "size": "0xc7000",
+      "name": "C:\\Windows\\SysWOW64\\msvcrt.dll"
+    },
+    {
+      "base": "0x760e0000",
+      "size": "0x85000",
+      "name": "C:\\Windows\\SysWOW64\\sechost.dll"
+    },
+    {
+      "base": "0x75500000",
+      "size": "0xbc000",
+      "name": "C:\\Windows\\SysWOW64\\rpcrt4.dll"
+    },
+    {
+      "base": "0x77510000",
+      "size": "0xba000",
+      "name": "C:\\Windows\\SysWOW64\\comdlg32.dll"
+    },
+    {
+      "base": "0x77890000",
+      "size": "0x85000",
+      "name": "C:\\Windows\\SysWOW64\\msvcp_win.dll"
+    },
+    {
+      "base": "0x75fc0000",
+      "size": "0x110000",
+      "name": "C:\\Windows\\SysWOW64\\ucrtbase.dll"
+    },
+    {
+      "base": "0x75c70000",
+      "size": "0x298000",
+      "name": "C:\\Windows\\SysWOW64\\combase.dll"
+    },
+    {
+      "base": "0x6ada0000",
+      "size": "0x227000",
+      "name": "C:\\Windows\\WinSxS\\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9818_none_85b44febf7b1c4e3\\comctl32.dll"
+    },
+    {
+      "base": "0x75b90000",
+      "size": "0xd4000",
+      "name": "C:\\Windows\\SysWOW64\\SHCore.dll"
+    },
+    {
+      "base": "0x77450000",
+      "size": "0x22000",
+      "name": "C:\\Windows\\SysWOW64\\gdi32.dll"
+    },
+    {
+      "base": "0x77920000",
+      "size": "0x1c000",
+      "name": "C:\\Windows\\SysWOW64\\win32u.dll"
+    },
+    {
+      "base": "0x77020000",
+      "size": "0x1f3000",
+      "name": "C:\\Windows\\SysWOW64\\user32.dll"
+    },
+    {
+      "base": "0x776f0000",
+      "size": "0x53000",
+      "name": "C:\\Windows\\SysWOW64\\shlwapi.dll"
+    },
+    {
+      "base": "0x75870000",
+      "size": "0xeb000",
+      "name": "C:\\Windows\\SysWOW64\\gdi32full.dll"
+    },
+    {
+      "base": "0x76180000",
+      "size": "0x674000",
+      "name": "C:\\Windows\\SysWOW64\\shell32.dll"
+    },
+    {
+      "base": "0x75a30000",
+      "size": "0x155000",
+      "name": "C:\\Windows\\SysWOW64\\ole32.dll"
+    },
+    {
+      "base": "0x75f10000",
+      "size": "0xa0000",
+      "name": "C:\\Windows\\SysWOW64\\oleaut32.dll"
+    },
+    {
+      "base": "0x77750000",
+      "size": "0x10f000",
+      "name": "C:\\Windows\\SysWOW64\\crypt32.dll"
+    },
+    {
+      "base": "0x76800000",
+      "size": "0x451000",
+      "name": "C:\\Windows\\SysWOW64\\setupapi.dll"
+    },
+    {
+      "base": "0x632d0000",
+      "size": "0x29000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\CrashRpt1403.dll"
+    },
+    {
+      "base": "0x6d050000",
+      "size": "0x8a000",
+      "name": "C:\\Windows\\SysWOW64\\winspool.drv"
+    },
+    {
+      "base": "0x76f50000",
+      "size": "0x6a000",
+      "name": "C:\\Windows\\SysWOW64\\ws2_32.dll"
+    },
+    {
+      "base": "0x74090000",
+      "size": "0x8000",
+      "name": "C:\\Windows\\SysWOW64\\wsock32.dll"
+    },
+    {
+      "base": "0x76170000",
+      "size": "0x6000",
+      "name": "C:\\Windows\\SysWOW64\\psapi.dll"
+    },
+    {
+      "base": "0x10000000",
+      "size": "0x35000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\ftd2xx.dll"
+    },
+    {
+      "base": "0x63200000",
+      "size": "0xc2000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\libcurl.dll"
+    },
+    {
+      "base": "0x753c0000",
+      "size": "0x8000",
+      "name": "C:\\Windows\\SysWOW64\\version.dll"
+    },
+    {
+      "base": "0x77220000",
+      "size": "0x7000",
+      "name": "C:\\Windows\\SysWOW64\\normaliz.dll"
+    },
+    {
+      "base": "0x755d0000",
+      "size": "0x61000",
+      "name": "C:\\Windows\\SysWOW64\\Wldap32.dll"
+    },
+    {
+      "base": "0x734d0000",
+      "size": "0x3f000",
+      "name": "C:\\Windows\\SysWOW64\\cfgmgr32.dll"
+    },
+    {
+      "base": "0x631d0000",
+      "size": "0x27000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\winfsp-x86.dll"
+    },
+    {
+      "base": "0x73100000",
+      "size": "0x81000",
+      "name": "C:\\Windows\\SysWOW64\\uxtheme.dll"
+    },
+    {
+      "base": "0x740a0000",
+      "size": "0x223000",
+      "name": "C:\\Windows\\SysWOW64\\wininet.dll"
+    },
+    {
+      "base": "0x63170000",
+      "size": "0x59000",
+      "name": "C:\\Windows\\SysWOW64\\oleacc.dll"
+    },
+    {
+      "base": "0x62ce0000",
+      "size": "0x5f000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\libssl-1_1.dll"
+    },
+    {
+      "base": "0x62d40000",
+      "size": "0x1fe000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\libcrypto-1_1.dll"
+    },
+    {
+      "base": "0x62f40000",
+      "size": "0x223000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\WinSparkle.dll"
+    },
+    {
+      "base": "0x62c50000",
+      "size": "0x14000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\VCRUNTIME140.dll"
+    },
+    {
+      "base": "0x62c70000",
+      "size": "0x6d000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\msvcp140.dll"
+    },
+    {
+      "base": "0x62b70000",
+      "size": "0xd6000",
+      "name": "C:\\Program Files\\Z3X\\EASYJTAG\\msvcr110.dll"
+    },
+    {
+      "base": "0x62b50000",
+      "size": "0x16000",
+      "name": "C:\\Windows\\SysWOW64\\credui.dll"
+    },
+    {
+      "base": "0x62b30000",
+      "size": "0x15000",
+      "name": "C:\\Windows\\SysWOW64\\netapi32.dll"
+    },
+    {
+      "base": "0x73380000",
+      "size": "0xa000",
+      "name": "C:\\Windows\\SysWOW64\\secur32.dll"
+    },
+    {
+      "base": "0x62b20000",
+      "size": "0x6000",
+      "name": "C:\\Windows\\SysWOW64\\msimg32.dll"
+    },
+    {
+      "base": "0x62ae0000",
+      "size": "0x35000",
+      "name": "C:\\Windows\\SysWOW64\\logoncli.dll"
+    },
+    {
+      "base": "0x6c6b0000",
+      "size": "0xb000",
+      "name": "C:\\Windows\\SysWOW64\\netutils.dll"
+    },
+    {
+      "base": "0x738b0000",
+      "size": "0x2c000",
+      "name": "C:\\Windows\\SysWOW64\\sspicli.dll"
+    },
+    {
+      "base": "0x776c0000",
+      "size": "0x25000",
+      "name": "C:\\Windows\\SysWOW64\\imm32.dll"
+    }
+  ],
+  "memory_ranges": [
+    {
+      "start": "0x10000",
+      "size": "0x11000",
+      "file_offset": "0x6b0a"
+    },
+    {
+      "start": "0x30000",
+      "size": "0x1000",
+      "file_offset": "0x17b0a"
+    },
+    {
+      "start": "0x40000",
+      "size": "0x2a000",
+      "file_offset": "0x18b0a"
+    },
+    {
+      "start": "0xa8000",
+      "size": "0x8000",
+      "file_offset": "0x42b0a"
+    },
+    {
+      "start": "0xb0000",
+      "size": "0x4000",
+      "file_offset": "0x4ab0a"
+    },
+    {
+      "start": "0xc0000",
+      "size": "0x2000",
+      "file_offset": "0x4eb0a"
+    },
+    {
+      "start": "0xd0000",
+      "size": "0x2000",
+      "file_offset": "0x50b0a"
+    },
+    {
+      "start": "0xe0000",
+      "size": "0x11000",
+      "file_offset": "0x52b0a"
+    },
+    {
+      "start": "0x100000",
+      "size": "0x11000",
+      "file_offset": "0x63b0a"
+    },
+    {
+      "start": "0x120000",
+      "size": "0x3000",
+      "file_offset": "0x74b0a"
+    },
+    {
+      "start": "0x130000",
+      "size": "0x12000",
+      "file_offset": "0x77b0a"
+    },
+    {
+      "start": "0x150000",
+      "size": "0x12000",
+      "file_offset": "0x89b0a"
+    },
+    {
+      "start": "0x170000",
+      "size": "0xd000",
+      "file_offset": "0x9bb0a"
+    },
+    {
+      "start": "0x180000",
+      "size": "0x2000",
+      "file_offset": "0xa8b0a"
+    },
+    {
+      "start": "0x1f0000",
+      "size": "0x3000",
+      "file_offset": "0xaab0a"
+    },
+    {
+      "start": "0x2de000",
+      "size": "0x12000",
+      "file_offset": "0xadb0a"
+    },
+    {
+      "start": "0x400000",
+      "size": "0x1000",
+      "file_offset": "0xbfb0a"
+    },
+    {
+      "start": "0x401000",
+      "size": "0x1c28000",
+      "file_offset": "0xc0b0a"
+    },
+    {
+      "start": "0x2029000",
+      "size": "0x1062000",
+      "file_offset": "0x1ce8b0a"
+    },
+    {
+      "start": "0x308b000",
+      "size": "0xd3000",
+      "file_offset": "0x2d4ab0a"
+    },
+    {
+      "start": "0x315e000",
+      "size": "0x1000",
+      "file_offset": "0x2e1db0a"
+    },
+    {
+      "start": "0x315f000",
+      "size": "0x1000",
+      "file_offset": "0x2e1eb0a"
+    },
+    {
+      "start": "0x3160000",
+      "size": "0x768000",
+      "file_offset": "0x2e1fb0a"
+    },
+    {
+      "start": "0x38c8000",
+      "size": "0x54f000",
+      "file_offset": "0x3587b0a"
+    },
+    {
+      "start": "0x3e17000",
+      "size": "0x2b000",
+      "file_offset": "0x3ad6b0a"
+    },
+    {
+      "start": "0x3e42000",
+      "size": "0x6000",
+      "file_offset": "0x3b01b0a"
+    },
+    {
+      "start": "0x3e48000",
+      "size": "0x1051000",
+      "file_offset": "0x3b07b0a"
+    },
+    {
+      "start": "0x4e99000",
+      "size": "0x1000",
+      "file_offset": "0x4b58b0a"
+    },
+    {
+      "start": "0x4e9a000",
+      "size": "0x244f000",
+      "file_offset": "0x4b59b0a"
+    },
+    {
+      "start": "0x72e9000",
+      "size": "0x34000",
+      "file_offset": "0x6fa8b0a"
+    },
+    {
+      "start": "0x751d000",
+      "size": "0x3000",
+      "file_offset": "0x6fdcb0a"
+    },
+    {
+      "start": "0x7520000",
+      "size": "0x11000",
+      "file_offset": "0x6fdfb0a"
+    },
+    {
+      "start": "0x7540000",
+      "size": "0x12000",
+      "file_offset": "0x6ff0b0a"
+    },
+    {
+      "start": "0x7560000",
+      "size": "0x12000",
+      "file_offset": "0x7002b0a"
+    },
+    {
+      "start": "0x7580000",
+      "size": "0xd000",
+      "file_offset": "0x7014b0a"
+    },
+    {
+      "start": "0x7590000",
+      "size": "0x2000",
+      "file_offset": "0x7021b0a"
+    },
+    {
+      "start": "0x75d0000",
+      "size": "0x10000",
+      "file_offset": "0x7023b0a"
+    },
+    {
+      "start": "0x75e0000",
+      "size": "0x3000",
+      "file_offset": "0x7033b0a"
+    },
+    {
+      "start": "0x75f0000",
+      "size": "0x11000",
+      "file_offset": "0x7036b0a"
+    },
+    {
+      "start": "0x7610000",
+      "size": "0x11000",
+      "file_offset": "0x7047b0a"
+    },
+    {
+      "start": "0x7668000",
+      "size": "0x8000",
+      "file_offset": "0x7058b0a"
+    },
+    {
+      "start": "0x7670000",
+      "size": "0x1000",
+      "file_offset": "0x7060b0a"
+    },
+    {
+      "start": "0x7680000",
+      "size": "0x1000",
+      "file_offset": "0x7061b0a"
+    },
+    {
+      "start": "0x7690000",
+      "size": "0xf000",
+      "file_offset": "0x7062b0a"
+    },
+    {
+      "start": "0x76d8000",
+      "size": "0x8000",
+      "file_offset": "0x7071b0a"
+    },
+    {
+      "start": "0x7718000",
+      "size": "0x8000",
+      "file_offset": "0x7079b0a"
+    },
+    {
+      "start": "0x7720000",
+      "size": "0x1000",
+      "file_offset": "0x7081b0a"
+    },
+    {
+      "start": "0x7730000",
+      "size": "0x3f000",
+      "file_offset": "0x7082b0a"
+    },
+    {
+      "start": "0x7830000",
+      "size": "0xd3000",
+      "file_offset": "0x70c1b0a"
+    },
+    {
+      "start": "0x7b0e000",
+      "size": "0x2000",
+      "file_offset": "0x7194b0a"
+    },
+    {
+      "start": "0x7d0e000",
+      "size": "0x2000",
+      "file_offset": "0x7196b0a"
+    },
+    {
+      "start": "0x7f0e000",
+      "size": "0x2000",
+      "file_offset": "0x7198b0a"
+    },
+    {
+      "start": "0x7f10000",
+      "size": "0x2000",
+      "file_offset": "0x719ab0a"
+    },
+    {
+      "start": "0x7f20000",
+      "size": "0x8000",
+      "file_offset": "0x719cb0a"
+    },
+    {
+      "start": "0x7f30000",
+      "size": "0x2000",
+      "file_offset": "0x71a4b0a"
+    },
+    {
+      "start": "0x7f40000",
+      "size": "0x2000",
+      "file_offset": "0x71a6b0a"
+    },
+    {
+      "start": "0x7f50000",
+      "size": "0x1000",
+      "file_offset": "0x71a8b0a"
+    },
+    {
+      "start": "0x8020000",
+      "size": "0x1000",
+      "file_offset": "0x71a9b0a"
+    },
+    {
+      "start": "0x8040000",
+      "size": "0x5000",
+      "file_offset": "0x71aab0a"
+    },
+    {
+      "start": "0x8050000",
+      "size": "0x17000",
+      "file_offset": "0x71afb0a"
+    },
+    {
+      "start": "0x8250000",
+      "size": "0x181000",
+      "file_offset": "0x71c6b0a"
+    },
+    {
+      "start": "0x83e0000",
+      "size": "0x101000",
+      "file_offset": "0x7347b0a"
+    },
+    {
+      "start": "0x9910000",
+      "size": "0x8000",
+      "file_offset": "0x7448b0a"
+    },
+    {
+      "start": "0x9ac0000",
+      "size": "0x1000",
+      "file_offset": "0x7450b0a"
+    },
+    {
+      "start": "0x10000000",
+      "size": "0x1000",
+      "file_offset": "0x7451b0a"
+    },
+    {
+      "start": "0x10001000",
+      "size": "0x28000",
+      "file_offset": "0x7452b0a"
+    },
+    {
+      "start": "0x10029000",
+      "size": "0x5000",
+      "file_offset": "0x747ab0a"
+    },
+    {
+      "start": "0x1002e000",
+      "size": "0x4000",
+      "file_offset": "0x747fb0a"
+    },
+    {
+      "start": "0x10032000",
+      "size": "0x3000",
+      "file_offset": "0x7483b0a"
+    },
+    {
+      "start": "0x62ae0000",
+      "size": "0x1000",
+      "file_offset": "0x7486b0a"
+    },
+    {
+      "start": "0x62ae1000",
+      "size": "0x2c000",
+      "file_offset": "0x7487b0a"
+    },
+    {
+      "start": "0x62b0d000",
+      "size": "0x2000",
+      "file_offset": "0x74b3b0a"
+    },
+    {
+      "start": "0x62b0f000",
+      "size": "0x6000",
+      "file_offset": "0x74b5b0a"
+    },
+    {
+      "start": "0x62b20000",
+      "size": "0x1000",
+      "file_offset": "0x74bbb0a"
+    },
+    {
+      "start": "0x62b21000",
+      "size": "0x1000",
+      "file_offset": "0x74bcb0a"
+    },
+    {
+      "start": "0x62b22000",
+      "size": "0x1000",
+      "file_offset": "0x74bdb0a"
+    },
+    {
+      "start": "0x62b23000",
+      "size": "0x3000",
+      "file_offset": "0x74beb0a"
+    },
+    {
+      "start": "0x62b30000",
+      "size": "0x1000",
+      "file_offset": "0x74c1b0a"
+    },
+    {
+      "start": "0x62b31000",
+      "size": "0xf000",
+      "file_offset": "0x74c2b0a"
+    },
+    {
+      "start": "0x62b40000",
+      "size": "0x1000",
+      "file_offset": "0x74d1b0a"
+    },
+    {
+      "start": "0x62b41000",
+      "size": "0x4000",
+      "file_offset": "0x74d2b0a"
+    },
+    {
+      "start": "0x62b50000",
+      "size": "0x1000",
+      "file_offset": "0x74d6b0a"
+    },
+    {
+      "start": "0x62b51000",
+      "size": "0x10000",
+      "file_offset": "0x74d7b0a"
+    },
+    {
+      "start": "0x62b61000",
+      "size": "0x1000",
+      "file_offset": "0x74e7b0a"
+    },
+    {
+      "start": "0x62b62000",
+      "size": "0x4000",
+      "file_offset": "0x74e8b0a"
+    },
+    {
+      "start": "0x62b70000",
+      "size": "0x1000",
+      "file_offset": "0x74ecb0a"
+    },
+    {
+      "start": "0x62b71000",
+      "size": "0xc6000",
+      "file_offset": "0x74edb0a"
+    },
+    {
+      "start": "0x62c37000",
+      "size": "0x1000",
+      "file_offset": "0x75b3b0a"
+    },
+    {
+      "start": "0x62c38000",
+      "size": "0x2000",
+      "file_offset": "0x75b4b0a"
+    },
+    {
+      "start": "0x62c3a000",
+      "size": "0x3000",
+      "file_offset": "0x75b6b0a"
+    },
+    {
+      "start": "0x62c3d000",
+      "size": "0x1000",
+      "file_offset": "0x75b9b0a"
+    },
+    {
+      "start": "0x62c3e000",
+      "size": "0x1000",
+      "file_offset": "0x75bab0a"
+    },
+    {
+      "start": "0x62c3f000",
+      "size": "0x7000",
+      "file_offset": "0x75bbb0a"
+    },
+    {
+      "start": "0x62c50000",
+      "size": "0x1000",
+      "file_offset": "0x75c2b0a"
+    },
+    {
+      "start": "0x62c51000",
+      "size": "0xf000",
+      "file_offset": "0x75c3b0a"
+    },
+    {
+      "start": "0x62c60000",
+      "size": "0x1000",
+      "file_offset": "0x75d2b0a"
+    },
+    {
+      "start": "0x62c61000",
+      "size": "0x3000",
+      "file_offset": "0x75d3b0a"
+    },
+    {
+      "start": "0x62c70000",
+      "size": "0x1000",
+      "file_offset": "0x75d6b0a"
+    },
+    {
+      "start": "0x62c71000",
+      "size": "0x61000",
+      "file_offset": "0x75d7b0a"
+    },
+    {
+      "start": "0x62cd2000",
+      "size": "0x3000",
+      "file_offset": "0x7638b0a"
+    },
+    {
+      "start": "0x62cd5000",
+      "size": "0x8000",
+      "file_offset": "0x763bb0a"
+    },
+    {
+      "start": "0x62ce0000",
+      "size": "0x1000",
+      "file_offset": "0x7643b0a"
+    },
+    {
+      "start": "0x62ce1000",
+      "size": "0x42000",
+      "file_offset": "0x7644b0a"
+    },
+    {
+      "start": "0x62d23000",
+      "size": "0xf000",
+      "file_offset": "0x7686b0a"
+    },
+    {
+      "start": "0x62d32000",
+      "size": "0x3000",
+      "file_offset": "0x7695b0a"
+    },
+    {
+      "start": "0x62d35000",
+      "size": "0x4000",
+      "file_offset": "0x7698b0a"
+    },
+    {
+      "start": "0x62d39000",
+      "size": "0x2000",
+      "file_offset": "0x769cb0a"
+    },
+    {
+      "start": "0x62d3b000",
+      "size": "0x4000",
+      "file_offset": "0x769eb0a"
+    },
+    {
+      "start": "0x62d40000",
+      "size": "0x1000",
+      "file_offset": "0x76a2b0a"
+    },
+    {
+      "start": "0x62d41000",
+      "size": "0x170000",
+      "file_offset": "0x76a3b0a"
+    },
+    {
+      "start": "0x62eb1000",
+      "size": "0x74000",
+      "file_offset": "0x7813b0a"
+    },
+    {
+      "start": "0x62f25000",
+      "size": "0x5000",
+      "file_offset": "0x7887b0a"
+    },
+    {
+      "start": "0x62f2a000",
+      "size": "0x1000",
+      "file_offset": "0x788cb0a"
+    },
+    {
+      "start": "0x62f2b000",
+      "size": "0x2000",
+      "file_offset": "0x788db0a"
+    },
+    {
+      "start": "0x62f2d000",
+      "size": "0x2000",
+      "file_offset": "0x788fb0a"
+    },
+    {
+      "start": "0x62f2f000",
+      "size": "0x1000",
+      "file_offset": "0x7891b0a"
+    },
+    {
+      "start": "0x62f30000",
+      "size": "0xe000",
+      "file_offset": "0x7892b0a"
+    },
+    {
+      "start": "0x62f40000",
+      "size": "0x1000",
+      "file_offset": "0x78a0b0a"
+    },
+    {
+      "start": "0x62f41000",
+      "size": "0x12a000",
+      "file_offset": "0x78a1b0a"
+    },
+    {
+      "start": "0x6306b000",
+      "size": "0x91000",
+      "file_offset": "0x79cbb0a"
+    },
+    {
+      "start": "0x630fc000",
+      "size": "0x3000",
+      "file_offset": "0x7a5cb0a"
+    },
+    {
+      "start": "0x630ff000",
+      "size": "0x9000",
+      "file_offset": "0x7a5fb0a"
+    },
+    {
+      "start": "0x63108000",
+      "size": "0x3000",
+      "file_offset": "0x7a68b0a"
+    },
+    {
+      "start": "0x6310b000",
+      "size": "0x6000",
+      "file_offset": "0x7a6bb0a"
+    },
+    {
+      "start": "0x63111000",
+      "size": "0x2000",
+      "file_offset": "0x7a71b0a"
+    },
+    {
+      "start": "0x63113000",
+      "size": "0x50000",
+      "file_offset": "0x7a73b0a"
+    },
+    {
+      "start": "0x63170000",
+      "size": "0x1000",
+      "file_offset": "0x7ac3b0a"
+    },
+    {
+      "start": "0x63171000",
+      "size": "0x49000",
+      "file_offset": "0x7ac4b0a"
+    },
+    {
+      "start": "0x631ba000",
+      "size": "0x1000",
+      "file_offset": "0x7b0db0a"
+    },
+    {
+      "start": "0x631bb000",
+      "size": "0xe000",
+      "file_offset": "0x7b0eb0a"
+    },
+    {
+      "start": "0x631d0000",
+      "size": "0x1000",
+      "file_offset": "0x7b1cb0a"
+    },
+    {
+      "start": "0x631d1000",
+      "size": "0x1b000",
+      "file_offset": "0x7b1db0a"
+    },
+    {
+      "start": "0x631ec000",
+      "size": "0x7000",
+      "file_offset": "0x7b38b0a"
+    },
+    {
+      "start": "0x631f3000",
+      "size": "0x1000",
+      "file_offset": "0x7b3fb0a"
+    },
+    {
+      "start": "0x631f4000",
+      "size": "0x3000",
+      "file_offset": "0x7b40b0a"
+    },
+    {
+      "start": "0x63200000",
+      "size": "0x1000",
+      "file_offset": "0x7b43b0a"
+    },
+    {
+      "start": "0x63201000",
+      "size": "0x91000",
+      "file_offset": "0x7b44b0a"
+    },
+    {
+      "start": "0x63292000",
+      "size": "0x1000",
+      "file_offset": "0x7bd5b0a"
+    },
+    {
+      "start": "0x63293000",
+      "size": "0x1000",
+      "file_offset": "0x7bd6b0a"
+    },
+    {
+      "start": "0x63294000",
+      "size": "0x1e000",
+      "file_offset": "0x7bd7b0a"
+    },
+    {
+      "start": "0x632b2000",
+      "size": "0x1000",
+      "file_offset": "0x7bf5b0a"
+    },
+    {
+      "start": "0x632b3000",
+      "size": "0x1000",
+      "file_offset": "0x7bf6b0a"
+    },
+    {
+      "start": "0x632b4000",
+      "size": "0x1000",
+      "file_offset": "0x7bf7b0a"
+    },
+    {
+      "start": "0x632b5000",
+      "size": "0x6000",
+      "file_offset": "0x7bf8b0a"
+    },
+    {
+      "start": "0x632bb000",
+      "size": "0x7000",
+      "file_offset": "0x7bfeb0a"
+    },
+    {
+      "start": "0x632d0000",
+      "size": "0x1000",
+      "file_offset": "0x7c05b0a"
+    },
+    {
+      "start": "0x632d1000",
+      "size": "0x1f000",
+      "file_offset": "0x7c06b0a"
+    },
+    {
+      "start": "0x632f0000",
+      "size": "0x5000",
+      "file_offset": "0x7c25b0a"
+    },
+    {
+      "start": "0x632f5000",
+      "size": "0x1000",
+      "file_offset": "0x7c2ab0a"
+    },
+    {
+      "start": "0x632f6000",
+      "size": "0x3000",
+      "file_offset": "0x7c2bb0a"
+    },
+    {
+      "start": "0x6ada0000",
+      "size": "0x1000",
+      "file_offset": "0x7c2eb0a"
+    },
+    {
+      "start": "0x6ada1000",
+      "size": "0x1bd000",
+      "file_offset": "0x7c2fb0a"
+    },
+    {
+      "start": "0x6af5e000",
+      "size": "0x3000",
+      "file_offset": "0x7decb0a"
+    },
+    {
+      "start": "0x6af61000",
+      "size": "0x66000",
+      "file_offset": "0x7defb0a"
+    },
+    {
+      "start": "0x6c6b0000",
+      "size": "0x1000",
+      "file_offset": "0x7e55b0a"
+    },
+    {
+      "start": "0x6c6b1000",
+      "size": "0x6000",
+      "file_offset": "0x7e56b0a"
+    },
+    {
+      "start": "0x6c6b7000",
+      "size": "0x1000",
+      "file_offset": "0x7e5cb0a"
+    },
+    {
+      "start": "0x6c6b8000",
+      "size": "0x3000",
+      "file_offset": "0x7e5db0a"
+    },
+    {
+      "start": "0x6d050000",
+      "size": "0x1000",
+      "file_offset": "0x7e60b0a"
+    },
+    {
+      "start": "0x6d051000",
+      "size": "0x67000",
+      "file_offset": "0x7e61b0a"
+    },
+    {
+      "start": "0x6d0b8000",
+      "size": "0x2000",
+      "file_offset": "0x7ec8b0a"
+    },
+    {
+      "start": "0x6d0ba000",
+      "size": "0x20000",
+      "file_offset": "0x7ecab0a"
+    },
+    {
+      "start": "0x73100000",
+      "size": "0x1000",
+      "file_offset": "0x7eeab0a"
+    },
+    {
+      "start": "0x73101000",
+      "size": "0x73000",
+      "file_offset": "0x7eebb0a"
+    },
+    {
+      "start": "0x73174000",
+      "size": "0x2000",
+      "file_offset": "0x7f5eb0a"
+    },
+    {
+      "start": "0x73176000",
+      "size": "0xb000",
+      "file_offset": "0x7f60b0a"
+    },
+    {
+      "start": "0x73380000",
+      "size": "0x1000",
+      "file_offset": "0x7f6bb0a"
+    },
+    {
+      "start": "0x73381000",
+      "size": "0x4000",
+      "file_offset": "0x7f6cb0a"
+    },
+    {
+      "start": "0x73385000",
+      "size": "0x1000",
+      "file_offset": "0x7f70b0a"
+    },
+    {
+      "start": "0x73386000",
+      "size": "0x4000",
+      "file_offset": "0x7f71b0a"
+    },
+    {
+      "start": "0x734d0000",
+      "size": "0x1000",
+      "file_offset": "0x7f75b0a"
+    },
+    {
+      "start": "0x734d1000",
+      "size": "0x36000",
+      "file_offset": "0x7f76b0a"
+    },
+    {
+      "start": "0x73507000",
+      "size": "0x1000",
+      "file_offset": "0x7facb0a"
+    },
+    {
+      "start": "0x73508000",
+      "size": "0x7000",
+      "file_offset": "0x7fadb0a"
+    },
+    {
+      "start": "0x738b0000",
+      "size": "0x1000",
+      "file_offset": "0x7fb4b0a"
+    },
+    {
+      "start": "0x738b1000",
+      "size": "0x24000",
+      "file_offset": "0x7fb5b0a"
+    },
+    {
+      "start": "0x738d5000",
+      "size": "0x1000",
+      "file_offset": "0x7fd9b0a"
+    },
+    {
+      "start": "0x738d6000",
+      "size": "0x6000",
+      "file_offset": "0x7fdab0a"
+    },
+    {
+      "start": "0x74090000",
+      "size": "0x1000",
+      "file_offset": "0x7fe0b0a"
+    },
+    {
+      "start": "0x74091000",
+      "size": "0x3000",
+      "file_offset": "0x7fe1b0a"
+    },
+    {
+      "start": "0x74094000",
+      "size": "0x1000",
+      "file_offset": "0x7fe4b0a"
+    },
+    {
+      "start": "0x74095000",
+      "size": "0x3000",
+      "file_offset": "0x7fe5b0a"
+    },
+    {
+      "start": "0x740a0000",
+      "size": "0x1000",
+      "file_offset": "0x7fe8b0a"
+    },
+    {
+      "start": "0x740a1000",
+      "size": "0x204000",
+      "file_offset": "0x7fe9b0a"
+    },
+    {
+      "start": "0x742a5000",
+      "size": "0x4000",
+      "file_offset": "0x81edb0a"
+    },
+    {
+      "start": "0x742a9000",
+      "size": "0x1a000",
+      "file_offset": "0x81f1b0a"
+    },
+    {
+      "start": "0x753c0000",
+      "size": "0x1000",
+      "file_offset": "0x820bb0a"
+    },
+    {
+      "start": "0x753c1000",
+      "size": "0x3000",
+      "file_offset": "0x820cb0a"
+    },
+    {
+      "start": "0x753c4000",
+      "size": "0x1000",
+      "file_offset": "0x820fb0a"
+    },
+    {
+      "start": "0x753c5000",
+      "size": "0x3000",
+      "file_offset": "0x8210b0a"
+    },
+    {
+      "start": "0x75500000",
+      "size": "0x1000",
+      "file_offset": "0x8213b0a"
+    },
+    {
+      "start": "0x75501000",
+      "size": "0xaa000",
+      "file_offset": "0x8214b0a"
+    },
+    {
+      "start": "0x755ab000",
+      "size": "0x1000",
+      "file_offset": "0x82beb0a"
+    },
+    {
+      "start": "0x755ac000",
+      "size": "0x10000",
+      "file_offset": "0x82bfb0a"
+    },
+    {
+      "start": "0x755d0000",
+      "size": "0x1000",
+      "file_offset": "0x82cfb0a"
+    },
+    {
+      "start": "0x755d1000",
+      "size": "0x54000",
+      "file_offset": "0x82d0b0a"
+    },
+    {
+      "start": "0x75625000",
+      "size": "0x2000",
+      "file_offset": "0x8324b0a"
+    },
+    {
+      "start": "0x75627000",
+      "size": "0xa000",
+      "file_offset": "0x8326b0a"
+    },
+    {
+      "start": "0x75870000",
+      "size": "0x1000",
+      "file_offset": "0x8330b0a"
+    },
+    {
+      "start": "0x75871000",
+      "size": "0xc7000",
+      "file_offset": "0x8331b0a"
+    },
+    {
+      "start": "0x75938000",
+      "size": "0x2000",
+      "file_offset": "0x83f8b0a"
+    },
+    {
+      "start": "0x7593a000",
+      "size": "0x1000",
+      "file_offset": "0x83fab0a"
+    },
+    {
+      "start": "0x7593b000",
+      "size": "0x20000",
+      "file_offset": "0x83fbb0a"
+    },
+    {
+      "start": "0x75960000",
+      "size": "0x1000",
+      "file_offset": "0x841bb0a"
+    },
+    {
+      "start": "0x75961000",
+      "size": "0xb9000",
+      "file_offset": "0x841cb0a"
+    },
+    {
+      "start": "0x75a1a000",
+      "size": "0x2000",
+      "file_offset": "0x84d5b0a"
+    },
+    {
+      "start": "0x75a1c000",
+      "size": "0x4000",
+      "file_offset": "0x84d7b0a"
+    },
+    {
+      "start": "0x75a20000",
+      "size": "0x7000",
+      "file_offset": "0x84dbb0a"
+    },
+    {
+      "start": "0x75a30000",
+      "size": "0x1000",
+      "file_offset": "0x84e2b0a"
+    },
+    {
+      "start": "0x75a31000",
+      "size": "0xca000",
+      "file_offset": "0x84e3b0a"
+    },
+    {
+      "start": "0x75afb000",
+      "size": "0x2000",
+      "file_offset": "0x85adb0a"
+    },
+    {
+      "start": "0x75afd000",
+      "size": "0x88000",
+      "file_offset": "0x85afb0a"
+    },
+    {
+      "start": "0x75b90000",
+      "size": "0x1000",
+      "file_offset": "0x8637b0a"
+    },
+    {
+      "start": "0x75b91000",
+      "size": "0xb9000",
+      "file_offset": "0x8638b0a"
+    },
+    {
+      "start": "0x75c4a000",
+      "size": "0x1000",
+      "file_offset": "0x86f1b0a"
+    },
+    {
+      "start": "0x75c4b000",
+      "size": "0x2000",
+      "file_offset": "0x86f2b0a"
+    },
+    {
+      "start": "0x75c4d000",
+      "size": "0x1000",
+      "file_offset": "0x86f4b0a"
+    },
+    {
+      "start": "0x75c4e000",
+      "size": "0x3000",
+      "file_offset": "0x86f5b0a"
+    },
+    {
+      "start": "0x75c51000",
+      "size": "0x13000",
+      "file_offset": "0x86f8b0a"
+    },
+    {
+      "start": "0x75c70000",
+      "size": "0x1000",
+      "file_offset": "0x870bb0a"
+    },
+    {
+      "start": "0x75c71000",
+      "size": "0x257000",
+      "file_offset": "0x870cb0a"
+    },
+    {
+      "start": "0x75ec8000",
+      "size": "0x4000",
+      "file_offset": "0x8963b0a"
+    },
+    {
+      "start": "0x75ecc000",
+      "size": "0x1000",
+      "file_offset": "0x8967b0a"
+    },
+    {
+      "start": "0x75ecd000",
+      "size": "0x3b000",
+      "file_offset": "0x8968b0a"
+    },
+    {
+      "start": "0x75f10000",
+      "size": "0x1000",
+      "file_offset": "0x89a3b0a"
+    },
+    {
+      "start": "0x75f11000",
+      "size": "0x91000",
+      "file_offset": "0x89a4b0a"
+    },
+    {
+      "start": "0x75fa2000",
+      "size": "0x2000",
+      "file_offset": "0x8a35b0a"
+    },
+    {
+      "start": "0x75fa4000",
+      "size": "0xc000",
+      "file_offset": "0x8a37b0a"
+    },
+    {
+      "start": "0x75fc0000",
+      "size": "0x1000",
+      "file_offset": "0x8a43b0a"
+    },
+    {
+      "start": "0x75fc1000",
+      "size": "0x102000",
+      "file_offset": "0x8a44b0a"
+    },
+    {
+      "start": "0x760c3000",
+      "size": "0x2000",
+      "file_offset": "0x8b46b0a"
+    },
+    {
+      "start": "0x760c5000",
+      "size": "0xb000",
+      "file_offset": "0x8b48b0a"
+    },
+    {
+      "start": "0x760e0000",
+      "size": "0x1000",
+      "file_offset": "0x8b53b0a"
+    },
+    {
+      "start": "0x760e1000",
+      "size": "0x75000",
+      "file_offset": "0x8b54b0a"
+    },
+    {
+      "start": "0x76156000",
+      "size": "0x1000",
+      "file_offset": "0x8bc9b0a"
+    },
+    {
+      "start": "0x76157000",
+      "size": "0x1000",
+      "file_offset": "0x8bcab0a"
+    },
+    {
+      "start": "0x76158000",
+      "size": "0x2000",
+      "file_offset": "0x8bcbb0a"
+    },
+    {
+      "start": "0x7615a000",
+      "size": "0xb000",
+      "file_offset": "0x8bcdb0a"
+    },
+    {
+      "start": "0x76170000",
+      "size": "0x1000",
+      "file_offset": "0x8bd8b0a"
+    },
+    {
+      "start": "0x76171000",
+      "size": "0x1000",
+      "file_offset": "0x8bd9b0a"
+    },
+    {
+      "start": "0x76172000",
+      "size": "0x1000",
+      "file_offset": "0x8bdab0a"
+    },
+    {
+      "start": "0x76173000",
+      "size": "0x3000",
+      "file_offset": "0x8bdbb0a"
+    },
+    {
+      "start": "0x76180000",
+      "size": "0x1000",
+      "file_offset": "0x8bdeb0a"
+    },
+    {
+      "start": "0x76181000",
+      "size": "0x5ff000",
+      "file_offset": "0x8bdfb0a"
+    },
+    {
+      "start": "0x76780000",
+      "size": "0x8000",
+      "file_offset": "0x91deb0a"
+    },
+    {
+      "start": "0x76788000",
+      "size": "0x1000",
+      "file_offset": "0x91e6b0a"
+    },
+    {
+      "start": "0x76789000",
+      "size": "0x6b000",
+      "file_offset": "0x91e7b0a"
+    },
+    {
+      "start": "0x76800000",
+      "size": "0x1000",
+      "file_offset": "0x9252b0a"
+    },
+    {
+      "start": "0x76801000",
+      "size": "0xe6000",
+      "file_offset": "0x9253b0a"
+    },
+    {
+      "start": "0x768e7000",
+      "size": "0x1000",
+      "file_offset": "0x9339b0a"
+    },
+    {
+      "start": "0x768e8000",
+      "size": "0x4000",
+      "file_offset": "0x933ab0a"
+    },
+    {
+      "start": "0x768ec000",
+      "size": "0x2000",
+      "file_offset": "0x933eb0a"
+    },
+    {
+      "start": "0x768ee000",
+      "size": "0x363000",
+      "file_offset": "0x9340b0a"
+    },
+    {
+      "start": "0x76c60000",
+      "size": "0x1000",
+      "file_offset": "0x96a3b0a"
+    },
+    {
+      "start": "0x76c61000",
+      "size": "0x286000",
+      "file_offset": "0x96a4b0a"
+    },
+    {
+      "start": "0x76ee7000",
+      "size": "0xa000",
+      "file_offset": "0x992ab0a"
+    },
+    {
+      "start": "0x76ef1000",
+      "size": "0x4d000",
+      "file_offset": "0x9934b0a"
+    },
+    {
+      "start": "0x76f50000",
+      "size": "0x1000",
+      "file_offset": "0x9981b0a"
+    },
+    {
+      "start": "0x76f51000",
+      "size": "0x4c000",
+      "file_offset": "0x9982b0a"
+    },
+    {
+      "start": "0x76f9d000",
+      "size": "0x1000",
+      "file_offset": "0x99ceb0a"
+    },
+    {
+      "start": "0x76f9e000",
+      "size": "0x1c000",
+      "file_offset": "0x99cfb0a"
+    },
+    {
+      "start": "0x77020000",
+      "size": "0x1000",
+      "file_offset": "0x99ebb0a"
+    },
+    {
+      "start": "0x77021000",
+      "size": "0xe9000",
+      "file_offset": "0x99ecb0a"
+    },
+    {
+      "start": "0x7710a000",
+      "size": "0x7000",
+      "file_offset": "0x9ad5b0a"
+    },
+    {
+      "start": "0x77111000",
+      "size": "0x3000",
+      "file_offset": "0x9adcb0a"
+    },
+    {
+      "start": "0x77114000",
+      "size": "0xff000",
+      "file_offset": "0x9adfb0a"
+    },
+    {
+      "start": "0x77220000",
+      "size": "0x1000",
+      "file_offset": "0x9bdeb0a"
+    },
+    {
+      "start": "0x77221000",
+      "size": "0x1000",
+      "file_offset": "0x9bdfb0a"
+    },
+    {
+      "start": "0x77222000",
+      "size": "0x1000",
+      "file_offset": "0x9be0b0a"
+    },
+    {
+      "start": "0x77223000",
+      "size": "0x1000",
+      "file_offset": "0x9be1b0a"
+    },
+    {
+      "start": "0x77224000",
+      "size": "0x3000",
+      "file_offset": "0x9be2b0a"
+    },
+    {
+      "start": "0x77230000",
+      "size": "0x1000",
+      "file_offset": "0x9be5b0a"
+    },
+    {
+      "start": "0x77240000",
+      "size": "0x6d000",
+      "file_offset": "0x9be6b0a"
+    },
+    {
+      "start": "0x772b0000",
+      "size": "0x2f000",
+      "file_offset": "0x9c53b0a"
+    },
+    {
+      "start": "0x772e0000",
+      "size": "0x2000",
+      "file_offset": "0x9c82b0a"
+    },
+    {
+      "start": "0x772f0000",
+      "size": "0x1000",
+      "file_offset": "0x9c84b0a"
+    },
+    {
+      "start": "0x77300000",
+      "size": "0x1000",
+      "file_offset": "0x9c85b0a"
+    },
+    {
+      "start": "0x77310000",
+      "size": "0x5000",
+      "file_offset": "0x9c86b0a"
+    },
+    {
+      "start": "0x77450000",
+      "size": "0x1000",
+      "file_offset": "0x9c8bb0a"
+    },
+    {
+      "start": "0x77451000",
+      "size": "0x1a000",
+      "file_offset": "0x9c8cb0a"
+    },
+    {
+      "start": "0x7746b000",
+      "size": "0x1000",
+      "file_offset": "0x9ca6b0a"
+    },
+    {
+      "start": "0x7746c000",
+      "size": "0x6000",
+      "file_offset": "0x9ca7b0a"
+    },
+    {
+      "start": "0x77480000",
+      "size": "0x1000",
+      "file_offset": "0x9cadb0a"
+    },
+    {
+      "start": "0x77481000",
+      "size": "0x73000",
+      "file_offset": "0x9caeb0a"
+    },
+    {
+      "start": "0x774f4000",
+      "size": "0x1000",
+      "file_offset": "0x9d21b0a"
+    },
+    {
+      "start": "0x774f5000",
+      "size": "0x1000",
+      "file_offset": "0x9d22b0a"
+    },
+    {
+      "start": "0x774f6000",
+      "size": "0x2000",
+      "file_offset": "0x9d23b0a"
+    },
+    {
+      "start": "0x774f8000",
+      "size": "0xe000",
+      "file_offset": "0x9d25b0a"
+    },
+    {
+      "start": "0x77510000",
+      "size": "0x1000",
+      "file_offset": "0x9d33b0a"
+    },
+    {
+      "start": "0x77511000",
+      "size": "0xa3000",
+      "file_offset": "0x9d34b0a"
+    },
+    {
+      "start": "0x775b4000",
+      "size": "0x5000",
+      "file_offset": "0x9dd7b0a"
+    },
+    {
+      "start": "0x775b9000",
+      "size": "0x11000",
+      "file_offset": "0x9ddcb0a"
+    },
+    {
+      "start": "0x776c0000",
+      "size": "0x1000",
+      "file_offset": "0x9dedb0a"
+    },
+    {
+      "start": "0x776c1000",
+      "size": "0x1a000",
+      "file_offset": "0x9deeb0a"
+    },
+    {
+      "start": "0x776db000",
+      "size": "0x1000",
+      "file_offset": "0x9e08b0a"
+    },
+    {
+      "start": "0x776dc000",
+      "size": "0x9000",
+      "file_offset": "0x9e09b0a"
+    },
+    {
+      "start": "0x776f0000",
+      "size": "0x1000",
+      "file_offset": "0x9e12b0a"
+    },
+    {
+      "start": "0x776f1000",
+      "size": "0x48000",
+      "file_offset": "0x9e13b0a"
+    },
+    {
+      "start": "0x77739000",
+      "size": "0x1000",
+      "file_offset": "0x9e5bb0a"
+    },
+    {
+      "start": "0x7773a000",
+      "size": "0x9000",
+      "file_offset": "0x9e5cb0a"
+    },
+    {
+      "start": "0x77750000",
+      "size": "0x1000",
+      "file_offset": "0x9e65b0a"
+    },
+    {
+      "start": "0x77751000",
+      "size": "0xf9000",
+      "file_offset": "0x9e66b0a"
+    },
+    {
+      "start": "0x7784a000",
+      "size": "0x5000",
+      "file_offset": "0x9f5fb0a"
+    },
+    {
+      "start": "0x7784f000",
+      "size": "0x10000",
+      "file_offset": "0x9f64b0a"
+    },
+    {
+      "start": "0x77890000",
+      "size": "0x1000",
+      "file_offset": "0x9f74b0a"
+    },
+    {
+      "start": "0x77891000",
+      "size": "0x70000",
+      "file_offset": "0x9f75b0a"
+    },
+    {
+      "start": "0x77901000",
+      "size": "0x1000",
+      "file_offset": "0x9fe5b0a"
+    },
+    {
+      "start": "0x77902000",
+      "size": "0x1000",
+      "file_offset": "0x9fe6b0a"
+    },
+    {
+      "start": "0x77903000",
+      "size": "0x7000",
+      "file_offset": "0x9fe7b0a"
+    },
+    {
+      "start": "0x7790a000",
+      "size": "0x2000",
+      "file_offset": "0x9feeb0a"
+    },
+    {
+      "start": "0x7790c000",
+      "size": "0x9000",
+      "file_offset": "0x9ff0b0a"
+    },
+    {
+      "start": "0x77920000",
+      "size": "0x1000",
+      "file_offset": "0x9ff9b0a"
+    },
+    {
+      "start": "0x77921000",
+      "size": "0x7000",
+      "file_offset": "0x9ffab0a"
+    },
+    {
+      "start": "0x77928000",
+      "size": "0x11000",
+      "file_offset": "0xa001b0a"
+    },
+    {
+      "start": "0x77939000",
+      "size": "0x1000",
+      "file_offset": "0xa012b0a"
+    },
+    {
+      "start": "0x7793a000",
+      "size": "0x2000",
+      "file_offset": "0xa013b0a"
+    },
+    {
+      "start": "0x77950000",
+      "size": "0x1000",
+      "file_offset": "0xa015b0a"
+    },
+    {
+      "start": "0x77951000",
+      "size": "0x3000",
+      "file_offset": "0xa016b0a"
+    },
+    {
+      "start": "0x77954000",
+      "size": "0x1000",
+      "file_offset": "0xa019b0a"
+    },
+    {
+      "start": "0x77955000",
+      "size": "0x1000",
+      "file_offset": "0xa01ab0a"
+    },
+    {
+      "start": "0x77956000",
+      "size": "0x1000",
+      "file_offset": "0xa01bb0a"
+    },
+    {
+      "start": "0x77957000",
+      "size": "0x1000",
+      "file_offset": "0xa01cb0a"
+    },
+    {
+      "start": "0x77958000",
+      "size": "0x2000",
+      "file_offset": "0xa01db0a"
+    },
+    {
+      "start": "0x77960000",
+      "size": "0x1000",
+      "file_offset": "0xa01fb0a"
+    },
+    {
+      "start": "0x77961000",
+      "size": "0x13a000",
+      "file_offset": "0xa020b0a"
+    },
+    {
+      "start": "0x77a9b000",
+      "size": "0x4000",
+      "file_offset": "0xa15ab0a"
+    },
+    {
+      "start": "0x77a9f000",
+      "size": "0x85000",
+      "file_offset": "0xa15eb0a"
+    },
+    {
+      "start": "0x7ffe0000",
+      "size": "0x1000",
+      "file_offset": "0xa1e3b0a"
+    },
+    {
+      "start": "0x7ffec000",
+      "size": "0x1000",
+      "file_offset": "0xa1e4b0a"
+    },
+    {
+      "start": "0xffea0000",
+      "size": "0x5000",
+      "file_offset": "0xa1e5b0a"
+    },
+    {
+      "start": "0xfffc0000",
+      "size": "0x1000",
+      "file_offset": "0xa1eab0a"
+    },
+    {
+      "start": "0xfffd1000",
+      "size": "0x1000",
+      "file_offset": "0xa1ebb0a"
+    },
+    {
+      "start": "0xfffe0000",
+      "size": "0x1000",
+      "file_offset": "0xa1ecb0a"
+    },
+    {
+      "start": "0x7ff8f39b0000",
+      "size": "0x1000",
+      "file_offset": "0xa1edb0a"
+    },
+    {
+      "start": "0x7ff8f39b1000",
+      "size": "0x4d000",
+      "file_offset": "0xa1eeb0a"
+    },
+    {
+      "start": "0x7ff8f39fe000",
+      "size": "0x2a000",
+      "file_offset": "0xa23bb0a"
+    },
+    {
+      "start": "0x7ff8f3a28000",
+      "size": "0x1000",
+      "file_offset": "0xa265b0a"
+    },
+    {
+      "start": "0x7ff8f3a29000",
+      "size": "0x2000",
+      "file_offset": "0xa266b0a"
+    },
+    {
+      "start": "0x7ff8f3a2b000",
+      "size": "0x1000",
+      "file_offset": "0xa268b0a"
+    },
+    {
+      "start": "0x7ff8f3a2c000",
+      "size": "0xf000",
+      "file_offset": "0xa269b0a"
+    },
+    {
+      "start": "0x7ff8f3a3b000",
+      "size": "0x1000",
+      "file_offset": "0xa278b0a"
+    },
+    {
+      "start": "0x7ff8f3b20000",
+      "size": "0x1000",
+      "file_offset": "0xa279b0a"
+    },
+    {
+      "start": "0x7ff8f3b21000",
+      "size": "0x39000",
+      "file_offset": "0xa27ab0a"
+    },
+    {
+      "start": "0x7ff8f3b5a000",
+      "size": "0x12000",
+      "file_offset": "0xa2b3b0a"
+    },
+    {
+      "start": "0x7ff8f3b6c000",
+      "size": "0x2000",
+      "file_offset": "0xa2c5b0a"
+    },
+    {
+      "start": "0x7ff8f3b6e000",
+      "size": "0x7000",
+      "file_offset": "0xa2c7b0a"
+    },
+    {
+      "start": "0x7ff8f3b75000",
+      "size": "0x1000",
+      "file_offset": "0xa2ceb0a"
+    },
+    {
+      "start": "0x7ff8f40d0000",
+      "size": "0x1000",
+      "file_offset": "0xa2cfb0a"
+    },
+    {
+      "start": "0x7ff8f40d1000",
+      "size": "0xd000",
+      "file_offset": "0xa2d0b0a"
+    },
+    {
+      "start": "0x7ff8f40de000",
+      "size": "0x3000",
+      "file_offset": "0xa2ddb0a"
+    },
+    {
+      "start": "0x7ff8f40e1000",
+      "size": "0x1000",
+      "file_offset": "0xa2e0b0a"
+    },
+    {
+      "start": "0x7ff8f40e2000",
+      "size": "0x7000",
+      "file_offset": "0xa2e1b0a"
+    },
+    {
+      "start": "0x7ff8f4980000",
+      "size": "0x1000",
+      "file_offset": "0xa2e8b0a"
+    },
+    {
+      "start": "0x7ff8f4981000",
+      "size": "0x4000",
+      "file_offset": "0xa2e9b0a"
+    },
+    {
+      "start": "0x7ff8f4985000",
+      "size": "0x2000",
+      "file_offset": "0xa2edb0a"
+    },
+    {
+      "start": "0x7ff8f4987000",
+      "size": "0x1000",
+      "file_offset": "0xa2efb0a"
+    },
+    {
+      "start": "0x7ff8f4988000",
+      "size": "0x3000",
+      "file_offset": "0xa2f0b0a"
+    },
+    {
+      "start": "0x7ff8f498b000",
+      "size": "0x1000",
+      "file_offset": "0xa2f3b0a"
+    },
+    {
+      "start": "0x7ff8f5830000",
+      "size": "0x1000",
+      "file_offset": "0xa2f4b0a"
+    },
+    {
+      "start": "0x7ff8f5831000",
+      "size": "0x177000",
+      "file_offset": "0xa2f5b0a"
+    },
+    {
+      "start": "0x7ff8f59a8000",
+      "size": "0x59000",
+      "file_offset": "0xa46cb0a"
+    },
+    {
+      "start": "0x7ff8f5a01000",
+      "size": "0x9000",
+      "file_offset": "0xa4c5b0a"
+    },
+    {
+      "start": "0x7ff8f5a0a000",
+      "size": "0x92000",
+      "file_offset": "0xa4ceb0a"
+    },
+    {
+      "start": "0x7ff8f5a9c000",
+      "size": "0x1000",
+      "file_offset": "0xa560b0a"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "research\\easyjtag_runtime_main.bin",
+      "base": "0x400000",
+      "bytes": 116510720,
+      "sha256": "7f5753fe57e3204aa85aa9590d6238e91db1e3c86006ffad8ef7ff5b2f803413"
+    }
+  ]
+}

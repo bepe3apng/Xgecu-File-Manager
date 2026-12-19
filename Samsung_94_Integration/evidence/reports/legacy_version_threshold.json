@@ -1,0 +1,61 @@
+{
+  "source": "firmware_database\\original\\KMQN1000SM-B316_F4B17E9F.bin",
+  "source_sha256": "6bafc30590b87d36894ca5684b785b05126faccd41fc60e874cb435327c463ad",
+  "function_entry": "0x39252",
+  "prologue_boundary": "0x39284",
+  "frame_bytes": 88,
+  "threshold_initialization": "0x39280 movs r0, #1; 0x39282 str r0, [sp, #0x10]",
+  "direct_slot_accesses": [
+    {
+      "address": "0x39282",
+      "instruction": "str r0, [sp, #0x10]"
+    },
+    {
+      "address": "0x39328",
+      "instruction": "ldr r1, [sp, #0x10]"
+    },
+    {
+      "address": "0x39448",
+      "instruction": "ldr r1, [sp, #0x10]"
+    },
+    {
+      "address": "0x3949e",
+      "instruction": "ldr r1, [sp, #0x10]"
+    }
+  ],
+  "cases": [
+    {
+      "candidate": 0,
+      "threshold": 1,
+      "passes_numeric_comparison": false,
+      "stop": "0x39346"
+    },
+    {
+      "candidate": 1,
+      "threshold": 1,
+      "passes_numeric_comparison": true,
+      "stop": "0x3932e"
+    },
+    {
+      "candidate": 2,
+      "threshold": 1,
+      "passes_numeric_comparison": true,
+      "stop": "0x3932e"
+    },
+    {
+      "candidate": 4294967295,
+      "threshold": 1,
+      "passes_numeric_comparison": true,
+      "stop": "0x3932e"
+    }
+  ],
+  "hardware_operations": false,
+  "runtime_mapping_verified": false,
+  "persistence_verified": false,
+  "finding": "The visible function initializes its numeric comparison threshold to 1; this slot is not populated by a current-version getter in the visible function.",
+  "limitations": [
+    "Prologue and comparison are executed separately in file coordinates; intervening helpers are not executed.",
+    "No claim that every helper preserves the caller frame or that the whole container is accepted.",
+    "Header mapping, compatibility checks, section placement and persistent writes remain unverified."
+  ]
+}

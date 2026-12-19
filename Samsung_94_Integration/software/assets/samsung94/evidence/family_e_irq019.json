@@ -1,0 +1,29 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "DIAGNOSTIC_SYNTHETIC_IRQ",
+  "pending_submission_pc": "0x5537c",
+  "vector_index": 46,
+  "vector_entry": "0x44375",
+  "dispatcher": "0x55662",
+  "callback": "0x4c4d4",
+  "callback_descriptor": "0x20070000",
+  "callback_slot": 0,
+  "irq_returned": true,
+  "irq_end_pc": "0xf0000",
+  "error": null,
+  "handshake_before": 0,
+  "handshake_after": 0,
+  "completion_address": "0x706cc",
+  "completion_before": 0,
+  "completion_after": 1,
+  "controller_result_bytes_modified": false,
+  "hardware_operations": false,
+  "persistence_verified": false,
+  "limits": [
+    "IRQ delivery is synthetic and deliberately independent of controller execution.",
+    "No descriptor status, handshake or controller success response is injected.",
+    "The original submission CPU context is restored; its memory may reflect the diagnostic callback.",
+    "A callback reached by synthetic IRQ does not establish real completion or persistent storage."
+  ]
+}

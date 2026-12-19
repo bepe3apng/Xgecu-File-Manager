@@ -1,0 +1,60 @@
+{
+  "id": "050",
+  "source_sha256": "4e3a21c648e2378f68d0384a11ddef689d82dd23a57a0305c5e2f75aef312adf",
+  "script_sha256": "ffa4ea480bb0424f03e485c50ae18119f13bf8a23245e2ee25ef2339a6c612d8",
+  "scatter_instructions": 14934,
+  "scatter_slots": {
+    "0x6730c": "00000000",
+    "0x67568": "00000000",
+    "0x67570": "00000000",
+    "0x6d1e8": "00000000"
+  },
+  "instructions": 14952,
+  "stop_pc": "0x41280",
+  "events": [
+    {
+      "kind": "unsupplied_read_stopped_before_instruction",
+      "pc": "0x41280",
+      "address": "0x20010048",
+      "instruction": "ldrh",
+      "operands": "r7, [r5]"
+    }
+  ],
+  "write_only_pages": [],
+  "tail": [
+    "0x4024c",
+    "0x4024e",
+    "0x40196",
+    "0x40198",
+    "0x4019a",
+    "0x4025c",
+    "0x4025c",
+    "0x40260",
+    "0x40250",
+    "0x40252",
+    "0x40256",
+    "0x40264",
+    "0x41432",
+    "0x41434",
+    "0x41436",
+    "0x41438",
+    "0x4143a",
+    "0x41272",
+    "0x41276",
+    "0x41278",
+    "0x4127a",
+    "0x4127c",
+    "0x4127e",
+    "0x41280"
+  ],
+  "error": null,
+  "limitations": [
+    "Boot staged at vector-derived base; main transfer explicitly staged after native scatter, not executed by physical loader.",
+    "No overlay is staged, no external RAM content, read response, geometry or readiness is supplied.",
+    "Peripheral first writes receive write-only pages without modeled effects; guarded loads stop before external/peripheral reads.",
+    "Indexed LDR handling is bounded to no shift/LSL; other dependencies stop without substitution.",
+    "No persistent operation or cold-read verified."
+  ],
+  "hardware_enabled": false,
+  "persistence_verified": false
+}

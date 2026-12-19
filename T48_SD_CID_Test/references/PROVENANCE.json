@@ -1,0 +1,13 @@
+﻿{
+    "transport_source":  "emmc_continue/t48_usb.py",
+    "transport_sha256":  "4f05186357290b6fb901db5bb12c83aa12654f6b675af6d40d35cc605e410503",
+    "decompilation_source":  "emmc_continue/t48_decompiled.c",
+    "decompilation_sha256":  "8a3bcf731d452adad35dfbdb9e134b8364877c02cd594467b59b53adbbe9a8f6",
+    "excerpt_lines":  [
+                          "21503-22156",
+                          "22982-23750",
+                          "22809-22866 + 23394-23433"
+                      ],
+    "hardware_tested":  false,
+    "scope":  "Diagnostic stage 1; no hardware CID writer"
+}

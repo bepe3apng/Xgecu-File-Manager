@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "FFU file...": "0x22ec362",
+    "You must select a valid FFU file first!": "0x22ec370",
+    "Checking eMMC FFU options": "0x26c88e3",
+    "Downloading FFU": "0x22edccf",
+    "Sending eMMC firmware": "0x26c7fc5",
+    "Verifying eMMC firmware": "0x26c7fde",
+    "Flashing eMMC firmware": "0x26c803a",
+    "Firmware ID Hash:": "0x26c6f66",
+    "Setup firmware update mode": "0x26c7eec",
+    "Can't send eMMC firmware": "0x26c7f4c",
+    "eMMC firmware is updated now!": "0x26c8194",
+    "Header 1 found": "0x26c7d9c",
+    "Header 2 found": "0x26c7dab",
+    "File header magic error": "0x2296af4"
+  },
+  "xrefs": []
+}

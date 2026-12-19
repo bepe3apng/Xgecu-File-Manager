@@ -1,0 +1,29 @@
+{
+  "id": "019",
+  "source_sha256": "6e16ac239e6e4ad4767bb457c95e6e23a088d0942267a22e15b1a73ca85b977b",
+  "status": "PARTIAL_STRAIGHT_LINE_ALIAS_AUDIT",
+  "case_count": 0,
+  "seed_count": 1975,
+  "queue_initialization": "0x5384c",
+  "startup_boundary": {
+    "pc": "0x40228",
+    "address": "0x40004000",
+    "access": 20
+  },
+  "target": "0x20070f14",
+  "window": [
+    "0x20070e74",
+    "0x20070f1c"
+  ],
+  "candidates": [],
+  "exact_candidates": [],
+  "hardware_operations": false,
+  "storage_read_executed": false,
+  "persistence_verified": false,
+  "limits": [
+    "Scans each halfword for PC-literal loads and follows at most 16 decoded instructions/96 bytes, stopping at control flow. Data and instruction interiors can be decoded as code.",
+    "Pointer dereferences use a snapshot after partial real reset and explicitly invoked queue initialization; values can differ later.",
+    "Does not resolve register-indexed addresses, across-branch paths, call-return dataflow, DMA, external ROM or unknown MMIO. Absence of candidates is not proof of absence of writes.",
+    "IT predicates are not evaluated. A candidate is not an executed write. No firmware code is modified."
+  ]
+}
